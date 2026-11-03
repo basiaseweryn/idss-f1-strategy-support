@@ -39,7 +39,79 @@
 
 
 \section{Description of the domain of application}
+
+Formula 1 is the most popular motorsport championship worldwide. The keys to
+a good performance in a Formula 1 race are a reliable and fast car, an excellent
+driver and a well-planned race strategy. One of the most important aspects of a race 
+strategy is the pit stop strategy, which involves deciding when to pit (change tires) and what type of tires to use. 
+The pit stop strategy can significantly impact the outcome of a race, as it can affect the car's performance, 
+tire wear, and overall race time.
+
+First, the team has to choose on which tires the car should start the race. The
+choice to be made is between different compounds of tires:
+\begin{itemize}
+    \item slick tires - used in dry conditions, can be either soft, medium or hard.
+The softer the tire the quicker it is, however it degrades faster. Slick tires
+are extremely unreliable and slippery when used in wet conditions.
+    \item intermediate tires - used when the conditions are not fully dry or wet.
+    \item wet tires - used in wet conditions.
+    
+\end{itemize}
+All teams have acces to the same set of tires, manufactured by the same supplier, and they are provided with a limited number of tires of each type for each race.
+
+Then, the team has to make the choice of the lap during which the tires should should be changed and to what compound.
+The timing of the pit stop is crucial, as it affects the car's performance and overall race time, however it an extremely difficult decision to make, as it depends on many factors. 
+The weather conditions, the track layout, the tire wear, the car's performance, and the strategies of other teams, the appearance of a safety car or other race disruptions, all influence the decision.
+
+To change the tires the car needs to get off the track, go to the pit
+using the pit lane, where the team mechanics change the tires, and go back to
+the track. This procedure usually lasts anywhere between 20 and 40 seconds,
+depending on the track and how well the mechanics execute the tire change. That procedure is called a pit stop and the decision
+when to deploy it is extremely significant. In every race each car must make at
+least one pit stop.
+
+A pit stop can be done with a significantly smaller loss of time, when it is
+done under a safety car. A safety car (or in some cases the virtual safety car)
+is deployed during a race when an incident occurs on the track and the race
+stewards need to clean up the track, so the drivers can race in safe conditions
+(for example after a crash, the debris or broken cars need to be removed from
+the track). In such case the cars need to slow down significantly and cannot
+overtake each other. During that time, since all the cars on track are moving
+much slower, the pit stop is much less ”expensive” to make when it comes to the
+time lost by the driver. This is why many teams often wait for an appearance of a safety car to do their pit stops then, even when the tire degradation is so
+strong that the tires should be changed as soon as possible.
+
+Another crucial factor influencing tactical decisions is the undercut threat
+from rival teams. An undercut is a strategic maneuver where a driver pits
+earlier than their competitor to set fast lap times on fresh tires. This forces
+the opponent to react immediately on the following lap to defend their position
+upon exiting the pit lane. Monitoring actions of rivals and potential undercut
+threats is a crucial variable to consider when timing the pit stop.
+
+The choice of the tire compound for the starting tires and tires after the pit stop is also crucial. 
+The choice mostly depends on the weather conditions (mostly temperature and precipitation), track layout, and tire wear. 
+The softer the tire, the quicker it is, but it degrades faster. The harder the tire, the slower it is, but it lasts longer. 
+The team has to find a balance between speed and durability when choosing the tire compound.
+
+All the above components make the decision process behind designing a
+race strategy very complex. Much domain knowledge is required to make the right decisions, and even then, 
+the outcome of a race is never guaranteed. For that reason a decision support system is needed to help the team make the best possible decisions
+regarding the pit stop strategy. Such system can also be used to simulate different scenarios and evaluate the potential outcomes of different strategies.
+It can also be used by fans, who wanna analyze different potential stategies during watching a race, and by journalists, who wanna analyze the strategies of different teams and drivers. 
+
 \section{Main identified decisions}
+In the described decision process the following decisions need to be made:
+\begin{enumerate}
+    \item starting tire compound - on which tire should the car start the race,
+    \item pit stop timing - on which lap should the car do the pit stop,
+    \item pit stop under SC/VSC - if a safety car is deployed should the car go
+    into the pit lane and do its pit stop when it is less costly then usual,
+    \item new tire compound - to what compound should the tires be changed
+    during the pit stop.
+\end{enumerate}
+In scenarios where more then one pit stop is needed, the decisions 2-4 are made multiple times, once for each pit stop. 
+Nowadays, most races are done with one or two pit stops.
+
 \section{Functional architecture of the IDSS prototype}
 \section{Data pre-processing summary}
 \section{Flowchart of the data-driven IDSS model/s gathering}
