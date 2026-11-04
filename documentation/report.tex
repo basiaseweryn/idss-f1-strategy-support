@@ -112,6 +112,32 @@ In the described decision process the following decisions need to be made:
 In scenarios where more then one pit stop is needed, the decisions 2-4 are made multiple times, once for each pit stop. 
 Nowadays, most races are done with one or two pit stops.
 
+In Figure~\ref{fig:diagram} the influence diagram visualizing the decision process behind a one pit stop strategy. 
+The following uncertain nodes are included in the diagram:
+\begin{itemize}
+    \item \textbf{weather forecast} - crucial for assessing the behavior of different tire compounds,
+    \item \textbf{appearance of safety car (SC) or virtual safety car (VSC)} - crucial for pit stop timing, depends on many factors. During difficult weather conditions the probability of deploying a safety car is much higher,
+    \item \textbf{rival strategy/ undercut threat} - the pit stop strategy used by opponents, crucial to decide on the pit stop timing,
+    \item \textbf{tire degradation rate} - depends on the tire compound and weather conditions. The higher the tire degradation the quicker the starting tires need to be changed.
+\end{itemize}
+
+The diagram also includes the objective node, which in case of racing is the \textbf{final race position} achieved by the car. 
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{plots/f1_influence_diagram.png}
+    \caption{Influence diagram of the decision making process during designing a Formula 1 one pit stop strategy.}
+    \label{fig:diagram}
+\end{figure}
+
+As it can be noticed on the diagram, the most important random variable in the process is the weather forecast. 
+It directly influences the tire degradation rate; for example, tires degrade faster on hotter surfaces. 
+The appearance of a safety car is also dependent on the weather conditions, as incidents, such as crashes, are more likely to happen in more difficult conditions. The weather forecast is also an important informative component, when the team decides which tire compounds to use. Of course, the final decision here is made by the team; therefore, the relationship between the weather forecast and the compound choice is not a of dependency; it is only informative.
+The tire degradation is dependent on the weather forecast and the chosen tire compound. The softer the tire, the quicker it degrades, and at the same time the temperature of the track surface also directly dictates the tire degradation rate.
+The appearance of a safety car (SC) is an informative arc for the pit stop under SC decision. If the SC does not appear then that decision is no longer relevant and the pit stop timing decision becomes the relevant one, hence the informative arc arrows between the SC appearance random factor and both pit stop timing decisions. 
+The rival strategy is of course an important informational arc for the pit stop timing decision.
+The objective arc is dependent on the pit stop timing, starting and new tire compound and the tire degradation rate. Of course in a real race much more factors influence the final race position achieved by the car, however these components are the main ones controlled by the pit stop strategy decision making process.
+
 \section{Functional architecture of the IDSS prototype}
 \section{Data pre-processing summary}
 \section{Flowchart of the data-driven IDSS model/s gathering}
