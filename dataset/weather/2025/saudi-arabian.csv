@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T17:00,GMT,28.8,59,0.0,5.7,314,1007.5
-2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T18:00,GMT,28.5,63,0.0,3.9,344,1008.0
-2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T19:00,GMT,28.7,61,0.0,6.3,18,1008.4
-2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T20:00,GMT,28.9,53,0.0,6.2,17,1008.5
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T17:00,GMT,28.8,59,0.0,5.7
+2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T18:00,GMT,28.5,63,0.0,3.9
+2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T19:00,GMT,28.7,61,0.0,6.3
+2025,5,Saudi Arabian Grand Prix,2025-04-20,2025-04-20T20:00,GMT,28.9,53,0.0,6.2

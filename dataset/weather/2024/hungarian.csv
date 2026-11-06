@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T13:00,GMT,27.8,53,0.0,10.2,219,981.6
-2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T14:00,GMT,27.5,54,0.0,10.9,253,981.2
-2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T15:00,GMT,28.4,52,0.0,9.3,286,981.1
-2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T16:00,GMT,27.9,54,0.1,6.9,317,981.1
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T13:00,GMT,27.8,53,0.0,10.2
+2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T14:00,GMT,27.5,54,0.0,10.9
+2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T15:00,GMT,28.4,52,0.0,9.3
+2024,13,Hungarian Grand Prix,2024-07-21,2024-07-21T16:00,GMT,27.9,54,0.1,6.9

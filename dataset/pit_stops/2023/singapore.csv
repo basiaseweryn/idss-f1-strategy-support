@@ -1,0 +1,26 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2023,15,Singapore Grand Prix,zhou,1,2,20:07:21,30.032
+2023,15,Singapore Grand Prix,sargeant,1,19,20:36:42,1:03.543
+2023,15,Singapore Grand Prix,sainz,1,20,20:37:19,29.499
+2023,15,Singapore Grand Prix,leclerc,1,20,20:37:28,32.888
+2023,15,Singapore Grand Prix,russell,1,20,20:37:29,29.976
+2023,15,Singapore Grand Prix,norris,1,20,20:37:31,29.485
+2023,15,Singapore Grand Prix,hamilton,1,20,20:37:33,32.631
+2023,15,Singapore Grand Prix,alonso,1,20,20:37:39,30.670
+2023,15,Singapore Grand Prix,ocon,1,20,20:37:43,29.755
+2023,15,Singapore Grand Prix,kevin_magnussen,1,20,20:37:50,31.475
+2023,15,Singapore Grand Prix,hulkenberg,1,20,20:37:53,35.497
+2023,15,Singapore Grand Prix,gasly,1,20,20:37:54,31.802
+2023,15,Singapore Grand Prix,lawson,1,20,20:37:55,32.348
+2023,15,Singapore Grand Prix,piastri,1,20,20:37:58,29.369
+2023,15,Singapore Grand Prix,albon,1,20,20:37:59,30.138
+2023,15,Singapore Grand Prix,zhou,2,20,20:38:30,30.637
+2023,15,Singapore Grand Prix,perez,1,39,21:11:53,28.977
+2023,15,Singapore Grand Prix,max_verstappen,1,40,21:13:21,29.698
+2023,15,Singapore Grand Prix,bottas,1,40,21:13:47,30.487
+2023,15,Singapore Grand Prix,albon,2,43,21:18:51,29.787
+2023,15,Singapore Grand Prix,kevin_magnussen,2,43,21:19:04,33.078
+2023,15,Singapore Grand Prix,sargeant,2,43,21:19:17,31.018
+2023,15,Singapore Grand Prix,russell,2,44,21:20:21,30.039
+2023,15,Singapore Grand Prix,hamilton,2,44,21:20:24,33.581
+2023,15,Singapore Grand Prix,alonso,2,44,21:20:59,52.708

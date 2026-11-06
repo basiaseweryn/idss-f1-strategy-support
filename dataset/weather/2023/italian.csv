@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2023,14,Italian Grand Prix,2023-09-03,2023-09-03T13:00,GMT,27.9,54,0.0,9.8,262,1000.8
-2023,14,Italian Grand Prix,2023-09-03,2023-09-03T14:00,GMT,27.9,55,0.0,10.2,252,1000.4
-2023,14,Italian Grand Prix,2023-09-03,2023-09-03T15:00,GMT,27.7,56,0.0,10.3,258,1000.1
-2023,14,Italian Grand Prix,2023-09-03,2023-09-03T16:00,GMT,27.2,60,0.0,7.2,264,999.5
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,14,Italian Grand Prix,2023-09-03,2023-09-03T13:00,GMT,27.9,54,0.0,9.8
+2023,14,Italian Grand Prix,2023-09-03,2023-09-03T14:00,GMT,27.9,55,0.0,10.2
+2023,14,Italian Grand Prix,2023-09-03,2023-09-03T15:00,GMT,27.7,56,0.0,10.3
+2023,14,Italian Grand Prix,2023-09-03,2023-09-03T16:00,GMT,27.2,60,0.0,7.2

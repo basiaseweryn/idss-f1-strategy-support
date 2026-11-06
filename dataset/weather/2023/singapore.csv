@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T12:00,GMT,27.7,75,0.1,2.5,98,1008.0
-2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T13:00,GMT,27.8,75,0.0,4.7,90,1008.9
-2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T14:00,GMT,27.9,76,0.0,6.1,90,1009.7
-2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T15:00,GMT,27.9,79,0.0,8.6,105,1010.1
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T12:00,GMT,27.7,75,0.1,2.5
+2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T13:00,GMT,27.8,75,0.0,4.7
+2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T14:00,GMT,27.9,76,0.0,6.1
+2023,15,Singapore Grand Prix,2023-09-17,2023-09-17T15:00,GMT,27.9,79,0.0,8.6

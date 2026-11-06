@@ -1,0 +1,24 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2024,8,Monaco Grand Prix,leclerc,1,1,15:04:50,39:18.026
+2024,8,Monaco Grand Prix,piastri,1,1,15:04:52,39:17.645
+2024,8,Monaco Grand Prix,norris,1,1,15:04:54,39:25.538
+2024,8,Monaco Grand Prix,russell,1,1,15:04:56,39:29.363
+2024,8,Monaco Grand Prix,max_verstappen,1,1,15:04:57,39:32.670
+2024,8,Monaco Grand Prix,hamilton,1,1,15:05:00,39:35.369
+2024,8,Monaco Grand Prix,tsunoda,1,1,15:05:02,39:37.564
+2024,8,Monaco Grand Prix,albon,1,1,15:05:05,39:41.390
+2024,8,Monaco Grand Prix,gasly,1,1,15:05:07,39:41.893
+2024,8,Monaco Grand Prix,stroll,1,1,15:05:10,39:43.588
+2024,8,Monaco Grand Prix,ricciardo,1,1,15:05:13,39:45.823
+2024,8,Monaco Grand Prix,alonso,1,1,15:05:15,39:49.467
+2024,8,Monaco Grand Prix,sargeant,1,1,15:05:16,39:51.600
+2024,8,Monaco Grand Prix,bottas,1,1,15:05:19,39:54.053
+2024,8,Monaco Grand Prix,sainz,1,1,15:05:27,38:47.072
+2024,8,Monaco Grand Prix,zhou,1,1,15:05:31,39:46.414
+2024,8,Monaco Grand Prix,bottas,2,15,16:04:57,24.239
+2024,8,Monaco Grand Prix,stroll,2,42,16:41:05,24.132
+2024,8,Monaco Grand Prix,stroll,3,48,16:49:27,28.211
+2024,8,Monaco Grand Prix,hamilton,2,51,16:52:10,24.232
+2024,8,Monaco Grand Prix,max_verstappen,2,52,16:53:26,23.813
+2024,8,Monaco Grand Prix,sargeant,2,57,17:01:43,24.384
+2024,8,Monaco Grand Prix,zhou,2,70,17:19:04,24.367

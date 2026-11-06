@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,1,2,Oscar Piastri,McLaren,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,2,1,Charles Leclerc,Ferrari,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,3,5,George Russell,Mercedes,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,4,15,Lando Norris,McLaren,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,5,6,Max Verstappen,Red Bull,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,6,7,Fernando Alonso,Aston Martin,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,7,9,Alexander Albon,Williams,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,8,8,Franco Colapinto,Williams,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,9,19,Lewis Hamilton,Mercedes,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,10,10,Oliver Bearman,Haas F1 Team,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,11,12,Nico Hülkenberg,Haas F1 Team,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,12,18,Pierre Gasly,Alpine F1 Team,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,13,14,Daniel Ricciardo,RB F1 Team,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,14,17,Guanyu Zhou,Sauber,51,Finished
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,15,20,Esteban Ocon,Alpine F1 Team,50,Lapped
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,16,16,Valtteri Bottas,Sauber,50,Lapped
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,17,4,Sergio Pérez,Red Bull,49,Retired
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,18,3,Carlos Sainz,Ferrari,49,Retired
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,19,13,Lance Stroll,Aston Martin,45,Retired
-2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,20,11,Yuki Tsunoda,RB F1 Team,14,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,1,2,Oscar Piastri,piastri,McLaren,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,2,1,Charles Leclerc,leclerc,Ferrari,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,3,5,George Russell,russell,Mercedes,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,4,15,Lando Norris,norris,McLaren,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,5,6,Max Verstappen,max_verstappen,Red Bull,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,6,7,Fernando Alonso,alonso,Aston Martin,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,7,9,Alexander Albon,albon,Williams,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,8,8,Franco Colapinto,colapinto,Williams,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,9,19,Lewis Hamilton,hamilton,Mercedes,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,10,10,Oliver Bearman,bearman,Haas F1 Team,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,11,12,Nico Hülkenberg,hulkenberg,Haas F1 Team,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,12,18,Pierre Gasly,gasly,Alpine F1 Team,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,13,14,Daniel Ricciardo,ricciardo,RB F1 Team,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,14,17,Guanyu Zhou,zhou,Sauber,51,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,15,20,Esteban Ocon,ocon,Alpine F1 Team,50,Lapped
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,16,16,Valtteri Bottas,bottas,Sauber,50,Lapped
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,17,4,Sergio Pérez,perez,Red Bull,49,Retired
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,18,3,Carlos Sainz,sainz,Ferrari,49,Retired
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,19,13,Lance Stroll,stroll,Aston Martin,45,Retired
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00Z,20,11,Yuki Tsunoda,tsunoda,RB F1 Team,14,Retired

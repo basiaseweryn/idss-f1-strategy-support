@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2025,16,Italian Grand Prix,2025-09-07,2025-09-07T13:00,GMT,25.2,52,0.0,6.0,213,997.1
-2025,16,Italian Grand Prix,2025-09-07,2025-09-07T14:00,GMT,25.4,51,0.0,5.3,225,996.7
-2025,16,Italian Grand Prix,2025-09-07,2025-09-07T15:00,GMT,25.4,51,0.0,3.6,237,996.2
-2025,16,Italian Grand Prix,2025-09-07,2025-09-07T16:00,GMT,25.0,53,0.0,2.5,225,995.8
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2025,16,Italian Grand Prix,2025-09-07,2025-09-07T13:00,GMT,25.2,52,0.0,6.0
+2025,16,Italian Grand Prix,2025-09-07,2025-09-07T14:00,GMT,25.4,51,0.0,5.3
+2025,16,Italian Grand Prix,2025-09-07,2025-09-07T15:00,GMT,25.4,51,0.0,3.6
+2025,16,Italian Grand Prix,2025-09-07,2025-09-07T16:00,GMT,25.0,53,0.0,2.5

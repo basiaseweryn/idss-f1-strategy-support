@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2024,3,Australian Grand Prix,2024-03-24,2024-03-24T04:00,GMT,21.3,42,0.0,13.2,241,1020.8
-2024,3,Australian Grand Prix,2024-03-24,2024-03-24T05:00,GMT,21.4,44,0.0,20.4,212,1020.1
-2024,3,Australian Grand Prix,2024-03-24,2024-03-24T06:00,GMT,19.3,63,0.0,17.2,164,1020.0
-2024,3,Australian Grand Prix,2024-03-24,2024-03-24T07:00,GMT,19.0,63,0.0,15.4,159,1020.2
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2024,3,Australian Grand Prix,2024-03-24,2024-03-24T04:00,GMT,21.3,42,0.0,13.2
+2024,3,Australian Grand Prix,2024-03-24,2024-03-24T05:00,GMT,21.4,44,0.0,20.4
+2024,3,Australian Grand Prix,2024-03-24,2024-03-24T06:00,GMT,19.3,63,0.0,17.2
+2024,3,Australian Grand Prix,2024-03-24,2024-03-24T07:00,GMT,19.0,63,0.0,15.4

@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T16:00,GMT,22.3,71,0.0,12.5,319,1016.3
-2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T17:00,GMT,21.6,77,0.0,10.1,310,1016.5
-2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T18:00,GMT,21.0,78,0.0,8.9,308,1016.6
-2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T19:00,GMT,20.4,81,0.0,7.8,302,1016.5
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T16:00,GMT,22.3,71,0.0,12.5
+2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T17:00,GMT,21.6,77,0.0,10.1
+2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T18:00,GMT,21.0,78,0.0,8.9
+2025,23,Qatar Grand Prix,2025-11-30,2025-11-30T19:00,GMT,20.4,81,0.0,7.8

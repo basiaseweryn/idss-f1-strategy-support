@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T17:00,GMT,24.0,72,0.0,17.6,345,1012.8
-2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T18:00,GMT,23.3,74,0.0,15.8,360,1013.1
-2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T19:00,GMT,22.4,75,0.0,13.6,12,1013.2
-2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T20:00,GMT,21.4,77,0.0,11.3,17,1013.1
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T17:00,GMT,24.0,72,0.0,17.6
+2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T18:00,GMT,23.3,74,0.0,15.8
+2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T19:00,GMT,22.4,75,0.0,13.6
+2024,2,Saudi Arabian Grand Prix,2024-03-09,2024-03-09T20:00,GMT,21.4,77,0.0,11.3

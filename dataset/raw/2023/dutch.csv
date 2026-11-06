@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,1,1,Max Verstappen,Red Bull,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,2,5,Fernando Alonso,Aston Martin,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,3,12,Pierre Gasly,Alpine F1 Team,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,4,7,Sergio Pérez,Red Bull,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,5,6,Carlos Sainz,Ferrari,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,6,13,Lewis Hamilton,Mercedes,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,7,2,Lando Norris,McLaren,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,8,4,Alexander Albon,Williams,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,9,8,Oscar Piastri,McLaren,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,10,16,Esteban Ocon,Alpine F1 Team,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,11,11,Lance Stroll,Aston Martin,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,12,14,Nico Hülkenberg,Haas F1 Team,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,13,19,Liam Lawson,AlphaTauri,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,14,18,Valtteri Bottas,Alfa Romeo,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,15,17,Yuki Tsunoda,AlphaTauri,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,16,0,Kevin Magnussen,Haas F1 Team,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,17,3,George Russell,Mercedes,72,Finished
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,18,15,Guanyu Zhou,Alfa Romeo,62,Accident
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,19,9,Charles Leclerc,Ferrari,41,Undertray
-2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,20,10,Logan Sargeant,Williams,14,Accident
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,2,5,Fernando Alonso,alonso,Aston Martin,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,3,12,Pierre Gasly,gasly,Alpine F1 Team,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,4,7,Sergio Pérez,perez,Red Bull,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,5,6,Carlos Sainz,sainz,Ferrari,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,6,13,Lewis Hamilton,hamilton,Mercedes,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,7,2,Lando Norris,norris,McLaren,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,8,4,Alexander Albon,albon,Williams,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,9,8,Oscar Piastri,piastri,McLaren,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,10,16,Esteban Ocon,ocon,Alpine F1 Team,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,11,11,Lance Stroll,stroll,Aston Martin,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,12,14,Nico Hülkenberg,hulkenberg,Haas F1 Team,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,13,19,Liam Lawson,lawson,AlphaTauri,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,14,18,Valtteri Bottas,bottas,Alfa Romeo,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,15,17,Yuki Tsunoda,tsunoda,AlphaTauri,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,16,0,Kevin Magnussen,kevin_magnussen,Haas F1 Team,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,17,3,George Russell,russell,Mercedes,72,Finished
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,18,15,Guanyu Zhou,zhou,Alfa Romeo,62,Accident
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,19,9,Charles Leclerc,leclerc,Ferrari,41,Undertray
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00Z,20,10,Logan Sargeant,sargeant,Williams,14,Accident

@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,1,1,Max Verstappen,Red Bull,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,2,2,Lando Norris,McLaren,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,3,3,Oscar Piastri,McLaren,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,4,4,Charles Leclerc,Ferrari,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,5,5,George Russell,Mercedes,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,6,10,Lewis Hamilton,Ferrari,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,7,14,Alexander Albon,Williams,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,8,7,Gabriel Bortoleto,Sauber,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,9,6,Andrea Kimi Antonelli,Mercedes,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,10,19,Isack Hadjar,RB F1 Team,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,11,13,Carlos Sainz,Williams,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,12,11,Oliver Bearman,Haas F1 Team,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,13,9,Yuki Tsunoda,Red Bull,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,14,18,Liam Lawson,RB F1 Team,53,Finished
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,15,15,Esteban Ocon,Haas F1 Team,52,Lapped
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,16,20,Pierre Gasly,Alpine F1 Team,52,Lapped
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,17,17,Franco Colapinto,Alpine F1 Team,52,Lapped
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,18,16,Lance Stroll,Aston Martin,52,Lapped
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,19,8,Fernando Alonso,Aston Martin,24,Retired
-2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,20,12,Nico Hülkenberg,Sauber,0,Did not start
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,2,2,Lando Norris,norris,McLaren,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,3,3,Oscar Piastri,piastri,McLaren,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,4,4,Charles Leclerc,leclerc,Ferrari,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,5,5,George Russell,russell,Mercedes,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,6,10,Lewis Hamilton,hamilton,Ferrari,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,7,14,Alexander Albon,albon,Williams,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,8,7,Gabriel Bortoleto,bortoleto,Sauber,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,9,6,Andrea Kimi Antonelli,antonelli,Mercedes,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,10,19,Isack Hadjar,hadjar,RB F1 Team,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,11,13,Carlos Sainz,sainz,Williams,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,12,11,Oliver Bearman,bearman,Haas F1 Team,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,13,9,Yuki Tsunoda,tsunoda,Red Bull,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,14,18,Liam Lawson,lawson,RB F1 Team,53,Finished
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,15,15,Esteban Ocon,ocon,Haas F1 Team,52,Lapped
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,16,20,Pierre Gasly,gasly,Alpine F1 Team,52,Lapped
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,17,17,Franco Colapinto,colapinto,Alpine F1 Team,52,Lapped
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,18,16,Lance Stroll,stroll,Aston Martin,52,Lapped
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,19,8,Fernando Alonso,alonso,Aston Martin,24,Retired
+2025,16,Italian Grand Prix,2025-09-07,13:00:00Z,20,12,Nico Hülkenberg,hulkenberg,Sauber,0,Did not start

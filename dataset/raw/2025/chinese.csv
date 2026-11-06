@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,1,1,Oscar Piastri,McLaren,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,2,3,Lando Norris,McLaren,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,3,2,George Russell,Mercedes,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,4,4,Max Verstappen,Red Bull,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,5,11,Esteban Ocon,Haas F1 Team,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,6,8,Andrea Kimi Antonelli,Mercedes,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,7,10,Alexander Albon,Williams,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,8,17,Oliver Bearman,Haas F1 Team,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,9,14,Lance Stroll,Aston Martin,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,10,15,Carlos Sainz,Williams,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,11,7,Isack Hadjar,RB F1 Team,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,12,20,Liam Lawson,Red Bull,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,13,18,Jack Doohan,Alpine F1 Team,56,Finished
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,14,19,Gabriel Bortoleto,Sauber,55,Lapped
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,15,12,Nico Hülkenberg,Sauber,55,Lapped
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,16,9,Yuki Tsunoda,RB F1 Team,55,Lapped
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,17,13,Fernando Alonso,Aston Martin,4,Retired
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,18,6,Charles Leclerc,Ferrari,0,Disqualified
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,19,5,Lewis Hamilton,Ferrari,0,Disqualified
-2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,20,16,Pierre Gasly,Alpine F1 Team,0,Disqualified
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,1,1,Oscar Piastri,piastri,McLaren,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,2,3,Lando Norris,norris,McLaren,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,3,2,George Russell,russell,Mercedes,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,4,4,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,5,11,Esteban Ocon,ocon,Haas F1 Team,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,6,8,Andrea Kimi Antonelli,antonelli,Mercedes,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,7,10,Alexander Albon,albon,Williams,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,8,17,Oliver Bearman,bearman,Haas F1 Team,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,9,14,Lance Stroll,stroll,Aston Martin,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,10,15,Carlos Sainz,sainz,Williams,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,11,7,Isack Hadjar,hadjar,RB F1 Team,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,12,20,Liam Lawson,lawson,Red Bull,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,13,18,Jack Doohan,doohan,Alpine F1 Team,56,Finished
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,14,19,Gabriel Bortoleto,bortoleto,Sauber,55,Lapped
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,15,12,Nico Hülkenberg,hulkenberg,Sauber,55,Lapped
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,16,9,Yuki Tsunoda,tsunoda,RB F1 Team,55,Lapped
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,17,13,Fernando Alonso,alonso,Aston Martin,4,Retired
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,18,6,Charles Leclerc,leclerc,Ferrari,0,Disqualified
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,19,5,Lewis Hamilton,hamilton,Ferrari,0,Disqualified
+2025,2,Chinese Grand Prix,2025-03-23,07:00:00Z,20,16,Pierre Gasly,gasly,Alpine F1 Team,0,Disqualified

@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T20:00,GMT,24.4,31,0.0,7.6,315,785.9
-2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T21:00,GMT,25.2,25,0.0,8.2,319,785.3
-2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T22:00,GMT,25.2,24,0.0,10.8,307,784.7
-2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T23:00,GMT,23.6,28,0.0,18.2,309,784.5
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T20:00,GMT,24.4,31,0.0,7.6
+2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T21:00,GMT,25.2,25,0.0,8.2
+2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T22:00,GMT,25.2,24,0.0,10.8
+2023,19,Mexico City Grand Prix,2023-10-29,2023-10-29T23:00,GMT,23.6,28,0.0,18.2

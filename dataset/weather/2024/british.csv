@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2024,12,British Grand Prix,2024-07-07,2024-07-07T14:00,GMT,16.2,64,0.1,17.8,249,990.6
-2024,12,British Grand Prix,2024-07-07,2024-07-07T15:00,GMT,14.5,73,0.5,19.5,272,991.2
-2024,12,British Grand Prix,2024-07-07,2024-07-07T16:00,GMT,16.0,62,0.1,17.1,255,991.3
-2024,12,British Grand Prix,2024-07-07,2024-07-07T17:00,GMT,16.3,58,0.0,17.3,258,991.5
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2024,12,British Grand Prix,2024-07-07,2024-07-07T14:00,GMT,16.2,64,0.1,17.8
+2024,12,British Grand Prix,2024-07-07,2024-07-07T15:00,GMT,14.5,73,0.5,19.5
+2024,12,British Grand Prix,2024-07-07,2024-07-07T16:00,GMT,16.0,62,0.1,17.1
+2024,12,British Grand Prix,2024-07-07,2024-07-07T17:00,GMT,16.3,58,0.0,17.3

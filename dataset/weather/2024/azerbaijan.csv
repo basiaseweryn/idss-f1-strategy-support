@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T11:00,GMT,26.3,26,0.0,23.0,17,1016.1
-2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T12:00,GMT,25.6,30,0.0,22.5,22,1016.2
-2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T13:00,GMT,24.7,37,0.0,20.8,28,1017.0
-2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T14:00,GMT,23.7,42,0.0,18.8,32,1017.2
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T11:00,GMT,26.3,26,0.0,23.0
+2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T12:00,GMT,25.6,30,0.0,22.5
+2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T13:00,GMT,24.7,37,0.0,20.8
+2024,17,Azerbaijan Grand Prix,2024-09-15,2024-09-15T14:00,GMT,23.7,42,0.0,18.8

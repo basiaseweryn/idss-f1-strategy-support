@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2023,18,United States Grand Prix,2023-10-22,2023-10-22T19:00,GMT,29.9,43,0.0,14.4,158,994.7
-2023,18,United States Grand Prix,2023-10-22,2023-10-22T20:00,GMT,30.6,37,0.0,16.1,160,993.8
-2023,18,United States Grand Prix,2023-10-22,2023-10-22T21:00,GMT,30.6,38,0.0,18.1,159,993.1
-2023,18,United States Grand Prix,2023-10-22,2023-10-22T22:00,GMT,31.3,34,0.0,15.7,169,992.5
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,18,United States Grand Prix,2023-10-22,2023-10-22T19:00,GMT,29.9,43,0.0,14.4
+2023,18,United States Grand Prix,2023-10-22,2023-10-22T20:00,GMT,30.6,37,0.0,16.1
+2023,18,United States Grand Prix,2023-10-22,2023-10-22T21:00,GMT,30.6,38,0.0,18.1
+2023,18,United States Grand Prix,2023-10-22,2023-10-22T22:00,GMT,31.3,34,0.0,15.7

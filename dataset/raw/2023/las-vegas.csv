@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,1,2,Max Verstappen,Red Bull,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,2,1,Charles Leclerc,Ferrari,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,3,11,Sergio Pérez,Red Bull,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,4,16,Esteban Ocon,Alpine F1 Team,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,5,19,Lance Stroll,Aston Martin,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,6,12,Carlos Sainz,Ferrari,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,7,10,Lewis Hamilton,Mercedes,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,8,3,George Russell,Mercedes,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,9,9,Fernando Alonso,Aston Martin,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,10,18,Oscar Piastri,McLaren,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,11,4,Pierre Gasly,Alpine F1 Team,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,12,5,Alexander Albon,Williams,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,13,8,Kevin Magnussen,Haas F1 Team,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,14,14,Daniel Ricciardo,AlphaTauri,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,15,17,Guanyu Zhou,Alfa Romeo,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,16,6,Logan Sargeant,Williams,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,17,7,Valtteri Bottas,Alfa Romeo,50,Finished
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,18,20,Yuki Tsunoda,AlphaTauri,46,Retired
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,19,13,Nico Hülkenberg,Haas F1 Team,45,Retired
-2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,20,15,Lando Norris,McLaren,2,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,1,2,Max Verstappen,max_verstappen,Red Bull,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,2,1,Charles Leclerc,leclerc,Ferrari,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,3,11,Sergio Pérez,perez,Red Bull,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,4,16,Esteban Ocon,ocon,Alpine F1 Team,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,5,19,Lance Stroll,stroll,Aston Martin,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,6,12,Carlos Sainz,sainz,Ferrari,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,7,10,Lewis Hamilton,hamilton,Mercedes,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,8,3,George Russell,russell,Mercedes,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,9,9,Fernando Alonso,alonso,Aston Martin,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,10,18,Oscar Piastri,piastri,McLaren,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,11,4,Pierre Gasly,gasly,Alpine F1 Team,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,12,5,Alexander Albon,albon,Williams,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,13,8,Kevin Magnussen,kevin_magnussen,Haas F1 Team,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,14,14,Daniel Ricciardo,ricciardo,AlphaTauri,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,15,17,Guanyu Zhou,zhou,Alfa Romeo,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,16,6,Logan Sargeant,sargeant,Williams,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,17,7,Valtteri Bottas,bottas,Alfa Romeo,50,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,18,20,Yuki Tsunoda,tsunoda,AlphaTauri,46,Retired
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,19,13,Nico Hülkenberg,hulkenberg,Haas F1 Team,45,Retired
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00Z,20,15,Lando Norris,norris,McLaren,2,Retired

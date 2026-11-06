@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T13:00,GMT,22.1,73,0.3,15.6,187,1001.4
-2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T14:00,GMT,22.0,71,0.5,17.3,181,1000.9
-2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T15:00,GMT,21.1,74,0.2,17.5,171,1001.1
-2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T16:00,GMT,20.9,74,0.0,13.8,173,1001.2
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T13:00,GMT,22.1,73,0.3,15.6
+2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T14:00,GMT,22.0,71,0.5,17.3
+2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T15:00,GMT,21.1,74,0.2,17.5
+2024,10,Spanish Grand Prix,2024-06-23,2024-06-23T16:00,GMT,20.9,74,0.0,13.8

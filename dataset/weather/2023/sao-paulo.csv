@@ -1,5 +1,5 @@
-season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
-2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T17:00,GMT,20.5,73,0.1,20.1,144,929.3
-2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T18:00,GMT,20.2,74,0.0,20.4,144,929.2
-2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T19:00,GMT,19.2,74,0.0,19.8,143,929.1
-2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T20:00,GMT,17.8,79,0.0,19.2,142,929.1
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T17:00,GMT,20.5,73,0.1,20.1
+2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T18:00,GMT,20.2,74,0.0,20.4
+2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T19:00,GMT,19.2,74,0.0,19.8
+2023,20,São Paulo Grand Prix,2023-11-05,2023-11-05T20:00,GMT,17.8,79,0.0,19.2

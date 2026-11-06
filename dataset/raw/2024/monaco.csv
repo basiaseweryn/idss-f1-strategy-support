@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,1,1,Charles Leclerc,Ferrari,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,2,2,Oscar Piastri,McLaren,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,3,3,Carlos Sainz,Ferrari,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,4,4,Lando Norris,McLaren,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,5,5,George Russell,Mercedes,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,6,6,Max Verstappen,Red Bull,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,7,7,Lewis Hamilton,Mercedes,78,Finished
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,8,8,Yuki Tsunoda,RB F1 Team,77,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,9,9,Alexander Albon,Williams,77,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,10,10,Pierre Gasly,Alpine F1 Team,77,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,11,14,Fernando Alonso,Aston Martin,76,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,12,12,Daniel Ricciardo,RB F1 Team,76,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,13,17,Valtteri Bottas,Sauber,76,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,14,13,Lance Stroll,Aston Martin,76,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,15,15,Logan Sargeant,Williams,76,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,16,18,Guanyu Zhou,Sauber,76,Lapped
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,17,11,Esteban Ocon,Alpine F1 Team,0,Retired
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,18,16,Sergio Pérez,Red Bull,0,Retired
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,19,19,Nico Hülkenberg,Haas F1 Team,0,Retired
-2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,20,20,Kevin Magnussen,Haas F1 Team,0,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,1,1,Charles Leclerc,leclerc,Ferrari,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,2,2,Oscar Piastri,piastri,McLaren,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,3,3,Carlos Sainz,sainz,Ferrari,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,4,4,Lando Norris,norris,McLaren,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,5,5,George Russell,russell,Mercedes,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,6,6,Max Verstappen,max_verstappen,Red Bull,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,7,7,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,8,8,Yuki Tsunoda,tsunoda,RB F1 Team,77,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,9,9,Alexander Albon,albon,Williams,77,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,10,10,Pierre Gasly,gasly,Alpine F1 Team,77,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,11,14,Fernando Alonso,alonso,Aston Martin,76,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,12,12,Daniel Ricciardo,ricciardo,RB F1 Team,76,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,13,17,Valtteri Bottas,bottas,Sauber,76,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,14,13,Lance Stroll,stroll,Aston Martin,76,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,15,15,Logan Sargeant,sargeant,Williams,76,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,16,18,Guanyu Zhou,zhou,Sauber,76,Lapped
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,17,11,Esteban Ocon,ocon,Alpine F1 Team,0,Retired
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,18,16,Sergio Pérez,perez,Red Bull,0,Retired
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,19,19,Nico Hülkenberg,hulkenberg,Haas F1 Team,0,Retired
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00Z,20,20,Kevin Magnussen,kevin_magnussen,Haas F1 Team,0,Retired

@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,1,1,Max Verstappen,Red Bull,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,2,5,George Russell,Mercedes,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,3,2,Carlos Sainz,Williams,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,4,4,Andrea Kimi Antonelli,Mercedes,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,5,3,Liam Lawson,RB F1 Team,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,6,6,Yuki Tsunoda,Red Bull,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,7,7,Lando Norris,McLaren,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,8,12,Lewis Hamilton,Ferrari,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,9,10,Charles Leclerc,Ferrari,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,10,8,Isack Hadjar,RB F1 Team,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,11,13,Gabriel Bortoleto,Sauber,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,12,15,Oliver Bearman,Haas F1 Team,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,13,19,Alexander Albon,Williams,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,14,20,Esteban Ocon,Haas F1 Team,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,15,11,Fernando Alonso,Aston Martin,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,16,17,Nico Hülkenberg,Sauber,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,17,14,Lance Stroll,Aston Martin,51,Finished
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,18,18,Pierre Gasly,Alpine F1 Team,50,Lapped
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,19,16,Franco Colapinto,Alpine F1 Team,50,Lapped
-2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,20,9,Oscar Piastri,McLaren,0,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,2,5,George Russell,russell,Mercedes,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,3,2,Carlos Sainz,sainz,Williams,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,4,4,Andrea Kimi Antonelli,antonelli,Mercedes,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,5,3,Liam Lawson,lawson,RB F1 Team,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,6,6,Yuki Tsunoda,tsunoda,Red Bull,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,7,7,Lando Norris,norris,McLaren,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,8,12,Lewis Hamilton,hamilton,Ferrari,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,9,10,Charles Leclerc,leclerc,Ferrari,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,10,8,Isack Hadjar,hadjar,RB F1 Team,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,11,13,Gabriel Bortoleto,bortoleto,Sauber,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,12,15,Oliver Bearman,bearman,Haas F1 Team,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,13,19,Alexander Albon,albon,Williams,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,14,20,Esteban Ocon,ocon,Haas F1 Team,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,15,11,Fernando Alonso,alonso,Aston Martin,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,16,17,Nico Hülkenberg,hulkenberg,Sauber,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,17,14,Lance Stroll,stroll,Aston Martin,51,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,18,18,Pierre Gasly,gasly,Alpine F1 Team,50,Lapped
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,19,16,Franco Colapinto,colapinto,Alpine F1 Team,50,Lapped
+2025,17,Azerbaijan Grand Prix,2025-09-21,11:00:00Z,20,9,Oscar Piastri,piastri,McLaren,0,Retired

@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,1,1,George Russell,Mercedes,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,2,2,Max Verstappen,Red Bull,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,3,4,Andrea Kimi Antonelli,Mercedes,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,4,3,Oscar Piastri,McLaren,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,5,8,Charles Leclerc,Ferrari,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,6,5,Lewis Hamilton,Ferrari,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,7,6,Fernando Alonso,Aston Martin,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,8,11,Nico Hülkenberg,Sauber,70,Finished
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,9,14,Esteban Ocon,Haas F1 Team,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,10,16,Carlos Sainz,Williams,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,11,13,Oliver Bearman,Haas F1 Team,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,12,18,Yuki Tsunoda,Red Bull,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,13,10,Franco Colapinto,Alpine F1 Team,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,14,15,Gabriel Bortoleto,Sauber,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,15,20,Pierre Gasly,Alpine F1 Team,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,16,12,Isack Hadjar,RB F1 Team,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,17,17,Lance Stroll,Aston Martin,69,Lapped
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,18,7,Lando Norris,McLaren,66,Retired
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,19,19,Liam Lawson,RB F1 Team,53,Retired
-2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,20,9,Alexander Albon,Williams,46,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,1,1,George Russell,russell,Mercedes,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,2,2,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,3,4,Andrea Kimi Antonelli,antonelli,Mercedes,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,4,3,Oscar Piastri,piastri,McLaren,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,5,8,Charles Leclerc,leclerc,Ferrari,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,6,5,Lewis Hamilton,hamilton,Ferrari,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,7,6,Fernando Alonso,alonso,Aston Martin,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,8,11,Nico Hülkenberg,hulkenberg,Sauber,70,Finished
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,9,14,Esteban Ocon,ocon,Haas F1 Team,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,10,16,Carlos Sainz,sainz,Williams,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,11,13,Oliver Bearman,bearman,Haas F1 Team,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,12,18,Yuki Tsunoda,tsunoda,Red Bull,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,13,10,Franco Colapinto,colapinto,Alpine F1 Team,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,14,15,Gabriel Bortoleto,bortoleto,Sauber,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,15,20,Pierre Gasly,gasly,Alpine F1 Team,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,16,12,Isack Hadjar,hadjar,RB F1 Team,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,17,17,Lance Stroll,stroll,Aston Martin,69,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,18,7,Lando Norris,norris,McLaren,66,Retired
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,19,19,Liam Lawson,lawson,RB F1 Team,53,Retired
+2025,10,Canadian Grand Prix,2025-06-15,18:00:00Z,20,9,Alexander Albon,albon,Williams,46,Retired

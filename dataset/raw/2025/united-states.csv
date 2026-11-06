@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,1,1,Max Verstappen,Red Bull,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,2,2,Lando Norris,McLaren,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,3,3,Charles Leclerc,Ferrari,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,4,5,Lewis Hamilton,Ferrari,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,5,6,Oscar Piastri,McLaren,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,6,4,George Russell,Mercedes,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,7,13,Yuki Tsunoda,Red Bull,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,8,11,Nico Hülkenberg,Sauber,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,9,8,Oliver Bearman,Haas F1 Team,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,10,10,Fernando Alonso,Aston Martin,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,11,12,Liam Lawson,RB F1 Team,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,12,19,Lance Stroll,Aston Martin,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,13,7,Andrea Kimi Antonelli,Mercedes,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,14,18,Alexander Albon,Williams,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,15,17,Esteban Ocon,Haas F1 Team,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,16,20,Isack Hadjar,RB F1 Team,56,Finished
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,17,15,Franco Colapinto,Alpine F1 Team,55,Lapped
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,18,16,Gabriel Bortoleto,Sauber,55,Lapped
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,19,14,Pierre Gasly,Alpine F1 Team,55,Lapped
-2025,19,United States Grand Prix,2025-10-19,19:00:00Z,20,9,Carlos Sainz,Williams,5,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,2,2,Lando Norris,norris,McLaren,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,3,3,Charles Leclerc,leclerc,Ferrari,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,4,5,Lewis Hamilton,hamilton,Ferrari,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,5,6,Oscar Piastri,piastri,McLaren,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,6,4,George Russell,russell,Mercedes,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,7,13,Yuki Tsunoda,tsunoda,Red Bull,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,8,11,Nico Hülkenberg,hulkenberg,Sauber,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,9,8,Oliver Bearman,bearman,Haas F1 Team,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,10,10,Fernando Alonso,alonso,Aston Martin,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,11,12,Liam Lawson,lawson,RB F1 Team,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,12,19,Lance Stroll,stroll,Aston Martin,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,13,7,Andrea Kimi Antonelli,antonelli,Mercedes,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,14,18,Alexander Albon,albon,Williams,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,15,17,Esteban Ocon,ocon,Haas F1 Team,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,16,20,Isack Hadjar,hadjar,RB F1 Team,56,Finished
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,17,15,Franco Colapinto,colapinto,Alpine F1 Team,55,Lapped
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,18,16,Gabriel Bortoleto,bortoleto,Sauber,55,Lapped
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,19,14,Pierre Gasly,gasly,Alpine F1 Team,55,Lapped
+2025,19,United States Grand Prix,2025-10-19,19:00:00Z,20,9,Carlos Sainz,sainz,Williams,5,Retired

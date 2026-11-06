@@ -1,21 +1,21 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,1,1,Lando Norris,McLaren,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,2,2,Andrea Kimi Antonelli,Mercedes,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,3,19,Max Verstappen,Red Bull,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,4,6,George Russell,Mercedes,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,5,4,Oscar Piastri,McLaren,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,6,8,Oliver Bearman,Haas F1 Team,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,7,7,Liam Lawson,RB F1 Team,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,8,5,Isack Hadjar,RB F1 Team,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,9,10,Nico Hülkenberg,Sauber,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,10,9,Pierre Gasly,Alpine F1 Team,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,11,12,Alexander Albon,Williams,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,12,20,Esteban Ocon,Haas F1 Team,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,13,15,Carlos Sainz,Williams,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,14,11,Fernando Alonso,Aston Martin,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,15,16,Franco Colapinto,Alpine F1 Team,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,16,14,Lance Stroll,Aston Martin,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,17,17,Yuki Tsunoda,Red Bull,71,Finished
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,18,13,Lewis Hamilton,Ferrari,37,Retired
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,19,3,Charles Leclerc,Ferrari,5,Retired
-2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,20,18,Gabriel Bortoleto,Sauber,0,Retired
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,1,1,Lando Norris,norris,McLaren,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,2,2,Andrea Kimi Antonelli,antonelli,Mercedes,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,3,19,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,4,6,George Russell,russell,Mercedes,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,5,4,Oscar Piastri,piastri,McLaren,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,6,8,Oliver Bearman,bearman,Haas F1 Team,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,7,7,Liam Lawson,lawson,RB F1 Team,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,8,5,Isack Hadjar,hadjar,RB F1 Team,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,9,10,Nico Hülkenberg,hulkenberg,Sauber,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,10,9,Pierre Gasly,gasly,Alpine F1 Team,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,11,12,Alexander Albon,albon,Williams,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,12,20,Esteban Ocon,ocon,Haas F1 Team,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,13,15,Carlos Sainz,sainz,Williams,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,14,11,Fernando Alonso,alonso,Aston Martin,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,15,16,Franco Colapinto,colapinto,Alpine F1 Team,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,16,14,Lance Stroll,stroll,Aston Martin,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,17,17,Yuki Tsunoda,tsunoda,Red Bull,71,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,18,13,Lewis Hamilton,hamilton,Ferrari,37,Retired
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,19,3,Charles Leclerc,leclerc,Ferrari,5,Retired
+2025,21,São Paulo Grand Prix,2025-11-09,17:00:00Z,20,18,Gabriel Bortoleto,bortoleto,Sauber,0,Retired
