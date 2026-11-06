@@ -1,0 +1,10 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,12,German Grand Prix,2002-07-28,,1,1,Michael Schumacher,Ferrari,67,Finished
+2002,12,German Grand Prix,2002-07-28,,2,4,Juan Pablo Montoya,Williams,67,Finished
+2002,12,German Grand Prix,2002-07-28,,3,2,Ralf Schumacher,Williams,67,Finished
+2002,12,German Grand Prix,2002-07-28,,4,3,Rubens Barrichello,Ferrari,67,Finished
+2002,12,German Grand Prix,2002-07-28,,5,9,David Coulthard,McLaren,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,6,10,Nick Heidfeld,Sauber,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,7,14,Felipe Massa,Sauber,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,8,12,Takuma Sato,Jordan,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,9,19,Mika Salo,Toyota,66,+1 Lap

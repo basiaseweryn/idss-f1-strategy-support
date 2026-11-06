@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T00:00,Europe/Brussels,14.1,96,0.2,4.8,193,968.1
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T01:00,Europe/Brussels,13.9,96,0.0,8.3,198,968.0
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T02:00,Europe/Brussels,13.7,98,0.0,10.1,207,968.1
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T03:00,Europe/Brussels,13.7,99,0.0,10.2,212,967.9
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T04:00,Europe/Brussels,13.4,99,0.0,10.8,210,967.5
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T05:00,Europe/Brussels,13.1,100,0.0,11.6,210,967.5
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T06:00,Europe/Brussels,12.9,100,0.0,13.1,212,967.5
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T07:00,Europe/Brussels,13.0,99,0.0,16.3,215,968.3
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T08:00,Europe/Brussels,13.6,96,0.0,15.9,218,968.7
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T09:00,Europe/Brussels,14.2,87,0.0,16.5,224,968.9
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T10:00,Europe/Brussels,14.9,79,0.0,17.1,229,969.0
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T11:00,Europe/Brussels,15.8,71,0.0,15.8,240,969.2
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T12:00,Europe/Brussels,16.6,64,0.0,16.7,237,969.0
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T13:00,Europe/Brussels,17.0,60,0.0,18.5,237,968.6
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T14:00,Europe/Brussels,17.3,60,0.0,20.7,239,968.7
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T15:00,Europe/Brussels,17.6,59,0.0,21.8,236,968.3
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T16:00,Europe/Brussels,18.0,56,0.0,22.3,236,968.0
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T17:00,Europe/Brussels,17.6,61,0.0,18.7,242,967.6
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T18:00,Europe/Brussels,16.9,66,0.0,15.8,246,967.2
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T19:00,Europe/Brussels,16.2,70,0.0,15.0,240,967.5
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T20:00,Europe/Brussels,14.9,80,0.0,14.6,237,967.4
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T21:00,Europe/Brussels,14.4,83,0.0,15.6,230,967.5
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T22:00,Europe/Brussels,14.1,84,0.0,17.3,223,967.1
+2004,14,Belgian Grand Prix,2004-08-29,2004-08-29T23:00,Europe/Brussels,13.9,84,0.0,17.1,219,966.7

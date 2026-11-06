@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,1,1,Fernando Alonso,McLaren,78,Finished
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,2,2,Lewis Hamilton,McLaren,78,Finished
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,3,3,Felipe Massa,Ferrari,78,Finished
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,4,4,Giancarlo Fisichella,Renault,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,5,8,Robert Kubica,BMW Sauber,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,6,7,Nick Heidfeld,BMW Sauber,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,7,11,Alexander Wurz,Williams,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,8,16,Kimi Räikkönen,Ferrari,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,9,18,Scott Speed,Toro Rosso,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,10,9,Rubens Barrichello,Honda,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,11,10,Jenson Button,Honda,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,12,5,Nico Rosberg,Williams,77,+1 Lap
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,13,15,Heikki Kovalainen,Renault,76,Engine
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,14,13,David Coulthard,Red Bull,76,+2 Laps
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,15,14,Jarno Trulli,Toyota,76,+2 Laps
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,16,20,Ralf Schumacher,Toyota,76,+2 Laps
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,17,21,Takuma Sato,Super Aguri,76,+2 Laps
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,18,17,Anthony Davidson,Super Aguri,76,+2 Laps
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,19,22,Christijan Albers,Spyker,70,Driveshaft
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,20,19,Adrian Sutil,Spyker,53,Accident
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,21,6,Mark Webber,Red Bull,17,Gearbox
+2007,5,Monaco Grand Prix,2007-05-27,12:00:00Z,22,12,Vitantonio Liuzzi,Toro Rosso,2,Accident

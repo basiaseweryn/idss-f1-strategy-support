@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,1,2,Jenson Button,button,McLaren,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,2,7,Fernando Alonso,alonso,Ferrari,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,3,5,Felipe Massa,massa,Ferrari,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,4,3,Mark Webber,webber,Red Bull,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,5,6,Nico Hülkenberg,hulkenberg,Force India,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,6,4,Sebastian Vettel,vettel,Red Bull,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,7,13,Michael Schumacher,michael_schumacher,Mercedes,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,8,17,Jean-Éric Vergne,vergne,Toro Rosso,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,9,14,Kamui Kobayashi,kobayashi,Sauber,71,Finished
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,10,8,Kimi Räikkönen,raikkonen,Lotus F1,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,11,19,Vitaly Petrov,petrov,Caterham,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,12,22,Charles Pic,pic,Marussia,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,13,15,Daniel Ricciardo,ricciardo,Toro Rosso,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,14,20,Heikki Kovalainen,kovalainen,Caterham,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,15,9,Nico Rosberg,rosberg,Mercedes,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,16,21,Timo Glock,glock,Marussia,70,+1 Lap
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,17,24,Pedro de la Rosa,rosa,HRT,69,+2 Laps
+2012,20,Brazilian Grand Prix,2012-11-25,16:00:00Z,18,23,Narain Karthikeyan,karthikeyan,HRT,69,+2 Laps

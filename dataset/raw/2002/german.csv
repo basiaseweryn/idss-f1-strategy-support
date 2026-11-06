@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,12,German Grand Prix,2002-07-28,,1,1,Michael Schumacher,Ferrari,67,Finished
+2002,12,German Grand Prix,2002-07-28,,2,4,Juan Pablo Montoya,Williams,67,Finished
+2002,12,German Grand Prix,2002-07-28,,3,2,Ralf Schumacher,Williams,67,Finished
+2002,12,German Grand Prix,2002-07-28,,4,3,Rubens Barrichello,Ferrari,67,Finished
+2002,12,German Grand Prix,2002-07-28,,5,9,David Coulthard,McLaren,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,6,10,Nick Heidfeld,Sauber,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,7,14,Felipe Massa,Sauber,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,8,12,Takuma Sato,Jordan,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,9,19,Mika Salo,Toyota,66,+1 Lap
+2002,12,German Grand Prix,2002-07-28,,10,6,Giancarlo Fisichella,Jordan,59,Engine
+2002,12,German Grand Prix,2002-07-28,,11,5,Kimi Räikkönen,McLaren,59,Spun off
+2002,12,German Grand Prix,2002-07-28,,12,16,Eddie Irvine,Jaguar,57,Brakes
+2002,12,German Grand Prix,2002-07-28,,13,18,Enrique Bernoldi,Arrows,48,Engine
+2002,12,German Grand Prix,2002-07-28,,14,7,Olivier Panis,BAR,39,Engine
+2002,12,German Grand Prix,2002-07-28,,15,8,Jarno Trulli,Renault,36,Spun off
+2002,12,German Grand Prix,2002-07-28,,16,11,Jacques Villeneuve,BAR,27,Gearbox
+2002,12,German Grand Prix,2002-07-28,,17,13,Jenson Button,Renault,24,Engine
+2002,12,German Grand Prix,2002-07-28,,18,17,Allan McNish,Toyota,23,Engine
+2002,12,German Grand Prix,2002-07-28,,19,21,Mark Webber,Minardi,23,Hydraulics
+2002,12,German Grand Prix,2002-07-28,,20,15,Heinz-Harald Frentzen,Arrows,18,Hydraulics
+2002,12,German Grand Prix,2002-07-28,,21,20,Pedro de la Rosa,Jaguar,0,Transmission

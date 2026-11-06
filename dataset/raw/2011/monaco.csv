@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,78,Finished
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,2,4,Fernando Alonso,alonso,Ferrari,78,Finished
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,3,2,Jenson Button,button,McLaren,78,Finished
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,4,3,Mark Webber,webber,Red Bull,78,Finished
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,5,12,Kamui Kobayashi,kobayashi,Sauber,78,Finished
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,6,9,Lewis Hamilton,hamilton,McLaren,78,Finished
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,7,14,Adrian Sutil,sutil,Force India,77,+1 Lap
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,8,15,Nick Heidfeld,heidfeld,Renault,77,+1 Lap
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,9,11,Rubens Barrichello,barrichello,Williams,77,+1 Lap
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,10,16,Sébastien Buemi,buemi,Toro Rosso,77,+1 Lap
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,11,7,Nico Rosberg,rosberg,Mercedes,76,+2 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,12,13,Paul di Resta,resta,Force India,76,+2 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,13,18,Jarno Trulli,trulli,Lotus,76,+2 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,14,17,Heikki Kovalainen,kovalainen,Lotus,76,+2 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,15,21,Jérôme d'Ambrosio,ambrosio,Virgin,75,+3 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,16,23,Vitantonio Liuzzi,liuzzi,HRT,75,+3 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,17,22,Narain Karthikeyan,karthikeyan,HRT,74,+4 Laps
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,18,8,Pastor Maldonado,maldonado,Williams,73,Accident
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,19,10,Vitaly Petrov,petrov,Renault,67,Collision
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,20,19,Jaime Alguersuari,alguersuari,Toro Rosso,66,Collision
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,21,6,Felipe Massa,massa,Ferrari,32,Accident
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,22,5,Michael Schumacher,michael_schumacher,Mercedes,32,Engine
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,23,20,Timo Glock,glock,Virgin,30,Suspension
+2011,6,Monaco Grand Prix,2011-05-29,12:00:00Z,24,0,Sergio Pérez,perez,Sauber,0,Injury

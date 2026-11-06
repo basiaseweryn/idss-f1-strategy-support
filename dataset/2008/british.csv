@@ -1,0 +1,14 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,1,4,Lewis Hamilton,McLaren,60,Finished
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,2,5,Nick Heidfeld,BMW Sauber,60,Finished
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,3,16,Rubens Barrichello,Honda,60,Finished
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,4,3,Kimi Räikkönen,Ferrari,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,5,1,Heikki Kovalainen,McLaren,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,6,6,Fernando Alonso,Renault,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,7,14,Jarno Trulli,Toyota,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,8,15,Kazuki Nakajima,Williams,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,9,20,Nico Rosberg,Williams,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,10,2,Mark Webber,Red Bull,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,11,13,Sébastien Bourdais,Toro Rosso,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,12,12,Timo Glock,Toyota,59,+1 Lap
+2008,9,British Grand Prix,2008-07-06,12:00:00Z,13,9,Felipe Massa,Ferrari,58,+2 Laps

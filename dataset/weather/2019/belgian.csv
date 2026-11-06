@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,13,Belgian Grand Prix,2019-09-01,2019-09-01T13:00,GMT,16.4,68,0.1,15.4
+2019,13,Belgian Grand Prix,2019-09-01,2019-09-01T14:00,GMT,16.7,64,0.0,14.5
+2019,13,Belgian Grand Prix,2019-09-01,2019-09-01T15:00,GMT,17.4,58,0.0,15.4
+2019,13,Belgian Grand Prix,2019-09-01,2019-09-01T16:00,GMT,17.1,56,0.0,14.4

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,10,Russian Grand Prix,2020-09-27,2020-09-27T11:00,GMT,29.4,45,0.0,7.3
+2020,10,Russian Grand Prix,2020-09-27,2020-09-27T12:00,GMT,29.0,43,0.0,6.8
+2020,10,Russian Grand Prix,2020-09-27,2020-09-27T13:00,GMT,28.8,44,0.0,3.3
+2020,10,Russian Grand Prix,2020-09-27,2020-09-27T14:00,GMT,28.0,47,0.0,2.4

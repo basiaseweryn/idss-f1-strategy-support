@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,1,1,Sebastian Vettel,Red Bull,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,2,2,Mark Webber,Red Bull,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,3,4,Fernando Alonso,Ferrari,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,4,5,Jenson Button,McLaren,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,5,8,Lewis Hamilton,McLaren,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,6,10,Michael Schumacher,Mercedes,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,7,14,Kamui Kobayashi,Sauber,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,8,11,Nick Heidfeld,Sauber,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,9,7,Rubens Barrichello,Williams,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,10,18,Sébastien Buemi,Toro Rosso,53,Finished
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,11,16,Jaime Alguersuari,Toro Rosso,52,+1 Lap
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,12,20,Heikki Kovalainen,Lotus,52,+1 Lap
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,13,19,Jarno Trulli,Lotus,51,+2 Laps
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,14,22,Timo Glock,Virgin,51,+2 Laps
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,15,23,Bruno Senna,HRT,51,+2 Laps
+2010,16,Japanese Grand Prix,2010-10-10,06:00:00Z,16,24,Sakon Yamamoto,HRT,50,+3 Laps

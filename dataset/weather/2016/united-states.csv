@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,18,United States Grand Prix,2016-10-23,2016-10-23T19:00,GMT,25.7,44,0.0,14.8
+2016,18,United States Grand Prix,2016-10-23,2016-10-23T20:00,GMT,26.5,41,0.0,15.1
+2016,18,United States Grand Prix,2016-10-23,2016-10-23T21:00,GMT,27.3,38,0.0,14.1
+2016,18,United States Grand Prix,2016-10-23,2016-10-23T22:00,GMT,27.6,36,0.0,13.6

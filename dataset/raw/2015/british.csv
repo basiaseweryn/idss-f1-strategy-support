@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,3,6,Sebastian Vettel,vettel,Ferrari,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,4,3,Felipe Massa,massa,Williams,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,5,4,Valtteri Bottas,bottas,Williams,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,6,7,Daniil Kvyat,kvyat,Red Bull,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,7,9,Nico Hülkenberg,hulkenberg,Force India,52,Finished
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,8,5,Kimi Räikkönen,raikkonen,Ferrari,51,+1 Lap
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,9,11,Sergio Pérez,perez,Force India,51,+1 Lap
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,10,17,Fernando Alonso,alonso,McLaren,51,+1 Lap
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,11,15,Marcus Ericsson,ericsson,Sauber,51,+1 Lap
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,12,20,Roberto Merhi,merhi,Manor Marussia,49,+3 Laps
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,13,19,Will Stevens,stevens,Manor Marussia,49,+3 Laps
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,14,8,Carlos Sainz,sainz,Toro Rosso,31,Electrical
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,15,10,Daniel Ricciardo,ricciardo,Red Bull,21,Electrical
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,16,13,Max Verstappen,max_verstappen,Toro Rosso,3,Spun off
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,17,12,Romain Grosjean,grosjean,Lotus F1,0,Collision
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,18,14,Pastor Maldonado,maldonado,Lotus F1,0,Collision
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,19,18,Jenson Button,button,McLaren,0,Collision
+2015,9,British Grand Prix,2015-07-05,12:00:00Z,20,16,Felipe Nasr,nasr,Sauber,0,Gearbox

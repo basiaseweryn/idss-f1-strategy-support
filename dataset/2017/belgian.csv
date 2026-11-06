@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,2,2,Sebastian Vettel,vettel,Ferrari,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,3,6,Daniel Ricciardo,ricciardo,Red Bull,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,4,4,Kimi Räikkönen,raikkonen,Ferrari,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,5,3,Valtteri Bottas,bottas,Mercedes,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,6,7,Nico Hülkenberg,hulkenberg,Renault,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,7,11,Romain Grosjean,grosjean,Haas F1 Team,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,8,16,Felipe Massa,massa,Williams,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,9,9,Esteban Ocon,ocon,Force India,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,10,13,Carlos Sainz,sainz,Toro Rosso,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,11,15,Lance Stroll,stroll,Williams,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,12,19,Daniil Kvyat,kvyat,Toro Rosso,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,13,14,Jolyon Palmer,jolyon_palmer,Renault,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,14,20,Stoffel Vandoorne,vandoorne,McLaren,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,15,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,44,Finished
+2017,12,Belgian Grand Prix,2017-08-27,12:00:00Z,16,17,Marcus Ericsson,ericsson,Sauber,44,Finished

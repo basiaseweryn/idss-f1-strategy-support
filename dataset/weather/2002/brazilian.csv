@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T00:00,America/Sao_Paulo,18.8,83,0.0,7.0,339,927.3
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T01:00,America/Sao_Paulo,18.3,85,0.0,7.0,339,926.9
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T02:00,America/Sao_Paulo,18.0,86,0.0,6.8,335,926.6
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T03:00,America/Sao_Paulo,17.7,86,0.0,6.8,335,926.3
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T04:00,America/Sao_Paulo,17.5,86,0.0,7.1,336,925.8
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T05:00,America/Sao_Paulo,17.3,86,0.0,6.8,335,926.2
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T06:00,America/Sao_Paulo,17.1,86,0.0,6.9,332,926.7
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T07:00,America/Sao_Paulo,17.7,86,0.0,7.2,333,927.7
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T08:00,America/Sao_Paulo,22.2,73,0.0,7.2,333,929.8
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T09:00,America/Sao_Paulo,24.9,59,0.0,7.6,329,930.7
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T10:00,America/Sao_Paulo,26.4,55,0.0,10.2,318,931.2
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T11:00,America/Sao_Paulo,27.4,53,0.0,11.8,310,931.1
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T12:00,America/Sao_Paulo,28.2,50,0.0,12.6,307,930.8
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T13:00,America/Sao_Paulo,28.6,49,0.0,12.4,306,930.2
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T14:00,America/Sao_Paulo,28.7,49,0.0,11.8,308,929.3
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T15:00,America/Sao_Paulo,28.7,49,0.0,11.5,314,928.8
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T16:00,America/Sao_Paulo,28.6,48,0.0,10.7,315,928.4
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T17:00,America/Sao_Paulo,27.7,54,0.0,7.8,304,928.4
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T18:00,America/Sao_Paulo,25.9,62,0.0,6.1,298,927.9
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T19:00,America/Sao_Paulo,24.0,75,0.0,7.3,303,927.7
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T20:00,America/Sao_Paulo,23.1,77,0.0,7.7,319,927.9
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T21:00,America/Sao_Paulo,22.5,77,0.0,7.1,330,927.7
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T22:00,America/Sao_Paulo,21.5,81,0.0,6.1,332,927.7
+2002,3,Brazilian Grand Prix,2002-03-31,2002-03-31T23:00,America/Sao_Paulo,20.5,86,0.0,5.0,339,927.6

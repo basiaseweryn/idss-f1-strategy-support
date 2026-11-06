@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,2,4,Sebastian Vettel,vettel,Red Bull,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,3,3,Daniel Ricciardo,ricciardo,Red Bull,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,4,5,Fernando Alonso,alonso,Ferrari,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,5,6,Felipe Massa,massa,Williams,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,6,12,Jean-Éric Vergne,vergne,Toro Rosso,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,7,15,Sergio Pérez,perez,Force India,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,8,7,Kimi Räikkönen,raikkonen,Ferrari,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,9,13,Nico Hülkenberg,hulkenberg,Force India,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,10,9,Kevin Magnussen,kevin_magnussen,McLaren,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,11,8,Valtteri Bottas,bottas,Williams,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,12,18,Pastor Maldonado,maldonado,Lotus F1,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,13,16,Romain Grosjean,grosjean,Lotus F1,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,14,10,Daniil Kvyat,kvyat,Toro Rosso,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,15,22,Marcus Ericsson,ericsson,Caterham,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,16,19,Jules Bianchi,jules_bianchi,Marussia,60,Finished
+2014,14,Singapore Grand Prix,2014-09-21,12:00:00Z,17,21,Max Chilton,chilton,Marussia,59,+1 Lap

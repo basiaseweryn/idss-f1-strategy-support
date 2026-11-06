@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,16,United States Grand Prix,2015-10-25,2015-10-25T19:00,GMT,16.1,89,0.2,27.8
+2015,16,United States Grand Prix,2015-10-25,2015-10-25T20:00,GMT,16.7,86,0.1,28.2
+2015,16,United States Grand Prix,2015-10-25,2015-10-25T21:00,GMT,17.6,80,0.0,30.2
+2015,16,United States Grand Prix,2015-10-25,2015-10-25T22:00,GMT,18.1,76,0.0,25.3

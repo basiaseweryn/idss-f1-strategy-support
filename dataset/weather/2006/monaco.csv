@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,7,Monaco Grand Prix,2006-05-28,2006-05-28T14:00,GMT,23.4,76,0.0,9.0,143,1014.1
+2006,7,Monaco Grand Prix,2006-05-28,2006-05-28T15:00,GMT,23.3,78,0.0,8.4,137,1013.5
+2006,7,Monaco Grand Prix,2006-05-28,2006-05-28T16:00,GMT,22.9,80,0.0,7.7,131,1013.0
+2006,7,Monaco Grand Prix,2006-05-28,2006-05-28T17:00,GMT,22.4,84,0.0,5.9,128,1012.7

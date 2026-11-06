@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,2,4,Sebastian Vettel,vettel,Ferrari,70,Finished
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,3,3,Kimi Räikkönen,raikkonen,Ferrari,70,Finished
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,4,12,Daniel Ricciardo,ricciardo,Red Bull,70,Finished
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,5,2,Valtteri Bottas,bottas,Mercedes,70,Finished
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,6,6,Pierre Gasly,gasly,Toro Rosso,70,Finished
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,7,9,Kevin Magnussen,kevin_magnussen,Haas F1 Team,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,8,11,Fernando Alonso,alonso,McLaren,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,9,5,Carlos Sainz,sainz,Renault,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,10,10,Romain Grosjean,grosjean,Haas F1 Team,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,11,8,Brendon Hartley,brendon_hartley,Toro Rosso,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,12,13,Nico Hülkenberg,hulkenberg,Renault,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,13,18,Esteban Ocon,ocon,Force India,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,14,19,Sergio Pérez,perez,Force India,69,+1 Lap
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,15,14,Marcus Ericsson,ericsson,Sauber,68,+2 Laps
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,16,20,Sergey Sirotkin,sirotkin,Williams,68,+2 Laps
+2018,12,Hungarian Grand Prix,2018-07-29,13:10:00Z,17,15,Lance Stroll,stroll,Williams,68,+2 Laps

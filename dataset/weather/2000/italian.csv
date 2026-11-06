@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T00:00,Europe/Rome,15.5,73,0.0,5.7,35,1002.8
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T01:00,Europe/Rome,14.9,77,0.0,6.7,36,1002.4
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T02:00,Europe/Rome,14.5,80,0.0,5.4,53,1002.1
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T03:00,Europe/Rome,14.7,79,0.0,4.3,66,1001.7
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T04:00,Europe/Rome,14.7,79,0.0,4.7,23,1001.3
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T05:00,Europe/Rome,13.1,88,0.0,6.2,353,1000.9
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T06:00,Europe/Rome,12.1,96,0.0,6.4,344,1000.4
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T07:00,Europe/Rome,13.4,94,0.0,4.5,346,1000.6
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T08:00,Europe/Rome,16.3,84,0.0,3.2,360,1000.9
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T09:00,Europe/Rome,19.0,71,0.0,1.9,22,1001.0
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T10:00,Europe/Rome,20.8,61,0.0,1.1,108,1000.9
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T11:00,Europe/Rome,22.1,55,0.0,0.8,117,1000.7
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T12:00,Europe/Rome,23.2,52,0.0,1.9,112,1000.3
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T13:00,Europe/Rome,24.1,49,0.0,2.4,117,999.4
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T14:00,Europe/Rome,24.8,47,0.0,2.6,124,998.6
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T15:00,Europe/Rome,25.2,45,0.0,2.9,120,997.8
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T16:00,Europe/Rome,25.3,44,0.0,3.2,117,997.2
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T17:00,Europe/Rome,25.0,44,0.0,4.5,119,996.6
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T18:00,Europe/Rome,24.0,48,0.0,4.3,114,996.3
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T19:00,Europe/Rome,21.8,60,0.0,6.1,90,996.0
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T20:00,Europe/Rome,19.9,66,0.0,6.9,81,996.4
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T21:00,Europe/Rome,18.7,68,0.0,6.7,74,996.5
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T22:00,Europe/Rome,18.0,70,0.0,6.5,71,996.5
+2000,14,Italian Grand Prix,2000-09-10,2000-09-10T23:00,Europe/Rome,17.3,72,0.0,6.1,62,996.6

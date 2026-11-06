@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,1,4,Max Verstappen,max_verstappen,Red Bull,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,2,2,Charles Leclerc,leclerc,Ferrari,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,3,3,Carlos Sainz,sainz,Ferrari,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,4,1,Sergio Pérez,perez,Red Bull,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,5,6,George Russell,russell,Mercedes,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,6,5,Esteban Ocon,ocon,Alpine F1 Team,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,7,11,Lando Norris,norris,McLaren,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,8,9,Pierre Gasly,gasly,AlphaTauri,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,9,10,Kevin Magnussen,kevin_magnussen,Haas F1 Team,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,10,15,Lewis Hamilton,hamilton,Mercedes,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,11,12,Guanyu Zhou,zhou,Alfa Romeo,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,12,17,Nico Hülkenberg,hulkenberg,Aston Martin,50,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,13,13,Lance Stroll,stroll,Aston Martin,49,+1 Lap
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,14,16,Alexander Albon,albon,Williams,47,Collision damage
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,15,8,Valtteri Bottas,bottas,Alfa Romeo,36,Cooling system
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,16,7,Fernando Alonso,alonso,Alpine F1 Team,35,Water pump
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,17,14,Daniel Ricciardo,ricciardo,McLaren,35,Gearbox
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,18,18,Nicholas Latifi,latifi,Williams,14,Accident
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,19,19,Yuki Tsunoda,tsunoda,AlphaTauri,0,Power Unit
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00Z,20,0,Mick Schumacher,mick_schumacher,Haas F1 Team,0,Withdrew

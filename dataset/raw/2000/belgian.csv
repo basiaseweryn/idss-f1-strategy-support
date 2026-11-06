@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,13,Belgian Grand Prix,2000-08-27,,1,1,Mika Häkkinen,McLaren,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,2,4,Michael Schumacher,Ferrari,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,3,6,Ralf Schumacher,Williams,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,4,5,David Coulthard,McLaren,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,5,3,Jenson Button,Williams,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,6,8,Heinz-Harald Frentzen,Jordan,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,7,7,Jacques Villeneuve,BAR,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,8,9,Johnny Herbert,Jaguar,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,9,18,Mika Salo,Sauber,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,10,12,Eddie Irvine,Jaguar,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,11,15,Pedro Diniz,Sauber,44,Finished
+2000,13,Belgian Grand Prix,2000-08-27,,12,13,Ricardo Zonta,BAR,43,+1 Lap
+2000,13,Belgian Grand Prix,2000-08-27,,13,19,Alexander Wurz,Benetton,43,+1 Lap
+2000,13,Belgian Grand Prix,2000-08-27,,14,21,Marc Gené,Minardi,43,+1 Lap
+2000,13,Belgian Grand Prix,2000-08-27,,15,20,Jos Verstappen,Arrows,43,+1 Lap
+2000,13,Belgian Grand Prix,2000-08-27,,16,16,Pedro de la Rosa,Arrows,42,+2 Laps
+2000,13,Belgian Grand Prix,2000-08-27,,17,22,Gastón Mazzacane,Minardi,42,+2 Laps
+2000,13,Belgian Grand Prix,2000-08-27,,18,10,Rubens Barrichello,Ferrari,32,Fuel pressure
+2000,13,Belgian Grand Prix,2000-08-27,,19,17,Jean Alesi,Prost,32,Fuel pressure
+2000,13,Belgian Grand Prix,2000-08-27,,20,14,Nick Heidfeld,Prost,12,Engine
+2000,13,Belgian Grand Prix,2000-08-27,,21,11,Giancarlo Fisichella,Benetton,8,Electrical
+2000,13,Belgian Grand Prix,2000-08-27,,22,2,Jarno Trulli,Jordan,4,Collision

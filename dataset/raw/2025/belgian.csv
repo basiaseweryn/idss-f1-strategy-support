@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,1,2,Oscar Piastri,McLaren,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,2,1,Lando Norris,McLaren,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,3,3,Charles Leclerc,Ferrari,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,4,4,Max Verstappen,Red Bull,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,5,6,George Russell,Mercedes,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,6,5,Alexander Albon,Williams,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,7,18,Lewis Hamilton,Ferrari,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,8,9,Liam Lawson,RB F1 Team,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,9,10,Gabriel Bortoleto,Sauber,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,10,13,Pierre Gasly,Alpine F1 Team,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,11,12,Oliver Bearman,Haas F1 Team,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,12,14,Nico Hülkenberg,Sauber,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,13,7,Yuki Tsunoda,Red Bull,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,14,16,Lance Stroll,Aston Martin,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,15,11,Esteban Ocon,Haas F1 Team,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,16,19,Andrea Kimi Antonelli,Mercedes,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,17,20,Fernando Alonso,Aston Martin,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,18,17,Carlos Sainz,Williams,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,19,15,Franco Colapinto,Alpine F1 Team,44,Finished
+2025,13,Belgian Grand Prix,2025-07-27,13:00:00Z,20,8,Isack Hadjar,RB F1 Team,43,Lapped

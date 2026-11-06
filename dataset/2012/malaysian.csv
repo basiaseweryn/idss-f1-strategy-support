@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,1,8,Fernando Alonso,alonso,Ferrari,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,2,9,Sergio Pérez,perez,Sauber,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,3,1,Lewis Hamilton,hamilton,McLaren,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,4,4,Mark Webber,webber,Red Bull,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,5,10,Kimi Räikkönen,raikkonen,Lotus F1,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,6,13,Bruno Senna,bruno_senna,Williams,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,7,14,Paul di Resta,resta,Force India,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,8,18,Jean-Éric Vergne,vergne,Toro Rosso,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,9,16,Nico Hülkenberg,hulkenberg,Force India,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,10,3,Michael Schumacher,michael_schumacher,Mercedes,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,11,5,Sebastian Vettel,vettel,Red Bull,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,12,15,Daniel Ricciardo,ricciardo,Toro Rosso,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,13,7,Nico Rosberg,rosberg,Mercedes,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,14,2,Jenson Button,button,McLaren,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,15,12,Felipe Massa,massa,Ferrari,56,Finished
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,16,19,Vitaly Petrov,petrov,Caterham,55,+1 Lap
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,17,20,Timo Glock,glock,Marussia,55,+1 Lap
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,18,24,Heikki Kovalainen,kovalainen,Caterham,55,+1 Lap
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,20,21,Charles Pic,pic,Marussia,54,+2 Laps
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,21,23,Narain Karthikeyan,karthikeyan,HRT,54,+2 Laps
+2012,2,Malaysian Grand Prix,2012-03-25,08:00:00Z,22,22,Pedro de la Rosa,rosa,HRT,54,+2 Laps

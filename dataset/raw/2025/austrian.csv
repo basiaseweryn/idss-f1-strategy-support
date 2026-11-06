@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,1,1,Lando Norris,McLaren,70,Finished
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,2,3,Oscar Piastri,McLaren,70,Finished
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,3,2,Charles Leclerc,Ferrari,70,Finished
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,4,4,Lewis Hamilton,Ferrari,70,Finished
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,5,5,George Russell,Mercedes,70,Finished
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,6,6,Liam Lawson,RB F1 Team,70,Finished
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,7,11,Fernando Alonso,Aston Martin,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,8,8,Gabriel Bortoleto,Sauber,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,9,20,Nico Hülkenberg,Sauber,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,10,17,Esteban Ocon,Haas F1 Team,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,11,15,Oliver Bearman,Haas F1 Team,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,12,13,Isack Hadjar,RB F1 Team,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,13,10,Pierre Gasly,Alpine F1 Team,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,14,16,Lance Stroll,Aston Martin,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,15,14,Franco Colapinto,Alpine F1 Team,69,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,16,18,Yuki Tsunoda,Red Bull,68,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,17,12,Alexander Albon,Williams,15,Retired
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,18,7,Max Verstappen,Red Bull,0,Retired
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,19,9,Andrea Kimi Antonelli,Mercedes,0,Retired
+2025,11,Austrian Grand Prix,2025-06-29,13:00:00Z,20,19,Carlos Sainz,Williams,0,Did not start

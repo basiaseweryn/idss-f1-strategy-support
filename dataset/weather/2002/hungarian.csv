@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T00:00,Europe/Budapest,18.8,75,0.0,10.9,352,985.7
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T01:00,Europe/Budapest,18.4,76,0.0,9.4,356,985.9
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T02:00,Europe/Budapest,18.0,76,0.0,10.7,20,985.1
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T03:00,Europe/Budapest,17.5,77,0.0,10.6,28,985.1
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T04:00,Europe/Budapest,17.1,78,0.0,10.3,36,984.6
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T05:00,Europe/Budapest,16.8,80,0.0,9.7,39,985.1
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T06:00,Europe/Budapest,17.3,81,0.0,10.0,41,985.0
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T07:00,Europe/Budapest,20.3,72,0.0,9.4,47,986.2
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T08:00,Europe/Budapest,22.1,69,0.0,9.4,58,986.6
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T09:00,Europe/Budapest,23.5,65,0.0,10.6,66,986.6
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T10:00,Europe/Budapest,24.8,60,0.0,11.0,71,986.9
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T11:00,Europe/Budapest,25.8,55,0.0,9.0,74,987.1
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T12:00,Europe/Budapest,26.6,50,0.0,11.0,71,987.2
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T13:00,Europe/Budapest,27.0,46,0.0,11.8,67,986.8
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T14:00,Europe/Budapest,27.1,43,0.0,11.9,65,986.6
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T15:00,Europe/Budapest,27.0,43,0.0,11.1,65,986.5
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T16:00,Europe/Budapest,26.6,44,0.0,10.0,60,986.2
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T17:00,Europe/Budapest,25.9,52,0.0,6.4,47,986.2
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T18:00,Europe/Budapest,24.5,59,0.0,6.4,38,986.4
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T19:00,Europe/Budapest,22.7,63,0.0,8.4,31,986.6
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T20:00,Europe/Budapest,21.0,71,0.0,7.9,24,987.2
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T21:00,Europe/Budapest,19.7,76,0.0,8.1,32,987.4
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T22:00,Europe/Budapest,18.8,79,0.0,8.2,41,987.6
+2002,13,Hungarian Grand Prix,2002-08-18,2002-08-18T23:00,Europe/Budapest,18.2,81,0.0,7.9,51,987.8

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,19,São Paulo Grand Prix,2021-11-14,2021-11-14T17:00,GMT,22.1,65,0.0,14.7
+2021,19,São Paulo Grand Prix,2021-11-14,2021-11-14T18:00,GMT,19.9,77,0.0,25.7
+2021,19,São Paulo Grand Prix,2021-11-14,2021-11-14T19:00,GMT,19.0,80,0.0,30.7
+2021,19,São Paulo Grand Prix,2021-11-14,2021-11-14T20:00,GMT,17.9,81,0.0,28.4

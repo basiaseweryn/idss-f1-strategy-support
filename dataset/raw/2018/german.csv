@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,1,14,Lewis Hamilton,hamilton,Mercedes,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,3,3,Kimi Räikkönen,raikkonen,Ferrari,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,4,4,Max Verstappen,max_verstappen,Red Bull,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,5,7,Nico Hülkenberg,hulkenberg,Renault,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,6,6,Romain Grosjean,grosjean,Haas F1 Team,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,7,10,Sergio Pérez,perez,Force India,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,8,15,Esteban Ocon,ocon,Force India,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,9,13,Marcus Ericsson,ericsson,Sauber,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,10,17,Brendon Hartley,brendon_hartley,Toro Rosso,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,11,5,Kevin Magnussen,kevin_magnussen,Haas F1 Team,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,12,8,Carlos Sainz,sainz,Renault,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,13,19,Stoffel Vandoorne,vandoorne,McLaren,67,Finished
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,14,16,Pierre Gasly,gasly,Toro Rosso,66,+1 Lap
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,15,9,Charles Leclerc,leclerc,Sauber,66,+1 Lap
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,16,11,Fernando Alonso,alonso,McLaren,65,Retired
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,17,18,Lance Stroll,stroll,Williams,53,Engine
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,18,1,Sebastian Vettel,vettel,Ferrari,51,Accident
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,19,12,Sergey Sirotkin,sirotkin,Williams,51,Engine
+2018,11,German Grand Prix,2018-07-22,13:10:00Z,20,20,Daniel Ricciardo,ricciardo,Red Bull,27,Engine

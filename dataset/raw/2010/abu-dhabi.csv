@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,1,1,Sebastian Vettel,Red Bull,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,2,2,Lewis Hamilton,McLaren,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,3,4,Jenson Button,McLaren,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,4,9,Nico Rosberg,Mercedes,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,5,11,Robert Kubica,Renault,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,6,10,Vitaly Petrov,Renault,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,7,3,Fernando Alonso,Ferrari,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,8,5,Mark Webber,Red Bull,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,9,17,Jaime Alguersuari,Toro Rosso,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,10,6,Felipe Massa,Ferrari,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,11,14,Nick Heidfeld,Sauber,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,12,7,Rubens Barrichello,Williams,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,13,13,Adrian Sutil,Force India,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,14,12,Kamui Kobayashi,Sauber,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,15,18,Sébastien Buemi,Toro Rosso,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,16,15,Nico Hülkenberg,Williams,55,Finished
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,17,20,Heikki Kovalainen,Lotus,54,+1 Lap
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,18,22,Lucas di Grassi,Virgin,53,+2 Laps
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,19,23,Bruno Senna,HRT,53,+2 Laps
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,20,24,Christian Klien,HRT,53,+2 Laps
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,21,19,Jarno Trulli,Lotus,51,Rear wing
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,22,21,Timo Glock,Virgin,43,Gearbox
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,23,8,Michael Schumacher,Mercedes,0,Collision
+2010,19,Abu Dhabi Grand Prix,2010-11-14,13:00:00Z,24,16,Vitantonio Liuzzi,Force India,0,Collision

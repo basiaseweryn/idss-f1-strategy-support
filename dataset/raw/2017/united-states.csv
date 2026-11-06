@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,2,2,Sebastian Vettel,vettel,Ferrari,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,3,5,Kimi Räikkönen,raikkonen,Ferrari,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,4,16,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,5,3,Valtteri Bottas,bottas,Mercedes,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,6,6,Esteban Ocon,ocon,Force India,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,7,7,Carlos Sainz,sainz,Renault,56,Finished
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,8,9,Sergio Pérez,perez,Force India,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,9,10,Felipe Massa,massa,Williams,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,10,11,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,11,15,Lance Stroll,stroll,Williams,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,12,20,Stoffel Vandoorne,vandoorne,McLaren,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,13,19,Brendon Hartley,brendon_hartley,Toro Rosso,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,14,12,Romain Grosjean,grosjean,Haas F1 Team,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,15,13,Marcus Ericsson,ericsson,Sauber,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,16,17,Kevin Magnussen,kevin_magnussen,Haas F1 Team,55,+1 Lap
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,17,8,Fernando Alonso,alonso,McLaren,24,Engine
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,18,4,Daniel Ricciardo,ricciardo,Red Bull,14,Engine
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,19,14,Pascal Wehrlein,wehrlein,Sauber,5,Collision
+2017,17,United States Grand Prix,2017-10-22,19:00:00Z,20,18,Nico Hülkenberg,hulkenberg,Renault,3,Engine

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,2,2,Max Verstappen,max_verstappen,Red Bull,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,3,3,Sebastian Vettel,vettel,Ferrari,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,4,4,Valtteri Bottas,bottas,Mercedes,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,5,5,Kimi Räikkönen,raikkonen,Ferrari,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,6,6,Daniel Ricciardo,ricciardo,Red Bull,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,7,11,Fernando Alonso,alonso,McLaren,61,Finished
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,8,12,Carlos Sainz,sainz,Renault,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,9,13,Charles Leclerc,leclerc,Sauber,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,10,10,Nico Hülkenberg,hulkenberg,Renault,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,11,14,Marcus Ericsson,ericsson,Sauber,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,12,18,Stoffel Vandoorne,vandoorne,McLaren,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,13,15,Pierre Gasly,gasly,Toro Rosso,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,14,20,Lance Stroll,stroll,Williams,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,15,8,Romain Grosjean,grosjean,Haas F1 Team,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,16,7,Sergio Pérez,perez,Force India,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,17,17,Brendon Hartley,brendon_hartley,Toro Rosso,60,+1 Lap
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,18,16,Kevin Magnussen,kevin_magnussen,Haas F1 Team,59,+2 Laps
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,19,19,Sergey Sirotkin,sirotkin,Williams,59,+2 Laps
+2018,15,Singapore Grand Prix,2018-09-16,12:10:00Z,20,9,Esteban Ocon,ocon,Force India,0,Collision

@@ -1,0 +1,13 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,1,1,Mark Webber,Red Bull,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,2,3,Sebastian Vettel,Red Bull,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,3,2,Robert Kubica,Renault,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,4,4,Felipe Massa,Ferrari,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,5,5,Lewis Hamilton,McLaren,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,6,24,Fernando Alonso,Ferrari,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,7,6,Nico Rosberg,Mercedes,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,8,12,Adrian Sutil,Force India,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,9,10,Vitantonio Liuzzi,Force India,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,10,13,Sébastien Buemi,Toro Rosso,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,11,17,Jaime Alguersuari,Toro Rosso,78,Finished
+2010,6,Monaco Grand Prix,2010-05-16,12:00:00Z,12,7,Michael Schumacher,Mercedes,78,Finished

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,10,Hungarian Grand Prix,2013-07-28,2013-07-28T12:00,GMT,34.1,29,0.0,16.6
+2013,10,Hungarian Grand Prix,2013-07-28,2013-07-28T13:00,GMT,34.5,28,0.0,16.3
+2013,10,Hungarian Grand Prix,2013-07-28,2013-07-28T14:00,GMT,34.6,28,0.0,15.7
+2013,10,Hungarian Grand Prix,2013-07-28,2013-07-28T15:00,GMT,34.4,28,0.0,14.6

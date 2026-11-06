@@ -1,0 +1,18 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2015,1,Australian Grand Prix,ericsson,1,1,16:05:59,22.681
+2015,1,Australian Grand Prix,raikkonen,1,16,16:31:07,27.465
+2015,1,Australian Grand Prix,massa,1,21,16:38:38,22.062
+2015,1,Australian Grand Prix,hulkenberg,1,21,16:39:11,22.137
+2015,1,Australian Grand Prix,ricciardo,1,23,16:42:09,22.535
+2015,1,Australian Grand Prix,vettel,1,24,16:43:16,22.694
+2015,1,Australian Grand Prix,sainz,1,24,16:43:48,55.789
+2015,1,Australian Grand Prix,hamilton,1,25,16:44:32,22.295
+2015,1,Australian Grand Prix,nasr,1,25,16:45:12,22.933
+2015,1,Australian Grand Prix,rosberg,1,26,16:46:11,22.105
+2015,1,Australian Grand Prix,ericsson,2,26,16:47:15,23.254
+2015,1,Australian Grand Prix,button,1,27,16:49:15,23.353
+2015,1,Australian Grand Prix,max_verstappen,1,32,16:56:30,23.532
+2015,1,Australian Grand Prix,perez,1,38,17:06:52,26.009
+2015,1,Australian Grand Prix,raikkonen,2,40,17:08:30,22.405
+2015,1,Australian Grand Prix,ericsson,3,43,17:14:28,22.353
+2015,1,Australian Grand Prix,hulkenberg,2,44,17:15:43,21.612

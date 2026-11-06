@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,2,1,Nico Rosberg,rosberg,Mercedes,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,3,5,Daniel Ricciardo,ricciardo,Red Bull,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,4,4,Felipe Massa,massa,Williams,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,5,3,Valtteri Bottas,bottas,Williams,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,6,6,Fernando Alonso,alonso,Ferrari,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,7,18,Sebastian Vettel,vettel,Red Bull,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,8,7,Kevin Magnussen,kevin_magnussen,McLaren,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,9,10,Pastor Maldonado,maldonado,Lotus F1,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,10,14,Jean-Éric Vergne,vergne,Toro Rosso,56,Finished
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,11,16,Romain Grosjean,grosjean,Lotus F1,55,+1 Lap
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,12,12,Jenson Button,button,McLaren,55,+1 Lap
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,13,8,Kimi Räikkönen,raikkonen,Ferrari,55,+1 Lap
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,14,15,Esteban Gutiérrez,gutierrez,Sauber,55,+1 Lap
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,15,17,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,16,13,Nico Hülkenberg,hulkenberg,Force India,16,Engine
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,17,11,Sergio Pérez,perez,Force India,1,Collision damage
+2014,17,United States Grand Prix,2014-11-02,20:00:00Z,18,9,Adrian Sutil,sutil,Sauber,0,Collision

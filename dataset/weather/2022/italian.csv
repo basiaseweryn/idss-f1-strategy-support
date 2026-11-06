@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,16,Italian Grand Prix,2022-09-11,2022-09-11T13:00,GMT,25.5,49,0.0,5.2
+2022,16,Italian Grand Prix,2022-09-11,2022-09-11T14:00,GMT,25.7,47,0.0,4.5
+2022,16,Italian Grand Prix,2022-09-11,2022-09-11T15:00,GMT,25.8,45,0.0,2.9
+2022,16,Italian Grand Prix,2022-09-11,2022-09-11T16:00,GMT,25.5,51,0.0,2.9

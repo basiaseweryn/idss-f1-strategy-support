@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,10,British Grand Prix,2016-07-10,2016-07-10T12:00,GMT,18.7,84,0.0,24.0
+2016,10,British Grand Prix,2016-07-10,2016-07-10T13:00,GMT,20.0,73,0.0,26.3
+2016,10,British Grand Prix,2016-07-10,2016-07-10T14:00,GMT,20.6,67,0.0,27.5
+2016,10,British Grand Prix,2016-07-10,2016-07-10T15:00,GMT,20.3,66,0.0,27.2

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,2,4,Mark Webber,webber,Red Bull,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,3,3,Fernando Alonso,alonso,Ferrari,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,4,14,Jenson Button,button,McLaren,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,5,2,Nico Rosberg,rosberg,Mercedes,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,6,19,Sergio Pérez,perez,McLaren,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,7,9,Felipe Massa,massa,Ferrari,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,8,10,Nico Hülkenberg,hulkenberg,Sauber,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,9,5,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,10,7,Daniel Ricciardo,ricciardo,Toro Rosso,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,11,12,Paul di Resta,resta,Force India,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,12,17,Esteban Gutiérrez,gutierrez,Sauber,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,13,15,Adrian Sutil,sutil,Force India,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,14,11,Heikki Kovalainen,kovalainen,Lotus F1,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,15,8,Jean-Éric Vergne,vergne,Toro Rosso,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,16,16,Pastor Maldonado,maldonado,Williams,70,+1 Lap
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,17,21,Jules Bianchi,jules_bianchi,Marussia,69,+2 Laps
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,18,20,Giedo van der Garde,garde,Caterham,69,+2 Laps
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,19,22,Max Chilton,chilton,Marussia,69,+2 Laps
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,20,18,Charles Pic,pic,Caterham,58,Mechanical
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,21,13,Valtteri Bottas,bottas,Williams,45,Accident
+2013,19,Brazilian Grand Prix,2013-11-24,16:00:00Z,22,6,Romain Grosjean,grosjean,Lotus F1,2,Engine

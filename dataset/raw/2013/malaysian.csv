@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,2,5,Mark Webber,webber,Red Bull,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,3,4,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,4,6,Nico Rosberg,rosberg,Mercedes,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,5,2,Felipe Massa,massa,Ferrari,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,6,11,Romain Grosjean,grosjean,Lotus F1,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,7,10,Kimi Räikkönen,raikkonen,Lotus F1,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,8,12,Nico Hülkenberg,hulkenberg,Sauber,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,9,9,Sergio Pérez,perez,McLaren,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,10,17,Jean-Éric Vergne,vergne,Toro Rosso,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,11,18,Valtteri Bottas,bottas,Williams,56,Finished
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,12,14,Esteban Gutiérrez,gutierrez,Sauber,55,+1 Lap
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,13,19,Jules Bianchi,jules_bianchi,Marussia,55,+1 Lap
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,14,20,Charles Pic,pic,Caterham,55,+1 Lap
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,15,22,Giedo van der Garde,garde,Caterham,55,+1 Lap
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,16,21,Max Chilton,chilton,Marussia,54,+2 Laps
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,17,7,Jenson Button,button,McLaren,53,Withdrew
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,18,13,Daniel Ricciardo,ricciardo,Toro Rosso,51,Retired
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,19,16,Pastor Maldonado,maldonado,Williams,45,Retired
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,20,8,Adrian Sutil,sutil,Force India,27,Wheel nut
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,21,15,Paul di Resta,resta,Force India,22,Wheel nut
+2013,2,Malaysian Grand Prix,2013-03-24,08:00:00Z,22,3,Fernando Alonso,alonso,Ferrari,1,Collision

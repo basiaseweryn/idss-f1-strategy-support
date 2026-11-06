@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,1,6,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,2,14,Valtteri Bottas,bottas,Williams,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,3,8,Daniel Ricciardo,ricciardo,Red Bull,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,4,3,Jenson Button,button,McLaren,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,5,2,Sebastian Vettel,vettel,Red Bull,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,6,16,Fernando Alonso,alonso,Ferrari,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,7,5,Kevin Magnussen,kevin_magnussen,McLaren,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,8,4,Nico Hülkenberg,hulkenberg,Force India,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,9,9,Daniil Kvyat,kvyat,Toro Rosso,52,Finished
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,10,10,Jean-Éric Vergne,vergne,Toro Rosso,51,+1 Lap
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,11,7,Sergio Pérez,perez,Force India,51,+1 Lap
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,12,11,Romain Grosjean,grosjean,Lotus F1,51,+1 Lap
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,13,13,Adrian Sutil,sutil,Sauber,51,+1 Lap
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,14,12,Jules Bianchi,jules_bianchi,Marussia,51,+1 Lap
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,15,22,Kamui Kobayashi,kobayashi,Caterham,50,+2 Laps
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,16,17,Max Chilton,chilton,Marussia,50,+2 Laps
+2014,9,British Grand Prix,2014-07-06,12:00:00Z,17,20,Pastor Maldonado,maldonado,Lotus F1,49,+3 Laps

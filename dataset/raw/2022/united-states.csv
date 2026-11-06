@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,1,2,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,2,3,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,3,12,Charles Leclerc,leclerc,Ferrari,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,4,9,Sergio Pérez,perez,Red Bull,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,5,4,George Russell,russell,Mercedes,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,6,6,Lando Norris,norris,McLaren,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,7,14,Fernando Alonso,alonso,Alpine F1 Team,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,8,10,Sebastian Vettel,vettel,Aston Martin,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,9,13,Kevin Magnussen,kevin_magnussen,Haas F1 Team,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,10,19,Yuki Tsunoda,tsunoda,AlphaTauri,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,11,0,Esteban Ocon,ocon,Alpine F1 Team,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,12,18,Guanyu Zhou,zhou,Alfa Romeo,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,13,8,Alexander Albon,albon,Williams,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,14,11,Pierre Gasly,gasly,AlphaTauri,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,15,16,Mick Schumacher,mick_schumacher,Haas F1 Team,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,16,15,Daniel Ricciardo,ricciardo,McLaren,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,17,17,Nicholas Latifi,latifi,Williams,56,Finished
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,18,5,Lance Stroll,stroll,Aston Martin,21,Collision
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,19,7,Valtteri Bottas,bottas,Alfa Romeo,16,Spun off
+2022,19,United States Grand Prix,2022-10-23,19:00:00Z,20,1,Carlos Sainz,sainz,Ferrari,1,Collision damage

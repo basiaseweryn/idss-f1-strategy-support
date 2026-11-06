@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,1,1,George Russell,russell,Mercedes,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,3,7,Carlos Sainz,sainz,Ferrari,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,4,5,Charles Leclerc,leclerc,Ferrari,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,5,17,Fernando Alonso,alonso,Alpine F1 Team,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,6,3,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,7,4,Sergio Pérez,perez,Red Bull,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,8,16,Esteban Ocon,ocon,Alpine F1 Team,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,9,14,Valtteri Bottas,bottas,Alfa Romeo,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,10,15,Lance Stroll,stroll,Aston Martin,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,11,9,Sebastian Vettel,vettel,Aston Martin,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,12,13,Guanyu Zhou,zhou,Alfa Romeo,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,13,12,Mick Schumacher,mick_schumacher,Haas F1 Team,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,14,10,Pierre Gasly,gasly,AlphaTauri,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,15,19,Alexander Albon,albon,Williams,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,16,18,Nicholas Latifi,latifi,Williams,71,Finished
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,17,0,Yuki Tsunoda,tsunoda,AlphaTauri,70,+1 Lap
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,18,6,Lando Norris,norris,McLaren,50,Gearbox
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,19,8,Kevin Magnussen,kevin_magnussen,Haas F1 Team,0,Collision
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00Z,20,11,Daniel Ricciardo,ricciardo,McLaren,0,Collision

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,16,Turkish Grand Prix,2021-10-10,2021-10-10T12:00,GMT,16.8,79,0.0,22.9
+2021,16,Turkish Grand Prix,2021-10-10,2021-10-10T13:00,GMT,16.9,79,0.0,23.0
+2021,16,Turkish Grand Prix,2021-10-10,2021-10-10T14:00,GMT,16.6,80,0.0,23.0
+2021,16,Turkish Grand Prix,2021-10-10,2021-10-10T15:00,GMT,16.0,83,0.0,21.8

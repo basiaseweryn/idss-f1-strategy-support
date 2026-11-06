@@ -1,0 +1,27 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2019,18,Mexican Grand Prix,max_verstappen,1,5,13:21:07,24.493
+2019,18,Mexican Grand Prix,gasly,1,9,13:26:22,22.689
+2019,18,Mexican Grand Prix,kvyat,1,10,13:27:43,22.490
+2019,18,Mexican Grand Prix,albon,1,14,13:32:50,22.192
+2019,18,Mexican Grand Prix,leclerc,1,15,13:34:07,22.002
+2019,18,Mexican Grand Prix,sainz,1,15,13:34:37,22.241
+2019,18,Mexican Grand Prix,raikkonen,1,15,13:34:45,22.754
+2019,18,Mexican Grand Prix,hulkenberg,1,18,13:38:48,22.484
+2019,18,Mexican Grand Prix,perez,1,20,13:41:30,22.357
+2019,18,Mexican Grand Prix,giovinazzi,1,21,13:43:03,43.411
+2019,18,Mexican Grand Prix,kubica,1,21,13:43:30,24.606
+2019,18,Mexican Grand Prix,russell,1,22,13:44:55,22.887
+2019,18,Mexican Grand Prix,hamilton,1,23,13:45:01,22.269
+2019,18,Mexican Grand Prix,kevin_magnussen,1,28,13:53:14,23.084
+2019,18,Mexican Grand Prix,sainz,2,35,14:02:44,22.179
+2019,18,Mexican Grand Prix,bottas,1,36,14:02:45,22.179
+2019,18,Mexican Grand Prix,vettel,1,37,14:04:03,21.862
+2019,18,Mexican Grand Prix,stroll,1,37,14:04:58,22.745
+2019,18,Mexican Grand Prix,grosjean,1,37,14:06:08,24.128
+2019,18,Mexican Grand Prix,leclerc,2,43,14:12:15,25.786
+2019,18,Mexican Grand Prix,albon,2,44,14:13:47,22.003
+2019,18,Mexican Grand Prix,kvyat,2,44,14:14:40,22.033
+2019,18,Mexican Grand Prix,gasly,2,49,14:21:41,22.618
+2019,18,Mexican Grand Prix,ricciardo,1,50,14:22:29,22.345
+2019,18,Mexican Grand Prix,raikkonen,2,52,14:26:04,22.963
+2019,18,Mexican Grand Prix,kubica,2,60,14:38:15,22.570

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,2,2,Lewis Hamilton,hamilton,McLaren,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,3,6,Vitaly Petrov,petrov,Renault,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,4,5,Fernando Alonso,alonso,Ferrari,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,5,3,Mark Webber,webber,Red Bull,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,6,4,Jenson Button,button,McLaren,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,7,8,Felipe Massa,massa,Ferrari,58,Finished
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,8,10,Sébastien Buemi,buemi,Toro Rosso,57,+1 Lap
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,9,16,Adrian Sutil,sutil,Force India,57,+1 Lap
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,10,14,Paul di Resta,resta,Force India,57,+1 Lap
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,11,12,Jaime Alguersuari,alguersuari,Toro Rosso,57,+1 Lap
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,12,18,Nick Heidfeld,heidfeld,Renault,57,+1 Lap
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,13,20,Jarno Trulli,trulli,Lotus,56,+2 Laps
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,14,22,Jérôme d'Ambrosio,ambrosio,Virgin,54,+4 Laps
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,15,21,Timo Glock,glock,Virgin,49,+9 Laps
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,16,17,Rubens Barrichello,barrichello,Williams,48,Transmission
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,17,7,Nico Rosberg,rosberg,Mercedes,22,Collision
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,18,19,Heikki Kovalainen,kovalainen,Lotus,19,Water leak
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,19,11,Michael Schumacher,michael_schumacher,Mercedes,19,Collision
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,20,15,Pastor Maldonado,maldonado,Williams,9,Transmission
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,21,9,Kamui Kobayashi,kobayashi,Sauber,58,Disqualified
+2011,1,Australian Grand Prix,2011-03-27,06:00:00Z,22,13,Sergio Pérez,perez,Sauber,58,Disqualified

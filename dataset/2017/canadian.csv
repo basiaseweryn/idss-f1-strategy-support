@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,2,3,Valtteri Bottas,bottas,Mercedes,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,3,6,Daniel Ricciardo,ricciardo,Red Bull,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,4,2,Sebastian Vettel,vettel,Ferrari,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,5,8,Sergio Pérez,perez,Force India,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,6,9,Esteban Ocon,ocon,Force India,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,7,4,Kimi Räikkönen,raikkonen,Ferrari,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,8,10,Nico Hülkenberg,hulkenberg,Renault,70,Finished
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,9,17,Lance Stroll,stroll,Williams,69,+1 Lap
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,10,14,Romain Grosjean,grosjean,Haas F1 Team,69,+1 Lap
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,11,15,Jolyon Palmer,jolyon_palmer,Renault,69,+1 Lap
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,12,18,Kevin Magnussen,kevin_magnussen,Haas F1 Team,69,+1 Lap
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,13,19,Marcus Ericsson,ericsson,Sauber,69,+1 Lap
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,14,16,Stoffel Vandoorne,vandoorne,McLaren,69,+1 Lap
+2017,7,Canadian Grand Prix,2017-06-11,18:00:00Z,15,20,Pascal Wehrlein,wehrlein,Sauber,68,+2 Laps

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,1,8,Esteban Ocon,ocon,Alpine F1 Team,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,3,15,Carlos Sainz,sainz,Ferrari,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,4,9,Fernando Alonso,alonso,Alpine F1 Team,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,5,5,Pierre Gasly,gasly,AlphaTauri,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,6,16,Yuki Tsunoda,tsunoda,AlphaTauri,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,7,18,Nicholas Latifi,latifi,Williams,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,8,17,George Russell,russell,Williams,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,9,3,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,10,13,Kimi Räikkönen,raikkonen,Alfa Romeo,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,11,11,Daniel Ricciardo,ricciardo,McLaren,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,12,20,Mick Schumacher,mick_schumacher,Haas F1 Team,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,13,0,Antonio Giovinazzi,giovinazzi,Alfa Romeo,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,14,19,Nikita Mazepin,mazepin,Haas F1 Team,3,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,15,6,Lando Norris,norris,McLaren,2,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,16,2,Valtteri Bottas,bottas,Mercedes,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,17,4,Sergio Pérez,perez,Red Bull,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,18,7,Charles Leclerc,leclerc,Ferrari,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,19,12,Lance Stroll,stroll,Aston Martin,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00Z,20,10,Sebastian Vettel,vettel,Aston Martin,70,Disqualified

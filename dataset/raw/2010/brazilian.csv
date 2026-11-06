@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,1,2,Sebastian Vettel,Red Bull,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,2,3,Mark Webber,Red Bull,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,3,5,Fernando Alonso,Ferrari,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,4,4,Lewis Hamilton,McLaren,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,5,11,Jenson Button,McLaren,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,6,13,Nico Rosberg,Mercedes,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,7,8,Michael Schumacher,Mercedes,71,Finished
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,8,1,Nico Hülkenberg,Williams,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,9,7,Robert Kubica,Renault,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,10,12,Kamui Kobayashi,Sauber,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,11,14,Jaime Alguersuari,Toro Rosso,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,12,22,Adrian Sutil,Force India,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,13,19,Sébastien Buemi,Toro Rosso,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,14,6,Rubens Barrichello,Williams,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,15,9,Felipe Massa,Ferrari,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,16,10,Vitaly Petrov,Renault,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,17,15,Nick Heidfeld,Sauber,70,+1 Lap
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,18,20,Heikki Kovalainen,Lotus,69,+2 Laps
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,19,18,Jarno Trulli,Lotus,69,+2 Laps
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,20,17,Timo Glock,Virgin,69,+2 Laps
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,21,24,Bruno Senna,HRT,69,+2 Laps
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,22,23,Christian Klien,HRT,65,+6 Laps
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,23,21,Lucas di Grassi,Virgin,62,+9 Laps
+2010,18,Brazilian Grand Prix,2010-11-07,16:00:00Z,24,16,Vitantonio Liuzzi,Force India,49,Accident

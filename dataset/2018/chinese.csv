@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,1,6,Daniel Ricciardo,ricciardo,Red Bull,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,2,3,Valtteri Bottas,bottas,Mercedes,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,3,2,Kimi Räikkönen,raikkonen,Ferrari,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,4,4,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,5,5,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,6,7,Nico Hülkenberg,hulkenberg,Renault,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,7,13,Fernando Alonso,alonso,McLaren,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,8,1,Sebastian Vettel,vettel,Ferrari,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,9,9,Carlos Sainz,sainz,Renault,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,10,11,Kevin Magnussen,kevin_magnussen,Haas F1 Team,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,11,12,Esteban Ocon,ocon,Force India,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,12,8,Sergio Pérez,perez,Force India,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,13,14,Stoffel Vandoorne,vandoorne,McLaren,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,14,18,Lance Stroll,stroll,Williams,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,15,16,Sergey Sirotkin,sirotkin,Williams,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,16,20,Marcus Ericsson,ericsson,Sauber,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,17,10,Romain Grosjean,grosjean,Haas F1 Team,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,18,17,Pierre Gasly,gasly,Toro Rosso,56,Finished
+2018,3,Chinese Grand Prix,2018-04-15,06:10:00Z,19,19,Charles Leclerc,leclerc,Sauber,56,Finished

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,1,1,Juan Pablo Montoya,McLaren,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,2,2,Fernando Alonso,Renault,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,3,8,Giancarlo Fisichella,Renault,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,4,11,Kimi Räikkönen,McLaren,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,5,5,Jarno Trulli,Toyota,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,6,9,Ralf Schumacher,Toyota,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,7,16,Antônio Pizzonia,Williams,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,8,3,Jenson Button,BAR,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,9,15,Felipe Massa,Sauber,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,10,6,Michael Schumacher,Ferrari,53,Finished
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,11,12,Jacques Villeneuve,Sauber,52,+1 Lap
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,12,7,Rubens Barrichello,Ferrari,52,+1 Lap
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,13,13,Christian Klien,Red Bull,52,+1 Lap
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,14,14,Mark Webber,Williams,52,+1 Lap
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,15,10,David Coulthard,Red Bull,52,+1 Lap
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,16,4,Takuma Sato,BAR,52,+1 Lap
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,17,17,Tiago Monteiro,Jordan,51,+2 Laps
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,18,18,Robert Doornbos,Minardi,51,+2 Laps
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,19,20,Christijan Albers,Minardi,51,+2 Laps
+2005,15,Italian Grand Prix,2005-09-04,14:00:00Z,20,19,Narain Karthikeyan,Jordan,50,+3 Laps

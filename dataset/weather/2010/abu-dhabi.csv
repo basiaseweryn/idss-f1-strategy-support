@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,19,Abu Dhabi Grand Prix,2010-11-14,2010-11-14T13:00,GMT,29.2,43,0.0,19.9,356,1011.6
+2010,19,Abu Dhabi Grand Prix,2010-11-14,2010-11-14T14:00,GMT,28.2,51,0.0,19.4,359,1012.3
+2010,19,Abu Dhabi Grand Prix,2010-11-14,2010-11-14T15:00,GMT,27.4,56,0.0,17.3,2,1012.8
+2010,19,Abu Dhabi Grand Prix,2010-11-14,2010-11-14T16:00,GMT,26.9,59,0.0,15.2,4,1013.5

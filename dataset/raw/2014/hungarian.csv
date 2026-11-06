@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,1,4,Daniel Ricciardo,ricciardo,Red Bull,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,2,5,Fernando Alonso,alonso,Ferrari,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,3,22,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,4,1,Nico Rosberg,rosberg,Mercedes,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,5,6,Felipe Massa,massa,Williams,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,6,16,Kimi Räikkönen,raikkonen,Ferrari,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,7,2,Sebastian Vettel,vettel,Red Bull,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,8,3,Valtteri Bottas,bottas,Williams,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,9,8,Jean-Éric Vergne,vergne,Toro Rosso,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,10,7,Jenson Button,button,McLaren,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,11,11,Adrian Sutil,sutil,Sauber,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,12,21,Kevin Magnussen,kevin_magnussen,McLaren,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,13,20,Pastor Maldonado,maldonado,Lotus F1,70,Finished
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,14,10,Daniil Kvyat,kvyat,Toro Rosso,69,+1 Lap
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,15,15,Jules Bianchi,jules_bianchi,Marussia,69,+1 Lap
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,16,18,Max Chilton,chilton,Marussia,69,+1 Lap
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,17,13,Esteban Gutiérrez,gutierrez,Sauber,33,Retired
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,18,17,Kamui Kobayashi,kobayashi,Caterham,26,Retired
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,19,12,Sergio Pérez,perez,Force India,23,Accident
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,20,9,Nico Hülkenberg,hulkenberg,Force India,16,Accident
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,21,14,Romain Grosjean,grosjean,Lotus F1,11,Accident
+2014,11,Hungarian Grand Prix,2014-07-27,12:00:00Z,22,19,Marcus Ericsson,ericsson,Caterham,8,Accident

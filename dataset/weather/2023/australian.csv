@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,3,Australian Grand Prix,2023-04-02,2023-04-02T05:00,GMT,17.0,56,0.0,15.7
+2023,3,Australian Grand Prix,2023-04-02,2023-04-02T06:00,GMT,16.9,61,0.0,17.8
+2023,3,Australian Grand Prix,2023-04-02,2023-04-02T07:00,GMT,15.8,64,0.0,17.9
+2023,3,Australian Grand Prix,2023-04-02,2023-04-02T08:00,GMT,15.0,72,0.0,11.2

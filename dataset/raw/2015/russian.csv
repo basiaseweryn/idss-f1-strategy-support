@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,2,4,Sebastian Vettel,vettel,Ferrari,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,3,7,Sergio Pérez,perez,Force India,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,4,15,Felipe Massa,massa,Williams,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,5,11,Daniil Kvyat,kvyat,Red Bull,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,6,12,Felipe Nasr,nasr,Sauber,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,7,14,Pastor Maldonado,maldonado,Lotus F1,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,8,5,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,9,13,Jenson Button,button,McLaren,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,10,9,Max Verstappen,max_verstappen,Toro Rosso,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,11,19,Fernando Alonso,alonso,McLaren,53,Finished
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,12,3,Valtteri Bottas,bottas,Williams,52,Collision
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,13,18,Roberto Merhi,merhi,Manor Marussia,52,+1 Lap
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,14,17,Will Stevens,stevens,Manor Marussia,51,+2 Laps
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,15,10,Daniel Ricciardo,ricciardo,Red Bull,47,Suspension
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,16,20,Carlos Sainz,sainz,Toro Rosso,45,Brakes
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,17,8,Romain Grosjean,grosjean,Lotus F1,11,Accident
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,18,1,Nico Rosberg,rosberg,Mercedes,7,Throttle
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,19,6,Nico Hülkenberg,hulkenberg,Force India,0,Collision
+2015,15,Russian Grand Prix,2015-10-11,11:00:00Z,20,17,Marcus Ericsson,ericsson,Sauber,0,Collision

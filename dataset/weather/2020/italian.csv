@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,8,Italian Grand Prix,2020-09-06,2020-09-06T13:00,GMT,26.0,52,0.0,5.0
+2020,8,Italian Grand Prix,2020-09-06,2020-09-06T14:00,GMT,26.0,53,0.0,5.4
+2020,8,Italian Grand Prix,2020-09-06,2020-09-06T15:00,GMT,25.1,57,0.0,9.3
+2020,8,Italian Grand Prix,2020-09-06,2020-09-06T16:00,GMT,23.6,70,0.0,14.1

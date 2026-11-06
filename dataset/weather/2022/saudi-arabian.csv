@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,2,Saudi Arabian Grand Prix,2022-03-27,2022-03-27T17:00,GMT,25.6,53,0.0,20.1
+2022,2,Saudi Arabian Grand Prix,2022-03-27,2022-03-27T18:00,GMT,25.1,50,0.0,19.7
+2022,2,Saudi Arabian Grand Prix,2022-03-27,2022-03-27T19:00,GMT,24.5,49,0.0,19.6
+2022,2,Saudi Arabian Grand Prix,2022-03-27,2022-03-27T20:00,GMT,24.0,51,0.0,20.0

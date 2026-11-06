@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T00:00,Australia/Melbourne,15.7,71,0.0,11.3,202,1018.4
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T01:00,Australia/Melbourne,15.6,73,0.0,9.4,212,1018.5
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T02:00,Australia/Melbourne,15.1,77,0.0,8.9,223,1018.1
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T03:00,Australia/Melbourne,14.9,79,0.0,9.2,225,1018.0
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T04:00,Australia/Melbourne,14.6,82,0.0,8.7,228,1017.6
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T05:00,Australia/Melbourne,14.5,83,0.0,10.4,224,1017.7
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T06:00,Australia/Melbourne,14.3,86,0.0,10.8,217,1017.8
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T07:00,Australia/Melbourne,14.8,85,0.0,10.8,210,1018.2
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T08:00,Australia/Melbourne,15.1,85,0.0,10.5,202,1018.6
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T09:00,Australia/Melbourne,15.6,83,0.0,12.7,187,1019.0
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T10:00,Australia/Melbourne,16.2,80,0.0,14.8,180,1019.4
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T11:00,Australia/Melbourne,16.3,81,0.3,16.6,178,1019.7
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T12:00,Australia/Melbourne,17.2,77,0.1,18.0,179,1019.8
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T13:00,Australia/Melbourne,18.0,70,0.1,19.1,181,1019.3
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T14:00,Australia/Melbourne,19.0,65,0.3,19.5,182,1019.1
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T15:00,Australia/Melbourne,19.3,63,0.2,20.6,184,1019.1
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T16:00,Australia/Melbourne,18.8,66,0.0,21.3,184,1019.1
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T17:00,Australia/Melbourne,18.5,68,0.0,20.3,186,1019.1
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T18:00,Australia/Melbourne,18.3,68,0.0,19.5,185,1019.4
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T19:00,Australia/Melbourne,17.8,70,0.0,17.7,186,1019.7
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T20:00,Australia/Melbourne,17.3,72,0.0,15.9,184,1020.0
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T21:00,Australia/Melbourne,16.9,73,0.0,13.0,183,1020.4
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T22:00,Australia/Melbourne,16.4,74,0.0,12.6,178,1020.9
+2002,1,Australian Grand Prix,2002-03-03,2002-03-03T23:00,Australia/Melbourne,15.9,76,0.0,12.0,171,1021.0

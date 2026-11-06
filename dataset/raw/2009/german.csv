@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,1,1,Mark Webber,Red Bull,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,2,4,Sebastian Vettel,Red Bull,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,3,8,Felipe Massa,Ferrari,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,4,15,Nico Rosberg,Williams,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,5,3,Jenson Button,Brawn,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,6,2,Rubens Barrichello,Brawn,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,7,12,Fernando Alonso,Renault,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,8,6,Heikki Kovalainen,McLaren,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,9,20,Timo Glock,Toyota,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,10,11,Nick Heidfeld,BMW Sauber,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,11,18,Giancarlo Fisichella,Force India,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,12,13,Kazuki Nakajima,Williams,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,13,10,Nelson Piquet Jr.,Renault,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,14,16,Robert Kubica,BMW Sauber,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,15,7,Adrian Sutil,Force India,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,16,17,Sébastien Buemi,Toro Rosso,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,17,14,Jarno Trulli,Toyota,60,Finished
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,18,5,Lewis Hamilton,McLaren,59,+1 Lap
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,19,9,Kimi Räikkönen,Ferrari,34,Engine
+2009,9,German Grand Prix,2009-07-12,12:00:00Z,20,19,Sébastien Bourdais,Toro Rosso,18,Hydraulics

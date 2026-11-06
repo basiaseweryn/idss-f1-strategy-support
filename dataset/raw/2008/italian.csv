@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,1,1,Sebastian Vettel,Toro Rosso,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,2,2,Heikki Kovalainen,McLaren,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,3,11,Robert Kubica,BMW Sauber,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,4,8,Fernando Alonso,Renault,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,5,10,Nick Heidfeld,BMW Sauber,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,6,6,Felipe Massa,Ferrari,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,7,15,Lewis Hamilton,McLaren,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,8,3,Mark Webber,Red Bull,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,9,14,Kimi Räikkönen,Ferrari,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,10,17,Nelson Piquet Jr.,Renault,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,11,9,Timo Glock,Toyota,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,12,18,Kazuki Nakajima,Williams,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,13,7,Jarno Trulli,Toyota,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,14,5,Nico Rosberg,Williams,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,15,19,Jenson Button,Honda,53,Finished
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,16,13,David Coulthard,Red Bull,52,+1 Lap
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,17,16,Rubens Barrichello,Honda,52,+1 Lap
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,18,4,Sébastien Bourdais,Toro Rosso,52,+1 Lap
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,19,20,Adrian Sutil,Force India,51,+2 Laps
+2008,14,Italian Grand Prix,2008-09-14,12:00:00Z,20,12,Giancarlo Fisichella,Force India,11,Accident

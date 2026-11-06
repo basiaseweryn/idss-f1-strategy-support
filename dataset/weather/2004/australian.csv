@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T00:00,Australia/Melbourne,16.7,78,0.0,19.2,186,1008.6
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T01:00,Australia/Melbourne,16.5,77,0.0,19.2,185,1008.3
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T02:00,Australia/Melbourne,16.2,78,0.0,18.8,185,1008.3
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T03:00,Australia/Melbourne,15.9,77,0.0,18.1,185,1008.1
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T04:00,Australia/Melbourne,15.6,76,0.0,17.6,181,1007.8
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T05:00,Australia/Melbourne,15.4,75,0.0,16.9,179,1007.7
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T06:00,Australia/Melbourne,15.2,75,0.0,16.9,180,1007.6
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T07:00,Australia/Melbourne,15.1,75,0.0,16.9,180,1007.9
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T08:00,Australia/Melbourne,15.0,74,0.0,16.9,179,1008.3
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T09:00,Australia/Melbourne,15.2,73,0.0,16.3,174,1009.0
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T10:00,Australia/Melbourne,15.4,72,0.0,16.2,177,1009.0
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T11:00,Australia/Melbourne,15.9,70,0.0,17.3,181,1009.1
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T12:00,Australia/Melbourne,16.3,67,0.0,17.3,184,1008.9
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T13:00,Australia/Melbourne,16.7,66,0.0,17.3,181,1008.4
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T14:00,Australia/Melbourne,17.4,63,0.0,16.6,179,1008.2
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T15:00,Australia/Melbourne,17.9,62,0.0,16.6,182,1007.5
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T16:00,Australia/Melbourne,17.8,62,0.0,17.7,186,1007.0
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T17:00,Australia/Melbourne,17.7,63,0.0,18.6,189,1006.7
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T18:00,Australia/Melbourne,16.6,67,0.0,19.0,190,1006.8
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T19:00,Australia/Melbourne,16.0,69,0.0,18.1,193,1007.4
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T20:00,Australia/Melbourne,15.4,70,0.0,17.1,195,1007.8
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T21:00,Australia/Melbourne,15.2,71,0.0,15.2,194,1008.2
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T22:00,Australia/Melbourne,15.1,71,0.0,14.6,189,1009.0
+2004,1,Australian Grand Prix,2004-03-07,2004-03-07T23:00,Australia/Melbourne,15.1,71,0.0,14.1,183,1008.9

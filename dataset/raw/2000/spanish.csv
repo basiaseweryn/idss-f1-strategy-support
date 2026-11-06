@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,5,Spanish Grand Prix,2000-05-07,,1,2,Mika Häkkinen,McLaren,65,Finished
+2000,5,Spanish Grand Prix,2000-05-07,,2,4,David Coulthard,McLaren,65,Finished
+2000,5,Spanish Grand Prix,2000-05-07,,3,3,Rubens Barrichello,Ferrari,65,Finished
+2000,5,Spanish Grand Prix,2000-05-07,,4,5,Ralf Schumacher,Williams,65,Finished
+2000,5,Spanish Grand Prix,2000-05-07,,5,1,Michael Schumacher,Ferrari,65,Finished
+2000,5,Spanish Grand Prix,2000-05-07,,6,8,Heinz-Harald Frentzen,Jordan,65,Finished
+2000,5,Spanish Grand Prix,2000-05-07,,7,12,Mika Salo,Sauber,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,8,16,Ricardo Zonta,BAR,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,9,13,Giancarlo Fisichella,Benetton,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,10,18,Alexander Wurz,Benetton,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,11,9,Eddie Irvine,Jaguar,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,12,7,Jarno Trulli,Jordan,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,13,14,Johnny Herbert,Jaguar,64,+1 Lap
+2000,5,Spanish Grand Prix,2000-05-07,,14,20,Marc Gené,Minardi,63,+2 Laps
+2000,5,Spanish Grand Prix,2000-05-07,,15,21,Gastón Mazzacane,Minardi,63,+2 Laps
+2000,5,Spanish Grand Prix,2000-05-07,,16,19,Nick Heidfeld,Prost,62,+3 Laps
+2000,5,Spanish Grand Prix,2000-05-07,,17,10,Jenson Button,Williams,61,Engine
+2000,5,Spanish Grand Prix,2000-05-07,,18,11,Jos Verstappen,Arrows,25,Gearbox
+2000,5,Spanish Grand Prix,2000-05-07,,19,6,Jacques Villeneuve,BAR,21,Hydraulics
+2000,5,Spanish Grand Prix,2000-05-07,,20,17,Jean Alesi,Prost,1,Collision
+2000,5,Spanish Grand Prix,2000-05-07,,21,22,Pedro de la Rosa,Arrows,1,Collision
+2000,5,Spanish Grand Prix,2000-05-07,,22,15,Pedro Diniz,Sauber,0,Spun off

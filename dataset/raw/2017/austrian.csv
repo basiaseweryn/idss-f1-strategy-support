@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,1,1,Valtteri Bottas,bottas,Mercedes,71,Finished
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,2,2,Sebastian Vettel,vettel,Ferrari,71,Finished
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,3,4,Daniel Ricciardo,ricciardo,Red Bull,71,Finished
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,4,8,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,5,3,Kimi Räikkönen,raikkonen,Ferrari,71,Finished
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,6,6,Romain Grosjean,grosjean,Haas F1 Team,71,Finished
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,7,7,Sergio Pérez,perez,Force India,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,8,9,Esteban Ocon,ocon,Force India,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,9,17,Felipe Massa,massa,Williams,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,10,18,Lance Stroll,stroll,Williams,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,11,16,Jolyon Palmer,jolyon_palmer,Renault,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,12,13,Stoffel Vandoorne,vandoorne,McLaren,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,13,11,Nico Hülkenberg,hulkenberg,Renault,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,14,20,Pascal Wehrlein,wehrlein,Sauber,70,+1 Lap
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,15,19,Marcus Ericsson,ericsson,Sauber,69,+2 Laps
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,16,14,Daniil Kvyat,kvyat,Toro Rosso,68,+3 Laps
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,17,10,Carlos Sainz,sainz,Toro Rosso,44,Engine
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,18,15,Kevin Magnussen,kevin_magnussen,Haas F1 Team,29,Hydraulics
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,19,12,Fernando Alonso,alonso,McLaren,1,Collision damage
+2017,9,Austrian Grand Prix,2017-07-09,12:00:00Z,20,5,Max Verstappen,max_verstappen,Red Bull,0,Collision damage

@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,1,6,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,2,3,Sergio Pérez,perez,Racing Point,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,3,11,Sebastian Vettel,vettel,Ferrari,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,4,12,Charles Leclerc,leclerc,Ferrari,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,5,15,Carlos Sainz,sainz,McLaren,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,6,2,Max Verstappen,max_verstappen,Red Bull,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,7,4,Alexander Albon,albon,Red Bull,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,8,14,Lando Norris,norris,McLaren,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,9,1,Lance Stroll,stroll,Racing Point,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,10,5,Daniel Ricciardo,ricciardo,Renault,58,Finished
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,11,7,Esteban Ocon,ocon,Renault,57,+1 Lap
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,12,16,Daniil Kvyat,kvyat,AlphaTauri,57,+1 Lap
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,13,19,Pierre Gasly,gasly,AlphaTauri,57,+1 Lap
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,14,9,Valtteri Bottas,bottas,Mercedes,57,+1 Lap
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,15,8,Kimi Räikkönen,raikkonen,Alfa Romeo,57,+1 Lap
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00Z,16,0,George Russell,russell,Williams,57,+1 Lap

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2004,15,Italian Grand Prix,2004-09-12,,1,1,Rubens Barrichello,Ferrari,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,2,3,Michael Schumacher,Ferrari,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,3,6,Jenson Button,BAR,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,4,5,Takuma Sato,BAR,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,5,2,Juan Pablo Montoya,Williams,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,6,10,David Coulthard,McLaren,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,7,8,Antônio Pizzonia,Williams,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,8,15,Giancarlo Fisichella,Sauber,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,9,12,Mark Webber,Jaguar,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,10,9,Jarno Trulli,Renault,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,11,11,Ricardo Zonta,Toyota,53,Finished
+2004,15,Italian Grand Prix,2004-09-12,,12,16,Felipe Massa,Sauber,52,+1 Lap
+2004,15,Italian Grand Prix,2004-09-12,,13,14,Christian Klien,Jaguar,52,+1 Lap
+2004,15,Italian Grand Prix,2004-09-12,,14,20,Nick Heidfeld,Jordan,52,+1 Lap
+2004,15,Italian Grand Prix,2004-09-12,,15,19,Zsolt Baumgartner,Minardi,50,+3 Laps
+2004,15,Italian Grand Prix,2004-09-12,,16,4,Fernando Alonso,Renault,40,Spun off
+2004,15,Italian Grand Prix,2004-09-12,,17,17,Giorgio Pantano,Jordan,33,Accident
+2004,15,Italian Grand Prix,2004-09-12,,18,18,Gianmaria Bruni,Minardi,29,Fire
+2004,15,Italian Grand Prix,2004-09-12,,19,7,Kimi Räikkönen,McLaren,13,Engine
+2004,15,Italian Grand Prix,2004-09-12,,20,13,Olivier Panis,Toyota,0,Collision

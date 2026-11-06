@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T00:00,Asia/Tokyo,19.1,96,0.0,2.2,189,1001.5
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T01:00,Asia/Tokyo,18.9,97,0.0,1.8,191,1002.0
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T02:00,Asia/Tokyo,18.6,98,0.0,1.1,270,1002.5
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T03:00,Asia/Tokyo,18.3,98,0.0,1.8,307,1002.4
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T04:00,Asia/Tokyo,18.5,99,0.2,2.0,315,1002.5
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T05:00,Asia/Tokyo,19.1,98,0.0,1.1,360,1002.7
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T06:00,Asia/Tokyo,18.7,98,0.0,1.8,127,1003.5
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T07:00,Asia/Tokyo,18.6,99,0.0,1.6,117,1004.4
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T08:00,Asia/Tokyo,21.3,91,0.0,7.1,114,1004.7
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T09:00,Asia/Tokyo,22.6,87,0.0,10.7,123,1005.4
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T10:00,Asia/Tokyo,24.0,82,0.2,13.6,130,1005.2
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T11:00,Asia/Tokyo,24.5,78,0.4,17.4,130,1004.8
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T12:00,Asia/Tokyo,24.9,78,0.3,19.6,131,1004.2
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T13:00,Asia/Tokyo,25.1,76,0.2,20.4,136,1004.0
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T14:00,Asia/Tokyo,25.5,75,0.0,20.5,141,1003.8
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T15:00,Asia/Tokyo,25.3,75,0.0,18.6,137,1003.5
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T16:00,Asia/Tokyo,24.2,82,0.1,17.3,133,1004.0
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T17:00,Asia/Tokyo,23.1,87,0.4,14.3,129,1004.4
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T18:00,Asia/Tokyo,22.3,92,0.0,12.1,127,1004.9
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T19:00,Asia/Tokyo,21.8,94,0.0,11.2,130,1005.3
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T20:00,Asia/Tokyo,21.2,96,0.0,11.3,121,1006.0
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T21:00,Asia/Tokyo,20.9,96,0.0,10.1,125,1006.5
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T22:00,Asia/Tokyo,20.6,97,0.0,5.5,122,1006.9
+2004,17,Japanese Grand Prix,2004-10-10,2004-10-10T23:00,Asia/Tokyo,20.4,97,0.0,3.2,117,1006.6

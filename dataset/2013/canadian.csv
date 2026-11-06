@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,70,Finished
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,2,6,Fernando Alonso,alonso,Ferrari,70,Finished
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,3,2,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,4,5,Mark Webber,webber,Red Bull,70,Finished
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,5,4,Nico Rosberg,rosberg,Mercedes,70,Finished
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,6,7,Jean-Éric Vergne,vergne,Toro Rosso,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,7,17,Paul di Resta,resta,Force India,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,8,16,Felipe Massa,massa,Ferrari,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,9,10,Kimi Räikkönen,raikkonen,Lotus F1,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,10,8,Adrian Sutil,sutil,Force India,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,11,12,Sergio Pérez,perez,McLaren,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,12,14,Jenson Button,button,McLaren,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,13,22,Romain Grosjean,grosjean,Lotus F1,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,14,3,Valtteri Bottas,bottas,Williams,69,+1 Lap
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,15,11,Daniel Ricciardo,ricciardo,Toro Rosso,68,+2 Laps
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,16,13,Pastor Maldonado,maldonado,Williams,68,+2 Laps
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,17,19,Jules Bianchi,jules_bianchi,Marussia,68,+2 Laps
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,18,18,Charles Pic,pic,Caterham,67,+3 Laps
+2013,7,Canadian Grand Prix,2013-06-09,18:00:00Z,19,20,Max Chilton,chilton,Marussia,67,+3 Laps

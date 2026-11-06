@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,1,1,Max Verstappen,Red Bull,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,2,3,Oscar Piastri,McLaren,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,3,2,Lando Norris,McLaren,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,4,5,Charles Leclerc,Ferrari,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,5,4,George Russell,Mercedes,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,6,6,Fernando Alonso,Aston Martin,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,7,8,Esteban Ocon,Haas F1 Team,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,8,16,Lewis Hamilton,Ferrari,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,9,18,Nico Hülkenberg,Sauber,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,10,15,Lance Stroll,Aston Martin,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,11,7,Gabriel Bortoleto,Sauber,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,12,11,Oliver Bearman,Haas F1 Team,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,13,12,Carlos Sainz,Williams,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,14,10,Yuki Tsunoda,Red Bull,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,15,14,Andrea Kimi Antonelli,Mercedes,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,16,17,Alexander Albon,Williams,58,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,17,9,Isack Hadjar,RB F1 Team,57,Lapped
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,18,13,Liam Lawson,RB F1 Team,57,Lapped
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,19,19,Pierre Gasly,Alpine F1 Team,57,Lapped
+2025,24,Abu Dhabi Grand Prix,2025-12-07,13:00:00Z,20,20,Franco Colapinto,Alpine F1 Team,57,Lapped

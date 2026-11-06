@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,2,4,Valtteri Bottas,bottas,Mercedes,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,3,6,Sebastian Vettel,vettel,Ferrari,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,4,16,Daniel Ricciardo,ricciardo,Red Bull,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,5,5,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,6,3,Esteban Ocon,ocon,Force India,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,7,2,Lance Stroll,stroll,Williams,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,8,7,Felipe Massa,massa,Williams,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,9,10,Sergio Pérez,perez,Force India,53,Finished
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,10,13,Max Verstappen,max_verstappen,Red Bull,52,+1 Lap
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,11,9,Kevin Magnussen,kevin_magnussen,Haas F1 Team,52,+1 Lap
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,12,8,Daniil Kvyat,kvyat,Toro Rosso,52,+1 Lap
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,13,14,Nico Hülkenberg,hulkenberg,Renault,52,+1 Lap
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,14,15,Carlos Sainz,sainz,Toro Rosso,52,+1 Lap
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,15,20,Romain Grosjean,grosjean,Haas F1 Team,52,+1 Lap
+2017,13,Italian Grand Prix,2017-09-03,12:00:00Z,16,12,Pascal Wehrlein,wehrlein,Sauber,51,+2 Laps

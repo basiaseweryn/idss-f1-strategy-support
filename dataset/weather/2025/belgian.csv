@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2025,13,Belgian Grand Prix,2025-07-27,2025-07-27T13:00,GMT,17.3,86,0.1,7.9,333,968.3
+2025,13,Belgian Grand Prix,2025-07-27,2025-07-27T14:00,GMT,19.1,70,0.1,8.3,326,968.0
+2025,13,Belgian Grand Prix,2025-07-27,2025-07-27T15:00,GMT,16.6,77,0.2,12.9,351,968.2
+2025,13,Belgian Grand Prix,2025-07-27,2025-07-27T16:00,GMT,15.4,92,2.0,6.3,329,967.9

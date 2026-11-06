@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,53,Finished
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,2,10,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,3,3,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,4,2,Valtteri Bottas,bottas,Williams,53,Finished
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,5,4,Felipe Massa,massa,Williams,53,Finished
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,6,14,Fernando Alonso,alonso,McLaren,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,7,17,Kevin Magnussen,kevin_magnussen,Renault,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,8,15,Romain Grosjean,grosjean,Haas F1 Team,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,9,6,Sergio Pérez,perez,Force India,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,10,12,Jenson Button,button,McLaren,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,11,5,Daniel Ricciardo,ricciardo,Red Bull,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,12,11,Carlos Sainz,sainz,Toro Rosso,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,13,18,Jolyon Palmer,jolyon_palmer,Renault,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,14,22,Marcus Ericsson,ericsson,Sauber,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,15,8,Daniil Kvyat,kvyat,Red Bull,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,16,19,Felipe Nasr,nasr,Sauber,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,17,16,Esteban Gutiérrez,gutierrez,Haas F1 Team,52,+1 Lap
+2016,4,Russian Grand Prix,2016-05-01,12:00:00Z,18,20,Pascal Wehrlein,wehrlein,Manor Marussia,51,+2 Laps

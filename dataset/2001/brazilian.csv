@@ -1,0 +1,11 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,3,Brazilian Grand Prix,2001-04-01,,1,5,David Coulthard,McLaren,71,Finished
+2001,3,Brazilian Grand Prix,2001-04-01,,2,1,Michael Schumacher,Ferrari,71,Finished
+2001,3,Brazilian Grand Prix,2001-04-01,,3,9,Nick Heidfeld,Sauber,70,+1 Lap
+2001,3,Brazilian Grand Prix,2001-04-01,,4,11,Olivier Panis,BAR,70,+1 Lap
+2001,3,Brazilian Grand Prix,2001-04-01,,5,7,Jarno Trulli,Jordan,70,+1 Lap
+2001,3,Brazilian Grand Prix,2001-04-01,,6,18,Giancarlo Fisichella,Benetton,70,+1 Lap
+2001,3,Brazilian Grand Prix,2001-04-01,,7,12,Jacques Villeneuve,BAR,70,+1 Lap
+2001,3,Brazilian Grand Prix,2001-04-01,,8,15,Jean Alesi,Prost,70,+1 Lap
+2001,3,Brazilian Grand Prix,2001-04-01,,9,22,Tarso Marques,Minardi,68,+3 Laps
+2001,3,Brazilian Grand Prix,2001-04-01,,10,20,Jenson Button,Benetton,64,+7 Laps

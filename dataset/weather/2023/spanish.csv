@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,7,Spanish Grand Prix,2023-06-04,2023-06-04T13:00,GMT,22.6,65,0.1,7.6
+2023,7,Spanish Grand Prix,2023-06-04,2023-06-04T14:00,GMT,22.3,68,0.0,9.4
+2023,7,Spanish Grand Prix,2023-06-04,2023-06-04T15:00,GMT,22.5,64,0.0,6.6
+2023,7,Spanish Grand Prix,2023-06-04,2023-06-04T16:00,GMT,22.3,62,0.0,4.2

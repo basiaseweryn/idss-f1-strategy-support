@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2023,21,Las Vegas Grand Prix,2023-11-19,2023-11-19T06:00,GMT,13.6,61,0.0,18.0,206,938.3
+2023,21,Las Vegas Grand Prix,2023-11-19,2023-11-19T07:00,GMT,13.1,63,0.0,17.9,202,938.2
+2023,21,Las Vegas Grand Prix,2023-11-19,2023-11-19T08:00,GMT,12.7,67,0.0,19.0,190,937.9
+2023,21,Las Vegas Grand Prix,2023-11-19,2023-11-19T09:00,GMT,12.3,72,0.0,17.1,187,937.6

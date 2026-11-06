@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,7,Monaco Grand Prix,2000-06-04,,1,3,David Coulthard,McLaren,78,Finished
+2000,7,Monaco Grand Prix,2000-06-04,,2,6,Rubens Barrichello,Ferrari,78,Finished
+2000,7,Monaco Grand Prix,2000-06-04,,3,8,Giancarlo Fisichella,Benetton,78,Finished
+2000,7,Monaco Grand Prix,2000-06-04,,4,10,Eddie Irvine,Jaguar,78,Finished
+2000,7,Monaco Grand Prix,2000-06-04,,5,13,Mika Salo,Sauber,78,Finished
+2000,7,Monaco Grand Prix,2000-06-04,,6,5,Mika Häkkinen,McLaren,77,+1 Lap
+2000,7,Monaco Grand Prix,2000-06-04,,7,17,Jacques Villeneuve,BAR,77,+1 Lap
+2000,7,Monaco Grand Prix,2000-06-04,,8,18,Nick Heidfeld,Prost,77,+1 Lap
+2000,7,Monaco Grand Prix,2000-06-04,,9,11,Johnny Herbert,Jaguar,76,+2 Laps
+2000,7,Monaco Grand Prix,2000-06-04,,10,4,Heinz-Harald Frentzen,Jordan,70,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,11,15,Jos Verstappen,Arrows,60,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,12,1,Michael Schumacher,Ferrari,55,Suspension
+2000,7,Monaco Grand Prix,2000-06-04,,13,20,Ricardo Zonta,BAR,48,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,14,9,Ralf Schumacher,Williams,37,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,15,2,Jarno Trulli,Jordan,36,Gearbox
+2000,7,Monaco Grand Prix,2000-06-04,,16,19,Pedro Diniz,Sauber,30,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,17,7,Jean Alesi,Prost,29,Transmission
+2000,7,Monaco Grand Prix,2000-06-04,,18,22,Gastón Mazzacane,Minardi,22,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,19,21,Marc Gené,Minardi,21,Gearbox
+2000,7,Monaco Grand Prix,2000-06-04,,20,12,Alexander Wurz,Benetton,18,Spun off
+2000,7,Monaco Grand Prix,2000-06-04,,21,14,Jenson Button,Williams,16,Engine
+2000,7,Monaco Grand Prix,2000-06-04,,22,16,Pedro de la Rosa,Arrows,0,Not restarted

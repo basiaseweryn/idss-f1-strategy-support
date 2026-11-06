@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2002,11,French Grand Prix,2002-07-21,2002-07-21T00:00,Europe/Paris,20.2,68,0.0,5.0,330,988.4
+2002,11,French Grand Prix,2002-07-21,2002-07-21T01:00,Europe/Paris,19.2,69,0.0,3.6,264,988.2
+2002,11,French Grand Prix,2002-07-21,2002-07-21T02:00,Europe/Paris,18.5,69,0.0,8.8,258,988.5
+2002,11,French Grand Prix,2002-07-21,2002-07-21T03:00,Europe/Paris,17.4,71,0.0,11.1,299,988.5
+2002,11,French Grand Prix,2002-07-21,2002-07-21T04:00,Europe/Paris,16.3,76,0.0,12.6,323,989.0
+2002,11,French Grand Prix,2002-07-21,2002-07-21T05:00,Europe/Paris,15.6,80,0.0,12.3,328,989.4
+2002,11,French Grand Prix,2002-07-21,2002-07-21T06:00,Europe/Paris,15.2,81,0.0,10.3,324,989.9
+2002,11,French Grand Prix,2002-07-21,2002-07-21T07:00,Europe/Paris,15.6,79,0.0,7.8,292,991.0
+2002,11,French Grand Prix,2002-07-21,2002-07-21T08:00,Europe/Paris,17.0,76,0.0,7.9,300,991.5
+2002,11,French Grand Prix,2002-07-21,2002-07-21T09:00,Europe/Paris,18.4,68,0.0,10.7,315,991.6
+2002,11,French Grand Prix,2002-07-21,2002-07-21T10:00,Europe/Paris,19.7,62,0.0,10.7,320,992.0
+2002,11,French Grand Prix,2002-07-21,2002-07-21T11:00,Europe/Paris,21.0,57,0.0,5.8,338,992.4
+2002,11,French Grand Prix,2002-07-21,2002-07-21T12:00,Europe/Paris,22.0,52,0.0,6.3,329,992.5
+2002,11,French Grand Prix,2002-07-21,2002-07-21T13:00,Europe/Paris,22.9,48,0.0,7.5,325,992.3
+2002,11,French Grand Prix,2002-07-21,2002-07-21T14:00,Europe/Paris,23.5,45,0.0,9.7,297,992.3
+2002,11,French Grand Prix,2002-07-21,2002-07-21T15:00,Europe/Paris,23.8,42,0.0,10.7,315,991.9
+2002,11,French Grand Prix,2002-07-21,2002-07-21T16:00,Europe/Paris,23.9,40,0.0,12.2,326,991.5
+2002,11,French Grand Prix,2002-07-21,2002-07-21T17:00,Europe/Paris,23.7,39,0.0,13.5,326,991.5
+2002,11,French Grand Prix,2002-07-21,2002-07-21T18:00,Europe/Paris,23.2,39,0.0,13.2,331,991.9
+2002,11,French Grand Prix,2002-07-21,2002-07-21T19:00,Europe/Paris,22.4,43,0.0,11.5,340,991.9
+2002,11,French Grand Prix,2002-07-21,2002-07-21T20:00,Europe/Paris,21.0,48,0.0,9.4,342,992.2
+2002,11,French Grand Prix,2002-07-21,2002-07-21T21:00,Europe/Paris,19.4,54,0.0,8.2,345,992.6
+2002,11,French Grand Prix,2002-07-21,2002-07-21T22:00,Europe/Paris,18.3,57,0.0,8.0,350,993.0
+2002,11,French Grand Prix,2002-07-21,2002-07-21T23:00,Europe/Paris,17.5,59,0.0,8.3,2,993.5

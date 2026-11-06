@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,1,2,Nico Rosberg,rosberg,Mercedes,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,3,3,Sebastian Vettel,vettel,Ferrari,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,4,8,Daniel Ricciardo,ricciardo,Red Bull,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,5,6,Felipe Massa,massa,Williams,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,6,19,Romain Grosjean,grosjean,Haas F1 Team,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,7,10,Nico Hülkenberg,hulkenberg,Force India,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,8,16,Valtteri Bottas,bottas,Williams,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,9,7,Carlos Sainz,sainz,Toro Rosso,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,10,5,Max Verstappen,max_verstappen,Toro Rosso,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,11,13,Jolyon Palmer,jolyon_palmer,Renault,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,12,14,Kevin Magnussen,kevin_magnussen,Renault,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,13,9,Sergio Pérez,perez,Force India,57,Finished
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,14,12,Jenson Button,button,McLaren,56,+1 Lap
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,15,17,Felipe Nasr,nasr,Sauber,56,+1 Lap
+2016,1,Australian Grand Prix,2016-03-20,05:00:00Z,16,21,Pascal Wehrlein,wehrlein,Manor Marussia,56,+1 Lap

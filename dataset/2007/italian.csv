@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,1,1,Fernando Alonso,McLaren,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,2,2,Lewis Hamilton,McLaren,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,3,5,Kimi Räikkönen,Ferrari,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,4,4,Nick Heidfeld,BMW Sauber,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,5,6,Robert Kubica,BMW Sauber,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,6,8,Nico Rosberg,Williams,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,7,7,Heikki Kovalainen,Renault,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,8,10,Jenson Button,Honda,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,9,11,Mark Webber,Red Bull,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,10,12,Rubens Barrichello,Honda,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,11,9,Jarno Trulli,Toyota,53,Finished
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,12,15,Giancarlo Fisichella,Renault,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,13,13,Alexander Wurz,Williams,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,14,14,Anthony Davidson,Super Aguri,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,15,18,Ralf Schumacher,Toyota,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,16,17,Takuma Sato,Super Aguri,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,17,19,Vitantonio Liuzzi,Toro Rosso,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,18,16,Sebastian Vettel,Toro Rosso,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,19,21,Adrian Sutil,Spyker,52,+1 Lap
+2007,13,Italian Grand Prix,2007-09-09,12:00:00Z,20,22,Sakon Yamamoto,Spyker,52,+1 Lap

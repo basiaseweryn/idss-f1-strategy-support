@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,6,Austrian Grand Prix,2001-05-13,,1,7,David Coulthard,McLaren,71,Finished
+2001,6,Austrian Grand Prix,2001-05-13,,2,1,Michael Schumacher,Ferrari,71,Finished
+2001,6,Austrian Grand Prix,2001-05-13,,3,4,Rubens Barrichello,Ferrari,71,Finished
+2001,6,Austrian Grand Prix,2001-05-13,,4,9,Kimi Räikkönen,Sauber,71,Finished
+2001,6,Austrian Grand Prix,2001-05-13,,5,10,Olivier Panis,BAR,71,Finished
+2001,6,Austrian Grand Prix,2001-05-13,,6,16,Jos Verstappen,Arrows,70,+1 Lap
+2001,6,Austrian Grand Prix,2001-05-13,,7,13,Eddie Irvine,Jaguar,70,+1 Lap
+2001,6,Austrian Grand Prix,2001-05-13,,8,12,Jacques Villeneuve,BAR,70,+1 Lap
+2001,6,Austrian Grand Prix,2001-05-13,,9,6,Nick Heidfeld,Sauber,69,+2 Laps
+2001,6,Austrian Grand Prix,2001-05-13,,10,20,Jean Alesi,Prost,69,+2 Laps
+2001,6,Austrian Grand Prix,2001-05-13,,11,17,Luciano Burti,Prost,69,+2 Laps
+2001,6,Austrian Grand Prix,2001-05-13,,12,21,Jenson Button,Benetton,60,Engine
+2001,6,Austrian Grand Prix,2001-05-13,,13,14,Pedro de la Rosa,Jaguar,48,Transmission
+2001,6,Austrian Grand Prix,2001-05-13,,14,2,Juan Pablo Montoya,Williams,41,Hydraulics
+2001,6,Austrian Grand Prix,2001-05-13,,15,18,Fernando Alonso,Minardi,38,Gearbox
+2001,6,Austrian Grand Prix,2001-05-13,,16,22,Tarso Marques,Minardi,25,Gearbox
+2001,6,Austrian Grand Prix,2001-05-13,,17,15,Enrique Bernoldi,Arrows,17,Hydraulics
+2001,6,Austrian Grand Prix,2001-05-13,,18,5,Jarno Trulli,Jordan,14,Disqualified
+2001,6,Austrian Grand Prix,2001-05-13,,19,3,Ralf Schumacher,Williams,10,Brakes
+2001,6,Austrian Grand Prix,2001-05-13,,20,19,Giancarlo Fisichella,Benetton,3,Engine
+2001,6,Austrian Grand Prix,2001-05-13,,21,8,Mika Häkkinen,McLaren,1,Transmission
+2001,6,Austrian Grand Prix,2001-05-13,,22,11,Heinz-Harald Frentzen,Jordan,0,Gearbox

@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,1,1,Mark Webber,webber,Red Bull,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,3,5,Fernando Alonso,alonso,Ferrari,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,4,9,Sebastian Vettel,vettel,Red Bull,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,5,3,Lewis Hamilton,hamilton,McLaren,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,6,7,Felipe Massa,massa,Ferrari,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,7,14,Paul di Resta,resta,Force India,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,8,10,Nico Hülkenberg,hulkenberg,Force India,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,9,8,Kimi Räikkönen,raikkonen,Lotus F1,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,10,13,Bruno Senna,bruno_senna,Williams,78,Finished
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,11,23,Sergio Pérez,perez,Sauber,77,+1 Lap
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,12,16,Jean-Éric Vergne,vergne,Toro Rosso,77,+1 Lap
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,13,17,Heikki Kovalainen,kovalainen,Caterham,77,+1 Lap
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,14,19,Timo Glock,glock,Marussia,77,+1 Lap
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,15,22,Narain Karthikeyan,karthikeyan,HRT,76,+2 Laps
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,16,12,Jenson Button,button,McLaren,70,Collision
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,17,15,Daniel Ricciardo,ricciardo,Toro Rosso,65,Retired
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,18,21,Charles Pic,pic,Marussia,64,Retired
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,19,6,Michael Schumacher,michael_schumacher,Mercedes,63,Fuel pressure
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,20,18,Vitaly Petrov,petrov,Caterham,15,Electrical
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,21,11,Kamui Kobayashi,kobayashi,Sauber,5,Accident
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,22,20,Pedro de la Rosa,rosa,HRT,0,Accident
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,23,24,Pastor Maldonado,maldonado,Williams,0,Accident
+2012,6,Monaco Grand Prix,2012-05-27,12:00:00Z,24,4,Romain Grosjean,grosjean,Lotus F1,0,Accident

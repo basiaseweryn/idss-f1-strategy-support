@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,1,Bahrain Grand Prix,2010-03-14,2010-03-14T12:00,GMT,27.1,34,0.0,9.4,67,1011.5
+2010,1,Bahrain Grand Prix,2010-03-14,2010-03-14T13:00,GMT,25.8,45,0.0,13.3,71,1011.7
+2010,1,Bahrain Grand Prix,2010-03-14,2010-03-14T14:00,GMT,23.8,69,0.0,14.5,71,1011.4
+2010,1,Bahrain Grand Prix,2010-03-14,2010-03-14T15:00,GMT,22.9,82,0.0,15.4,74,1011.7

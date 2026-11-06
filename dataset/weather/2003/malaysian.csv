@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T00:00,Asia/Kuala_Lumpur,25.1,89,0.0,4.0,90,1007.6
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T01:00,Asia/Kuala_Lumpur,25.0,90,0.0,4.4,99,1007.4
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T02:00,Asia/Kuala_Lumpur,24.6,91,0.0,4.7,86,1006.7
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T03:00,Asia/Kuala_Lumpur,24.5,92,0.0,5.0,90,1006.0
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T04:00,Asia/Kuala_Lumpur,24.3,92,0.0,5.8,90,1005.5
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T05:00,Asia/Kuala_Lumpur,24.2,91,0.0,6.8,87,1005.3
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T06:00,Asia/Kuala_Lumpur,24.2,91,0.0,8.5,78,1005.4
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T07:00,Asia/Kuala_Lumpur,24.0,92,0.0,8.5,78,1005.3
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T08:00,Asia/Kuala_Lumpur,24.2,92,0.0,9.3,77,1005.9
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T09:00,Asia/Kuala_Lumpur,25.9,86,0.0,8.8,81,1006.5
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T10:00,Asia/Kuala_Lumpur,27.3,78,0.0,9.5,81,1007.2
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T11:00,Asia/Kuala_Lumpur,28.6,70,0.0,9.9,80,1007.2
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T12:00,Asia/Kuala_Lumpur,29.6,65,0.0,8.8,81,1006.7
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T13:00,Asia/Kuala_Lumpur,30.4,61,0.0,6.8,87,1005.6
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T14:00,Asia/Kuala_Lumpur,30.8,59,0.0,5.6,105,1004.5
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T15:00,Asia/Kuala_Lumpur,31.1,58,0.0,4.8,132,1003.7
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T16:00,Asia/Kuala_Lumpur,31.1,59,0.0,6.3,149,1002.9
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T17:00,Asia/Kuala_Lumpur,30.6,61,0.0,5.8,158,1002.5
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T18:00,Asia/Kuala_Lumpur,30.3,64,0.0,7.7,169,1002.4
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T19:00,Asia/Kuala_Lumpur,28.9,70,0.1,5.1,172,1002.9
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T20:00,Asia/Kuala_Lumpur,28.0,77,0.2,5.7,145,1003.9
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T21:00,Asia/Kuala_Lumpur,27.1,79,0.4,7.1,120,1004.8
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T22:00,Asia/Kuala_Lumpur,26.4,83,0.9,7.7,101,1005.6
+2003,2,Malaysian Grand Prix,2003-03-23,2003-03-23T23:00,Asia/Kuala_Lumpur,26.1,85,0.3,8.3,88,1006.0

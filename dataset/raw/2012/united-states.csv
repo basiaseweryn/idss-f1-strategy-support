@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,1,2,Lewis Hamilton,hamilton,McLaren,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,2,1,Sebastian Vettel,vettel,Red Bull,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,3,7,Fernando Alonso,alonso,Ferrari,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,4,11,Felipe Massa,massa,Ferrari,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,5,12,Jenson Button,button,McLaren,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,6,4,Kimi Räikkönen,raikkonen,Lotus F1,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,7,8,Romain Grosjean,grosjean,Lotus F1,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,8,6,Nico Hülkenberg,hulkenberg,Force India,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,9,9,Pastor Maldonado,maldonado,Williams,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,10,10,Bruno Senna,bruno_senna,Williams,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,11,15,Sergio Pérez,perez,Sauber,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,12,18,Daniel Ricciardo,ricciardo,Toro Rosso,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,13,17,Nico Rosberg,rosberg,Mercedes,56,Finished
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,14,16,Kamui Kobayashi,kobayashi,Sauber,55,+1 Lap
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,15,13,Paul di Resta,resta,Force India,55,+1 Lap
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,16,5,Michael Schumacher,michael_schumacher,Mercedes,55,+1 Lap
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,17,21,Vitaly Petrov,petrov,Caterham,55,+1 Lap
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,18,22,Heikki Kovalainen,kovalainen,Caterham,55,+1 Lap
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,19,19,Timo Glock,glock,Marussia,55,+1 Lap
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,20,20,Charles Pic,pic,Marussia,54,+2 Laps
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,21,23,Pedro de la Rosa,rosa,HRT,54,+2 Laps
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,22,24,Narain Karthikeyan,karthikeyan,HRT,54,+2 Laps
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,23,3,Mark Webber,webber,Red Bull,16,Alternator
+2012,19,United States Grand Prix,2012-11-18,19:00:00Z,24,14,Jean-Éric Vergne,vergne,Toro Rosso,14,Suspension

@@ -1,0 +1,10 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,1,1,Max Verstappen,Red Bull,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,2,6,Lando Norris,McLaren,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,3,4,Fernando Alonso,Aston Martin,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,4,9,Sergio Pérez,Red Bull,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,5,3,Lance Stroll,Aston Martin,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,6,7,Carlos Sainz,Ferrari,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,7,15,Pierre Gasly,Alpine F1 Team,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,8,5,Lewis Hamilton,Mercedes,71,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00Z,9,16,Yuki Tsunoda,AlphaTauri,71,Finished

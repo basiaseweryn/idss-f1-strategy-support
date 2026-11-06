@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,66,Finished
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,3,5,Max Verstappen,max_verstappen,Red Bull,66,Finished
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,4,3,Sebastian Vettel,vettel,Ferrari,66,Finished
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,5,6,Daniel Ricciardo,ricciardo,Red Bull,66,Finished
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,6,7,Kevin Magnussen,kevin_magnussen,Haas F1 Team,65,+1 Lap
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,7,9,Carlos Sainz,sainz,Renault,65,+1 Lap
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,8,8,Fernando Alonso,alonso,McLaren,65,+1 Lap
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,9,15,Sergio Pérez,perez,Force India,64,+2 Laps
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,10,14,Charles Leclerc,leclerc,Sauber,64,+2 Laps
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,11,18,Lance Stroll,stroll,Williams,64,+2 Laps
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,12,20,Brendon Hartley,brendon_hartley,Toro Rosso,64,+2 Laps
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,13,17,Marcus Ericsson,ericsson,Sauber,64,+2 Laps
+2018,5,Spanish Grand Prix,2018-05-13,13:10:00Z,14,19,Sergey Sirotkin,sirotkin,Williams,63,+3 Laps

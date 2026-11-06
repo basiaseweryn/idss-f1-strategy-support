@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,4,Chinese Grand Prix,2014-04-20,2014-04-20T07:00,GMT,17.7,66,0.0,13.5
+2014,4,Chinese Grand Prix,2014-04-20,2014-04-20T08:00,GMT,17.2,68,0.0,13.0
+2014,4,Chinese Grand Prix,2014-04-20,2014-04-20T09:00,GMT,16.6,71,0.0,13.5
+2014,4,Chinese Grand Prix,2014-04-20,2014-04-20T10:00,GMT,15.5,75,0.0,11.0

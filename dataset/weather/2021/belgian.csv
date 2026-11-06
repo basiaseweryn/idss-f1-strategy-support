@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,12,Belgian Grand Prix,2021-08-29,2021-08-29T13:00,GMT,12.9,89,0.3,25.4
+2021,12,Belgian Grand Prix,2021-08-29,2021-08-29T14:00,GMT,13.2,88,0.4,28.0
+2021,12,Belgian Grand Prix,2021-08-29,2021-08-29T15:00,GMT,12.9,93,0.5,25.7
+2021,12,Belgian Grand Prix,2021-08-29,2021-08-29T16:00,GMT,12.7,97,0.8,23.9

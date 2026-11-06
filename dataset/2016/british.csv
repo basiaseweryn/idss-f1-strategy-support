@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,3,2,Nico Rosberg,rosberg,Mercedes,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,4,4,Daniel Ricciardo,ricciardo,Red Bull,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,5,5,Kimi Räikkönen,raikkonen,Ferrari,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,6,10,Sergio Pérez,perez,Force India,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,7,8,Nico Hülkenberg,hulkenberg,Force India,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,8,7,Carlos Sainz,sainz,Toro Rosso,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,9,11,Sebastian Vettel,vettel,Ferrari,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,10,15,Daniil Kvyat,kvyat,Toro Rosso,52,Finished
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,11,12,Felipe Massa,massa,Williams,51,+1 Lap
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,12,17,Jenson Button,button,McLaren,51,+1 Lap
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,13,9,Fernando Alonso,alonso,McLaren,51,+1 Lap
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,14,6,Valtteri Bottas,bottas,Williams,51,+1 Lap
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,15,21,Felipe Nasr,nasr,Sauber,51,+1 Lap
+2016,10,British Grand Prix,2016-07-10,12:00:00Z,16,14,Esteban Gutiérrez,gutierrez,Haas F1 Team,51,+1 Lap

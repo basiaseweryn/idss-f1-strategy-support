@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,1,1,Sebastian Vettel,Red Bull,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,2,3,Lewis Hamilton,McLaren,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,3,7,Jenson Button,McLaren,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,4,9,Rubens Barrichello,Williams,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,5,6,Robert Kubica,Renault,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,6,13,Adrian Sutil,Force India,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,7,18,Kamui Kobayashi,Sauber,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,8,4,Fernando Alonso,Ferrari,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,9,11,Sébastien Buemi,Toro Rosso,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,10,12,Nico Rosberg,Mercedes,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,11,5,Felipe Massa,Ferrari,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,12,16,Pedro de la Rosa,Sauber,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,13,17,Jaime Alguersuari,Toro Rosso,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,14,10,Vitaly Petrov,Renault,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,15,15,Michael Schumacher,Mercedes,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,16,14,Vitantonio Liuzzi,Force India,57,Finished
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,17,21,Lucas di Grassi,Virgin,56,+1 Lap
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,18,23,Karun Chandhok,HRT,55,+2 Laps
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,19,22,Timo Glock,Virgin,55,+2 Laps
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,20,24,Bruno Senna,HRT,55,+2 Laps
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,21,19,Jarno Trulli,Lotus,53,+4 Laps
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,22,8,Nico Hülkenberg,Williams,49,Exhaust
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,23,20,Heikki Kovalainen,Lotus,8,Collision
+2010,9,European Grand Prix,2010-06-27,12:00:00Z,24,2,Mark Webber,Red Bull,8,Collision

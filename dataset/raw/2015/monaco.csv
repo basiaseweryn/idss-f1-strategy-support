@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,1,2,Nico Rosberg,rosberg,Mercedes,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,2,3,Sebastian Vettel,vettel,Ferrari,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,3,1,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,4,5,Daniil Kvyat,kvyat,Red Bull,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,5,4,Daniel Ricciardo,ricciardo,Red Bull,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,6,6,Kimi Räikkönen,raikkonen,Ferrari,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,7,7,Sergio Pérez,perez,Force India,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,8,10,Jenson Button,button,McLaren,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,9,14,Felipe Nasr,nasr,Sauber,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,10,0,Carlos Sainz,sainz,Toro Rosso,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,11,11,Nico Hülkenberg,hulkenberg,Force India,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,12,15,Romain Grosjean,grosjean,Lotus F1,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,13,17,Marcus Ericsson,ericsson,Sauber,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,14,16,Valtteri Bottas,bottas,Williams,78,Finished
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,15,12,Felipe Massa,massa,Williams,77,+1 Lap
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,16,19,Roberto Merhi,merhi,Manor Marussia,76,+2 Laps
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,17,18,Will Stevens,stevens,Manor Marussia,76,+2 Laps
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,18,9,Max Verstappen,max_verstappen,Toro Rosso,62,Accident
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,19,13,Fernando Alonso,alonso,McLaren,41,Gearbox
+2015,6,Monaco Grand Prix,2015-05-24,12:00:00Z,20,8,Pastor Maldonado,maldonado,Lotus F1,5,Brakes

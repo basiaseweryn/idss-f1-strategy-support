@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,1,1,Felipe Massa,Ferrari,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,2,4,Fernando Alonso,Renault,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,3,14,Jenson Button,Honda,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,4,10,Michael Schumacher,Ferrari,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,5,2,Kimi Räikkönen,McLaren,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,6,6,Giancarlo Fisichella,Renault,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,7,5,Rubens Barrichello,Honda,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,8,12,Pedro de la Rosa,McLaren,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,9,9,Robert Kubica,BMW Sauber,71,Finished
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,10,19,Takuma Sato,Super Aguri,70,+1 Lap
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,11,16,Scott Speed,Toro Rosso,70,+1 Lap
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,12,22,Robert Doornbos,Red Bull,70,+1 Lap
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,13,15,Vitantonio Liuzzi,Toro Rosso,70,+1 Lap
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,14,17,Christijan Albers,Spyker MF1,70,+1 Lap
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,15,21,Tiago Monteiro,Spyker MF1,69,+2 Laps
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,16,20,Sakon Yamamoto,Super Aguri,69,+2 Laps
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,17,8,Nick Heidfeld,BMW Sauber,63,Accident
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,18,18,David Coulthard,Red Bull,14,Gearbox
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,19,3,Jarno Trulli,Toyota,10,Suspension
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,20,7,Ralf Schumacher,Toyota,9,Suspension
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,21,11,Mark Webber,Williams,1,Collision
+2006,18,Brazilian Grand Prix,2006-10-22,14:00:00Z,22,13,Nico Rosberg,Williams,0,Collision

@@ -1,0 +1,11 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,17,Japanese Grand Prix,2002-10-13,,1,1,Michael Schumacher,Ferrari,53,Finished
+2002,17,Japanese Grand Prix,2002-10-13,,2,2,Rubens Barrichello,Ferrari,53,Finished
+2002,17,Japanese Grand Prix,2002-10-13,,3,4,Kimi Räikkönen,McLaren,53,Finished
+2002,17,Japanese Grand Prix,2002-10-13,,4,6,Juan Pablo Montoya,Williams,53,Finished
+2002,17,Japanese Grand Prix,2002-10-13,,5,7,Takuma Sato,Jordan,53,Finished
+2002,17,Japanese Grand Prix,2002-10-13,,6,10,Jenson Button,Renault,52,+1 Lap
+2002,17,Japanese Grand Prix,2002-10-13,,7,12,Nick Heidfeld,Sauber,52,+1 Lap
+2002,17,Japanese Grand Prix,2002-10-13,,8,13,Mika Salo,Toyota,52,+1 Lap
+2002,17,Japanese Grand Prix,2002-10-13,,9,14,Eddie Irvine,Jaguar,52,+1 Lap
+2002,17,Japanese Grand Prix,2002-10-13,,10,19,Mark Webber,Minardi,51,+2 Laps

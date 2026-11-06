@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,19,United States Grand Prix,2012-11-18,2012-11-18T19:00,GMT,21.1,36,0.0,13.8
+2012,19,United States Grand Prix,2012-11-18,2012-11-18T20:00,GMT,21.9,35,0.0,14.6
+2012,19,United States Grand Prix,2012-11-18,2012-11-18T21:00,GMT,22.2,35,0.0,14.3
+2012,19,United States Grand Prix,2012-11-18,2012-11-18T22:00,GMT,22.0,37,0.0,11.0

@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,11,British Grand Prix,2001-07-15,,1,2,Mika Häkkinen,McLaren,60,Finished
+2001,11,British Grand Prix,2001-07-15,,2,1,Michael Schumacher,Ferrari,60,Finished
+2001,11,British Grand Prix,2001-07-15,,3,6,Rubens Barrichello,Ferrari,60,Finished
+2001,11,British Grand Prix,2001-07-15,,4,8,Juan Pablo Montoya,Williams,60,Finished
+2001,11,British Grand Prix,2001-07-15,,5,7,Kimi Räikkönen,Sauber,59,+1 Lap
+2001,11,British Grand Prix,2001-07-15,,6,9,Nick Heidfeld,Sauber,59,+1 Lap
+2001,11,British Grand Prix,2001-07-15,,7,5,Heinz-Harald Frentzen,Jordan,59,+1 Lap
+2001,11,British Grand Prix,2001-07-15,,8,12,Jacques Villeneuve,BAR,59,+1 Lap
+2001,11,British Grand Prix,2001-07-15,,9,15,Eddie Irvine,Jaguar,59,+1 Lap
+2001,11,British Grand Prix,2001-07-15,,10,17,Jos Verstappen,Arrows,58,+2 Laps
+2001,11,British Grand Prix,2001-07-15,,11,14,Jean Alesi,Prost,58,+2 Laps
+2001,11,British Grand Prix,2001-07-15,,12,13,Pedro de la Rosa,Jaguar,58,+2 Laps
+2001,11,British Grand Prix,2001-07-15,,13,19,Giancarlo Fisichella,Benetton,58,+2 Laps
+2001,11,British Grand Prix,2001-07-15,,14,20,Enrique Bernoldi,Arrows,58,+2 Laps
+2001,11,British Grand Prix,2001-07-15,,15,18,Jenson Button,Benetton,58,+2 Laps
+2001,11,British Grand Prix,2001-07-15,,16,21,Fernando Alonso,Minardi,57,+3 Laps
+2001,11,British Grand Prix,2001-07-15,,17,10,Ralf Schumacher,Williams,36,Engine
+2001,11,British Grand Prix,2001-07-15,,18,16,Luciano Burti,Prost,6,Engine
+2001,11,British Grand Prix,2001-07-15,,19,3,David Coulthard,McLaren,2,Suspension
+2001,11,British Grand Prix,2001-07-15,,20,4,Jarno Trulli,Jordan,0,Collision
+2001,11,British Grand Prix,2001-07-15,,21,11,Olivier Panis,BAR,0,Collision

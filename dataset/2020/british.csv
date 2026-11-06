@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,3,4,Charles Leclerc,leclerc,Ferrari,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,4,8,Daniel Ricciardo,ricciardo,Renault,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,5,5,Lando Norris,norris,McLaren,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,6,9,Esteban Ocon,ocon,Renault,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,7,11,Pierre Gasly,gasly,AlphaTauri,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,8,12,Alexander Albon,albon,Red Bull,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,9,6,Lance Stroll,stroll,Racing Point,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,10,10,Sebastian Vettel,vettel,Ferrari,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,11,2,Valtteri Bottas,bottas,Mercedes,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,12,20,George Russell,russell,Williams,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,13,7,Carlos Sainz,sainz,McLaren,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,14,15,Antonio Giovinazzi,giovinazzi,Alfa Romeo,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,15,18,Nicholas Latifi,latifi,Williams,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,16,17,Romain Grosjean,grosjean,Haas F1 Team,52,Finished
+2020,4,British Grand Prix,2020-08-02,13:10:00Z,17,16,Kimi Räikkönen,raikkonen,Alfa Romeo,51,+1 Lap

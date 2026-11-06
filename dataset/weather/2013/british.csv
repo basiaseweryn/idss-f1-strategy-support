@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,8,British Grand Prix,2013-06-30,2013-06-30T12:00,GMT,20.4,59,0.0,22.5
+2013,8,British Grand Prix,2013-06-30,2013-06-30T13:00,GMT,21.0,58,0.0,22.2
+2013,8,British Grand Prix,2013-06-30,2013-06-30T14:00,GMT,21.2,57,0.0,24.1
+2013,8,British Grand Prix,2013-06-30,2013-06-30T15:00,GMT,21.2,57,0.0,25.2

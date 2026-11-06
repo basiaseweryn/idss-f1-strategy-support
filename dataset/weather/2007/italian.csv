@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,13,Italian Grand Prix,2007-09-09,2007-09-09T12:00,GMT,24.1,49,0.0,8.5,242,991.6
+2007,13,Italian Grand Prix,2007-09-09,2007-09-09T13:00,GMT,24.7,47,0.0,8.4,250,991.1
+2007,13,Italian Grand Prix,2007-09-09,2007-09-09T14:00,GMT,24.9,46,0.0,8.6,248,990.6
+2007,13,Italian Grand Prix,2007-09-09,2007-09-09T15:00,GMT,25.0,45,0.0,9.0,247,990.0

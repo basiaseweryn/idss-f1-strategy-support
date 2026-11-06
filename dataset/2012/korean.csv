@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,1,2,Sebastian Vettel,vettel,Red Bull,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,2,1,Mark Webber,webber,Red Bull,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,3,4,Fernando Alonso,alonso,Ferrari,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,4,6,Felipe Massa,massa,Ferrari,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,5,5,Kimi Räikkönen,raikkonen,Lotus F1,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,6,8,Nico Hülkenberg,hulkenberg,Force India,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,7,7,Romain Grosjean,grosjean,Lotus F1,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,8,16,Jean-Éric Vergne,vergne,Toro Rosso,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,9,21,Daniel Ricciardo,ricciardo,Toro Rosso,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,10,3,Lewis Hamilton,hamilton,McLaren,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,11,12,Sergio Pérez,perez,Sauber,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,12,14,Paul di Resta,resta,Force India,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,13,10,Michael Schumacher,michael_schumacher,Mercedes,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,14,15,Pastor Maldonado,maldonado,Williams,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,15,17,Bruno Senna,bruno_senna,Williams,55,Finished
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,16,18,Vitaly Petrov,petrov,Caterham,54,+1 Lap
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,17,19,Heikki Kovalainen,kovalainen,Caterham,54,+1 Lap
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,18,20,Timo Glock,glock,Marussia,54,+1 Lap
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,19,24,Charles Pic,pic,Marussia,53,+2 Laps
+2012,16,Korean Grand Prix,2012-10-14,06:00:00Z,20,23,Narain Karthikeyan,karthikeyan,HRT,53,+2 Laps

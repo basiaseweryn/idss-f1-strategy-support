@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,1,2,Nico Rosberg,rosberg,Mercedes,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,2,4,Mark Webber,webber,Red Bull,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,3,9,Fernando Alonso,alonso,Ferrari,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,4,1,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,5,8,Kimi Räikkönen,raikkonen,Lotus F1,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,6,11,Felipe Massa,massa,Ferrari,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,7,6,Adrian Sutil,sutil,Force India,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,8,5,Daniel Ricciardo,ricciardo,Toro Rosso,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,9,21,Paul di Resta,resta,Force India,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,10,14,Nico Hülkenberg,hulkenberg,Sauber,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,11,15,Pastor Maldonado,maldonado,Williams,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,12,16,Valtteri Bottas,bottas,Williams,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,13,10,Jenson Button,button,McLaren,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,14,17,Esteban Gutiérrez,gutierrez,Sauber,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,15,18,Charles Pic,pic,Caterham,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,16,19,Jules Bianchi,jules_bianchi,Marussia,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,17,20,Max Chilton,chilton,Marussia,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,18,22,Giedo van der Garde,garde,Caterham,52,Finished
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,19,7,Romain Grosjean,grosjean,Lotus F1,51,Retired
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,20,13,Sergio Pérez,perez,McLaren,46,Wheel
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,21,3,Sebastian Vettel,vettel,Red Bull,41,Gearbox
+2013,8,British Grand Prix,2013-06-30,12:00:00Z,22,12,Jean-Éric Vergne,vergne,Toro Rosso,35,Tyre

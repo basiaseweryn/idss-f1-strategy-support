@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,2,3,Charles Leclerc,leclerc,Ferrari,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,3,2,Sergio Pérez,perez,Red Bull,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,4,4,Carlos Sainz,sainz,Ferrari,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,5,6,George Russell,russell,Mercedes,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,6,7,Lando Norris,norris,McLaren,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,7,8,Esteban Ocon,ocon,Alpine F1 Team,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,8,14,Lance Stroll,stroll,Aston Martin,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,9,13,Daniel Ricciardo,ricciardo,McLaren,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,10,9,Sebastian Vettel,vettel,Aston Martin,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,11,11,Yuki Tsunoda,tsunoda,AlphaTauri,58,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,12,15,Guanyu Zhou,zhou,Alfa Romeo,57,+1 Lap
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,13,19,Alexander Albon,albon,Williams,57,+1 Lap
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,14,17,Pierre Gasly,gasly,AlphaTauri,57,+1 Lap
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,15,18,Valtteri Bottas,bottas,Alfa Romeo,57,+1 Lap
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,16,12,Mick Schumacher,mick_schumacher,Haas F1 Team,57,+1 Lap
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,17,16,Kevin Magnussen,kevin_magnussen,Haas F1 Team,57,+1 Lap
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,18,5,Lewis Hamilton,hamilton,Mercedes,55,Hydraulics
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,19,20,Nicholas Latifi,latifi,Williams,55,Collision damage
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00Z,20,10,Fernando Alonso,alonso,Alpine F1 Team,27,Water leak

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,14,Singapore Grand Prix,2011-09-25,2011-09-25T12:00,GMT,27.6,81,0.0,6.1
+2011,14,Singapore Grand Prix,2011-09-25,2011-09-25T13:00,GMT,27.4,82,0.0,6.5
+2011,14,Singapore Grand Prix,2011-09-25,2011-09-25T14:00,GMT,27.0,84,0.1,6.9
+2011,14,Singapore Grand Prix,2011-09-25,2011-09-25T15:00,GMT,27.0,84,0.0,5.5

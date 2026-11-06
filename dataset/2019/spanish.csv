@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,2,1,Valtteri Bottas,bottas,Mercedes,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,3,4,Max Verstappen,max_verstappen,Red Bull,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,4,3,Sebastian Vettel,vettel,Ferrari,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,5,5,Charles Leclerc,leclerc,Ferrari,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,6,6,Pierre Gasly,gasly,Red Bull,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,7,8,Kevin Magnussen,kevin_magnussen,Haas F1 Team,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,8,12,Carlos Sainz,sainz,McLaren,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,9,9,Daniil Kvyat,kvyat,Toro Rosso,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,10,7,Romain Grosjean,grosjean,Haas F1 Team,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,11,11,Alexander Albon,albon,Toro Rosso,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,12,13,Daniel Ricciardo,ricciardo,Renault,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,13,0,Nico Hülkenberg,hulkenberg,Renault,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,14,14,Kimi Räikkönen,raikkonen,Alfa Romeo,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,15,15,Sergio Pérez,perez,Racing Point,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,16,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,66,Finished
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,17,19,George Russell,russell,Williams,65,+1 Lap
+2019,5,Spanish Grand Prix,2019-05-12,13:10:00Z,18,17,Robert Kubica,kubica,Williams,65,+1 Lap

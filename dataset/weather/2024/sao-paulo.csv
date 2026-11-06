@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,21,São Paulo Grand Prix,2024-11-03,2024-11-03T17:00,GMT,20.7,85,2.5,15.2,97,927.6
+2024,21,São Paulo Grand Prix,2024-11-03,2024-11-03T18:00,GMT,20.7,85,2.0,12.8,101,927.1
+2024,21,São Paulo Grand Prix,2024-11-03,2024-11-03T19:00,GMT,20.5,89,1.2,13.4,95,926.2
+2024,21,São Paulo Grand Prix,2024-11-03,2024-11-03T20:00,GMT,20.2,95,0.5,14.8,116,926.1

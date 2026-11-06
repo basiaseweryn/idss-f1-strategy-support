@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2003,11,British Grand Prix,2003-07-20,,1,1,Rubens Barrichello,Ferrari,60,Finished
+2003,11,British Grand Prix,2003-07-20,,2,7,Juan Pablo Montoya,Williams,60,Finished
+2003,11,British Grand Prix,2003-07-20,,3,3,Kimi Räikkönen,McLaren,60,Finished
+2003,11,British Grand Prix,2003-07-20,,4,5,Michael Schumacher,Ferrari,60,Finished
+2003,11,British Grand Prix,2003-07-20,,5,12,David Coulthard,McLaren,60,Finished
+2003,11,British Grand Prix,2003-07-20,,6,2,Jarno Trulli,Renault,60,Finished
+2003,11,British Grand Prix,2003-07-20,,7,6,Cristiano da Matta,Toyota,60,Finished
+2003,11,British Grand Prix,2003-07-20,,8,20,Jenson Button,BAR,60,Finished
+2003,11,British Grand Prix,2003-07-20,,9,4,Ralf Schumacher,Williams,60,Finished
+2003,11,British Grand Prix,2003-07-20,,10,9,Jacques Villeneuve,BAR,60,Finished
+2003,11,British Grand Prix,2003-07-20,,11,13,Olivier Panis,Toyota,60,Finished
+2003,11,British Grand Prix,2003-07-20,,12,14,Heinz-Harald Frentzen,Sauber,60,Finished
+2003,11,British Grand Prix,2003-07-20,,13,17,Ralph Firman,Jordan,59,+1 Lap
+2003,11,British Grand Prix,2003-07-20,,14,11,Mark Webber,Jaguar,59,+1 Lap
+2003,11,British Grand Prix,2003-07-20,,15,19,Jos Verstappen,Minardi,58,+2 Laps
+2003,11,British Grand Prix,2003-07-20,,16,18,Justin Wilson,Minardi,58,+2 Laps
+2003,11,British Grand Prix,2003-07-20,,17,16,Nick Heidfeld,Sauber,58,+2 Laps
+2003,11,British Grand Prix,2003-07-20,,18,8,Fernando Alonso,Renault,52,Gearbox
+2003,11,British Grand Prix,2003-07-20,,19,15,Giancarlo Fisichella,Jordan,44,Suspension
+2003,11,British Grand Prix,2003-07-20,,20,10,Antônio Pizzonia,Jaguar,32,Engine

@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,1,2,Valtteri Bottas,bottas,Mercedes,58,Finished
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,3,4,Max Verstappen,max_verstappen,Red Bull,58,Finished
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,4,3,Sebastian Vettel,vettel,Ferrari,58,Finished
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,5,5,Charles Leclerc,leclerc,Ferrari,58,Finished
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,6,7,Kevin Magnussen,kevin_magnussen,Haas F1 Team,58,Finished
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,7,11,Nico Hülkenberg,hulkenberg,Renault,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,8,9,Kimi Räikkönen,raikkonen,Alfa Romeo,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,9,16,Lance Stroll,stroll,Racing Point,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,10,15,Daniil Kvyat,kvyat,Toro Rosso,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,11,17,Pierre Gasly,gasly,Red Bull,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,12,8,Lando Norris,norris,McLaren,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,13,10,Sergio Pérez,perez,Racing Point,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,14,13,Alexander Albon,albon,Toro Rosso,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,15,14,Antonio Giovinazzi,giovinazzi,Alfa Romeo,57,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,16,19,George Russell,russell,Williams,56,+2 Laps
+2019,1,Australian Grand Prix,2019-03-17,05:10:00Z,17,20,Robert Kubica,kubica,Williams,55,+3 Laps

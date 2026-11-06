@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T00:00,Europe/Brussels,16.7,95,0.0,7.6,289,966.8
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T01:00,Europe/Brussels,15.9,97,0.0,6.5,273,967.1
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T02:00,Europe/Brussels,15.6,97,0.0,4.5,256,967.1
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T03:00,Europe/Brussels,15.3,98,0.3,3.4,212,967.3
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T04:00,Europe/Brussels,15.3,98,0.6,3.2,180,967.3
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T05:00,Europe/Brussels,15.0,99,0.3,5.5,212,967.0
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T06:00,Europe/Brussels,15.1,98,0.5,6.4,218,967.2
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T07:00,Europe/Brussels,15.2,97,0.5,8.0,234,967.7
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T08:00,Europe/Brussels,15.3,96,0.2,5.8,240,968.2
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T09:00,Europe/Brussels,15.5,97,0.4,6.9,261,968.5
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T10:00,Europe/Brussels,15.6,97,0.5,8.7,277,969.1
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T11:00,Europe/Brussels,15.3,98,0.9,12.5,288,969.6
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T12:00,Europe/Brussels,15.2,97,0.3,10.3,282,970.1
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T13:00,Europe/Brussels,15.4,93,0.5,10.8,274,970.3
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T14:00,Europe/Brussels,15.7,89,0.3,11.2,268,970.7
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T15:00,Europe/Brussels,16.3,86,0.0,10.8,266,970.7
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T16:00,Europe/Brussels,16.8,82,0.0,10.4,256,970.6
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T17:00,Europe/Brussels,17.2,77,0.0,12.0,254,970.7
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T18:00,Europe/Brussels,16.3,80,0.2,14.1,266,971.2
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T19:00,Europe/Brussels,15.2,84,0.0,12.7,263,971.6
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T20:00,Europe/Brussels,14.3,90,0.0,10.1,253,972.1
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T21:00,Europe/Brussels,13.5,94,0.0,10.0,249,972.5
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T22:00,Europe/Brussels,13.2,96,0.0,10.2,247,972.6
+2000,13,Belgian Grand Prix,2000-08-27,2000-08-27T23:00,Europe/Brussels,13.1,97,0.0,11.4,252,972.7

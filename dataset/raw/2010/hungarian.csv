@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,1,2,Mark Webber,Red Bull,70,Finished
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,2,3,Fernando Alonso,Ferrari,70,Finished
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,3,1,Sebastian Vettel,Red Bull,70,Finished
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,4,4,Felipe Massa,Ferrari,70,Finished
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,5,7,Vitaly Petrov,Renault,70,Finished
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,6,10,Nico Hülkenberg,Williams,70,Finished
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,7,9,Pedro de la Rosa,Sauber,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,8,11,Jenson Button,McLaren,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,9,23,Kamui Kobayashi,Sauber,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,10,12,Rubens Barrichello,Williams,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,11,14,Michael Schumacher,Mercedes,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,12,15,Sébastien Buemi,Toro Rosso,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,13,16,Vitantonio Liuzzi,Force India,69,+1 Lap
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,14,19,Heikki Kovalainen,Lotus,67,+3 Laps
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,15,20,Jarno Trulli,Lotus,67,+3 Laps
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,16,18,Timo Glock,Virgin,67,+3 Laps
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,17,22,Bruno Senna,HRT,67,+3 Laps
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,18,21,Lucas di Grassi,Virgin,66,+4 Laps
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,19,24,Sakon Yamamoto,HRT,66,+4 Laps
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,20,5,Lewis Hamilton,McLaren,23,Gearbox
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,21,8,Robert Kubica,Renault,23,Retired
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,22,6,Nico Rosberg,Mercedes,15,Wheel
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,23,13,Adrian Sutil,Force India,15,Collision
+2010,12,Hungarian Grand Prix,2010-08-01,12:00:00Z,24,17,Jaime Alguersuari,Toro Rosso,1,Engine

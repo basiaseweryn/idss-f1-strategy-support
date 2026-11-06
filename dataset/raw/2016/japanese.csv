@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,3,2,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,4,6,Sebastian Vettel,vettel,Ferrari,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,5,8,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,6,4,Daniel Ricciardo,ricciardo,Red Bull,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,7,5,Sergio Pérez,perez,Force India,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,8,9,Nico Hülkenberg,hulkenberg,Force India,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,9,12,Felipe Massa,massa,Williams,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,10,11,Valtteri Bottas,bottas,Williams,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,11,7,Romain Grosjean,grosjean,Haas F1 Team,53,Finished
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,12,16,Jolyon Palmer,jolyon_palmer,Renault,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,13,13,Daniil Kvyat,kvyat,Toro Rosso,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,14,17,Kevin Magnussen,kevin_magnussen,Renault,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,15,18,Marcus Ericsson,ericsson,Sauber,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,16,15,Fernando Alonso,alonso,McLaren,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,17,14,Carlos Sainz,sainz,Toro Rosso,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,18,22,Jenson Button,button,McLaren,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,19,19,Felipe Nasr,nasr,Sauber,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,20,10,Esteban Gutiérrez,gutierrez,Haas F1 Team,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,21,20,Esteban Ocon,ocon,Manor Marussia,52,+1 Lap
+2016,17,Japanese Grand Prix,2016-10-09,05:00:00Z,22,21,Pascal Wehrlein,wehrlein,Manor Marussia,52,+1 Lap

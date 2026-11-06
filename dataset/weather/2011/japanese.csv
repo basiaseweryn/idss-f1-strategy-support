@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,15,Japanese Grand Prix,2011-10-09,2011-10-09T06:00,GMT,22.3,46,0.0,8.0
+2011,15,Japanese Grand Prix,2011-10-09,2011-10-09T07:00,GMT,22.0,51,0.0,9.9
+2011,15,Japanese Grand Prix,2011-10-09,2011-10-09T08:00,GMT,20.7,59,0.0,9.4
+2011,15,Japanese Grand Prix,2011-10-09,2011-10-09T09:00,GMT,19.4,68,0.0,9.7

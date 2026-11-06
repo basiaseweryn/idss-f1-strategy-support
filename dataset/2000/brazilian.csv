@@ -1,0 +1,11 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,2,Brazilian Grand Prix,2000-03-26,,1,3,Michael Schumacher,Ferrari,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,2,5,Giancarlo Fisichella,Benetton,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,3,7,Heinz-Harald Frentzen,Jordan,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,4,12,Jarno Trulli,Jordan,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,5,11,Ralf Schumacher,Williams,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,6,9,Jenson Button,Williams,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,7,14,Jos Verstappen,Arrows,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,8,16,Pedro de la Rosa,Arrows,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,9,8,Ricardo Zonta,BAR,69,+2 Laps
+2000,2,Brazilian Grand Prix,2000-03-26,,10,20,Gastón Mazzacane,Minardi,69,+2 Laps

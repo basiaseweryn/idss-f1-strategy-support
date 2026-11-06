@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,1,3,Sebastian Vettel,vettel,Ferrari,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,3,2,Kimi Räikkönen,raikkonen,Ferrari,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,4,8,Daniel Ricciardo,ricciardo,Red Bull,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,5,10,Fernando Alonso,alonso,McLaren,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,6,4,Max Verstappen,max_verstappen,Red Bull,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,7,7,Nico Hülkenberg,hulkenberg,Renault,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,8,15,Valtteri Bottas,bottas,Mercedes,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,9,11,Stoffel Vandoorne,vandoorne,McLaren,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,10,9,Carlos Sainz,sainz,Renault,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,11,12,Sergio Pérez,perez,Force India,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,12,14,Esteban Ocon,ocon,Force India,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,13,18,Charles Leclerc,leclerc,Sauber,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,14,13,Lance Stroll,stroll,Williams,58,Finished
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,15,16,Brendon Hartley,brendon_hartley,Toro Rosso,57,+1 Lap
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,16,6,Romain Grosjean,grosjean,Haas F1 Team,24,Wheel
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,17,5,Kevin Magnussen,kevin_magnussen,Haas F1 Team,22,Wheel
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,18,20,Pierre Gasly,gasly,Toro Rosso,13,Engine
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,19,17,Marcus Ericsson,ericsson,Sauber,5,Steering
+2018,1,Australian Grand Prix,2018-03-25,05:10:00Z,20,19,Sergey Sirotkin,sirotkin,Williams,4,Brakes

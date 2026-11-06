@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,1,2,Mark Webber,webber,Red Bull,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,2,1,Fernando Alonso,alonso,Ferrari,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,3,4,Sebastian Vettel,vettel,Red Bull,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,4,5,Felipe Massa,massa,Ferrari,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,5,6,Kimi Räikkönen,raikkonen,Lotus F1,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,6,9,Romain Grosjean,grosjean,Lotus F1,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,7,3,Michael Schumacher,michael_schumacher,Mercedes,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,8,8,Lewis Hamilton,hamilton,McLaren,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,9,13,Bruno Senna,bruno_senna,Williams,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,10,16,Jenson Button,button,McLaren,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,11,17,Kamui Kobayashi,kobayashi,Sauber,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,12,14,Nico Hülkenberg,hulkenberg,Force India,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,13,12,Daniel Ricciardo,ricciardo,Toro Rosso,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,14,23,Jean-Éric Vergne,vergne,Toro Rosso,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,15,11,Nico Rosberg,rosberg,Mercedes,52,Finished
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,16,7,Pastor Maldonado,maldonado,Williams,51,+1 Lap
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,17,19,Heikki Kovalainen,kovalainen,Caterham,51,+1 Lap
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,18,20,Timo Glock,glock,Marussia,51,+1 Lap
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,19,24,Charles Pic,pic,Marussia,51,+1 Lap
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,20,21,Pedro de la Rosa,rosa,HRT,50,+2 Laps
+2012,9,British Grand Prix,2012-07-08,12:00:00Z,21,22,Narain Karthikeyan,karthikeyan,HRT,50,+2 Laps

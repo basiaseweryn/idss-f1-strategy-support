@@ -1,0 +1,14 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,2,6,Kimi Räikkönen,raikkonen,Ferrari,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,3,8,Sergio Pérez,perez,Force India,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,4,1,Sebastian Vettel,vettel,Ferrari,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,5,9,Carlos Sainz,sainz,Renault,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,6,13,Charles Leclerc,leclerc,Sauber,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,7,12,Fernando Alonso,alonso,McLaren,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,8,10,Lance Stroll,stroll,Williams,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,9,16,Stoffel Vandoorne,vandoorne,McLaren,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,10,19,Brendon Hartley,brendon_hartley,Toro Rosso,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,11,18,Marcus Ericsson,ericsson,Sauber,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,12,17,Pierre Gasly,gasly,Toro Rosso,51,Finished
+2018,4,Azerbaijan Grand Prix,2018-04-29,12:10:00Z,13,15,Kevin Magnussen,kevin_magnussen,Haas F1 Team,51,Finished

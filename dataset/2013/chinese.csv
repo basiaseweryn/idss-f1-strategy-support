@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,1,3,Fernando Alonso,alonso,Ferrari,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,2,2,Kimi Räikkönen,raikkonen,Lotus F1,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,3,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,4,9,Sebastian Vettel,vettel,Red Bull,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,5,8,Jenson Button,button,McLaren,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,6,5,Felipe Massa,massa,Ferrari,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,7,7,Daniel Ricciardo,ricciardo,Toro Rosso,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,8,11,Paul di Resta,resta,Force India,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,9,6,Romain Grosjean,grosjean,Lotus F1,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,10,10,Nico Hülkenberg,hulkenberg,Sauber,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,11,12,Sergio Pérez,perez,McLaren,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,12,15,Jean-Éric Vergne,vergne,Toro Rosso,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,13,16,Valtteri Bottas,bottas,Williams,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,14,14,Pastor Maldonado,maldonado,Williams,56,Finished
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,15,18,Jules Bianchi,jules_bianchi,Marussia,55,+1 Lap
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,16,20,Charles Pic,pic,Caterham,55,+1 Lap
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,17,19,Max Chilton,chilton,Marussia,55,+1 Lap
+2013,3,Chinese Grand Prix,2013-04-14,07:00:00Z,18,21,Giedo van der Garde,garde,Caterham,55,+1 Lap

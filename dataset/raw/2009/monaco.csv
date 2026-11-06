@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,1,1,Jenson Button,Brawn,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,2,3,Rubens Barrichello,Brawn,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,3,2,Kimi Räikkönen,Ferrari,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,4,5,Felipe Massa,Ferrari,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,5,8,Mark Webber,Red Bull,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,6,6,Nico Rosberg,Williams,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,7,9,Fernando Alonso,Renault,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,8,14,Sébastien Bourdais,Toro Rosso,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,9,13,Giancarlo Fisichella,Force India,78,Finished
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,10,20,Timo Glock,Toyota,77,+1 Lap
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,11,16,Nick Heidfeld,BMW Sauber,77,+1 Lap
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,12,19,Lewis Hamilton,McLaren,77,+1 Lap
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,13,18,Jarno Trulli,Toyota,77,+1 Lap
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,14,15,Adrian Sutil,Force India,77,+1 Lap
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,15,10,Kazuki Nakajima,Williams,76,Accident
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,16,7,Heikki Kovalainen,McLaren,51,Accident
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,17,17,Robert Kubica,BMW Sauber,28,Brakes
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,18,4,Sebastian Vettel,Red Bull,15,Accident
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,19,12,Nelson Piquet Jr.,Renault,10,Collision
+2009,6,Monaco Grand Prix,2009-05-24,12:00:00Z,20,11,Sébastien Buemi,Toro Rosso,10,Collision

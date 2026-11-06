@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,3,Australian Grand Prix,2022-04-10,2022-04-10T05:00,GMT,26.3,44,0.0,18.8
+2022,3,Australian Grand Prix,2022-04-10,2022-04-10T06:00,GMT,26.5,42,0.0,16.5
+2022,3,Australian Grand Prix,2022-04-10,2022-04-10T07:00,GMT,26.0,42,0.0,11.4
+2022,3,Australian Grand Prix,2022-04-10,2022-04-10T08:00,GMT,23.7,49,0.0,11.2

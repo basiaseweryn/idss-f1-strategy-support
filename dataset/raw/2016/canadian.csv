@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,2,3,Sebastian Vettel,vettel,Ferrari,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,3,7,Valtteri Bottas,bottas,Williams,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,4,5,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,5,2,Nico Rosberg,rosberg,Mercedes,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,6,6,Kimi Räikkönen,raikkonen,Ferrari,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,7,4,Daniel Ricciardo,ricciardo,Red Bull,70,Finished
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,8,9,Nico Hülkenberg,hulkenberg,Force India,69,+1 Lap
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,9,20,Carlos Sainz,sainz,Toro Rosso,69,+1 Lap
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,10,11,Sergio Pérez,perez,Force India,69,+1 Lap
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,11,10,Fernando Alonso,alonso,McLaren,69,+1 Lap
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,12,15,Daniil Kvyat,kvyat,Toro Rosso,69,+1 Lap
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,13,13,Esteban Gutiérrez,gutierrez,Haas F1 Team,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,14,14,Romain Grosjean,grosjean,Haas F1 Team,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,15,21,Marcus Ericsson,ericsson,Sauber,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,16,22,Kevin Magnussen,kevin_magnussen,Renault,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,17,17,Pascal Wehrlein,wehrlein,Manor Marussia,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,18,18,Felipe Nasr,nasr,Sauber,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,19,19,Rio Haryanto,haryanto,Manor Marussia,68,+2 Laps
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,20,8,Felipe Massa,massa,Williams,35,Retired
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,21,16,Jolyon Palmer,jolyon_palmer,Renault,16,Retired
+2016,7,Canadian Grand Prix,2016-06-12,18:00:00Z,22,12,Jenson Button,button,McLaren,9,Power Unit

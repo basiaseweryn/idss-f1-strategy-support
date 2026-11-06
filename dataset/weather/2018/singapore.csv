@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,15,Singapore Grand Prix,2018-09-16,2018-09-16T12:00,GMT,28.1,66,0.0,18.1
+2018,15,Singapore Grand Prix,2018-09-16,2018-09-16T13:00,GMT,27.3,68,0.0,13.6
+2018,15,Singapore Grand Prix,2018-09-16,2018-09-16T14:00,GMT,26.6,75,0.0,12.1
+2018,15,Singapore Grand Prix,2018-09-16,2018-09-16T15:00,GMT,26.6,81,0.0,14.8

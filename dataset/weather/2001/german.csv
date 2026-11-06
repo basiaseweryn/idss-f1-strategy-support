@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2001,12,German Grand Prix,2001-07-29,2001-07-29T00:00,Europe/Berlin,23.1,64,0.0,6.9,6,1006.9
+2001,12,German Grand Prix,2001-07-29,2001-07-29T01:00,Europe/Berlin,22.3,69,0.0,8.1,328,1007.1
+2001,12,German Grand Prix,2001-07-29,2001-07-29T02:00,Europe/Berlin,21.7,73,0.0,8.7,322,1007.1
+2001,12,German Grand Prix,2001-07-29,2001-07-29T03:00,Europe/Berlin,21.1,76,0.0,8.4,329,1007.4
+2001,12,German Grand Prix,2001-07-29,2001-07-29T04:00,Europe/Berlin,20.6,78,0.0,8.5,332,1007.5
+2001,12,German Grand Prix,2001-07-29,2001-07-29T05:00,Europe/Berlin,20.1,80,0.0,8.9,339,1007.9
+2001,12,German Grand Prix,2001-07-29,2001-07-29T06:00,Europe/Berlin,20.1,80,0.0,9.4,342,1008.3
+2001,12,German Grand Prix,2001-07-29,2001-07-29T07:00,Europe/Berlin,21.0,76,0.0,10.3,348,1008.6
+2001,12,German Grand Prix,2001-07-29,2001-07-29T08:00,Europe/Berlin,22.5,75,0.0,10.8,358,1008.9
+2001,12,German Grand Prix,2001-07-29,2001-07-29T09:00,Europe/Berlin,24.0,68,0.0,10.8,360,1009.1
+2001,12,German Grand Prix,2001-07-29,2001-07-29T10:00,Europe/Berlin,25.2,62,0.0,11.2,4,1009.1
+2001,12,German Grand Prix,2001-07-29,2001-07-29T11:00,Europe/Berlin,26.2,58,0.0,10.6,10,1009.1
+2001,12,German Grand Prix,2001-07-29,2001-07-29T12:00,Europe/Berlin,27.0,54,0.0,9.0,5,1008.8
+2001,12,German Grand Prix,2001-07-29,2001-07-29T13:00,Europe/Berlin,27.3,50,0.0,8.7,353,1008.6
+2001,12,German Grand Prix,2001-07-29,2001-07-29T14:00,Europe/Berlin,27.7,46,0.0,10.6,342,1008.0
+2001,12,German Grand Prix,2001-07-29,2001-07-29T15:00,Europe/Berlin,28.0,43,0.0,12.2,346,1007.8
+2001,12,German Grand Prix,2001-07-29,2001-07-29T16:00,Europe/Berlin,28.2,40,0.0,12.1,348,1007.7
+2001,12,German Grand Prix,2001-07-29,2001-07-29T17:00,Europe/Berlin,28.1,38,0.0,12.1,348,1007.5
+2001,12,German Grand Prix,2001-07-29,2001-07-29T18:00,Europe/Berlin,27.4,38,0.0,11.7,349,1007.4
+2001,12,German Grand Prix,2001-07-29,2001-07-29T19:00,Europe/Berlin,26.5,40,0.0,10.6,350,1007.8
+2001,12,German Grand Prix,2001-07-29,2001-07-29T20:00,Europe/Berlin,25.0,46,0.0,9.1,351,1008.4
+2001,12,German Grand Prix,2001-07-29,2001-07-29T21:00,Europe/Berlin,23.6,50,0.0,10.2,352,1009.2
+2001,12,German Grand Prix,2001-07-29,2001-07-29T22:00,Europe/Berlin,22.5,53,0.0,10.2,350,1009.9
+2001,12,German Grand Prix,2001-07-29,2001-07-29T23:00,Europe/Berlin,21.5,56,0.0,10.5,352,1010.0

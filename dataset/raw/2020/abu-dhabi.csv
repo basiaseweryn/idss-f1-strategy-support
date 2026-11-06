@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,3,3,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,4,5,Alexander Albon,albon,Red Bull,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,5,4,Lando Norris,norris,McLaren,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,6,6,Carlos Sainz,sainz,McLaren,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,7,11,Daniel Ricciardo,ricciardo,Renault,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,8,9,Pierre Gasly,gasly,AlphaTauri,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,9,10,Esteban Ocon,ocon,Renault,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,10,8,Lance Stroll,stroll,Racing Point,55,Finished
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,11,7,Daniil Kvyat,kvyat,AlphaTauri,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,12,15,Kimi Räikkönen,raikkonen,Alfa Romeo,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,13,12,Charles Leclerc,leclerc,Ferrari,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,14,13,Sebastian Vettel,vettel,Ferrari,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,15,16,George Russell,russell,Williams,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,16,14,Antonio Giovinazzi,giovinazzi,Alfa Romeo,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,17,18,Nicholas Latifi,latifi,Williams,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,18,20,Kevin Magnussen,kevin_magnussen,Haas F1 Team,54,+1 Lap
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,19,17,Pietro Fittipaldi,pietro_fittipaldi,Haas F1 Team,53,+2 Laps
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00Z,20,19,Sergio Pérez,perez,Racing Point,8,Transmission

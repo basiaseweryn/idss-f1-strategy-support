@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,2,3,Sebastian Vettel,vettel,Ferrari,53,Finished
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,3,5,Felipe Massa,massa,Williams,53,Finished
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,4,6,Valtteri Bottas,bottas,Williams,53,Finished
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,5,2,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,6,7,Sergio Pérez,perez,Force India,53,Finished
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,7,9,Nico Hülkenberg,hulkenberg,Force India,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,8,19,Daniel Ricciardo,ricciardo,Red Bull,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,9,12,Marcus Ericsson,ericsson,Sauber,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,10,18,Daniil Kvyat,kvyat,Red Bull,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,11,17,Carlos Sainz,sainz,Toro Rosso,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,12,20,Max Verstappen,max_verstappen,Toro Rosso,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,13,17,Felipe Nasr,nasr,Sauber,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,14,15,Jenson Button,button,McLaren,52,+1 Lap
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,15,13,Will Stevens,stevens,Manor Marussia,51,+2 Laps
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,16,14,Roberto Merhi,merhi,Manor Marussia,51,+2 Laps
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,17,4,Nico Rosberg,rosberg,Mercedes,50,+3 Laps
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,18,16,Fernando Alonso,alonso,McLaren,47,+6 Laps
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,19,8,Romain Grosjean,grosjean,Lotus F1,1,Collision damage
+2015,12,Italian Grand Prix,2015-09-06,12:00:00Z,20,10,Pastor Maldonado,maldonado,Lotus F1,1,Collision damage

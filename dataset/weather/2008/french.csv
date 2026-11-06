@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2008,8,French Grand Prix,2008-06-22,2008-06-22T12:00,GMT,26.2,66,0.0,7.9,180,992.5
+2008,8,French Grand Prix,2008-06-22,2008-06-22T13:00,GMT,27.0,65,0.4,7.6,175,992.0
+2008,8,French Grand Prix,2008-06-22,2008-06-22T14:00,GMT,27.7,62,0.1,7.9,180,991.4
+2008,8,French Grand Prix,2008-06-22,2008-06-22T15:00,GMT,27.8,60,0.0,8.7,197,990.8

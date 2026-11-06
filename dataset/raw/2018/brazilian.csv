@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,2,5,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,3,4,Kimi Räikkönen,raikkonen,Ferrari,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,4,11,Daniel Ricciardo,ricciardo,Red Bull,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,5,3,Valtteri Bottas,bottas,Mercedes,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,6,2,Sebastian Vettel,vettel,Ferrari,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,7,7,Charles Leclerc,leclerc,Sauber,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,8,8,Romain Grosjean,grosjean,Haas F1 Team,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,9,10,Kevin Magnussen,kevin_magnussen,Haas F1 Team,71,Finished
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,10,12,Sergio Pérez,perez,Force India,70,+1 Lap
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,11,16,Brendon Hartley,brendon_hartley,Toro Rosso,70,+1 Lap
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,12,15,Carlos Sainz,sainz,Renault,70,+1 Lap
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,13,9,Pierre Gasly,gasly,Toro Rosso,70,+1 Lap
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,14,20,Stoffel Vandoorne,vandoorne,McLaren,70,+1 Lap
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,15,18,Esteban Ocon,ocon,Force India,70,+1 Lap
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,16,14,Sergey Sirotkin,sirotkin,Williams,69,+2 Laps
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,17,17,Fernando Alonso,alonso,McLaren,69,+2 Laps
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,18,19,Lance Stroll,stroll,Williams,69,+2 Laps
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,19,13,Nico Hülkenberg,hulkenberg,Renault,32,Overheating
+2018,20,Brazilian Grand Prix,2018-11-11,17:10:00Z,20,6,Marcus Ericsson,ericsson,Sauber,20,Collision

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,17,Japanese Grand Prix,2001-10-14,,1,1,Michael Schumacher,Ferrari,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,2,2,Juan Pablo Montoya,Williams,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,3,7,David Coulthard,McLaren,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,4,5,Mika Häkkinen,McLaren,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,5,4,Rubens Barrichello,Ferrari,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,6,3,Ralf Schumacher,Williams,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,7,9,Jenson Button,Benetton,53,Finished
+2001,17,Japanese Grand Prix,2001-10-14,,8,8,Jarno Trulli,Jordan,52,+1 Lap
+2001,17,Japanese Grand Prix,2001-10-14,,9,10,Nick Heidfeld,Sauber,52,+1 Lap
+2001,17,Japanese Grand Prix,2001-10-14,,10,14,Jacques Villeneuve,BAR,52,+1 Lap
+2001,17,Japanese Grand Prix,2001-10-14,,11,18,Fernando Alonso,Minardi,52,+1 Lap
+2001,17,Japanese Grand Prix,2001-10-14,,12,15,Heinz-Harald Frentzen,Prost,52,+1 Lap
+2001,17,Japanese Grand Prix,2001-10-14,,13,17,Olivier Panis,BAR,51,+2 Laps
+2001,17,Japanese Grand Prix,2001-10-14,,14,20,Enrique Bernoldi,Arrows,51,+2 Laps
+2001,17,Japanese Grand Prix,2001-10-14,,15,21,Jos Verstappen,Arrows,51,+2 Laps
+2001,17,Japanese Grand Prix,2001-10-14,,16,22,Alex Yoong,Minardi,50,+3 Laps
+2001,17,Japanese Grand Prix,2001-10-14,,17,6,Giancarlo Fisichella,Benetton,47,Gearbox
+2001,17,Japanese Grand Prix,2001-10-14,,18,16,Pedro de la Rosa,Jaguar,45,Oil leak
+2001,17,Japanese Grand Prix,2001-10-14,,19,19,Tomáš Enge,Prost,42,Brakes
+2001,17,Japanese Grand Prix,2001-10-14,,20,13,Eddie Irvine,Jaguar,24,Fuel rig
+2001,17,Japanese Grand Prix,2001-10-14,,21,12,Kimi Räikkönen,Sauber,5,Collision
+2001,17,Japanese Grand Prix,2001-10-14,,22,11,Jean Alesi,Jordan,5,Collision

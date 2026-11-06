@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,9,Austrian Grand Prix,2021-07-04,2021-07-04T13:00,GMT,19.8,57,0.0,7.7
+2021,9,Austrian Grand Prix,2021-07-04,2021-07-04T14:00,GMT,20.5,56,0.0,9.9
+2021,9,Austrian Grand Prix,2021-07-04,2021-07-04T15:00,GMT,20.6,58,0.0,6.1
+2021,9,Austrian Grand Prix,2021-07-04,2021-07-04T16:00,GMT,20.4,60,0.0,5.1

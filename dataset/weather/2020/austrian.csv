@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,1,Austrian Grand Prix,2020-07-05,2020-07-05T13:00,GMT,26.1,40,0.0,3.4
+2020,1,Austrian Grand Prix,2020-07-05,2020-07-05T14:00,GMT,26.6,41,0.0,2.1
+2020,1,Austrian Grand Prix,2020-07-05,2020-07-05T15:00,GMT,26.1,46,0.0,6.3
+2020,1,Austrian Grand Prix,2020-07-05,2020-07-05T16:00,GMT,25.4,52,0.0,8.9

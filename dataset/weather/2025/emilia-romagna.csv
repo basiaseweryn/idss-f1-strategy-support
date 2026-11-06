@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2025,7,Emilia Romagna Grand Prix,2025-05-18,2025-05-18T13:00,GMT,21.8,47,0.0,17.4,225,1010.5
+2025,7,Emilia Romagna Grand Prix,2025-05-18,2025-05-18T14:00,GMT,21.8,48,0.0,21.1,230,1010.0
+2025,7,Emilia Romagna Grand Prix,2025-05-18,2025-05-18T15:00,GMT,21.5,50,0.0,20.7,231,1009.7
+2025,7,Emilia Romagna Grand Prix,2025-05-18,2025-05-18T16:00,GMT,20.7,54,0.0,20.9,228,1009.7

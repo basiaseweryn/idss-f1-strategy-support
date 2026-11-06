@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2017,5,Spanish Grand Prix,2017-05-14,2017-05-14T12:00,GMT,22.0,51,0.0,13.7
+2017,5,Spanish Grand Prix,2017-05-14,2017-05-14T13:00,GMT,23.5,46,0.0,4.9
+2017,5,Spanish Grand Prix,2017-05-14,2017-05-14T14:00,GMT,23.3,46,0.0,8.8
+2017,5,Spanish Grand Prix,2017-05-14,2017-05-14T15:00,GMT,22.8,47,0.0,6.1

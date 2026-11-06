@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,1,6,Max Verstappen,max_verstappen,Red Bull,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,2,2,Sergio Pérez,perez,Red Bull,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,3,1,Charles Leclerc,leclerc,Ferrari,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,4,3,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,5,9,Fernando Alonso,alonso,Aston Martin,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,6,8,George Russell,russell,Mercedes,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,7,7,Lando Norris,norris,McLaren,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,8,14,Esteban Ocon,ocon,Alpine F1 Team,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,9,10,Lance Stroll,stroll,Aston Martin,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,10,11,Yuki Tsunoda,tsunoda,AlphaTauri,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,11,12,Pierre Gasly,gasly,Alpine F1 Team,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,12,13,Valtteri Bottas,bottas,Alfa Romeo,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,13,17,Guanyu Zhou,zhou,Alfa Romeo,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,14,15,Alexander Albon,albon,Williams,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,15,16,Kevin Magnussen,kevin_magnussen,Haas F1 Team,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,16,19,Daniel Ricciardo,ricciardo,AlphaTauri,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,17,18,Logan Sargeant,sargeant,Williams,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,18,20,Nico Hülkenberg,hulkenberg,Haas F1 Team,44,Finished
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,19,4,Carlos Sainz,sainz,Ferrari,23,Retired
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00Z,20,5,Oscar Piastri,piastri,McLaren,0,Retired

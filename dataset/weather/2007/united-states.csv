@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,7,United States Grand Prix,2007-06-17,2007-06-17T17:00,GMT,33.1,31,0.0,9.0,275,991.5
+2007,7,United States Grand Prix,2007-06-17,2007-06-17T18:00,GMT,32.8,31,0.0,9.4,266,991.0
+2007,7,United States Grand Prix,2007-06-17,2007-06-17T19:00,GMT,32.9,35,0.0,10.0,255,990.7
+2007,7,United States Grand Prix,2007-06-17,2007-06-17T20:00,GMT,32.8,35,0.0,10.0,249,990.0

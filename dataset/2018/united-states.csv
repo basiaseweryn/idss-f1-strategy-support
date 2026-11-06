@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,1,2,Kimi Räikkönen,raikkonen,Ferrari,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,2,18,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,3,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,4,5,Sebastian Vettel,vettel,Ferrari,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,5,3,Valtteri Bottas,bottas,Mercedes,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,6,7,Nico Hülkenberg,hulkenberg,Renault,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,7,11,Carlos Sainz,sainz,Renault,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,8,10,Sergio Pérez,perez,Force India,56,Finished
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,9,20,Brendon Hartley,brendon_hartley,Toro Rosso,55,+1 Lap
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,10,16,Marcus Ericsson,ericsson,Sauber,55,+1 Lap
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,11,17,Stoffel Vandoorne,vandoorne,McLaren,55,+1 Lap
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,12,19,Pierre Gasly,gasly,Toro Rosso,55,+1 Lap
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,13,14,Sergey Sirotkin,sirotkin,Williams,55,+1 Lap
+2018,18,United States Grand Prix,2018-10-21,18:10:00Z,14,15,Lance Stroll,stroll,Williams,54,+2 Laps

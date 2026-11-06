@@ -1,0 +1,25 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2019,12,Hungarian Grand Prix,bottas,1,5,15:19:58,33.328
+2019,12,Hungarian Grand Prix,giovinazzi,1,15,15:34:25,23.218
+2019,12,Hungarian Grand Prix,russell,1,16,15:35:47,21.333
+2019,12,Hungarian Grand Prix,stroll,1,16,15:35:49,22.085
+2019,12,Hungarian Grand Prix,perez,1,18,15:38:23,21.901
+2019,12,Hungarian Grand Prix,kubica,1,18,15:38:44,21.754
+2019,12,Hungarian Grand Prix,grosjean,1,19,15:39:45,22.035
+2019,12,Hungarian Grand Prix,kvyat,1,21,15:42:35,23.002
+2019,12,Hungarian Grand Prix,max_verstappen,1,25,15:46:59,21.705
+2019,12,Hungarian Grand Prix,leclerc,1,27,15:50:09,21.575
+2019,12,Hungarian Grand Prix,norris,1,28,15:52:00,26.066
+2019,12,Hungarian Grand Prix,gasly,1,28,15:52:02,22.104
+2019,12,Hungarian Grand Prix,albon,1,28,15:52:18,23.676
+2019,12,Hungarian Grand Prix,sainz,1,29,15:53:20,21.832
+2019,12,Hungarian Grand Prix,raikkonen,1,29,15:53:23,22.205
+2019,12,Hungarian Grand Prix,hamilton,1,31,15:55:15,22.880
+2019,12,Hungarian Grand Prix,hulkenberg,1,36,16:03:27,21.734
+2019,12,Hungarian Grand Prix,kevin_magnussen,1,38,16:06:21,21.618
+2019,12,Hungarian Grand Prix,vettel,1,39,16:06:53,24.819
+2019,12,Hungarian Grand Prix,bottas,2,46,16:17:11,21.744
+2019,12,Hungarian Grand Prix,ricciardo,1,46,16:17:28,22.498
+2019,12,Hungarian Grand Prix,hamilton,2,48,16:18:24,21.390
+2019,12,Hungarian Grand Prix,stroll,2,50,16:23:45,21.563
+2019,12,Hungarian Grand Prix,max_verstappen,2,67,16:43:52,21.164

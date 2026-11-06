@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,2,Malaysian Grand Prix,2002-03-17,,1,4,Ralf Schumacher,Williams,56,Finished
+2002,2,Malaysian Grand Prix,2002-03-17,,2,2,Juan Pablo Montoya,Williams,56,Finished
+2002,2,Malaysian Grand Prix,2002-03-17,,3,1,Michael Schumacher,Ferrari,56,Finished
+2002,2,Malaysian Grand Prix,2002-03-17,,4,8,Jenson Button,Renault,56,Finished
+2002,2,Malaysian Grand Prix,2002-03-17,,5,7,Nick Heidfeld,Sauber,55,+1 Lap
+2002,2,Malaysian Grand Prix,2002-03-17,,6,14,Felipe Massa,Sauber,55,+1 Lap
+2002,2,Malaysian Grand Prix,2002-03-17,,7,19,Allan McNish,Toyota,55,+1 Lap
+2002,2,Malaysian Grand Prix,2002-03-17,,8,13,Jacques Villeneuve,BAR,55,+1 Lap
+2002,2,Malaysian Grand Prix,2002-03-17,,9,15,Takuma Sato,Jordan,54,+2 Laps
+2002,2,Malaysian Grand Prix,2002-03-17,,10,17,Pedro de la Rosa,Jaguar,54,+2 Laps
+2002,2,Malaysian Grand Prix,2002-03-17,,11,11,Heinz-Harald Frentzen,Arrows,54,+2 Laps
+2002,2,Malaysian Grand Prix,2002-03-17,,12,10,Mika Salo,Toyota,53,+3 Laps
+2002,2,Malaysian Grand Prix,2002-03-17,,13,9,Giancarlo Fisichella,Jordan,53,+3 Laps
+2002,2,Malaysian Grand Prix,2002-03-17,,14,3,Rubens Barrichello,Ferrari,39,Engine
+2002,2,Malaysian Grand Prix,2002-03-17,,15,21,Mark Webber,Minardi,34,Electrical
+2002,2,Malaysian Grand Prix,2002-03-17,,16,20,Eddie Irvine,Jaguar,30,Hydraulics
+2002,2,Malaysian Grand Prix,2002-03-17,,17,22,Alex Yoong,Minardi,29,Gearbox
+2002,2,Malaysian Grand Prix,2002-03-17,,18,5,Kimi Räikkönen,McLaren,24,Engine
+2002,2,Malaysian Grand Prix,2002-03-17,,19,16,Enrique Bernoldi,Arrows,20,Fuel
+2002,2,Malaysian Grand Prix,2002-03-17,,20,6,David Coulthard,McLaren,15,Engine
+2002,2,Malaysian Grand Prix,2002-03-17,,21,18,Olivier Panis,BAR,9,Clutch
+2002,2,Malaysian Grand Prix,2002-03-17,,22,12,Jarno Trulli,Renault,9,Overheating

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,2,2,Charles Leclerc,leclerc,Ferrari,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,3,15,Sergio Pérez,perez,Red Bull,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,4,4,Lando Norris,norris,McLaren,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,5,7,Fernando Alonso,alonso,Aston Martin,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,6,3,Carlos Sainz,sainz,Ferrari,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,7,11,George Russell,russell,Mercedes,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,8,5,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,9,6,Lance Stroll,stroll,Aston Martin,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,10,9,Pierre Gasly,gasly,Alpine F1 Team,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,11,10,Alexander Albon,albon,Williams,71,Finished
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,12,17,Guanyu Zhou,zhou,Alfa Romeo,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,13,18,Logan Sargeant,sargeant,Williams,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,14,12,Esteban Ocon,ocon,Alpine F1 Team,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,15,14,Valtteri Bottas,bottas,Alfa Romeo,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,16,13,Oscar Piastri,piastri,McLaren,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,17,20,Nyck de Vries,de_vries,AlphaTauri,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,18,19,Kevin Magnussen,kevin_magnussen,Haas F1 Team,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,19,16,Yuki Tsunoda,tsunoda,AlphaTauri,70,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00Z,20,8,Nico Hülkenberg,hulkenberg,Haas F1 Team,12,Retired

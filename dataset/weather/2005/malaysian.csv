@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2005,2,Malaysian Grand Prix,2005-03-20,2005-03-20T15:00,GMT,26.6,78,0.0,5.5,122,1005.2
+2005,2,Malaysian Grand Prix,2005-03-20,2005-03-20T16:00,GMT,26.3,79,0.0,6.3,114,1006.1
+2005,2,Malaysian Grand Prix,2005-03-20,2005-03-20T17:00,GMT,26.1,80,0.0,6.0,107,1005.5
+2005,2,Malaysian Grand Prix,2005-03-20,2005-03-20T18:00,GMT,26.1,79,0.0,6.5,87,1005.3

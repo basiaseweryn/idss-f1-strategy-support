@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,1,2,Lewis Hamilton,hamilton,McLaren,60,Finished
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,2,4,Fernando Alonso,alonso,Ferrari,60,Finished
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,3,1,Mark Webber,webber,Red Bull,60,Finished
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,4,3,Sebastian Vettel,vettel,Red Bull,60,Finished
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,5,5,Felipe Massa,massa,Ferrari,60,Finished
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,6,8,Adrian Sutil,sutil,Force India,60,Finished
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,7,6,Nico Rosberg,rosberg,Mercedes,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,8,10,Michael Schumacher,michael_schumacher,Mercedes,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,9,17,Kamui Kobayashi,kobayashi,Sauber,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,10,9,Vitaly Petrov,petrov,Renault,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,11,15,Sergio Pérez,perez,Sauber,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,12,16,Jaime Alguersuari,alguersuari,Toro Rosso,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,13,12,Paul di Resta,resta,Force India,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,14,13,Pastor Maldonado,maldonado,Williams,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,15,24,Sébastien Buemi,buemi,Toro Rosso,59,+1 Lap
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,16,18,Heikki Kovalainen,kovalainen,Lotus,58,+2 Laps
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,17,19,Timo Glock,glock,Virgin,57,+3 Laps
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,18,21,Jérôme d'Ambrosio,ambrosio,Virgin,57,+3 Laps
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,19,22,Daniel Ricciardo,ricciardo,HRT,57,+3 Laps
+2011,10,German Grand Prix,2011-07-24,12:00:00Z,20,20,Karun Chandhok,chandhok,Lotus,56,+4 Laps

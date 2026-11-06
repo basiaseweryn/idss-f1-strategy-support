@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,5,Spanish Grand Prix,2013-05-12,2013-05-12T12:00,GMT,17.1,68,0.0,9.5
+2013,5,Spanish Grand Prix,2013-05-12,2013-05-12T13:00,GMT,17.5,67,0.0,13.3
+2013,5,Spanish Grand Prix,2013-05-12,2013-05-12T14:00,GMT,17.7,66,0.0,14.8
+2013,5,Spanish Grand Prix,2013-05-12,2013-05-12T15:00,GMT,17.6,69,0.0,15.2

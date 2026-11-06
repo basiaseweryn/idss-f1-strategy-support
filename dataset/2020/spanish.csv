@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,66,Finished
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,3,2,Valtteri Bottas,bottas,Mercedes,66,Finished
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,4,5,Lance Stroll,stroll,Racing Point,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,5,4,Sergio Pérez,perez,Racing Point,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,6,7,Carlos Sainz,sainz,McLaren,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,7,11,Sebastian Vettel,vettel,Ferrari,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,8,6,Alexander Albon,albon,Red Bull,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,9,10,Pierre Gasly,gasly,AlphaTauri,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,10,8,Lando Norris,norris,McLaren,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,11,13,Daniel Ricciardo,ricciardo,Renault,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,12,12,Daniil Kvyat,kvyat,AlphaTauri,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,13,15,Esteban Ocon,ocon,Renault,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,14,14,Kimi Räikkönen,raikkonen,Alfa Romeo,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,15,16,Kevin Magnussen,kevin_magnussen,Haas F1 Team,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,16,20,Antonio Giovinazzi,giovinazzi,Alfa Romeo,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,17,18,George Russell,russell,Williams,65,+1 Lap
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,18,19,Nicholas Latifi,latifi,Williams,64,+2 Laps
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00Z,19,17,Romain Grosjean,grosjean,Haas F1 Team,64,+2 Laps

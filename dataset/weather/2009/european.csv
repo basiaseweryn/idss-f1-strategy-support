@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2009,11,European Grand Prix,2009-08-23,2009-08-23T12:00,GMT,32.5,35,0.0,11.3,112,1014.4
+2009,11,European Grand Prix,2009-08-23,2009-08-23T13:00,GMT,33.1,32,0.0,14.8,119,1013.5
+2009,11,European Grand Prix,2009-08-23,2009-08-23T14:00,GMT,33.1,31,0.0,18.0,123,1012.5
+2009,11,European Grand Prix,2009-08-23,2009-08-23T15:00,GMT,32.6,32,0.0,19.8,127,1011.8

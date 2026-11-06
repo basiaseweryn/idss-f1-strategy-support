@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,7,Monaco Grand Prix,2002-05-26,,1,2,David Coulthard,McLaren,78,Finished
+2002,7,Monaco Grand Prix,2002-05-26,,2,3,Michael Schumacher,Ferrari,78,Finished
+2002,7,Monaco Grand Prix,2002-05-26,,3,4,Ralf Schumacher,Williams,78,Finished
+2002,7,Monaco Grand Prix,2002-05-26,,4,7,Jarno Trulli,Renault,77,+1 Lap
+2002,7,Monaco Grand Prix,2002-05-26,,5,11,Giancarlo Fisichella,Jordan,77,+1 Lap
+2002,7,Monaco Grand Prix,2002-05-26,,6,12,Heinz-Harald Frentzen,Arrows,77,+1 Lap
+2002,7,Monaco Grand Prix,2002-05-26,,7,5,Rubens Barrichello,Ferrari,77,+1 Lap
+2002,7,Monaco Grand Prix,2002-05-26,,8,15,Nick Heidfeld,Sauber,76,+2 Laps
+2002,7,Monaco Grand Prix,2002-05-26,,9,19,Eddie Irvine,Jaguar,76,+2 Laps
+2002,7,Monaco Grand Prix,2002-05-26,,10,17,Pedro de la Rosa,Jaguar,76,+2 Laps
+2002,7,Monaco Grand Prix,2002-05-26,,11,20,Mark Webber,Minardi,76,+2 Laps
+2002,7,Monaco Grand Prix,2002-05-26,,12,21,Enrique Bernoldi,Arrows,76,+2 Laps
+2002,7,Monaco Grand Prix,2002-05-26,,13,9,Mika Salo,Toyota,69,Brakes
+2002,7,Monaco Grand Prix,2002-05-26,,14,13,Felipe Massa,Sauber,63,Accident
+2002,7,Monaco Grand Prix,2002-05-26,,15,18,Olivier Panis,BAR,51,Collision
+2002,7,Monaco Grand Prix,2002-05-26,,16,8,Jenson Button,Renault,51,Collision
+2002,7,Monaco Grand Prix,2002-05-26,,17,1,Juan Pablo Montoya,Williams,46,Engine
+2002,7,Monaco Grand Prix,2002-05-26,,18,14,Jacques Villeneuve,BAR,44,Mechanical
+2002,7,Monaco Grand Prix,2002-05-26,,19,6,Kimi Räikkönen,McLaren,41,Collision
+2002,7,Monaco Grand Prix,2002-05-26,,20,22,Alex Yoong,Minardi,29,Accident
+2002,7,Monaco Grand Prix,2002-05-26,,21,16,Takuma Sato,Jordan,22,Spun off
+2002,7,Monaco Grand Prix,2002-05-26,,22,10,Allan McNish,Toyota,15,Accident

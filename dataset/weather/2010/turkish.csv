@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,7,Turkish Grand Prix,2010-05-30,2010-05-30T11:00,GMT,26.5,50,0.0,5.4,312,998.4
+2010,7,Turkish Grand Prix,2010-05-30,2010-05-30T12:00,GMT,26.5,50,0.0,8.0,333,998.1
+2010,7,Turkish Grand Prix,2010-05-30,2010-05-30T13:00,GMT,26.4,51,0.0,9.6,347,997.7
+2010,7,Turkish Grand Prix,2010-05-30,2010-05-30T14:00,GMT,26.1,51,0.0,10.5,4,997.4

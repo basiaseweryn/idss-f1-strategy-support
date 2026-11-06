@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,1,2,Sebastian Vettel,vettel,Red Bull,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,2,1,Mark Webber,webber,Red Bull,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,3,4,Romain Grosjean,grosjean,Lotus F1,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,4,8,Fernando Alonso,alonso,Ferrari,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,5,9,Kimi Räikkönen,raikkonen,Lotus F1,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,6,7,Nico Hülkenberg,hulkenberg,Sauber,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,7,14,Esteban Gutiérrez,gutierrez,Sauber,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,8,6,Nico Rosberg,rosberg,Mercedes,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,9,10,Jenson Button,button,McLaren,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,10,5,Felipe Massa,massa,Ferrari,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,11,12,Paul di Resta,resta,Force India,53,Finished
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,12,17,Jean-Éric Vergne,vergne,Toro Rosso,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,13,16,Daniel Ricciardo,ricciardo,Toro Rosso,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,14,22,Adrian Sutil,sutil,Force India,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,15,11,Sergio Pérez,perez,McLaren,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,16,15,Pastor Maldonado,maldonado,Williams,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,17,13,Valtteri Bottas,bottas,Williams,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,18,20,Charles Pic,pic,Caterham,52,+1 Lap
+2013,15,Japanese Grand Prix,2013-10-13,06:00:00Z,19,18,Max Chilton,chilton,Marussia,52,+1 Lap

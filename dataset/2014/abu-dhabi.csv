@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,2,4,Felipe Massa,massa,Williams,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,3,3,Valtteri Bottas,bottas,Williams,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,4,20,Daniel Ricciardo,ricciardo,Red Bull,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,5,6,Jenson Button,button,McLaren,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,6,12,Nico Hülkenberg,hulkenberg,Force India,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,7,11,Sergio Pérez,perez,Force India,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,8,19,Sebastian Vettel,vettel,Red Bull,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,9,8,Fernando Alonso,alonso,Ferrari,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,10,7,Kimi Räikkönen,raikkonen,Ferrari,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,11,9,Kevin Magnussen,kevin_magnussen,McLaren,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,12,10,Jean-Éric Vergne,vergne,Toro Rosso,55,Finished
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,13,18,Romain Grosjean,grosjean,Lotus F1,54,+1 Lap
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,14,1,Nico Rosberg,rosberg,Mercedes,54,+1 Lap
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,15,14,Esteban Gutiérrez,gutierrez,Sauber,54,+1 Lap
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,16,13,Adrian Sutil,sutil,Sauber,54,+1 Lap
+2014,19,Abu Dhabi Grand Prix,2014-11-23,13:00:00Z,17,17,Will Stevens,stevens,Caterham,54,+1 Lap

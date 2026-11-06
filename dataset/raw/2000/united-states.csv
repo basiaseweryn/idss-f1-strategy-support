@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,15,United States Grand Prix,2000-09-24,,1,1,Michael Schumacher,Ferrari,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,2,4,Rubens Barrichello,Ferrari,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,3,7,Heinz-Harald Frentzen,Jordan,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,4,8,Jacques Villeneuve,BAR,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,5,2,David Coulthard,McLaren,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,6,12,Ricardo Zonta,BAR,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,7,17,Eddie Irvine,Jaguar,73,Finished
+2000,15,United States Grand Prix,2000-09-24,,8,9,Pedro Diniz,Sauber,72,+1 Lap
+2000,15,United States Grand Prix,2000-09-24,,9,16,Nick Heidfeld,Prost,72,+1 Lap
+2000,15,United States Grand Prix,2000-09-24,,10,11,Alexander Wurz,Benetton,72,+1 Lap
+2000,15,United States Grand Prix,2000-09-24,,11,19,Johnny Herbert,Jaguar,72,+1 Lap
+2000,15,United States Grand Prix,2000-09-24,,12,22,Marc Gené,Minardi,72,+1 Lap
+2000,15,United States Grand Prix,2000-09-24,,13,20,Jean Alesi,Prost,64,Engine
+2000,15,United States Grand Prix,2000-09-24,,14,21,Gastón Mazzacane,Minardi,59,Engine
+2000,15,United States Grand Prix,2000-09-24,,15,10,Ralf Schumacher,Williams,58,Engine
+2000,15,United States Grand Prix,2000-09-24,,16,18,Pedro de la Rosa,Arrows,45,Gearbox
+2000,15,United States Grand Prix,2000-09-24,,17,15,Giancarlo Fisichella,Benetton,44,Engine
+2000,15,United States Grand Prix,2000-09-24,,18,13,Jos Verstappen,Arrows,34,Brakes
+2000,15,United States Grand Prix,2000-09-24,,19,3,Mika Häkkinen,McLaren,25,Engine
+2000,15,United States Grand Prix,2000-09-24,,20,14,Mika Salo,Sauber,18,Spun off
+2000,15,United States Grand Prix,2000-09-24,,21,6,Jenson Button,Williams,14,Engine
+2000,15,United States Grand Prix,2000-09-24,,22,5,Jarno Trulli,Jordan,12,Collision

@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,2,1,Valtteri Bottas,bottas,Mercedes,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,3,3,Charles Leclerc,leclerc,Ferrari,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,4,5,Pierre Gasly,gasly,Red Bull,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,5,4,Max Verstappen,max_verstappen,Red Bull,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,6,13,Carlos Sainz,sainz,McLaren,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,7,7,Daniel Ricciardo,ricciardo,Renault,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,8,12,Kimi Räikkönen,raikkonen,Alfa Romeo,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,9,17,Daniil Kvyat,kvyat,Toro Rosso,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,10,10,Nico Hülkenberg,hulkenberg,Renault,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,11,8,Lando Norris,norris,McLaren,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,12,9,Alexander Albon,albon,Toro Rosso,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,13,18,Lance Stroll,stroll,Racing Point,52,Finished
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,14,19,George Russell,russell,Williams,51,+1 Lap
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,15,20,Robert Kubica,kubica,Williams,51,+1 Lap
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,16,6,Sebastian Vettel,vettel,Ferrari,51,+1 Lap
+2019,10,British Grand Prix,2019-07-14,13:10:00Z,17,15,Sergio Pérez,perez,Racing Point,51,+1 Lap

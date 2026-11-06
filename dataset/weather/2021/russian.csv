@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,15,Russian Grand Prix,2021-09-26,2021-09-26T12:00,GMT,17.7,72,0.1,14.2
+2021,15,Russian Grand Prix,2021-09-26,2021-09-26T13:00,GMT,17.6,73,0.1,13.6
+2021,15,Russian Grand Prix,2021-09-26,2021-09-26T14:00,GMT,17.0,78,0.2,12.1
+2021,15,Russian Grand Prix,2021-09-26,2021-09-26T15:00,GMT,16.3,82,0.1,9.8

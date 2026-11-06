@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,9,British Grand Prix,2012-07-08,2012-07-08T12:00,GMT,16.2,89,0.2,11.3
+2012,9,British Grand Prix,2012-07-08,2012-07-08T13:00,GMT,17.7,84,0.3,11.5
+2012,9,British Grand Prix,2012-07-08,2012-07-08T14:00,GMT,18.9,70,0.3,13.0
+2012,9,British Grand Prix,2012-07-08,2012-07-08T15:00,GMT,18.4,69,0.0,15.1

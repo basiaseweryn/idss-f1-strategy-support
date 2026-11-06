@@ -1,0 +1,13 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,1,5,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,2,3,Daniel Ricciardo,ricciardo,Red Bull,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,3,6,Valtteri Bottas,bottas,Mercedes,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,4,10,Carlos Sainz,sainz,Toro Rosso,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,5,12,Sergio Pérez,perez,Force India,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,6,11,Jolyon Palmer,jolyon_palmer,Renault,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,7,9,Stoffel Vandoorne,vandoorne,McLaren,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,8,18,Lance Stroll,stroll,Williams,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,9,15,Romain Grosjean,grosjean,Haas F1 Team,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,10,14,Esteban Ocon,ocon,Force India,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,11,17,Felipe Massa,massa,Williams,58,Finished
+2017,14,Singapore Grand Prix,2017-09-17,12:00:00Z,12,19,Pascal Wehrlein,wehrlein,Sauber,56,+2 Laps

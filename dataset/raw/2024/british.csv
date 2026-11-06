@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,1,2,Lewis Hamilton,Mercedes,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,2,4,Max Verstappen,Red Bull,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,3,3,Lando Norris,McLaren,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,4,5,Oscar Piastri,McLaren,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,5,7,Carlos Sainz,Ferrari,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,6,6,Nico Hülkenberg,Haas F1 Team,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,7,8,Lance Stroll,Aston Martin,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,8,10,Fernando Alonso,Aston Martin,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,9,9,Alexander Albon,Williams,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,10,13,Yuki Tsunoda,RB F1 Team,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,11,12,Logan Sargeant,Williams,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,12,17,Kevin Magnussen,Haas F1 Team,52,Finished
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,13,15,Daniel Ricciardo,RB F1 Team,51,Lapped
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,14,11,Charles Leclerc,Ferrari,51,Lapped
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,15,16,Valtteri Bottas,Sauber,51,Lapped
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,16,18,Esteban Ocon,Alpine F1 Team,50,Lapped
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,17,20,Sergio Pérez,Red Bull,50,Lapped
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,18,14,Guanyu Zhou,Sauber,50,Lapped
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,19,1,George Russell,Mercedes,33,Retired
+2024,12,British Grand Prix,2024-07-07,14:00:00Z,20,19,Pierre Gasly,Alpine F1 Team,0,Did not start

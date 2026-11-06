@@ -1,0 +1,21 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2018,8,French Grand Prix,stroll,1,1,16:15:46,26.576
+2018,8,French Grand Prix,sirotkin,1,1,16:15:55,26.273
+2018,8,French Grand Prix,vettel,1,1,16:15:56,32.612
+2018,8,French Grand Prix,alonso,1,1,16:15:56,25.789
+2018,8,French Grand Prix,bottas,1,1,16:16:38,27.955
+2018,8,French Grand Prix,max_verstappen,1,25,16:57:59,24.395
+2018,8,French Grand Prix,sainz,1,26,17:00:15,25.423
+2018,8,French Grand Prix,ricciardo,1,28,17:02:52,24.309
+2018,8,French Grand Prix,kevin_magnussen,1,28,17:03:31,25.419
+2018,8,French Grand Prix,leclerc,1,31,17:08:35,25.026
+2018,8,French Grand Prix,hamilton,1,33,17:10:41,24.310
+2018,8,French Grand Prix,raikkonen,1,34,17:12:38,24.289
+2018,8,French Grand Prix,grosjean,1,34,17:13:30,29.996
+2018,8,French Grand Prix,ericsson,1,35,17:15:27,24.295
+2018,8,French Grand Prix,hulkenberg,1,37,17:18:16,25.016
+2018,8,French Grand Prix,brendon_hartley,1,38,17:20:21,24.297
+2018,8,French Grand Prix,bottas,2,39,17:21:22,30.666
+2018,8,French Grand Prix,vettel,2,40,17:22:38,31.029
+2018,8,French Grand Prix,vandoorne,1,40,17:23:26,24.399
+2018,8,French Grand Prix,alonso,2,46,17:33:42,24.788

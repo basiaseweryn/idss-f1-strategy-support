@@ -1,0 +1,11 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,1,1,Michael Schumacher,Ferrari,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,2,2,Felipe Massa,Ferrari,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,3,3,Giancarlo Fisichella,Renault,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,4,22,Jarno Trulli,Toyota,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,5,5,Fernando Alonso,Renault,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,6,4,Rubens Barrichello,Honda,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,7,17,David Coulthard,Red Bull,72,+1 Lap
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,8,20,Vitantonio Liuzzi,Toro Rosso,72,+1 Lap
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,9,21,Nico Rosberg,Williams,72,+1 Lap
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,10,8,Ralf Schumacher,Toyota,62,+11 Laps

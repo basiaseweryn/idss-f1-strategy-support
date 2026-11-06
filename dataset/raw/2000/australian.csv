@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,1,Australian Grand Prix,2000-03-12,,1,3,Michael Schumacher,Ferrari,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,2,4,Rubens Barrichello,Ferrari,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,3,11,Ralf Schumacher,Williams,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,4,8,Jacques Villeneuve,BAR,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,5,9,Giancarlo Fisichella,Benetton,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,6,16,Ricardo Zonta,BAR,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,7,14,Alexander Wurz,Benetton,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,8,18,Marc Gené,Minardi,57,+1 Lap
+2000,1,Australian Grand Prix,2000-03-12,,9,15,Nick Heidfeld,Prost,56,+2 Laps
+2000,1,Australian Grand Prix,2000-03-12,,10,10,Mika Salo,Sauber,58,Disqualified
+2000,1,Australian Grand Prix,2000-03-12,,11,21,Jenson Button,Williams,46,Engine
+2000,1,Australian Grand Prix,2000-03-12,,12,19,Pedro Diniz,Sauber,41,Transmission
+2000,1,Australian Grand Prix,2000-03-12,,13,22,Gastón Mazzacane,Minardi,40,Gearbox
+2000,1,Australian Grand Prix,2000-03-12,,14,5,Heinz-Harald Frentzen,Jordan,39,Hydraulics
+2000,1,Australian Grand Prix,2000-03-12,,15,6,Jarno Trulli,Jordan,35,Engine
+2000,1,Australian Grand Prix,2000-03-12,,16,17,Jean Alesi,Prost,27,Hydraulics
+2000,1,Australian Grand Prix,2000-03-12,,17,1,Mika Häkkinen,McLaren,18,Engine
+2000,1,Australian Grand Prix,2000-03-12,,18,13,Jos Verstappen,Arrows,16,Suspension
+2000,1,Australian Grand Prix,2000-03-12,,19,2,David Coulthard,McLaren,11,Engine
+2000,1,Australian Grand Prix,2000-03-12,,20,12,Pedro de la Rosa,Arrows,6,Suspension
+2000,1,Australian Grand Prix,2000-03-12,,21,7,Eddie Irvine,Jaguar,6,Spun off
+2000,1,Australian Grand Prix,2000-03-12,,22,20,Johnny Herbert,Jaguar,1,Clutch

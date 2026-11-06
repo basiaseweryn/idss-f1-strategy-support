@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,1,7,Kimi Räikkönen,raikkonen,Lotus F1,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,2,5,Fernando Alonso,alonso,Ferrari,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,3,1,Sebastian Vettel,vettel,Red Bull,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,4,4,Felipe Massa,massa,Ferrari,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,5,3,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,6,2,Mark Webber,webber,Red Bull,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,7,12,Adrian Sutil,sutil,Force India,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,8,9,Paul di Resta,resta,Force India,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,9,10,Jenson Button,button,McLaren,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,10,8,Romain Grosjean,grosjean,Lotus F1,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,11,15,Sergio Pérez,perez,McLaren,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,12,13,Jean-Éric Vergne,vergne,Toro Rosso,58,Finished
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,13,18,Esteban Gutiérrez,gutierrez,Sauber,57,+1 Lap
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,14,16,Valtteri Bottas,bottas,Williams,57,+1 Lap
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,15,19,Jules Bianchi,jules_bianchi,Marussia,57,+1 Lap
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,16,22,Charles Pic,pic,Caterham,56,+2 Laps
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,17,20,Max Chilton,chilton,Marussia,56,+2 Laps
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,18,21,Giedo van der Garde,garde,Caterham,56,+2 Laps
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,19,14,Daniel Ricciardo,ricciardo,Toro Rosso,39,Hydraulics
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,20,6,Nico Rosberg,rosberg,Mercedes,26,Electrical
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,21,17,Pastor Maldonado,maldonado,Williams,24,Spun off
+2013,1,Australian Grand Prix,2013-03-17,06:00:00Z,22,11,Nico Hülkenberg,hulkenberg,Sauber,0,Fuel system

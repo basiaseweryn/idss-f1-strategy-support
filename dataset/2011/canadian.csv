@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,1,7,Jenson Button,button,McLaren,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,2,1,Sebastian Vettel,vettel,Red Bull,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,3,4,Mark Webber,webber,Red Bull,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,4,8,Michael Schumacher,michael_schumacher,Mercedes,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,5,10,Vitaly Petrov,petrov,Renault,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,6,3,Felipe Massa,massa,Ferrari,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,7,13,Kamui Kobayashi,kobayashi,Sauber,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,8,24,Jaime Alguersuari,alguersuari,Toro Rosso,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,9,16,Rubens Barrichello,barrichello,Williams,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,10,15,Sébastien Buemi,buemi,Toro Rosso,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,11,6,Nico Rosberg,rosberg,Mercedes,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,12,17,Pedro de la Rosa,rosa,Sauber,70,Finished
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,13,20,Vitantonio Liuzzi,liuzzi,HRT,69,+1 Lap
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,14,23,Jérôme d'Ambrosio,ambrosio,Virgin,69,+1 Lap
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,15,21,Timo Glock,glock,Virgin,69,+1 Lap
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,16,18,Jarno Trulli,trulli,Lotus,69,+1 Lap
+2011,7,Canadian Grand Prix,2011-06-12,17:00:00Z,17,22,Narain Karthikeyan,karthikeyan,HRT,69,+1 Lap

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,2,3,Sebastian Vettel,vettel,Red Bull,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,3,4,Mark Webber,webber,Red Bull,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,4,2,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,5,8,Adrian Sutil,sutil,Force India,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,6,9,Jenson Button,button,McLaren,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,7,6,Fernando Alonso,alonso,Ferrari,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,8,10,Jean-Éric Vergne,vergne,Toro Rosso,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,9,17,Paul di Resta,resta,Force India,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,10,5,Kimi Räikkönen,raikkonen,Lotus F1,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,11,11,Nico Hülkenberg,hulkenberg,Sauber,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,12,14,Valtteri Bottas,bottas,Williams,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,13,19,Esteban Gutiérrez,gutierrez,Sauber,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,14,22,Max Chilton,chilton,Marussia,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,15,15,Giedo van der Garde,garde,Caterham,78,Finished
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,16,7,Sergio Pérez,perez,McLaren,72,Suspension
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,17,13,Romain Grosjean,grosjean,Lotus F1,63,Collision
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,18,12,Daniel Ricciardo,ricciardo,Toro Rosso,61,Collision
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,19,20,Jules Bianchi,jules_bianchi,Marussia,58,Brakes
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,20,16,Pastor Maldonado,maldonado,Williams,44,Collision
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,21,21,Felipe Massa,massa,Ferrari,28,Accident
+2013,6,Monaco Grand Prix,2013-05-26,12:00:00Z,22,18,Charles Pic,pic,Caterham,7,Gearbox

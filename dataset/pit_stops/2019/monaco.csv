@@ -1,0 +1,24 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2019,6,Monaco Grand Prix,hulkenberg,1,9,15:24:59,25.532
+2019,6,Monaco Grand Prix,leclerc,1,9,15:25:11,25.964
+2019,6,Monaco Grand Prix,russell,1,10,15:26:35,26.165
+2019,6,Monaco Grand Prix,hamilton,1,11,15:27:03,24.266
+2019,6,Monaco Grand Prix,bottas,1,11,15:27:11,25.030
+2019,6,Monaco Grand Prix,vettel,1,11,15:27:12,24.483
+2019,6,Monaco Grand Prix,max_verstappen,1,11,15:27:12,24.011
+2019,6,Monaco Grand Prix,ricciardo,1,11,15:27:55,24.269
+2019,6,Monaco Grand Prix,kevin_magnussen,1,11,15:27:55,25.419
+2019,6,Monaco Grand Prix,perez,1,11,15:28:09,28.463
+2019,6,Monaco Grand Prix,bottas,2,12,15:29:18,24.776
+2019,6,Monaco Grand Prix,leclerc,2,16,15:36:31,25.705
+2019,6,Monaco Grand Prix,kubica,1,21,15:43:09,23.946
+2019,6,Monaco Grand Prix,gasly,1,27,15:50:18,24.161
+2019,6,Monaco Grand Prix,sainz,1,30,15:54:15,23.795
+2019,6,Monaco Grand Prix,kvyat,1,32,15:56:48,24.023
+2019,6,Monaco Grand Prix,stroll,1,39,16:06:35,24.591
+2019,6,Monaco Grand Prix,albon,1,40,16:07:15,25.062
+2019,6,Monaco Grand Prix,giovinazzi,1,44,16:13:29,35.651
+2019,6,Monaco Grand Prix,raikkonen,1,46,16:15:59,26.299
+2019,6,Monaco Grand Prix,norris,1,47,16:16:57,25.026
+2019,6,Monaco Grand Prix,grosjean,1,50,16:20:12,24.219
+2019,6,Monaco Grand Prix,gasly,2,62,16:35:42,23.858

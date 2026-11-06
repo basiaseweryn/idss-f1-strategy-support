@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,2,3,Sergio Pérez,perez,Red Bull,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,3,5,Lando Norris,norris,McLaren,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,4,11,George Russell,russell,Mercedes,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,5,7,Valtteri Bottas,bottas,Alfa Romeo,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,6,2,Charles Leclerc,leclerc,Ferrari,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,7,12,Yuki Tsunoda,tsunoda,AlphaTauri,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,8,13,Sebastian Vettel,vettel,Aston Martin,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,9,8,Kevin Magnussen,kevin_magnussen,Haas F1 Team,63,Finished
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,10,15,Lance Stroll,stroll,Aston Martin,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,11,18,Alexander Albon,albon,Williams,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,12,17,Pierre Gasly,gasly,AlphaTauri,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,13,14,Lewis Hamilton,hamilton,Mercedes,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,14,16,Esteban Ocon,ocon,Alpine F1 Team,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,15,0,Guanyu Zhou,zhou,Alfa Romeo,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,16,19,Nicholas Latifi,latifi,Williams,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,17,10,Mick Schumacher,mick_schumacher,Haas F1 Team,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,18,6,Daniel Ricciardo,ricciardo,McLaren,62,+1 Lap
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,19,9,Fernando Alonso,alonso,Alpine F1 Team,6,Collision damage
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00Z,20,4,Carlos Sainz,sainz,Ferrari,0,Collision

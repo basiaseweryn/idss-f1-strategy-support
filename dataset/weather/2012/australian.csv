@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,1,Australian Grand Prix,2012-03-18,2012-03-18T06:00,GMT,21.4,54,0.0,15.5
+2012,1,Australian Grand Prix,2012-03-18,2012-03-18T07:00,GMT,21.2,55,0.0,15.6
+2012,1,Australian Grand Prix,2012-03-18,2012-03-18T08:00,GMT,20.2,60,0.0,14.1
+2012,1,Australian Grand Prix,2012-03-18,2012-03-18T09:00,GMT,18.7,67,0.0,13.3

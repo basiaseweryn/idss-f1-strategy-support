@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,1,2,Sebastian Vettel,vettel,Ferrari,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,3,3,Kimi Räikkönen,raikkonen,Ferrari,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,4,4,Valtteri Bottas,bottas,Mercedes,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,5,6,Daniel Ricciardo,ricciardo,Red Bull,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,6,11,Nico Hülkenberg,hulkenberg,Renault,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,7,10,Esteban Ocon,ocon,Force India,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,8,13,Fernando Alonso,alonso,McLaren,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,9,7,Kevin Magnussen,kevin_magnussen,Haas F1 Team,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,10,12,Sergio Pérez,perez,Force India,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,11,17,Stoffel Vandoorne,vandoorne,McLaren,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,12,19,Lance Stroll,stroll,Williams,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,13,14,Pierre Gasly,gasly,Toro Rosso,52,Finished
+2018,10,British Grand Prix,2018-07-08,13:10:00Z,14,18,Sergey Sirotkin,sirotkin,Williams,52,Finished

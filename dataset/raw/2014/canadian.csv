@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,1,6,Daniel Ricciardo,ricciardo,Red Bull,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,2,1,Nico Rosberg,rosberg,Mercedes,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,3,3,Sebastian Vettel,vettel,Red Bull,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,4,9,Jenson Button,button,McLaren,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,5,11,Nico Hülkenberg,hulkenberg,Force India,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,6,7,Fernando Alonso,alonso,Ferrari,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,7,4,Valtteri Bottas,bottas,Williams,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,8,8,Jean-Éric Vergne,vergne,Toro Rosso,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,9,12,Kevin Magnussen,kevin_magnussen,McLaren,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,10,10,Kimi Räikkönen,raikkonen,Ferrari,70,Finished
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,11,13,Sergio Pérez,perez,Force India,69,Collision
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,12,5,Felipe Massa,massa,Williams,69,Collision
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,13,16,Adrian Sutil,sutil,Sauber,69,+1 Lap
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,14,22,Esteban Gutiérrez,gutierrez,Sauber,64,ERS
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,15,14,Romain Grosjean,grosjean,Lotus F1,59,Rear wing
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,16,15,Daniil Kvyat,kvyat,Toro Rosso,47,Drivetrain
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,17,2,Lewis Hamilton,hamilton,Mercedes,46,Brakes
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,18,21,Kamui Kobayashi,kobayashi,Caterham,23,Suspension
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,19,17,Pastor Maldonado,maldonado,Lotus F1,21,Power Unit
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,20,20,Marcus Ericsson,ericsson,Caterham,7,Turbo
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,21,18,Max Chilton,chilton,Marussia,0,Collision
+2014,7,Canadian Grand Prix,2014-06-08,18:00:00Z,22,19,Jules Bianchi,jules_bianchi,Marussia,0,Collision

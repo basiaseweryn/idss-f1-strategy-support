@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,18,Brazilian Grand Prix,2015-11-15,2015-11-15T16:00,GMT,24.1,84,0.0,8.7
+2015,18,Brazilian Grand Prix,2015-11-15,2015-11-15T17:00,GMT,23.1,90,0.0,10.2
+2015,18,Brazilian Grand Prix,2015-11-15,2015-11-15T18:00,GMT,22.5,92,0.2,11.0
+2015,18,Brazilian Grand Prix,2015-11-15,2015-11-15T19:00,GMT,22.1,93,0.1,14.2

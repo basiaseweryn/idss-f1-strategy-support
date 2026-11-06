@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,3,4,Alexander Albon,albon,Red Bull,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,4,9,Lando Norris,norris,McLaren,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,5,15,Carlos Sainz,sainz,McLaren,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,6,8,Pierre Gasly,gasly,AlphaTauri,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,7,6,Daniel Ricciardo,ricciardo,Renault,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,8,2,Valtteri Bottas,bottas,Mercedes,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,9,7,Esteban Ocon,ocon,Renault,57,Finished
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,10,12,Charles Leclerc,leclerc,Ferrari,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,11,10,Daniil Kvyat,kvyat,AlphaTauri,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,12,14,George Russell,russell,Williams,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,13,11,Sebastian Vettel,vettel,Ferrari,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,14,20,Nicholas Latifi,latifi,Williams,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,15,17,Kimi Räikkönen,raikkonen,Alfa Romeo,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,16,16,Antonio Giovinazzi,giovinazzi,Alfa Romeo,56,+1 Lap
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00Z,17,18,Kevin Magnussen,kevin_magnussen,Haas F1 Team,56,+1 Lap

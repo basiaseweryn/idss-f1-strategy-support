@@ -1,0 +1,24 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,1,2,Jenson Button,button,McLaren,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,2,5,Fernando Alonso,alonso,Ferrari,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,3,1,Sebastian Vettel,vettel,Red Bull,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,4,6,Mark Webber,webber,Red Bull,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,5,3,Lewis Hamilton,hamilton,McLaren,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,6,8,Michael Schumacher,michael_schumacher,Mercedes,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,7,4,Felipe Massa,massa,Ferrari,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,8,17,Sergio Pérez,perez,Sauber,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,9,10,Vitaly Petrov,petrov,Renault,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,10,23,Nico Rosberg,rosberg,Mercedes,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,11,11,Adrian Sutil,sutil,Force India,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,12,12,Paul di Resta,resta,Force India,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,13,7,Kamui Kobayashi,kobayashi,Sauber,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,14,14,Pastor Maldonado,maldonado,Williams,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,15,16,Jaime Alguersuari,alguersuari,Toro Rosso,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,16,9,Bruno Senna,bruno_senna,Renault,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,17,13,Rubens Barrichello,barrichello,Williams,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,18,18,Heikki Kovalainen,kovalainen,Lotus,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,19,19,Jarno Trulli,trulli,Lotus,53,Finished
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,20,21,Timo Glock,glock,Virgin,51,+2 Laps
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,21,20,Jérôme d'Ambrosio,ambrosio,Virgin,51,+2 Laps
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,22,22,Daniel Ricciardo,ricciardo,HRT,51,+2 Laps
+2011,15,Japanese Grand Prix,2011-10-09,06:00:00Z,23,24,Vitantonio Liuzzi,liuzzi,HRT,50,+3 Laps

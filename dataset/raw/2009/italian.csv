@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,1,5,Rubens Barrichello,Brawn,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,2,6,Jenson Button,Brawn,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,3,3,Kimi Räikkönen,Ferrari,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,4,2,Adrian Sutil,Force India,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,5,8,Fernando Alonso,Renault,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,6,4,Heikki Kovalainen,McLaren,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,7,15,Nick Heidfeld,BMW Sauber,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,8,9,Sebastian Vettel,Red Bull,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,9,14,Giancarlo Fisichella,Ferrari,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,10,17,Kazuki Nakajima,Williams,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,11,16,Timo Glock,Toyota,53,Finished
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,12,1,Lewis Hamilton,McLaren,52,Accident
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,13,19,Sébastien Buemi,Toro Rosso,52,+1 Lap
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,14,11,Jarno Trulli,Toyota,52,+1 Lap
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,15,12,Romain Grosjean,Renault,52,+1 Lap
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,16,18,Nico Rosberg,Williams,51,+2 Laps
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,17,7,Vitantonio Liuzzi,Force India,22,Transmission
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,18,20,Jaime Alguersuari,Toro Rosso,19,Retired
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,19,13,Robert Kubica,BMW Sauber,15,Oil leak
+2009,13,Italian Grand Prix,2009-09-13,12:00:00Z,20,10,Mark Webber,Red Bull,0,Collision

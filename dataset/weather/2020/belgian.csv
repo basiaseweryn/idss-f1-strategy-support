@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,7,Belgian Grand Prix,2020-08-30,2020-08-30T13:00,GMT,16.8,67,0.3,12.4
+2020,7,Belgian Grand Prix,2020-08-30,2020-08-30T14:00,GMT,17.0,66,0.1,12.9
+2020,7,Belgian Grand Prix,2020-08-30,2020-08-30T15:00,GMT,16.8,68,0.0,15.5
+2020,7,Belgian Grand Prix,2020-08-30,2020-08-30T16:00,GMT,14.7,85,0.9,16.6

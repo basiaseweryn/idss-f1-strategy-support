@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,2,4,Kimi Räikkönen,raikkonen,Ferrari,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,3,3,Nico Rosberg,rosberg,Mercedes,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,4,5,Valtteri Bottas,bottas,Williams,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,5,2,Sebastian Vettel,vettel,Ferrari,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,6,7,Daniel Ricciardo,ricciardo,Red Bull,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,7,10,Romain Grosjean,grosjean,Lotus F1,57,Finished
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,8,11,Sergio Pérez,perez,Force India,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,9,17,Daniil Kvyat,kvyat,Red Bull,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,10,6,Felipe Massa,massa,Williams,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,11,14,Fernando Alonso,alonso,McLaren,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,12,12,Felipe Nasr,nasr,Sauber,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,13,8,Nico Hülkenberg,hulkenberg,Force India,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,14,13,Marcus Ericsson,ericsson,Sauber,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,15,16,Pastor Maldonado,maldonado,Lotus F1,56,+1 Lap
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,16,18,Will Stevens,stevens,Manor Marussia,55,+2 Laps
+2015,4,Bahrain Grand Prix,2015-04-19,15:00:00Z,17,19,Roberto Merhi,merhi,Manor Marussia,54,+3 Laps

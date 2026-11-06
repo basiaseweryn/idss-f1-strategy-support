@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,8,French Grand Prix,2018-06-24,2018-06-24T14:00,GMT,22.1,54,0.0,6.6
+2018,8,French Grand Prix,2018-06-24,2018-06-24T15:00,GMT,22.5,53,0.0,4.6
+2018,8,French Grand Prix,2018-06-24,2018-06-24T16:00,GMT,22.0,54,0.0,1.1
+2018,8,French Grand Prix,2018-06-24,2018-06-24T17:00,GMT,21.4,57,0.0,2.6

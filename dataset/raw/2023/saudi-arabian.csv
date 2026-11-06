@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,1,1,Sergio Pérez,perez,Red Bull,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,2,15,Max Verstappen,max_verstappen,Red Bull,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,3,2,Fernando Alonso,alonso,Aston Martin,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,4,3,George Russell,russell,Mercedes,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,5,7,Lewis Hamilton,hamilton,Mercedes,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,6,4,Carlos Sainz,sainz,Ferrari,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,7,12,Charles Leclerc,leclerc,Ferrari,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,8,6,Esteban Ocon,ocon,Alpine F1 Team,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,9,9,Pierre Gasly,gasly,Alpine F1 Team,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,10,13,Kevin Magnussen,kevin_magnussen,Haas F1 Team,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,11,16,Yuki Tsunoda,tsunoda,AlphaTauri,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,12,10,Nico Hülkenberg,hulkenberg,Haas F1 Team,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,13,11,Guanyu Zhou,zhou,Alfa Romeo,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,14,18,Nyck de Vries,de_vries,AlphaTauri,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,15,8,Oscar Piastri,piastri,McLaren,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,16,20,Logan Sargeant,sargeant,Williams,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,17,19,Lando Norris,norris,McLaren,50,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,18,14,Valtteri Bottas,bottas,Alfa Romeo,49,Lapped
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,19,17,Alexander Albon,albon,Williams,27,Retired
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00Z,20,5,Lance Stroll,stroll,Aston Martin,16,Retired

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,19,Brazilian Grand Prix,2011-11-27,2011-11-27T16:00,GMT,21.9,92,2.0,13.0
+2011,19,Brazilian Grand Prix,2011-11-27,2011-11-27T17:00,GMT,22.0,93,1.4,13.5
+2011,19,Brazilian Grand Prix,2011-11-27,2011-11-27T18:00,GMT,20.7,91,1.8,13.0
+2011,19,Brazilian Grand Prix,2011-11-27,2011-11-27T19:00,GMT,20.8,91,0.3,12.4

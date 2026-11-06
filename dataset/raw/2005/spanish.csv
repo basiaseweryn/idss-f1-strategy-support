@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,1,1,Kimi Räikkönen,McLaren,66,Finished
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,2,3,Fernando Alonso,Renault,66,Finished
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,3,5,Jarno Trulli,Toyota,66,Finished
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,4,4,Ralf Schumacher,Toyota,66,Finished
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,5,6,Giancarlo Fisichella,Renault,66,Finished
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,6,2,Mark Webber,Williams,66,Finished
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,7,7,Juan Pablo Montoya,McLaren,65,+1 Lap
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,8,9,David Coulthard,Red Bull,65,+1 Lap
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,9,16,Rubens Barrichello,Ferrari,65,+1 Lap
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,10,17,Nick Heidfeld,Williams,65,+1 Lap
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,11,10,Felipe Massa,Sauber,63,Wheel rim
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,12,18,Tiago Monteiro,Jordan,63,+3 Laps
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,13,13,Narain Karthikeyan,Jordan,63,+3 Laps
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,14,12,Jacques Villeneuve,Sauber,51,Engine
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,15,8,Michael Schumacher,Ferrari,46,Puncture
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,16,14,Christijan Albers,Minardi,19,Gearbox
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,17,15,Patrick Friesacher,Minardi,11,Spun off
+2005,5,Spanish Grand Prix,2005-05-08,14:00:00Z,18,11,Vitantonio Liuzzi,Red Bull,9,Spun off

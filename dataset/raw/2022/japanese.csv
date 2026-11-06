@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,2,4,Sergio Pérez,perez,Red Bull,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,3,2,Charles Leclerc,leclerc,Ferrari,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,4,5,Esteban Ocon,ocon,Alpine F1 Team,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,5,6,Lewis Hamilton,hamilton,Mercedes,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,6,9,Sebastian Vettel,vettel,Aston Martin,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,7,7,Fernando Alonso,alonso,Alpine F1 Team,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,8,8,George Russell,russell,Mercedes,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,9,20,Nicholas Latifi,latifi,Williams,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,10,10,Lando Norris,norris,McLaren,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,11,11,Daniel Ricciardo,ricciardo,McLaren,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,12,19,Lance Stroll,stroll,Aston Martin,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,13,13,Yuki Tsunoda,tsunoda,AlphaTauri,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,14,18,Kevin Magnussen,kevin_magnussen,Haas F1 Team,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,15,12,Valtteri Bottas,bottas,Alfa Romeo,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,16,14,Guanyu Zhou,zhou,Alfa Romeo,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,17,15,Mick Schumacher,mick_schumacher,Haas F1 Team,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,18,17,Pierre Gasly,gasly,AlphaTauri,28,Finished
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,19,3,Carlos Sainz,sainz,Ferrari,0,Accident
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00Z,20,16,Alexander Albon,albon,Williams,0,Hydraulics

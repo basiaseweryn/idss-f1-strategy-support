@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,1,2,Michael Schumacher,Ferrari,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,2,3,Felipe Massa,Ferrari,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,3,1,Kimi Räikkönen,McLaren,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,4,4,Jenson Button,Honda,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,5,7,Fernando Alonso,Renault,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,6,5,Giancarlo Fisichella,Renault,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,7,20,Jarno Trulli,Toyota,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,8,12,Christian Klien,Red Bull,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,9,8,Ralf Schumacher,Toyota,67,Finished
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,10,16,Vitantonio Liuzzi,Toro Rosso,66,+1 Lap
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,11,10,David Coulthard,Red Bull,66,+1 Lap
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,12,19,Scott Speed,Toro Rosso,66,+1 Lap
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,13,11,Mark Webber,Williams,59,Water leak
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,14,17,Takuma Sato,Super Aguri,38,Gearbox
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,15,13,Jacques Villeneuve,BMW Sauber,30,Accident
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,16,6,Rubens Barrichello,Honda,18,Engine
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,17,15,Nick Heidfeld,BMW Sauber,9,Brakes
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,18,9,Pedro de la Rosa,McLaren,2,Fuel pump
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,19,22,Sakon Yamamoto,Super Aguri,1,Driveshaft
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,20,14,Nico Rosberg,Williams,0,Accident
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,21,21,Christijan Albers,MF1,66,Disqualified
+2006,12,German Grand Prix,2006-07-30,14:00:00Z,22,18,Tiago Monteiro,MF1,66,Disqualified

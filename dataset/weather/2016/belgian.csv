@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,13,Belgian Grand Prix,2016-08-28,2016-08-28T12:00,GMT,24.7,69,0.0,20.3
+2016,13,Belgian Grand Prix,2016-08-28,2016-08-28T13:00,GMT,24.5,67,0.0,19.1
+2016,13,Belgian Grand Prix,2016-08-28,2016-08-28T14:00,GMT,23.8,65,0.0,20.3
+2016,13,Belgian Grand Prix,2016-08-28,2016-08-28T15:00,GMT,23.2,64,0.0,20.3

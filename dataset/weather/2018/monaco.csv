@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,6,Monaco Grand Prix,2018-05-27,2018-05-27T13:00,GMT,25.3,71,0.3,16.5
+2018,6,Monaco Grand Prix,2018-05-27,2018-05-27T14:00,GMT,25.8,65,0.0,11.3
+2018,6,Monaco Grand Prix,2018-05-27,2018-05-27T15:00,GMT,25.2,67,0.1,6.6
+2018,6,Monaco Grand Prix,2018-05-27,2018-05-27T16:00,GMT,24.9,70,0.0,7.0

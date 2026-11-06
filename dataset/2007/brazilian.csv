@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,1,3,Kimi Räikkönen,Ferrari,71,Finished
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,2,1,Felipe Massa,Ferrari,71,Finished
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,3,4,Fernando Alonso,McLaren,71,Finished
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,4,10,Nico Rosberg,Williams,71,Finished
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,5,7,Robert Kubica,BMW Sauber,71,Finished
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,6,6,Nick Heidfeld,BMW Sauber,71,Finished
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,7,2,Lewis Hamilton,McLaren,70,+1 Lap
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,8,8,Jarno Trulli,Toyota,70,+1 Lap
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,9,9,David Coulthard,Red Bull,70,+1 Lap
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,10,19,Kazuki Nakajima,Williams,70,+1 Lap
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,11,15,Ralf Schumacher,Toyota,70,+1 Lap
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,12,18,Takuma Sato,Super Aguri,69,+2 Laps
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,13,14,Vitantonio Liuzzi,Toro Rosso,69,+2 Laps
+2007,17,Brazilian Grand Prix,2007-10-21,16:00:00Z,14,20,Anthony Davidson,Super Aguri,68,+3 Laps

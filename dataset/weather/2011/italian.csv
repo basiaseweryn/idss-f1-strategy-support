@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,13,Italian Grand Prix,2011-09-11,2011-09-11T12:00,GMT,25.2,68,0.0,6.5
+2011,13,Italian Grand Prix,2011-09-11,2011-09-11T13:00,GMT,25.7,65,0.0,6.6
+2011,13,Italian Grand Prix,2011-09-11,2011-09-11T14:00,GMT,26.1,62,0.0,5.8
+2011,13,Italian Grand Prix,2011-09-11,2011-09-11T15:00,GMT,26.0,61,0.0,4.0

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,1,Bahrain Grand Prix,2006-03-12,2006-03-12T14:00,GMT,19.8,50,0.0,24.6,348,1012.9
+2006,1,Bahrain Grand Prix,2006-03-12,2006-03-12T15:00,GMT,19.4,51,0.0,25.0,345,1012.9
+2006,1,Bahrain Grand Prix,2006-03-12,2006-03-12T16:00,GMT,19.0,52,0.0,25.8,341,1013.3
+2006,1,Bahrain Grand Prix,2006-03-12,2006-03-12T17:00,GMT,18.8,52,0.0,26.0,338,1013.8

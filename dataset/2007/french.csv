@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,1,3,Kimi Räikkönen,Ferrari,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,2,1,Felipe Massa,Ferrari,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,3,2,Lewis Hamilton,McLaren,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,4,4,Robert Kubica,BMW Sauber,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,5,7,Nick Heidfeld,BMW Sauber,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,6,5,Giancarlo Fisichella,Renault,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,7,10,Fernando Alonso,McLaren,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,8,12,Jenson Button,Honda,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,9,9,Nico Rosberg,Williams,70,Finished
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,10,11,Ralf Schumacher,Toyota,69,+1 Lap
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,11,13,Rubens Barrichello,Honda,69,+1 Lap
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,12,14,Mark Webber,Red Bull,69,+1 Lap
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,13,16,David Coulthard,Red Bull,69,+1 Lap
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,14,18,Alexander Wurz,Williams,69,+1 Lap
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,15,6,Heikki Kovalainen,Renault,69,+1 Lap
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,16,22,Takuma Sato,Super Aguri,68,+2 Laps
+2007,8,French Grand Prix,2007-07-01,12:00:00Z,17,21,Adrian Sutil,Spyker,68,+2 Laps

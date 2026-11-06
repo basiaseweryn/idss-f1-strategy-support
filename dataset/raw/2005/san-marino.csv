@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,1,2,Fernando Alonso,Renault,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,2,13,Michael Schumacher,Ferrari,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,3,7,Alexander Wurz,McLaren,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,4,11,Jacques Villeneuve,Sauber,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,5,5,Jarno Trulli,Toyota,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,6,8,Nick Heidfeld,Williams,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,7,4,Mark Webber,Williams,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,8,15,Vitantonio Liuzzi,Red Bull,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,9,10,Ralf Schumacher,Toyota,62,Finished
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,10,18,Felipe Massa,Sauber,61,+1 Lap
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,11,14,David Coulthard,Red Bull,61,+1 Lap
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,12,16,Narain Karthikeyan,Jordan,61,+1 Lap
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,13,17,Tiago Monteiro,Jordan,60,+2 Laps
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,14,20,Christijan Albers,Minardi,20,Hydraulics
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,15,9,Rubens Barrichello,Ferrari,18,Electrical
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,16,1,Kimi Räikkönen,McLaren,9,Driveshaft
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,17,19,Patrick Friesacher,Minardi,8,Clutch
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,18,12,Giancarlo Fisichella,Renault,5,Accident
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,19,3,Jenson Button,BAR,62,Disqualified
+2005,4,San Marino Grand Prix,2005-04-24,14:00:00Z,20,6,Takuma Sato,BAR,62,Disqualified

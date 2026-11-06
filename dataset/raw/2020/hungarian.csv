@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,2,7,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,3,2,Valtteri Bottas,bottas,Mercedes,70,Finished
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,4,3,Lance Stroll,stroll,Racing Point,70,Finished
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,5,13,Alexander Albon,albon,Red Bull,70,Finished
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,6,5,Sebastian Vettel,vettel,Ferrari,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,7,4,Sergio Pérez,perez,Racing Point,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,8,11,Daniel Ricciardo,ricciardo,Renault,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,9,9,Carlos Sainz,sainz,McLaren,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,10,0,Kevin Magnussen,kevin_magnussen,Haas F1 Team,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,11,6,Charles Leclerc,leclerc,Ferrari,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,12,17,Daniil Kvyat,kvyat,AlphaTauri,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,13,8,Lando Norris,norris,McLaren,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,14,14,Esteban Ocon,ocon,Renault,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,15,20,Kimi Räikkönen,raikkonen,Alfa Romeo,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,16,0,Romain Grosjean,grosjean,Haas F1 Team,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,17,19,Antonio Giovinazzi,giovinazzi,Alfa Romeo,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,18,12,George Russell,russell,Williams,69,+1 Lap
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,19,15,Nicholas Latifi,latifi,Williams,65,+5 Laps
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00Z,20,10,Pierre Gasly,gasly,AlphaTauri,15,Engine

@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,1,2,Nico Rosberg,rosberg,Mercedes,57,Finished
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,2,4,Kimi Räikkönen,raikkonen,Ferrari,57,Finished
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,3,1,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,4,5,Daniel Ricciardo,ricciardo,Red Bull,57,Finished
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,5,9,Romain Grosjean,grosjean,Haas F1 Team,57,Finished
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,6,10,Max Verstappen,max_verstappen,Toro Rosso,57,Finished
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,7,15,Daniil Kvyat,kvyat,Red Bull,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,8,7,Felipe Massa,massa,Williams,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,9,6,Valtteri Bottas,bottas,Williams,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,10,12,Stoffel Vandoorne,vandoorne,McLaren,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,11,22,Kevin Magnussen,kevin_magnussen,Renault,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,12,17,Marcus Ericsson,ericsson,Sauber,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,13,16,Pascal Wehrlein,wehrlein,Manor Marussia,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,14,21,Felipe Nasr,nasr,Sauber,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,15,8,Nico Hülkenberg,hulkenberg,Force India,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,16,18,Sergio Pérez,perez,Force India,56,+1 Lap
+2016,2,Bahrain Grand Prix,2016-04-03,15:00:00Z,17,20,Rio Haryanto,haryanto,Manor Marussia,56,+1 Lap

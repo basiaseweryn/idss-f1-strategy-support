@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,2,2,Sebastian Vettel,vettel,Ferrari,66,Finished
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,3,6,Daniel Ricciardo,ricciardo,Red Bull,66,Finished
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,4,8,Sergio Pérez,perez,Force India,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,5,10,Esteban Ocon,ocon,Force India,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,6,13,Nico Hülkenberg,hulkenberg,Renault,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,7,12,Carlos Sainz,sainz,Toro Rosso,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,8,15,Pascal Wehrlein,wehrlein,Sauber,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,9,19,Daniil Kvyat,kvyat,Toro Rosso,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,10,14,Romain Grosjean,grosjean,Haas F1 Team,65,+1 Lap
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,11,16,Marcus Ericsson,ericsson,Sauber,64,+2 Laps
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,12,7,Fernando Alonso,alonso,McLaren,64,+2 Laps
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,13,9,Felipe Massa,massa,Williams,64,+2 Laps
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,14,11,Kevin Magnussen,kevin_magnussen,Haas F1 Team,64,+2 Laps
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,15,17,Jolyon Palmer,jolyon_palmer,Renault,64,+2 Laps
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,16,18,Lance Stroll,stroll,Williams,64,+2 Laps
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,17,3,Valtteri Bottas,bottas,Mercedes,38,Power Unit
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,18,20,Stoffel Vandoorne,vandoorne,McLaren,32,Collision
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,19,5,Max Verstappen,max_verstappen,Red Bull,1,Collision damage
+2017,5,Spanish Grand Prix,2017-05-14,12:00:00Z,20,4,Kimi Räikkönen,raikkonen,Ferrari,0,Collision damage

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,1,1,Valtteri Bottas,bottas,Mercedes,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,3,3,Sebastian Vettel,vettel,Ferrari,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,4,5,Kimi Räikkönen,raikkonen,Ferrari,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,5,6,Max Verstappen,max_verstappen,Red Bull,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,6,7,Nico Hülkenberg,hulkenberg,Renault,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,7,8,Sergio Pérez,perez,Force India,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,8,9,Esteban Ocon,ocon,Force India,55,Finished
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,9,11,Fernando Alonso,alonso,McLaren,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,10,10,Felipe Massa,massa,Williams,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,11,16,Romain Grosjean,grosjean,Haas F1 Team,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,12,13,Stoffel Vandoorne,vandoorne,McLaren,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,13,14,Kevin Magnussen,kevin_magnussen,Haas F1 Team,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,14,18,Pascal Wehrlein,wehrlein,Sauber,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,15,20,Brendon Hartley,brendon_hartley,Toro Rosso,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,16,17,Pierre Gasly,gasly,Toro Rosso,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,17,19,Marcus Ericsson,ericsson,Sauber,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,18,15,Lance Stroll,stroll,Williams,54,+1 Lap
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,19,12,Carlos Sainz,sainz,Renault,31,Wheel
+2017,20,Abu Dhabi Grand Prix,2017-11-26,13:00:00Z,20,4,Daniel Ricciardo,ricciardo,Red Bull,20,Hydraulics

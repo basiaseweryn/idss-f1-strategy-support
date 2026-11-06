@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,1,2,Daniel Ricciardo,ricciardo,McLaren,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,2,3,Lando Norris,norris,McLaren,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,3,19,Valtteri Bottas,bottas,Mercedes,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,4,5,Charles Leclerc,leclerc,Ferrari,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,5,8,Sergio Pérez,perez,Red Bull,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,6,6,Carlos Sainz,sainz,Ferrari,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,7,9,Lance Stroll,stroll,Aston Martin,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,8,10,Fernando Alonso,alonso,Alpine F1 Team,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,9,14,George Russell,russell,Williams,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,10,12,Esteban Ocon,ocon,Alpine F1 Team,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,11,13,Nicholas Latifi,latifi,Williams,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,12,11,Sebastian Vettel,vettel,Aston Martin,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,13,7,Antonio Giovinazzi,giovinazzi,Alfa Romeo,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,14,17,Robert Kubica,kubica,Alfa Romeo,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,15,18,Mick Schumacher,mick_schumacher,Haas F1 Team,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,16,16,Nikita Mazepin,mazepin,Haas F1 Team,41,Power Unit
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,17,4,Lewis Hamilton,hamilton,Mercedes,25,Collision
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,18,1,Max Verstappen,max_verstappen,Red Bull,25,Collision
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,19,0,Pierre Gasly,gasly,AlphaTauri,3,Suspension
+2021,14,Italian Grand Prix,2021-09-12,13:00:00Z,20,0,Yuki Tsunoda,tsunoda,AlphaTauri,0,Brakes

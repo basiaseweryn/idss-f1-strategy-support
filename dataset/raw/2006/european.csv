@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,1,2,Michael Schumacher,Ferrari,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,2,1,Fernando Alonso,Renault,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,3,3,Felipe Massa,Ferrari,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,4,5,Kimi Räikkönen,McLaren,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,5,4,Rubens Barrichello,Honda,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,6,11,Giancarlo Fisichella,Renault,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,7,22,Nico Rosberg,Williams,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,8,9,Jacques Villeneuve,BMW Sauber,60,Finished
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,9,7,Jarno Trulli,Toyota,59,+1 Lap
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,10,13,Nick Heidfeld,BMW Sauber,59,+1 Lap
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,11,17,Scott Speed,Toro Rosso,59,+1 Lap
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,12,18,Tiago Monteiro,MF1,59,+1 Lap
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,13,16,Christijan Albers,MF1,59,+1 Lap
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,14,10,Ralf Schumacher,Toyota,52,Engine
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,15,8,Juan Pablo Montoya,McLaren,52,Engine
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,16,20,Takuma Sato,Super Aguri,45,Hydraulics
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,17,21,Franck Montagny,Super Aguri,29,Hydraulics
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,18,6,Jenson Button,Honda,28,Engine
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,19,15,Christian Klien,Red Bull,28,Gearbox
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,20,19,Mark Webber,Williams,12,Hydraulics
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,21,12,David Coulthard,Red Bull,2,Accident
+2006,5,European Grand Prix,2006-05-07,14:00:00Z,22,14,Vitantonio Liuzzi,Toro Rosso,0,Accident

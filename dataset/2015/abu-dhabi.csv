@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,3,3,Kimi Räikkönen,raikkonen,Ferrari,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,4,15,Sebastian Vettel,vettel,Ferrari,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,5,4,Sergio Pérez,perez,Force India,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,6,5,Daniel Ricciardo,ricciardo,Red Bull,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,7,7,Nico Hülkenberg,hulkenberg,Force India,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,8,8,Felipe Massa,massa,Williams,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,9,18,Romain Grosjean,grosjean,Lotus F1,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,10,9,Daniil Kvyat,kvyat,Red Bull,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,11,10,Carlos Sainz,sainz,Toro Rosso,55,Finished
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,12,12,Jenson Button,button,McLaren,54,+1 Lap
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,13,6,Valtteri Bottas,bottas,Williams,54,+1 Lap
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,14,17,Marcus Ericsson,ericsson,Sauber,54,+1 Lap
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,15,14,Felipe Nasr,nasr,Sauber,54,+1 Lap
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,16,11,Max Verstappen,max_verstappen,Toro Rosso,54,+1 Lap
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,17,16,Fernando Alonso,alonso,McLaren,53,+2 Laps
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,18,19,Will Stevens,stevens,Manor Marussia,53,+2 Laps
+2015,19,Abu Dhabi Grand Prix,2015-11-29,13:00:00Z,19,20,Roberto Merhi,merhi,Manor Marussia,52,+3 Laps

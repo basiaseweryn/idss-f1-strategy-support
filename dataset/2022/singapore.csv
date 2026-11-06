@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,1,2,Sergio Pérez,Red Bull,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,2,1,Charles Leclerc,Ferrari,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,3,4,Carlos Sainz,Ferrari,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,4,6,Lando Norris,McLaren,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,5,16,Daniel Ricciardo,McLaren,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,6,11,Lance Stroll,Aston Martin,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,7,8,Max Verstappen,Red Bull,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,8,13,Sebastian Vettel,Aston Martin,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,9,3,Lewis Hamilton,Mercedes,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,10,7,Pierre Gasly,AlphaTauri,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,11,15,Valtteri Bottas,Alfa Romeo,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,12,9,Kevin Magnussen,Haas F1 Team,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,13,12,Mick Schumacher,Haas F1 Team,58,+1 Lap
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,14,0,George Russell,Mercedes,57,+2 Laps

@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,1,1,Sebastian Vettel,vettel,Red Bull,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,2,4,Jenson Button,button,McLaren,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,3,3,Fernando Alonso,alonso,Ferrari,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,4,2,Mark Webber,webber,Red Bull,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,5,11,Michael Schumacher,michael_schumacher,Mercedes,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,6,7,Nico Rosberg,rosberg,Mercedes,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,7,5,Lewis Hamilton,hamilton,McLaren,60,Finished
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,8,10,Jaime Alguersuari,alguersuari,Toro Rosso,59,+1 Lap
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,9,8,Adrian Sutil,sutil,Force India,59,+1 Lap
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,10,20,Sergio Pérez,perez,Sauber,59,+1 Lap
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,11,16,Vitaly Petrov,petrov,Renault,59,+1 Lap
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,12,14,Bruno Senna,bruno_senna,Renault,59,+1 Lap
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,13,12,Paul di Resta,resta,Force India,59,+1 Lap
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,14,18,Heikki Kovalainen,kovalainen,Lotus,58,+2 Laps
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,15,15,Rubens Barrichello,barrichello,Williams,58,+2 Laps
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,16,21,Jérôme d'Ambrosio,ambrosio,Virgin,57,+3 Laps
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,17,24,Narain Karthikeyan,karthikeyan,HRT,57,+3 Laps
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,18,23,Daniel Ricciardo,ricciardo,HRT,57,+3 Laps
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,19,19,Jarno Trulli,trulli,Lotus,55,+5 Laps
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,20,6,Felipe Massa,massa,Ferrari,32,Suspension
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,21,9,Sébastien Buemi,buemi,Toro Rosso,24,Engine
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,22,13,Pastor Maldonado,maldonado,Williams,12,Gearbox
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,23,22,Timo Glock,glock,Virgin,2,Collision
+2011,17,Indian Grand Prix,2011-10-30,09:30:00Z,24,17,Kamui Kobayashi,kobayashi,Sauber,0,Collision

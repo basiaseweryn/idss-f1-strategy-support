@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,21,Abu Dhabi Grand Prix,2018-11-25,2018-11-25T13:00,GMT,32.4,38,0.0,17.2
+2018,21,Abu Dhabi Grand Prix,2018-11-25,2018-11-25T14:00,GMT,30.7,42,0.0,9.4
+2018,21,Abu Dhabi Grand Prix,2018-11-25,2018-11-25T15:00,GMT,25.2,75,0.3,28.6
+2018,21,Abu Dhabi Grand Prix,2018-11-25,2018-11-25T16:00,GMT,24.5,83,0.3,30.6

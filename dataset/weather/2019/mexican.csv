@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,18,Mexican Grand Prix,2019-10-27,2019-10-27T19:00,GMT,20.9,71,0.4,2.4
+2019,18,Mexican Grand Prix,2019-10-27,2019-10-27T20:00,GMT,20.7,73,0.8,5.8
+2019,18,Mexican Grand Prix,2019-10-27,2019-10-27T21:00,GMT,19.8,71,2.2,3.0
+2019,18,Mexican Grand Prix,2019-10-27,2019-10-27T22:00,GMT,19.9,63,0.9,5.5

@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,3,3,Valtteri Bottas,bottas,Williams,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,4,4,Jenson Button,button,McLaren,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,5,11,Kevin Magnussen,kevin_magnussen,McLaren,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,6,7,Fernando Alonso,alonso,Ferrari,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,7,6,Daniel Ricciardo,ricciardo,Red Bull,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,8,10,Sebastian Vettel,vettel,Red Bull,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,9,8,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,10,12,Sergio Pérez,perez,Force India,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,11,18,Felipe Massa,massa,Williams,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,12,17,Nico Hülkenberg,hulkenberg,Force India,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,13,9,Jean-Éric Vergne,vergne,Toro Rosso,53,Finished
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,14,5,Daniil Kvyat,kvyat,Toro Rosso,52,+1 Lap
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,15,13,Esteban Gutiérrez,gutierrez,Sauber,52,+1 Lap
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,16,14,Adrian Sutil,sutil,Sauber,52,+1 Lap
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,17,15,Romain Grosjean,grosjean,Lotus F1,52,+1 Lap
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,18,21,Pastor Maldonado,maldonado,Lotus F1,52,+1 Lap
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,19,16,Marcus Ericsson,ericsson,Caterham,51,+2 Laps
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,20,19,Kamui Kobayashi,kobayashi,Caterham,21,Brakes
+2014,16,Russian Grand Prix,2014-10-12,11:00:00Z,21,20,Max Chilton,chilton,Marussia,9,Suspension

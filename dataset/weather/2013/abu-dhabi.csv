@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,17,Abu Dhabi Grand Prix,2013-11-03,2013-11-03T13:00,GMT,33.6,36,0.0,15.9
+2013,17,Abu Dhabi Grand Prix,2013-11-03,2013-11-03T14:00,GMT,31.8,45,0.0,17.9
+2013,17,Abu Dhabi Grand Prix,2013-11-03,2013-11-03T15:00,GMT,30.4,54,0.0,17.3
+2013,17,Abu Dhabi Grand Prix,2013-11-03,2013-11-03T16:00,GMT,29.4,62,0.0,14.8

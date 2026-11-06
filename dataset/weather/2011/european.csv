@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,8,European Grand Prix,2011-06-26,2011-06-26T12:00,GMT,31.0,38,0.0,16.5
+2011,8,European Grand Prix,2011-06-26,2011-06-26T13:00,GMT,31.3,36,0.0,18.1
+2011,8,European Grand Prix,2011-06-26,2011-06-26T14:00,GMT,31.3,35,0.0,18.5
+2011,8,European Grand Prix,2011-06-26,2011-06-26T15:00,GMT,31.0,35,0.0,18.4

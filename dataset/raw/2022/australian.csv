@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,1,1,Charles Leclerc,leclerc,Ferrari,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,2,3,Sergio Pérez,perez,Red Bull,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,3,6,George Russell,russell,Mercedes,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,4,5,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,5,4,Lando Norris,norris,McLaren,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,6,7,Daniel Ricciardo,ricciardo,McLaren,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,7,8,Esteban Ocon,ocon,Alpine F1 Team,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,8,12,Valtteri Bottas,bottas,Alfa Romeo,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,9,11,Pierre Gasly,gasly,AlphaTauri,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,10,20,Alexander Albon,albon,Williams,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,11,14,Guanyu Zhou,zhou,Alfa Romeo,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,12,19,Lance Stroll,stroll,Aston Martin,58,Finished
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,13,15,Mick Schumacher,mick_schumacher,Haas F1 Team,57,+1 Lap
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,14,16,Kevin Magnussen,kevin_magnussen,Haas F1 Team,57,+1 Lap
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,15,13,Yuki Tsunoda,tsunoda,AlphaTauri,57,+1 Lap
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,16,18,Nicholas Latifi,latifi,Williams,57,+1 Lap
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,17,10,Fernando Alonso,alonso,Alpine F1 Team,57,+1 Lap
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,18,2,Max Verstappen,max_verstappen,Red Bull,38,Fuel leak
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,19,17,Sebastian Vettel,vettel,Aston Martin,22,Accident
+2022,3,Australian Grand Prix,2022-04-10,05:00:00Z,20,9,Carlos Sainz,sainz,Ferrari,1,Spun off

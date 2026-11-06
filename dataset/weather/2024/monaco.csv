@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,8,Monaco Grand Prix,2024-05-26,2024-05-26T13:00,GMT,20.5,77,0.0,8.3,182,1017.1
+2024,8,Monaco Grand Prix,2024-05-26,2024-05-26T14:00,GMT,20.7,72,0.0,6.5,180,1016.7
+2024,8,Monaco Grand Prix,2024-05-26,2024-05-26T15:00,GMT,20.1,75,0.0,7.9,183,1016.6
+2024,8,Monaco Grand Prix,2024-05-26,2024-05-26T16:00,GMT,19.8,77,0.0,6.4,207,1016.4

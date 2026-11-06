@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2004,8,Canadian Grand Prix,2004-06-13,,1,6,Michael Schumacher,Ferrari,70,Finished
+2004,8,Canadian Grand Prix,2004-06-13,,2,7,Rubens Barrichello,Ferrari,70,Finished
+2004,8,Canadian Grand Prix,2004-06-13,,3,2,Jenson Button,BAR,70,Finished
+2004,8,Canadian Grand Prix,2004-06-13,,4,11,Giancarlo Fisichella,Sauber,69,+1 Lap
+2004,8,Canadian Grand Prix,2004-06-13,,5,8,Kimi Räikkönen,McLaren,69,+1 Lap
+2004,8,Canadian Grand Prix,2004-06-13,,6,9,David Coulthard,McLaren,69,+1 Lap
+2004,8,Canadian Grand Prix,2004-06-13,,7,16,Timo Glock,Jordan,68,+2 Laps
+2004,8,Canadian Grand Prix,2004-06-13,,8,15,Nick Heidfeld,Jordan,68,+2 Laps
+2004,8,Canadian Grand Prix,2004-06-13,,9,10,Christian Klien,Jaguar,67,+3 Laps
+2004,8,Canadian Grand Prix,2004-06-13,,10,18,Zsolt Baumgartner,Minardi,66,+4 Laps
+2004,8,Canadian Grand Prix,2004-06-13,,11,17,Felipe Massa,Sauber,62,Accident
+2004,8,Canadian Grand Prix,2004-06-13,,12,20,Takuma Sato,BAR,48,Engine
+2004,8,Canadian Grand Prix,2004-06-13,,13,5,Fernando Alonso,Renault,44,Driveshaft
+2004,8,Canadian Grand Prix,2004-06-13,,14,19,Gianmaria Bruni,Minardi,30,Gearbox
+2004,8,Canadian Grand Prix,2004-06-13,,15,14,Mark Webber,Jaguar,6,Suspension
+2004,8,Canadian Grand Prix,2004-06-13,,16,3,Jarno Trulli,Renault,0,Transmission
+2004,8,Canadian Grand Prix,2004-06-13,,17,1,Ralf Schumacher,Williams,70,Disqualified
+2004,8,Canadian Grand Prix,2004-06-13,,18,4,Juan Pablo Montoya,Williams,70,Disqualified
+2004,8,Canadian Grand Prix,2004-06-13,,19,12,Cristiano da Matta,Toyota,69,Disqualified
+2004,8,Canadian Grand Prix,2004-06-13,,20,13,Olivier Panis,Toyota,69,Disqualified

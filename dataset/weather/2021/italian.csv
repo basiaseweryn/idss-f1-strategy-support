@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,14,Italian Grand Prix,2021-09-12,2021-09-12T13:00,GMT,28.7,37,0.0,4.8
+2021,14,Italian Grand Prix,2021-09-12,2021-09-12T14:00,GMT,28.7,36,0.0,5.5
+2021,14,Italian Grand Prix,2021-09-12,2021-09-12T15:00,GMT,28.6,36,0.0,6.7
+2021,14,Italian Grand Prix,2021-09-12,2021-09-12T16:00,GMT,28.0,37,0.0,6.6

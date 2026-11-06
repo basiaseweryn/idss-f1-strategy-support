@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,4,Chinese Grand Prix,2010-04-18,2010-04-18T06:00,GMT,20.4,72,0.0,19.7,152,1015.6
+2010,4,Chinese Grand Prix,2010-04-18,2010-04-18T07:00,GMT,19.6,76,0.1,17.6,145,1015.5
+2010,4,Chinese Grand Prix,2010-04-18,2010-04-18T08:00,GMT,18.2,86,0.6,17.4,142,1015.2
+2010,4,Chinese Grand Prix,2010-04-18,2010-04-18T09:00,GMT,16.8,91,0.9,18.2,142,1014.7

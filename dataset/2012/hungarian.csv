@@ -1,0 +1,24 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,1,1,Lewis Hamilton,hamilton,McLaren,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,2,5,Kimi Räikkönen,raikkonen,Lotus F1,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,3,2,Romain Grosjean,grosjean,Lotus F1,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,4,3,Sebastian Vettel,vettel,Red Bull,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,5,6,Fernando Alonso,alonso,Ferrari,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,6,4,Jenson Button,button,McLaren,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,7,9,Bruno Senna,bruno_senna,Williams,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,8,11,Mark Webber,webber,Red Bull,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,9,7,Felipe Massa,massa,Ferrari,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,10,13,Nico Rosberg,rosberg,Mercedes,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,11,10,Nico Hülkenberg,hulkenberg,Force India,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,12,12,Paul di Resta,resta,Force India,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,13,8,Pastor Maldonado,maldonado,Williams,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,14,14,Sergio Pérez,perez,Sauber,69,Finished
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,15,18,Daniel Ricciardo,ricciardo,Toro Rosso,68,+1 Lap
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,16,16,Jean-Éric Vergne,vergne,Toro Rosso,68,+1 Lap
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,17,19,Heikki Kovalainen,kovalainen,Caterham,68,+1 Lap
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,18,15,Kamui Kobayashi,kobayashi,Sauber,67,+2 Laps
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,19,20,Vitaly Petrov,petrov,Caterham,67,+2 Laps
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,20,21,Charles Pic,pic,Marussia,67,+2 Laps
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,21,22,Timo Glock,glock,Marussia,66,+3 Laps
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,22,23,Pedro de la Rosa,rosa,HRT,66,+3 Laps
+2012,11,Hungarian Grand Prix,2012-07-29,12:00:00Z,24,17,Michael Schumacher,michael_schumacher,Mercedes,58,+11 Laps

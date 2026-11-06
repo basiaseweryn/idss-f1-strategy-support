@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,1,4,Daniel Ricciardo,ricciardo,Red Bull,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,3,2,Nico Rosberg,rosberg,Mercedes,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,4,6,Kimi Räikkönen,raikkonen,Ferrari,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,5,11,Valtteri Bottas,bottas,Williams,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,6,7,Sergio Pérez,perez,Force India,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,7,22,Fernando Alonso,alonso,McLaren,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,8,8,Nico Hülkenberg,hulkenberg,Force India,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,9,9,Jenson Button,button,McLaren,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,10,19,Jolyon Palmer,jolyon_palmer,Renault,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,11,16,Carlos Sainz,sainz,Toro Rosso,56,Finished
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,12,17,Marcus Ericsson,ericsson,Sauber,55,+1 Lap
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,13,10,Felipe Massa,massa,Williams,55,+1 Lap
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,14,15,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,15,21,Pascal Wehrlein,wehrlein,Manor Marussia,55,+1 Lap
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,16,20,Esteban Ocon,ocon,Manor Marussia,55,+1 Lap
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,17,18,Felipe Nasr,nasr,Sauber,46,Brakes
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,18,1,Lewis Hamilton,hamilton,Mercedes,40,Engine
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,19,13,Esteban Gutiérrez,gutierrez,Haas F1 Team,39,Wheel nut
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,20,14,Kevin Magnussen,kevin_magnussen,Renault,17,Power loss
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,21,12,Romain Grosjean,grosjean,Haas F1 Team,7,Brakes
+2016,16,Malaysian Grand Prix,2016-10-02,07:00:00Z,22,5,Sebastian Vettel,vettel,Ferrari,0,Collision

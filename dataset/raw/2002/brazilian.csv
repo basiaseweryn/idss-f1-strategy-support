@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,3,Brazilian Grand Prix,2002-03-31,,1,2,Michael Schumacher,Ferrari,71,Finished
+2002,3,Brazilian Grand Prix,2002-03-31,,2,3,Ralf Schumacher,Williams,71,Finished
+2002,3,Brazilian Grand Prix,2002-03-31,,3,4,David Coulthard,McLaren,71,Finished
+2002,3,Brazilian Grand Prix,2002-03-31,,4,7,Jenson Button,Renault,71,Finished
+2002,3,Brazilian Grand Prix,2002-03-31,,5,1,Juan Pablo Montoya,Williams,71,Finished
+2002,3,Brazilian Grand Prix,2002-03-31,,6,10,Mika Salo,Toyota,70,+1 Lap
+2002,3,Brazilian Grand Prix,2002-03-31,,7,13,Eddie Irvine,Jaguar,70,+1 Lap
+2002,3,Brazilian Grand Prix,2002-03-31,,8,11,Pedro de la Rosa,Jaguar,70,+1 Lap
+2002,3,Brazilian Grand Prix,2002-03-31,,9,19,Takuma Sato,Jordan,69,+2 Laps
+2002,3,Brazilian Grand Prix,2002-03-31,,10,15,Jacques Villeneuve,BAR,68,Engine
+2002,3,Brazilian Grand Prix,2002-03-31,,11,20,Mark Webber,Minardi,68,+3 Laps
+2002,3,Brazilian Grand Prix,2002-03-31,,12,5,Kimi Räikkönen,McLaren,67,Wheel rim
+2002,3,Brazilian Grand Prix,2002-03-31,,13,22,Alex Yoong,Minardi,67,+4 Laps
+2002,3,Brazilian Grand Prix,2002-03-31,,14,9,Nick Heidfeld,Sauber,61,Brakes
+2002,3,Brazilian Grand Prix,2002-03-31,,15,6,Jarno Trulli,Renault,60,Engine
+2002,3,Brazilian Grand Prix,2002-03-31,,16,12,Felipe Massa,Sauber,41,Collision
+2002,3,Brazilian Grand Prix,2002-03-31,,17,16,Allan McNish,Toyota,40,Spun off
+2002,3,Brazilian Grand Prix,2002-03-31,,18,17,Olivier Panis,BAR,25,Gearbox
+2002,3,Brazilian Grand Prix,2002-03-31,,19,18,Heinz-Harald Frentzen,Arrows,25,Suspension
+2002,3,Brazilian Grand Prix,2002-03-31,,20,21,Enrique Bernoldi,Arrows,19,Suspension
+2002,3,Brazilian Grand Prix,2002-03-31,,21,8,Rubens Barrichello,Ferrari,16,Hydraulics
+2002,3,Brazilian Grand Prix,2002-03-31,,22,14,Giancarlo Fisichella,Jordan,6,Engine

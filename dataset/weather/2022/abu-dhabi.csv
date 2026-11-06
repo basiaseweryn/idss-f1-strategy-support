@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,22,Abu Dhabi Grand Prix,2022-11-20,2022-11-20T13:00,GMT,28.4,57,0.0,26.1
+2022,22,Abu Dhabi Grand Prix,2022-11-20,2022-11-20T14:00,GMT,27.8,59,0.0,24.0
+2022,22,Abu Dhabi Grand Prix,2022-11-20,2022-11-20T15:00,GMT,27.2,65,0.0,23.2
+2022,22,Abu Dhabi Grand Prix,2022-11-20,2022-11-20T16:00,GMT,26.8,69,0.0,22.7

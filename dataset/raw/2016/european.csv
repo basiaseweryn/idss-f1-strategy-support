@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,2,3,Sebastian Vettel,vettel,Ferrari,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,3,7,Sergio Pérez,perez,Force India,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,4,4,Kimi Räikkönen,raikkonen,Ferrari,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,5,10,Lewis Hamilton,hamilton,Mercedes,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,6,8,Valtteri Bottas,bottas,Williams,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,7,2,Daniel Ricciardo,ricciardo,Red Bull,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,8,9,Max Verstappen,max_verstappen,Red Bull,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,9,12,Nico Hülkenberg,hulkenberg,Force India,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,10,5,Felipe Massa,massa,Williams,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,11,19,Jenson Button,button,McLaren,51,Finished
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,12,15,Felipe Nasr,nasr,Sauber,50,+1 Lap
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,13,11,Romain Grosjean,grosjean,Haas F1 Team,50,+1 Lap
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,14,22,Kevin Magnussen,kevin_magnussen,Renault,50,+1 Lap
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,15,21,Jolyon Palmer,jolyon_palmer,Renault,50,+1 Lap
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,16,14,Esteban Gutiérrez,gutierrez,Haas F1 Team,50,+1 Lap
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,17,20,Marcus Ericsson,ericsson,Sauber,50,+1 Lap
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,18,16,Rio Haryanto,haryanto,Manor Marussia,49,+2 Laps
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,19,13,Fernando Alonso,alonso,McLaren,42,Gearbox
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,20,17,Pascal Wehrlein,wehrlein,Manor Marussia,39,Brakes
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,21,18,Carlos Sainz,sainz,Toro Rosso,31,Suspension
+2016,8,European Grand Prix,2016-06-19,13:00:00Z,22,6,Daniil Kvyat,kvyat,Toro Rosso,6,Suspension

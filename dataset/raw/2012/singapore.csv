@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,1,3,Sebastian Vettel,vettel,Red Bull,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,2,4,Jenson Button,button,McLaren,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,3,5,Fernando Alonso,alonso,Ferrari,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,4,6,Paul di Resta,resta,Force India,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,5,10,Nico Rosberg,rosberg,Mercedes,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,6,12,Kimi Räikkönen,raikkonen,Lotus F1,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,7,8,Romain Grosjean,grosjean,Lotus F1,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,8,13,Felipe Massa,massa,Ferrari,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,9,15,Daniel Ricciardo,ricciardo,Toro Rosso,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,10,14,Sergio Pérez,perez,Sauber,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,11,7,Mark Webber,webber,Red Bull,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,12,20,Timo Glock,glock,Marussia,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,13,17,Kamui Kobayashi,kobayashi,Sauber,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,14,11,Nico Hülkenberg,hulkenberg,Force India,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,15,19,Heikki Kovalainen,kovalainen,Caterham,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,16,21,Charles Pic,pic,Marussia,59,Finished
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,17,24,Pedro de la Rosa,rosa,HRT,58,+1 Lap
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,18,22,Bruno Senna,bruno_senna,Williams,57,Retired
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,19,18,Vitaly Petrov,petrov,Caterham,57,+2 Laps
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,20,16,Jean-Éric Vergne,vergne,Toro Rosso,38,Collision
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,21,9,Michael Schumacher,michael_schumacher,Mercedes,38,Collision
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,22,2,Pastor Maldonado,maldonado,Williams,36,Hydraulics
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,23,23,Narain Karthikeyan,karthikeyan,HRT,30,Accident
+2012,14,Singapore Grand Prix,2012-09-23,12:00:00Z,24,1,Lewis Hamilton,hamilton,McLaren,22,Gearbox

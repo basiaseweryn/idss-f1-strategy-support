@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,10,United States Grand Prix,2006-07-02,2006-07-02T14:00,GMT,26.2,56,0.0,17.5,233,993.8
+2006,10,United States Grand Prix,2006-07-02,2006-07-02T15:00,GMT,27.9,52,0.0,18.0,241,994.1
+2006,10,United States Grand Prix,2006-07-02,2006-07-02T16:00,GMT,29.4,49,0.0,16.9,250,994.0
+2006,10,United States Grand Prix,2006-07-02,2006-07-02T17:00,GMT,30.7,46,0.0,16.4,251,993.8

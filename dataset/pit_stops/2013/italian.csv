@@ -1,0 +1,25 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2013,12,Italian Grand Prix,raikkonen,1,1,14:05:19,30.975
+2013,12,Italian Grand Prix,hamilton,1,13,14:23:23,24.460
+2013,12,Italian Grand Prix,pic,1,17,14:29:42,25.569
+2013,12,Italian Grand Prix,garde,1,18,14:31:18,26.302
+2013,12,Italian Grand Prix,grosjean,1,20,14:33:49,27.040
+2013,12,Italian Grand Prix,button,1,21,14:35:17,24.450
+2013,12,Italian Grand Prix,ricciardo,1,22,14:36:44,24.319
+2013,12,Italian Grand Prix,perez,1,22,14:36:45,25.933
+2013,12,Italian Grand Prix,jules_bianchi,1,22,14:37:35,25.541
+2013,12,Italian Grand Prix,vettel,1,23,14:37:56,24.305
+2013,12,Italian Grand Prix,webber,1,23,14:38:07,24.205
+2013,12,Italian Grand Prix,chilton,1,23,14:39:08,26.146
+2013,12,Italian Grand Prix,massa,1,24,14:39:35,24.692
+2013,12,Italian Grand Prix,hulkenberg,1,24,14:39:37,25.633
+2013,12,Italian Grand Prix,sutil,1,24,14:39:52,26.873
+2013,12,Italian Grand Prix,maldonado,1,24,14:39:58,25.397
+2013,12,Italian Grand Prix,bottas,1,25,14:41:33,24.665
+2013,12,Italian Grand Prix,rosberg,1,26,14:42:35,24.079
+2013,12,Italian Grand Prix,alonso,1,27,14:43:56,24.208
+2013,12,Italian Grand Prix,gutierrez,1,27,14:44:20,24.668
+2013,12,Italian Grand Prix,raikkonen,2,30,14:48:51,24.764
+2013,12,Italian Grand Prix,hamilton,2,38,15:00:35,24.315
+2013,12,Italian Grand Prix,pic,2,38,15:01:38,26.363
+2013,12,Italian Grand Prix,garde,2,39,15:03:12,33.200

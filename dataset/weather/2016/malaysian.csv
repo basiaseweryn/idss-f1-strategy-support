@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,16,Malaysian Grand Prix,2016-10-02,2016-10-02T07:00,GMT,31.3,60,0.0,14.2
+2016,16,Malaysian Grand Prix,2016-10-02,2016-10-02T08:00,GMT,31.2,61,0.0,14.4
+2016,16,Malaysian Grand Prix,2016-10-02,2016-10-02T09:00,GMT,30.4,65,0.0,14.7
+2016,16,Malaysian Grand Prix,2016-10-02,2016-10-02T10:00,GMT,29.8,67,0.0,13.4

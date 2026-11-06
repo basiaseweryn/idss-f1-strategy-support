@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,11,Belgian Grand Prix,2015-08-23,2015-08-23T12:00,GMT,24.1,42,0.0,22.9
+2015,11,Belgian Grand Prix,2015-08-23,2015-08-23T13:00,GMT,24.8,43,0.0,20.7
+2015,11,Belgian Grand Prix,2015-08-23,2015-08-23T14:00,GMT,22.5,57,0.3,14.5
+2015,11,Belgian Grand Prix,2015-08-23,2015-08-23T15:00,GMT,20.4,75,0.3,12.6

@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,2,3,Mark Webber,webber,Red Bull,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,3,13,Jenson Button,button,McLaren,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,4,8,Fernando Alonso,alonso,Ferrari,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,5,24,Michael Schumacher,michael_schumacher,Mercedes,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,6,5,Nico Rosberg,rosberg,Mercedes,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,7,15,Adrian Sutil,sutil,Force India,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,8,4,Felipe Massa,massa,Ferrari,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,9,10,Vitaly Petrov,petrov,Renault,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,10,21,Pastor Maldonado,maldonado,Williams,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,11,17,Paul di Resta,resta,Force India,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,12,12,Kamui Kobayashi,kobayashi,Sauber,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,13,7,Bruno Senna,bruno_senna,Renault,44,Finished
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,14,18,Jarno Trulli,trulli,Lotus,43,+1 Lap
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,15,16,Heikki Kovalainen,kovalainen,Lotus,43,+1 Lap
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,16,14,Rubens Barrichello,barrichello,Williams,43,+1 Lap
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,17,20,Jérôme d'Ambrosio,ambrosio,Virgin,43,+1 Lap
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,18,19,Timo Glock,glock,Virgin,43,+1 Lap
+2011,12,Belgian Grand Prix,2011-08-28,12:00:00Z,19,22,Vitantonio Liuzzi,liuzzi,HRT,43,+1 Lap

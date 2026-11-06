@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,2,2,George Russell,russell,Williams,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,3,3,Lewis Hamilton,hamilton,Mercedes,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,4,4,Daniel Ricciardo,ricciardo,McLaren,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,5,5,Sebastian Vettel,vettel,Aston Martin,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,6,6,Pierre Gasly,gasly,AlphaTauri,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,7,8,Esteban Ocon,ocon,Alpine F1 Team,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,8,9,Charles Leclerc,leclerc,Ferrari,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,9,10,Nicholas Latifi,latifi,Williams,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,10,11,Carlos Sainz,sainz,Ferrari,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,11,12,Fernando Alonso,alonso,Alpine F1 Team,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,12,13,Valtteri Bottas,bottas,Mercedes,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,13,14,Antonio Giovinazzi,giovinazzi,Alfa Romeo,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,14,15,Lando Norris,norris,McLaren,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,15,16,Yuki Tsunoda,tsunoda,AlphaTauri,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,16,17,Mick Schumacher,mick_schumacher,Haas F1 Team,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,17,18,Nikita Mazepin,mazepin,Haas F1 Team,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,18,0,Kimi Räikkönen,raikkonen,Alfa Romeo,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,19,0,Sergio Pérez,perez,Red Bull,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00Z,20,19,Lance Stroll,stroll,Aston Martin,1,Finished

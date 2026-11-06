@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,16,Korean Grand Prix,2012-10-14,2012-10-14T06:00,GMT,22.4,62,0.0,15.6
+2012,16,Korean Grand Prix,2012-10-14,2012-10-14T07:00,GMT,21.7,65,0.0,17.1
+2012,16,Korean Grand Prix,2012-10-14,2012-10-14T08:00,GMT,20.8,68,0.0,16.9
+2012,16,Korean Grand Prix,2012-10-14,2012-10-14T09:00,GMT,19.5,71,0.0,16.9

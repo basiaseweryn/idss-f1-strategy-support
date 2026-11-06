@@ -1,0 +1,12 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,1,1,Valtteri Bottas,bottas,Mercedes,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,2,7,Charles Leclerc,leclerc,Ferrari,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,3,3,Lando Norris,norris,McLaren,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,4,5,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,5,8,Carlos Sainz,sainz,McLaren,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,6,6,Sergio Pérez,perez,Racing Point,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,7,12,Pierre Gasly,gasly,AlphaTauri,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,8,14,Esteban Ocon,ocon,Renault,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,9,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,10,11,Sebastian Vettel,vettel,Ferrari,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,11,20,Nicholas Latifi,latifi,Williams,71,Finished

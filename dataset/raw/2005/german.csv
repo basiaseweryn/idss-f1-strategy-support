@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,1,3,Fernando Alonso,Renault,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,2,20,Juan Pablo Montoya,McLaren,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,3,2,Jenson Button,BAR,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,4,4,Giancarlo Fisichella,Renault,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,5,5,Michael Schumacher,Ferrari,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,6,12,Ralf Schumacher,Toyota,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,7,11,David Coulthard,Red Bull,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,8,13,Felipe Massa,Sauber,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,9,10,Christian Klien,Red Bull,67,Finished
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,10,15,Rubens Barrichello,Ferrari,66,+1 Lap
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,11,7,Nick Heidfeld,Williams,66,+1 Lap
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,12,8,Takuma Sato,BAR,66,+1 Lap
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,13,16,Christijan Albers,Minardi,65,+2 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,14,9,Jarno Trulli,Toyota,64,+3 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,15,14,Jacques Villeneuve,Sauber,64,+3 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,16,19,Narain Karthikeyan,Jordan,64,+3 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,17,18,Tiago Monteiro,Jordan,64,+3 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,18,17,Robert Doornbos,Minardi,63,+4 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,19,6,Mark Webber,Williams,55,+12 Laps
+2005,12,German Grand Prix,2005-07-24,14:00:00Z,20,1,Kimi Räikkönen,McLaren,32,Hydraulics

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,4,San Marino Grand Prix,2001-04-15,,1,3,Ralf Schumacher,Williams,62,Finished
+2001,4,San Marino Grand Prix,2001-04-15,,2,1,David Coulthard,McLaren,62,Finished
+2001,4,San Marino Grand Prix,2001-04-15,,3,6,Rubens Barrichello,Ferrari,62,Finished
+2001,4,San Marino Grand Prix,2001-04-15,,4,2,Mika Häkkinen,McLaren,62,Finished
+2001,4,San Marino Grand Prix,2001-04-15,,5,5,Jarno Trulli,Jordan,62,Finished
+2001,4,San Marino Grand Prix,2001-04-15,,6,9,Heinz-Harald Frentzen,Jordan,61,+1 Lap
+2001,4,San Marino Grand Prix,2001-04-15,,7,12,Nick Heidfeld,Sauber,61,+1 Lap
+2001,4,San Marino Grand Prix,2001-04-15,,8,8,Olivier Panis,BAR,61,+1 Lap
+2001,4,San Marino Grand Prix,2001-04-15,,9,14,Jean Alesi,Prost,61,+1 Lap
+2001,4,San Marino Grand Prix,2001-04-15,,10,16,Enrique Bernoldi,Arrows,60,+2 Laps
+2001,4,San Marino Grand Prix,2001-04-15,,11,15,Luciano Burti,Jaguar,60,+2 Laps
+2001,4,San Marino Grand Prix,2001-04-15,,12,21,Jenson Button,Benetton,60,+2 Laps
+2001,4,San Marino Grand Prix,2001-04-15,,13,22,Tarso Marques,Minardi,50,Engine
+2001,4,San Marino Grand Prix,2001-04-15,,14,7,Juan Pablo Montoya,Williams,48,Clutch
+2001,4,San Marino Grand Prix,2001-04-15,,15,13,Eddie Irvine,Jaguar,42,Engine
+2001,4,San Marino Grand Prix,2001-04-15,,16,19,Giancarlo Fisichella,Benetton,31,Engine
+2001,4,San Marino Grand Prix,2001-04-15,,17,11,Jacques Villeneuve,BAR,30,Engine
+2001,4,San Marino Grand Prix,2001-04-15,,18,20,Gastón Mazzacane,Prost,28,Engine
+2001,4,San Marino Grand Prix,2001-04-15,,19,4,Michael Schumacher,Ferrari,24,Suspension
+2001,4,San Marino Grand Prix,2001-04-15,,20,10,Kimi Räikkönen,Sauber,17,Steering
+2001,4,San Marino Grand Prix,2001-04-15,,21,17,Jos Verstappen,Arrows,6,Exhaust
+2001,4,San Marino Grand Prix,2001-04-15,,22,18,Fernando Alonso,Minardi,5,Brakes

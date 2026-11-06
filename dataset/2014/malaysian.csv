@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,2,3,Nico Rosberg,rosberg,Mercedes,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,3,2,Sebastian Vettel,vettel,Red Bull,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,4,4,Fernando Alonso,alonso,Ferrari,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,5,7,Nico Hülkenberg,hulkenberg,Force India,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,6,10,Jenson Button,button,McLaren,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,7,13,Felipe Massa,massa,Williams,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,8,18,Valtteri Bottas,bottas,Williams,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,9,8,Kevin Magnussen,kevin_magnussen,McLaren,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,10,11,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,11,15,Romain Grosjean,grosjean,Lotus F1,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,12,6,Kimi Räikkönen,raikkonen,Ferrari,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,13,20,Kamui Kobayashi,kobayashi,Caterham,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,14,22,Marcus Ericsson,ericsson,Caterham,54,+2 Laps
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,15,21,Max Chilton,chilton,Marussia,54,+2 Laps

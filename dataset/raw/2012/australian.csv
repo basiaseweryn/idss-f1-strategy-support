@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,1,2,Jenson Button,button,McLaren,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,2,6,Sebastian Vettel,vettel,Red Bull,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,3,1,Lewis Hamilton,hamilton,McLaren,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,4,5,Mark Webber,webber,Red Bull,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,5,12,Fernando Alonso,alonso,Ferrari,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,6,13,Kamui Kobayashi,kobayashi,Sauber,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,7,17,Kimi Räikkönen,raikkonen,Lotus F1,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,8,22,Sergio Pérez,perez,Sauber,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,9,10,Daniel Ricciardo,ricciardo,Toro Rosso,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,10,15,Paul di Resta,resta,Force India,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,11,11,Jean-Éric Vergne,vergne,Toro Rosso,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,12,7,Nico Rosberg,rosberg,Mercedes,58,Finished
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,13,8,Pastor Maldonado,maldonado,Williams,57,Accident
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,14,20,Timo Glock,glock,Marussia,57,+1 Lap
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,15,21,Charles Pic,pic,Marussia,53,+5 Laps
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,16,14,Bruno Senna,bruno_senna,Williams,52,Collision
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,17,16,Felipe Massa,massa,Ferrari,46,Collision
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,18,18,Heikki Kovalainen,kovalainen,Caterham,38,Suspension
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,19,19,Vitaly Petrov,petrov,Caterham,34,Steering
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,20,4,Michael Schumacher,michael_schumacher,Mercedes,10,Gearbox
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,21,3,Romain Grosjean,grosjean,Lotus F1,1,Collision
+2012,1,Australian Grand Prix,2012-03-18,06:00:00Z,22,9,Nico Hülkenberg,hulkenberg,Force India,0,Collision

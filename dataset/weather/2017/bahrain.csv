@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2017,3,Bahrain Grand Prix,2017-04-16,2017-04-16T15:00,GMT,24.8,65,0.0,30.0
+2017,3,Bahrain Grand Prix,2017-04-16,2017-04-16T16:00,GMT,24.6,69,0.0,28.5
+2017,3,Bahrain Grand Prix,2017-04-16,2017-04-16T17:00,GMT,24.4,71,0.0,28.7
+2017,3,Bahrain Grand Prix,2017-04-16,2017-04-16T18:00,GMT,24.5,71,0.0,30.9

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2008,10,German Grand Prix,2008-07-20,2008-07-20T12:00,GMT,22.1,41,0.0,14.4,270,1000.8
+2008,10,German Grand Prix,2008-07-20,2008-07-20T13:00,GMT,22.5,38,0.0,15.5,282,1000.2
+2008,10,German Grand Prix,2008-07-20,2008-07-20T14:00,GMT,22.2,37,0.0,16.1,280,1000.3
+2008,10,German Grand Prix,2008-07-20,2008-07-20T15:00,GMT,21.7,39,0.0,16.5,281,1000.4

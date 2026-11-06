@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,1,1,Lewis Hamilton,McLaren,58,Finished
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,2,5,Nick Heidfeld,BMW Sauber,58,Finished
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,3,7,Nico Rosberg,Williams,58,Finished
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,4,11,Fernando Alonso,Renault,58,Finished
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,5,3,Heikki Kovalainen,McLaren,58,Finished
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,6,13,Kazuki Nakajima,Williams,57,+1 Lap
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,7,17,Sébastien Bourdais,Toro Rosso,55,Engine
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,8,15,Kimi Räikkönen,Ferrari,53,Engine
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,9,2,Robert Kubica,BMW Sauber,47,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,10,18,Timo Glock,Toyota,43,Accident
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,11,19,Takuma Sato,Super Aguri,32,Transmission
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,12,20,Nelson Piquet Jr.,Renault,30,Clutch
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,13,4,Felipe Massa,Ferrari,29,Engine
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,14,8,David Coulthard,Red Bull,25,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,15,6,Jarno Trulli,Toyota,19,Electrical
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,16,22,Adrian Sutil,Force India,8,Hydraulics
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,17,14,Mark Webber,Red Bull,0,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,18,12,Jenson Button,Honda,0,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,19,21,Anthony Davidson,Super Aguri,0,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,20,9,Sebastian Vettel,Toro Rosso,0,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,21,16,Giancarlo Fisichella,Force India,0,Collision
+2008,1,Australian Grand Prix,2008-03-16,04:30:00Z,22,10,Rubens Barrichello,Honda,58,Disqualified

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,1,2,Sergio Pérez,perez,Red Bull,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,2,1,Charles Leclerc,leclerc,Ferrari,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,3,4,Carlos Sainz,sainz,Ferrari,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,4,6,Lando Norris,norris,McLaren,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,5,16,Daniel Ricciardo,ricciardo,McLaren,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,6,11,Lance Stroll,stroll,Aston Martin,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,7,8,Max Verstappen,max_verstappen,Red Bull,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,8,13,Sebastian Vettel,vettel,Aston Martin,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,9,3,Lewis Hamilton,hamilton,Mercedes,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,10,7,Pierre Gasly,gasly,AlphaTauri,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,11,15,Valtteri Bottas,bottas,Alfa Romeo,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,12,9,Kevin Magnussen,kevin_magnussen,Haas F1 Team,59,Finished
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,13,12,Mick Schumacher,mick_schumacher,Haas F1 Team,58,+1 Lap
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,14,0,George Russell,russell,Mercedes,57,+2 Laps
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,15,10,Yuki Tsunoda,tsunoda,AlphaTauri,34,Accident
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,16,17,Esteban Ocon,ocon,Alpine F1 Team,26,Engine
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,17,18,Alexander Albon,albon,Williams,25,Collision damage
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,18,5,Fernando Alonso,alonso,Alpine F1 Team,20,Engine
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,19,19,Nicholas Latifi,latifi,Williams,7,Collision damage
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00Z,20,14,Guanyu Zhou,zhou,Alfa Romeo,6,Collision

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,1,1,Michael Schumacher,Ferrari,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,2,5,Fernando Alonso,Renault,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,3,7,Juan Pablo Montoya,McLaren,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,4,4,Felipe Massa,Ferrari,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,5,8,Kimi Räikkönen,McLaren,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,6,10,Mark Webber,Williams,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,7,2,Jenson Button,Honda,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,8,11,Giancarlo Fisichella,Renault,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,9,6,Ralf Schumacher,Toyota,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,10,3,Rubens Barrichello,Honda,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,11,13,Nico Rosberg,Williams,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,12,12,Jacques Villeneuve,BMW Sauber,62,Finished
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,13,15,Nick Heidfeld,BMW Sauber,61,+1 Lap
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,14,16,Vitantonio Liuzzi,Toro Rosso,61,+1 Lap
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,15,18,Scott Speed,Toro Rosso,61,+1 Lap
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,16,19,Tiago Monteiro,MF1,60,+2 Laps
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,17,14,David Coulthard,Red Bull,47,Driveshaft
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,18,21,Takuma Sato,Super Aguri,44,Spun off
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,19,17,Christian Klien,Red Bull,40,Hydraulics
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,20,22,Yuji Ide,Super Aguri,23,Suspension
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,21,9,Jarno Trulli,Toyota,5,Steering
+2006,4,San Marino Grand Prix,2006-04-23,14:00:00Z,22,20,Christijan Albers,MF1,0,Accident

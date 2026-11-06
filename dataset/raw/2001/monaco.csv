@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,7,Monaco Grand Prix,2001-05-27,,1,2,Michael Schumacher,Ferrari,78,Finished
+2001,7,Monaco Grand Prix,2001-05-27,,2,4,Rubens Barrichello,Ferrari,78,Finished
+2001,7,Monaco Grand Prix,2001-05-27,,3,6,Eddie Irvine,Jaguar,78,Finished
+2001,7,Monaco Grand Prix,2001-05-27,,4,9,Jacques Villeneuve,BAR,78,Finished
+2001,7,Monaco Grand Prix,2001-05-27,,5,1,David Coulthard,McLaren,77,+1 Lap
+2001,7,Monaco Grand Prix,2001-05-27,,6,11,Jean Alesi,Prost,77,+1 Lap
+2001,7,Monaco Grand Prix,2001-05-27,,7,17,Jenson Button,Benetton,77,+1 Lap
+2001,7,Monaco Grand Prix,2001-05-27,,8,19,Jos Verstappen,Arrows,77,+1 Lap
+2001,7,Monaco Grand Prix,2001-05-27,,9,20,Enrique Bernoldi,Arrows,76,+2 Laps
+2001,7,Monaco Grand Prix,2001-05-27,,10,15,Kimi Räikkönen,Sauber,73,+5 Laps
+2001,7,Monaco Grand Prix,2001-05-27,,11,5,Ralf Schumacher,Williams,57,Electrical
+2001,7,Monaco Grand Prix,2001-05-27,,12,22,Tarso Marques,Minardi,56,Transmission
+2001,7,Monaco Grand Prix,2001-05-27,,13,18,Fernando Alonso,Minardi,54,Gearbox
+2001,7,Monaco Grand Prix,2001-05-27,,14,13,Heinz-Harald Frentzen,Jordan,49,Accident
+2001,7,Monaco Grand Prix,2001-05-27,,15,10,Giancarlo Fisichella,Benetton,43,Gearbox
+2001,7,Monaco Grand Prix,2001-05-27,,16,8,Jarno Trulli,Jordan,30,Hydraulics
+2001,7,Monaco Grand Prix,2001-05-27,,17,21,Luciano Burti,Prost,24,Gearbox
+2001,7,Monaco Grand Prix,2001-05-27,,18,14,Pedro de la Rosa,Jaguar,18,Hydraulics
+2001,7,Monaco Grand Prix,2001-05-27,,19,3,Mika Häkkinen,McLaren,15,Steering
+2001,7,Monaco Grand Prix,2001-05-27,,20,12,Olivier Panis,BAR,13,Steering
+2001,7,Monaco Grand Prix,2001-05-27,,21,7,Juan Pablo Montoya,Williams,2,Spun off
+2001,7,Monaco Grand Prix,2001-05-27,,22,16,Nick Heidfeld,Sauber,0,Collision

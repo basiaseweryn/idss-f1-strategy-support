@@ -1,0 +1,26 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2018,20,Brazilian Grand Prix,alonso,1,15,15:32:38,33.753
+2018,20,Brazilian Grand Prix,sirotkin,1,16,15:33:56,23.273
+2018,20,Brazilian Grand Prix,stroll,1,17,15:35:13,24.608
+2018,20,Brazilian Grand Prix,bottas,1,18,15:35:50,22.955
+2018,20,Brazilian Grand Prix,ericsson,1,18,15:36:28,23.377
+2018,20,Brazilian Grand Prix,hamilton,1,19,15:36:57,22.641
+2018,20,Brazilian Grand Prix,gasly,1,22,15:41:18,23.757
+2018,20,Brazilian Grand Prix,sainz,1,25,15:45:06,23.939
+2018,20,Brazilian Grand Prix,vettel,1,27,15:47:00,22.551
+2018,20,Brazilian Grand Prix,vandoorne,1,28,15:49:08,22.618
+2018,20,Brazilian Grand Prix,raikkonen,1,31,15:51:53,22.766
+2018,20,Brazilian Grand Prix,grosjean,1,32,15:53:30,23.403
+2018,20,Brazilian Grand Prix,max_verstappen,1,35,15:56:38,23.432
+2018,20,Brazilian Grand Prix,leclerc,1,35,15:57:04,23.593
+2018,20,Brazilian Grand Prix,ricciardo,1,39,16:01:41,23.300
+2018,20,Brazilian Grand Prix,perez,1,39,16:02:25,23.505
+2018,20,Brazilian Grand Prix,ocon,1,40,16:03:50,27.226
+2018,20,Brazilian Grand Prix,kevin_magnussen,1,41,16:04:39,23.115
+2018,20,Brazilian Grand Prix,sainz,2,48,16:14:02,23.770
+2018,20,Brazilian Grand Prix,brendon_hartley,1,49,16:15:11,23.422
+2018,20,Brazilian Grand Prix,vettel,2,53,16:19:07,22.683
+2018,20,Brazilian Grand Prix,alonso,2,54,16:22:00,23.046
+2018,20,Brazilian Grand Prix,ocon,2,57,16:25:23,31.198
+2018,20,Brazilian Grand Prix,bottas,2,59,16:26:17,22.727
+2018,20,Brazilian Grand Prix,stroll,2,65,16:35:55,24.283

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,2,Malaysian Grand Prix,2007-04-08,2007-04-08T07:00,GMT,28.5,77,1.7,7.6,225,1003.7
+2007,2,Malaysian Grand Prix,2007-04-08,2007-04-08T08:00,GMT,27.9,78,1.0,4.3,246,1003.4
+2007,2,Malaysian Grand Prix,2007-04-08,2007-04-08T09:00,GMT,28.1,78,0.0,3.5,246,1002.9
+2007,2,Malaysian Grand Prix,2007-04-08,2007-04-08T10:00,GMT,27.9,78,0.1,2.7,337,1002.2

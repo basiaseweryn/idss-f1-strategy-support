@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,1,6,Sergio Pérez,perez,Red Bull,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,2,11,Sebastian Vettel,vettel,Aston Martin,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,3,4,Pierre Gasly,gasly,AlphaTauri,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,4,1,Charles Leclerc,leclerc,Ferrari,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,5,9,Lando Norris,norris,McLaren,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,6,8,Fernando Alonso,alonso,Alpine F1 Team,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,7,7,Yuki Tsunoda,tsunoda,AlphaTauri,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,8,5,Carlos Sainz,sainz,Ferrari,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,9,13,Daniel Ricciardo,ricciardo,McLaren,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,10,14,Kimi Räikkönen,raikkonen,Alfa Romeo,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,11,20,Antonio Giovinazzi,giovinazzi,Alfa Romeo,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,12,10,Valtteri Bottas,bottas,Mercedes,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,13,17,Mick Schumacher,mick_schumacher,Haas F1 Team,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,14,18,Nikita Mazepin,mazepin,Haas F1 Team,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,15,2,Lewis Hamilton,hamilton,Mercedes,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,16,16,Nicholas Latifi,latifi,Williams,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,17,15,George Russell,russell,Williams,48,Gearbox
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,18,3,Max Verstappen,max_verstappen,Red Bull,45,Accident
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,19,19,Lance Stroll,stroll,Aston Martin,29,Accident
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00Z,20,12,Esteban Ocon,ocon,Alpine F1 Team,3,Turbo

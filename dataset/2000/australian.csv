@@ -1,0 +1,10 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,1,Australian Grand Prix,2000-03-12,,1,3,Michael Schumacher,Ferrari,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,2,4,Rubens Barrichello,Ferrari,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,3,11,Ralf Schumacher,Williams,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,4,8,Jacques Villeneuve,BAR,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,5,9,Giancarlo Fisichella,Benetton,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,6,16,Ricardo Zonta,BAR,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,7,14,Alexander Wurz,Benetton,58,Finished
+2000,1,Australian Grand Prix,2000-03-12,,8,18,Marc Gené,Minardi,57,+1 Lap
+2000,1,Australian Grand Prix,2000-03-12,,9,15,Nick Heidfeld,Prost,56,+2 Laps

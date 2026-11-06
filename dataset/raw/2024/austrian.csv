@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,1,3,George Russell,Mercedes,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,2,7,Oscar Piastri,McLaren,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,3,4,Carlos Sainz,Ferrari,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,4,5,Lewis Hamilton,Mercedes,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,5,1,Max Verstappen,Red Bull,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,6,9,Nico Hülkenberg,Haas F1 Team,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,7,8,Sergio Pérez,Red Bull,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,8,12,Kevin Magnussen,Haas F1 Team,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,9,11,Daniel Ricciardo,RB F1 Team,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,10,13,Pierre Gasly,Alpine F1 Team,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,11,6,Charles Leclerc,Ferrari,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,12,10,Esteban Ocon,Alpine F1 Team,71,Finished
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,13,17,Lance Stroll,Aston Martin,70,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,14,14,Yuki Tsunoda,RB F1 Team,70,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,15,16,Alexander Albon,Williams,70,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,16,18,Valtteri Bottas,Sauber,70,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,17,20,Guanyu Zhou,Sauber,70,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,18,15,Fernando Alonso,Aston Martin,70,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,19,19,Logan Sargeant,Williams,69,Lapped
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00Z,20,2,Lando Norris,McLaren,64,Lapped

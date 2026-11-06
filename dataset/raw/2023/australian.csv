@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,2,3,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,3,4,Fernando Alonso,alonso,Aston Martin,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,4,6,Lance Stroll,stroll,Aston Martin,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,5,20,Sergio Pérez,perez,Red Bull,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,6,13,Lando Norris,norris,McLaren,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,7,10,Nico Hülkenberg,hulkenberg,Haas F1 Team,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,8,16,Oscar Piastri,piastri,McLaren,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,9,17,Guanyu Zhou,zhou,Alfa Romeo,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,10,12,Yuki Tsunoda,tsunoda,AlphaTauri,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,11,19,Valtteri Bottas,bottas,Alfa Romeo,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,12,5,Carlos Sainz,sainz,Ferrari,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,13,9,Pierre Gasly,gasly,Alpine F1 Team,56,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,14,11,Esteban Ocon,ocon,Alpine F1 Team,56,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,15,15,Nyck de Vries,de_vries,AlphaTauri,56,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,16,18,Logan Sargeant,sargeant,Williams,56,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,17,14,Kevin Magnussen,kevin_magnussen,Haas F1 Team,52,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,18,2,George Russell,russell,Mercedes,17,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,19,8,Alexander Albon,albon,Williams,6,Retired
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,20,7,Charles Leclerc,leclerc,Ferrari,0,Retired

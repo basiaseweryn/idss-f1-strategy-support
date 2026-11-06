@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,2,6,George Russell,russell,Mercedes,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,3,2,Charles Leclerc,leclerc,Ferrari,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,4,4,Lewis Hamilton,hamilton,Mercedes,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,5,5,Sergio Pérez,perez,Red Bull,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,6,13,Fernando Alonso,alonso,Alpine F1 Team,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,7,7,Lando Norris,norris,McLaren,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,8,3,Carlos Sainz,sainz,Ferrari,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,9,12,Esteban Ocon,ocon,Alpine F1 Team,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,10,10,Lance Stroll,stroll,Aston Martin,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,11,11,Pierre Gasly,gasly,AlphaTauri,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,12,15,Alexander Albon,albon,Williams,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,13,8,Mick Schumacher,mick_schumacher,Haas F1 Team,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,14,19,Sebastian Vettel,vettel,Aston Martin,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,15,18,Kevin Magnussen,kevin_magnussen,Haas F1 Team,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,16,14,Guanyu Zhou,zhou,Alfa Romeo,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,17,17,Daniel Ricciardo,ricciardo,McLaren,72,Finished
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,18,20,Nicholas Latifi,latifi,Williams,71,+1 Lap
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,19,16,Valtteri Bottas,bottas,Alfa Romeo,53,Engine
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00Z,20,9,Yuki Tsunoda,tsunoda,AlphaTauri,43,Differential

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,2,2,Fernando Alonso,alonso,Aston Martin,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,3,3,Esteban Ocon,ocon,Alpine F1 Team,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,4,5,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,5,8,George Russell,russell,Mercedes,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,6,6,Charles Leclerc,leclerc,Ferrari,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,7,7,Pierre Gasly,gasly,Alpine F1 Team,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,8,4,Carlos Sainz,sainz,Ferrari,78,Finished
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,9,10,Lando Norris,norris,McLaren,77,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,10,11,Oscar Piastri,piastri,McLaren,77,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,11,15,Valtteri Bottas,bottas,Alfa Romeo,77,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,12,12,Nyck de Vries,de_vries,AlphaTauri,77,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,13,19,Guanyu Zhou,zhou,Alfa Romeo,77,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,14,13,Alexander Albon,albon,Williams,77,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,15,9,Yuki Tsunoda,tsunoda,AlphaTauri,76,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,16,20,Sergio Pérez,perez,Red Bull,76,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,17,18,Nico Hülkenberg,hulkenberg,Haas F1 Team,76,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,18,16,Logan Sargeant,sargeant,Williams,76,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,19,17,Kevin Magnussen,kevin_magnussen,Haas F1 Team,70,Retired
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00Z,20,14,Lance Stroll,stroll,Aston Martin,53,Retired

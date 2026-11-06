@@ -1,0 +1,26 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2019,16,Russian Grand Prix,kubica,1,1,14:15:50,30.587
+2019,16,Russian Grand Prix,ricciardo,1,1,14:16:36,36.031
+2019,16,Russian Grand Prix,giovinazzi,1,2,14:18:23,38.193
+2019,16,Russian Grand Prix,kubica,2,2,14:18:29,30.177
+2019,16,Russian Grand Prix,raikkonen,1,9,14:31:21,25.038
+2019,16,Russian Grand Prix,hulkenberg,1,16,14:43:01,34.264
+2019,16,Russian Grand Prix,norris,1,20,14:49:42,29.290
+2019,16,Russian Grand Prix,sainz,1,21,14:51:18,30.103
+2019,16,Russian Grand Prix,leclerc,1,22,14:52:17,29.548
+2019,16,Russian Grand Prix,perez,1,23,14:54:44,30.271
+2019,16,Russian Grand Prix,vettel,1,26,14:58:48,29.860
+2019,16,Russian Grand Prix,gasly,1,26,15:00:10,29.935
+2019,16,Russian Grand Prix,kevin_magnussen,1,27,15:01:41,30.509
+2019,16,Russian Grand Prix,stroll,1,27,15:01:45,30.168
+2019,16,Russian Grand Prix,kvyat,1,27,15:01:53,30.753
+2019,16,Russian Grand Prix,russell,1,27,15:02:17,29.857
+2019,16,Russian Grand Prix,giovinazzi,2,27,15:02:19,30.227
+2019,16,Russian Grand Prix,raikkonen,2,27,15:02:26,36.512
+2019,16,Russian Grand Prix,hamilton,1,28,15:02:28,29.751
+2019,16,Russian Grand Prix,bottas,1,28,15:02:47,29.436
+2019,16,Russian Grand Prix,max_verstappen,1,28,15:03:24,29.978
+2019,16,Russian Grand Prix,albon,1,29,15:06:07,29.854
+2019,16,Russian Grand Prix,hulkenberg,2,29,15:06:25,29.786
+2019,16,Russian Grand Prix,kvyat,2,29,15:06:31,29.571
+2019,16,Russian Grand Prix,leclerc,2,30,15:07:30,29.401

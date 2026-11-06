@@ -1,0 +1,14 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,1,2,Sebastian Vettel,vettel,Ferrari,57,Finished
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,3,3,Valtteri Bottas,bottas,Mercedes,57,Finished
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,4,4,Kimi Räikkönen,raikkonen,Ferrari,57,Finished
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,5,5,Max Verstappen,max_verstappen,Red Bull,57,Finished
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,6,7,Felipe Massa,massa,Williams,57,Finished
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,7,10,Sergio Pérez,perez,Force India,56,+1 Lap
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,8,8,Carlos Sainz,sainz,Toro Rosso,56,+1 Lap
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,9,9,Daniil Kvyat,kvyat,Toro Rosso,56,+1 Lap
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,10,13,Esteban Ocon,ocon,Force India,56,+1 Lap
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,11,11,Nico Hülkenberg,hulkenberg,Renault,56,+1 Lap
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,12,16,Antonio Giovinazzi,giovinazzi,Sauber,55,+2 Laps
+2017,1,Australian Grand Prix,2017-03-26,05:00:00Z,13,18,Stoffel Vandoorne,vandoorne,McLaren,55,+2 Laps

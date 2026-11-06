@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2009,13,Italian Grand Prix,2009-09-13,2009-09-13T12:00,GMT,25.3,40,0.0,2.3,219,991.9
+2009,13,Italian Grand Prix,2009-09-13,2009-09-13T13:00,GMT,25.7,38,0.0,2.6,196,990.9
+2009,13,Italian Grand Prix,2009-09-13,2009-09-13T14:00,GMT,25.9,37,0.0,1.6,243,990.0
+2009,13,Italian Grand Prix,2009-09-13,2009-09-13T15:00,GMT,25.5,37,0.0,4.0,270,989.3

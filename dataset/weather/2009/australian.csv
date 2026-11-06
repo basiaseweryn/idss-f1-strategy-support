@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2009,1,Australian Grand Prix,2009-03-29,2009-03-29T06:00,GMT,23.0,46,0.0,16.6,181,1021.5
+2009,1,Australian Grand Prix,2009-03-29,2009-03-29T07:00,GMT,21.6,51,0.0,15.5,183,1022.0
+2009,1,Australian Grand Prix,2009-03-29,2009-03-29T08:00,GMT,19.6,61,0.0,13.7,185,1022.5
+2009,1,Australian Grand Prix,2009-03-29,2009-03-29T09:00,GMT,17.7,71,0.0,12.6,185,1023.4

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,10,Austrian Grand Prix,2000-07-16,,1,1,Mika Häkkinen,McLaren,71,Finished
+2000,10,Austrian Grand Prix,2000-07-16,,2,2,David Coulthard,McLaren,71,Finished
+2000,10,Austrian Grand Prix,2000-07-16,,3,3,Rubens Barrichello,Ferrari,71,Finished
+2000,10,Austrian Grand Prix,2000-07-16,,4,7,Jacques Villeneuve,BAR,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,5,18,Jenson Button,Williams,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,6,9,Mika Salo,Sauber,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,7,16,Johnny Herbert,Jaguar,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,8,20,Marc Gené,Minardi,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,9,11,Pedro Diniz,Sauber,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,10,14,Alexander Wurz,Benetton,70,+1 Lap
+2000,10,Austrian Grand Prix,2000-07-16,,11,21,Luciano Burti,Jaguar,69,+2 Laps
+2000,10,Austrian Grand Prix,2000-07-16,,12,22,Gastón Mazzacane,Minardi,68,+3 Laps
+2000,10,Austrian Grand Prix,2000-07-16,,13,6,Ricardo Zonta,BAR,58,Engine
+2000,10,Austrian Grand Prix,2000-07-16,,14,19,Ralf Schumacher,Williams,52,Brakes
+2000,10,Austrian Grand Prix,2000-07-16,,15,13,Nick Heidfeld,Prost,41,Collision
+2000,10,Austrian Grand Prix,2000-07-16,,16,17,Jean Alesi,Prost,41,Collision
+2000,10,Austrian Grand Prix,2000-07-16,,17,12,Pedro de la Rosa,Arrows,32,Gearbox
+2000,10,Austrian Grand Prix,2000-07-16,,18,10,Jos Verstappen,Arrows,14,Engine
+2000,10,Austrian Grand Prix,2000-07-16,,19,15,Heinz-Harald Frentzen,Jordan,4,Oil leak
+2000,10,Austrian Grand Prix,2000-07-16,,20,4,Michael Schumacher,Ferrari,0,Collision
+2000,10,Austrian Grand Prix,2000-07-16,,21,5,Jarno Trulli,Jordan,0,Collision
+2000,10,Austrian Grand Prix,2000-07-16,,22,8,Giancarlo Fisichella,Benetton,0,Collision

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,1,4,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,2,20,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,3,2,Carlos Sainz,sainz,Ferrari,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,4,5,Daniel Ricciardo,ricciardo,McLaren,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,5,16,Valtteri Bottas,bottas,Mercedes,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,6,6,Fernando Alonso,alonso,Alpine F1 Team,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,7,1,Lando Norris,norris,McLaren,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,8,13,Kimi Räikkönen,raikkonen,Alfa Romeo,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,9,8,Sergio Pérez,perez,Red Bull,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,10,3,George Russell,russell,Williams,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,11,7,Lance Stroll,stroll,Aston Martin,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,12,10,Sebastian Vettel,vettel,Aston Martin,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,13,11,Pierre Gasly,gasly,AlphaTauri,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,14,9,Esteban Ocon,ocon,Alpine F1 Team,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,15,19,Charles Leclerc,leclerc,Ferrari,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,16,17,Antonio Giovinazzi,giovinazzi,Alfa Romeo,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,17,12,Yuki Tsunoda,tsunoda,AlphaTauri,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,18,15,Nikita Mazepin,mazepin,Haas F1 Team,51,+2 Laps
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,19,18,Nicholas Latifi,latifi,Williams,47,Accident
+2021,15,Russian Grand Prix,2021-09-26,12:00:00Z,20,14,Mick Schumacher,mick_schumacher,Haas F1 Team,32,Oil leak

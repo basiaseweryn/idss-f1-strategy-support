@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,1,2,Fernando Alonso,Ferrari,67,Finished
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,2,3,Felipe Massa,Ferrari,67,Finished
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,3,1,Sebastian Vettel,Red Bull,67,Finished
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,4,6,Lewis Hamilton,McLaren,67,Finished
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,5,5,Jenson Button,McLaren,67,Finished
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,6,4,Mark Webber,Red Bull,67,Finished
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,7,7,Robert Kubica,Renault,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,8,9,Nico Rosberg,Mercedes,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,9,11,Michael Schumacher,Mercedes,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,10,13,Vitaly Petrov,Renault,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,11,12,Kamui Kobayashi,Sauber,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,12,8,Rubens Barrichello,Williams,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,13,10,Nico Hülkenberg,Williams,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,14,14,Pedro de la Rosa,Sauber,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,15,15,Jaime Alguersuari,Toro Rosso,66,+1 Lap
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,16,21,Vitantonio Liuzzi,Force India,65,+2 Laps
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,17,19,Adrian Sutil,Force India,65,+2 Laps
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,18,23,Timo Glock,Virgin,64,+3 Laps
+2010,11,German Grand Prix,2010-07-25,12:00:00Z,19,20,Bruno Senna,HRT,63,+4 Laps

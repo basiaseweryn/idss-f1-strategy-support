@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,53,Finished
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,3,3,Charles Leclerc,leclerc,Ferrari,53,Finished
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,4,4,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,5,7,Sebastian Vettel,vettel,Ferrari,53,Finished
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,6,6,Carlos Sainz,sainz,McLaren,53,Finished
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,7,12,Kimi Räikkönen,raikkonen,Alfa Romeo,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,8,13,Nico Hülkenberg,hulkenberg,Renault,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,9,5,Lando Norris,norris,McLaren,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,10,9,Pierre Gasly,gasly,Red Bull,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,11,8,Daniel Ricciardo,ricciardo,Renault,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,12,14,Sergio Pérez,perez,Racing Point,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,13,17,Lance Stroll,stroll,Racing Point,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,14,19,Daniil Kvyat,kvyat,Toro Rosso,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,15,11,Alexander Albon,albon,Toro Rosso,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,16,10,Antonio Giovinazzi,giovinazzi,Alfa Romeo,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,17,15,Kevin Magnussen,kevin_magnussen,Haas F1 Team,52,+1 Lap
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,18,18,Robert Kubica,kubica,Williams,51,+2 Laps
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,19,20,George Russell,russell,Williams,51,+2 Laps
+2019,8,French Grand Prix,2019-06-23,13:10:00Z,20,16,Romain Grosjean,grosjean,Haas F1 Team,44,Retired

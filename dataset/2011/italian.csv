@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,53,Finished
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,2,3,Jenson Button,button,McLaren,53,Finished
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,3,4,Fernando Alonso,alonso,Ferrari,53,Finished
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,4,2,Lewis Hamilton,hamilton,McLaren,53,Finished
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,5,8,Michael Schumacher,michael_schumacher,Mercedes,53,Finished
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,6,6,Felipe Massa,massa,Ferrari,53,Finished
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,7,18,Jaime Alguersuari,alguersuari,Toro Rosso,52,+1 Lap
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,8,11,Paul di Resta,resta,Force India,52,+1 Lap
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,9,10,Bruno Senna,bruno_senna,Renault,52,+1 Lap
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,10,16,Sébastien Buemi,buemi,Toro Rosso,52,+1 Lap
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,11,14,Pastor Maldonado,maldonado,Williams,52,+1 Lap
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,12,13,Rubens Barrichello,barrichello,Williams,52,+1 Lap
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,13,20,Heikki Kovalainen,kovalainen,Lotus,51,+2 Laps
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,14,19,Jarno Trulli,trulli,Lotus,51,+2 Laps
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,15,21,Timo Glock,glock,Virgin,51,+2 Laps
+2011,13,Italian Grand Prix,2011-09-11,12:00:00Z,16,23,Daniel Ricciardo,ricciardo,HRT,39,+14 Laps

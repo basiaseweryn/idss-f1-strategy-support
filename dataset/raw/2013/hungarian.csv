@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,2,6,Kimi Räikkönen,raikkonen,Lotus F1,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,3,2,Sebastian Vettel,vettel,Red Bull,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,4,10,Mark Webber,webber,Red Bull,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,5,5,Fernando Alonso,alonso,Ferrari,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,6,3,Romain Grosjean,grosjean,Lotus F1,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,7,13,Jenson Button,button,McLaren,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,8,7,Felipe Massa,massa,Ferrari,70,Finished
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,9,9,Sergio Pérez,perez,McLaren,69,+1 Lap
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,10,15,Pastor Maldonado,maldonado,Williams,69,+1 Lap
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,11,12,Nico Hülkenberg,hulkenberg,Sauber,69,+1 Lap
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,12,14,Jean-Éric Vergne,vergne,Toro Rosso,69,+1 Lap
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,13,8,Daniel Ricciardo,ricciardo,Toro Rosso,69,+1 Lap
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,14,20,Giedo van der Garde,garde,Caterham,68,+2 Laps
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,15,19,Charles Pic,pic,Caterham,68,+2 Laps
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,16,21,Jules Bianchi,jules_bianchi,Marussia,67,+3 Laps
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,17,22,Max Chilton,chilton,Marussia,67,+3 Laps
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,18,18,Paul di Resta,resta,Force India,66,Hydraulics
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,19,4,Nico Rosberg,rosberg,Mercedes,64,Engine
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,20,16,Valtteri Bottas,bottas,Williams,42,Hydraulics
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,21,17,Esteban Gutiérrez,gutierrez,Sauber,28,Transmission
+2013,10,Hungarian Grand Prix,2013-07-28,12:00:00Z,22,11,Adrian Sutil,sutil,Force India,19,Hydraulics

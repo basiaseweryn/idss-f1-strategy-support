@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,56,Finished
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,3,3,Daniel Ricciardo,ricciardo,Red Bull,56,Finished
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,4,6,Sebastian Vettel,vettel,Ferrari,56,Finished
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,5,12,Fernando Alonso,alonso,McLaren,56,Finished
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,6,10,Carlos Sainz,sainz,Toro Rosso,56,Finished
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,7,9,Felipe Massa,massa,Williams,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,8,11,Sergio Pérez,perez,Force India,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,9,19,Jenson Button,button,McLaren,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,10,17,Romain Grosjean,grosjean,Haas F1 Team,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,11,13,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,12,18,Kevin Magnussen,kevin_magnussen,Renault,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,13,15,Jolyon Palmer,jolyon_palmer,Renault,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,14,16,Marcus Ericsson,ericsson,Sauber,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,15,21,Felipe Nasr,nasr,Sauber,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,16,8,Valtteri Bottas,bottas,Williams,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,17,20,Pascal Wehrlein,wehrlein,Manor Marussia,55,+1 Lap
+2016,18,United States Grand Prix,2016-10-23,19:00:00Z,18,22,Esteban Ocon,ocon,Manor Marussia,54,+2 Laps

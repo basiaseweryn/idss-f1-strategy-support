@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,1,1,Sebastian Vettel,vettel,Ferrari,68,Finished
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,68,Finished
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,3,3,Max Verstappen,max_verstappen,Red Bull,68,Finished
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,4,6,Daniel Ricciardo,ricciardo,Red Bull,68,Finished
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,5,4,Lewis Hamilton,hamilton,Mercedes,68,Finished
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,6,5,Kimi Räikkönen,raikkonen,Ferrari,68,Finished
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,7,7,Nico Hülkenberg,hulkenberg,Renault,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,8,9,Carlos Sainz,sainz,Renault,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,9,8,Esteban Ocon,ocon,Force India,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,10,13,Charles Leclerc,leclerc,Sauber,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,11,16,Pierre Gasly,gasly,Toro Rosso,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,12,20,Romain Grosjean,grosjean,Haas F1 Team,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,13,11,Kevin Magnussen,kevin_magnussen,Haas F1 Team,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,14,10,Sergio Pérez,perez,Force India,67,+1 Lap
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,15,19,Marcus Ericsson,ericsson,Sauber,66,+2 Laps
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,16,15,Stoffel Vandoorne,vandoorne,McLaren,66,+2 Laps
+2018,7,Canadian Grand Prix,2018-06-10,18:10:00Z,17,18,Sergey Sirotkin,sirotkin,Williams,66,+2 Laps

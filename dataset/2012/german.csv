@@ -1,0 +1,24 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,1,1,Fernando Alonso,alonso,Ferrari,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,2,6,Jenson Button,button,McLaren,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,3,10,Kimi Räikkönen,raikkonen,Lotus F1,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,4,12,Kamui Kobayashi,kobayashi,Sauber,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,5,2,Sebastian Vettel,vettel,Red Bull,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,6,17,Sergio Pérez,perez,Sauber,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,7,3,Michael Schumacher,michael_schumacher,Mercedes,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,8,8,Mark Webber,webber,Red Bull,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,9,4,Nico Hülkenberg,hulkenberg,Force India,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,10,21,Nico Rosberg,rosberg,Mercedes,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,11,9,Paul di Resta,resta,Force India,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,12,13,Felipe Massa,massa,Ferrari,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,13,11,Daniel Ricciardo,ricciardo,Toro Rosso,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,14,15,Jean-Éric Vergne,vergne,Toro Rosso,67,Finished
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,15,5,Pastor Maldonado,maldonado,Williams,66,+1 Lap
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,16,18,Vitaly Petrov,petrov,Caterham,66,+1 Lap
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,17,14,Bruno Senna,bruno_senna,Williams,66,+1 Lap
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,18,19,Romain Grosjean,grosjean,Lotus F1,66,+1 Lap
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,19,16,Heikki Kovalainen,kovalainen,Caterham,65,+2 Laps
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,20,20,Charles Pic,pic,Marussia,65,+2 Laps
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,21,23,Pedro de la Rosa,rosa,HRT,64,+3 Laps
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,22,22,Timo Glock,glock,Marussia,64,+3 Laps
+2012,10,German Grand Prix,2012-07-22,12:00:00Z,23,24,Narain Karthikeyan,karthikeyan,HRT,64,+3 Laps

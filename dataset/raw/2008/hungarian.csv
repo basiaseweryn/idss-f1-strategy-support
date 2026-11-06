@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,1,2,Heikki Kovalainen,McLaren,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,2,5,Timo Glock,Toyota,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,3,6,Kimi Räikkönen,Ferrari,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,4,7,Fernando Alonso,Renault,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,5,1,Lewis Hamilton,McLaren,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,6,10,Nelson Piquet Jr.,Renault,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,7,9,Jarno Trulli,Toyota,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,8,4,Robert Kubica,BMW Sauber,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,9,8,Mark Webber,Red Bull,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,10,15,Nick Heidfeld,BMW Sauber,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,11,13,David Coulthard,Red Bull,70,Finished
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,12,12,Jenson Button,Honda,69,+1 Lap
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,13,16,Kazuki Nakajima,Williams,69,+1 Lap
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,14,14,Nico Rosberg,Williams,69,+1 Lap
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,15,18,Giancarlo Fisichella,Force India,69,+1 Lap
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,16,17,Rubens Barrichello,Honda,68,+2 Laps
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,17,3,Felipe Massa,Ferrari,67,Engine
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,18,19,Sébastien Bourdais,Toro Rosso,67,+3 Laps
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,19,20,Adrian Sutil,Force India,62,Brakes
+2008,11,Hungarian Grand Prix,2008-08-03,12:00:00Z,20,11,Sebastian Vettel,Toro Rosso,22,Overheating

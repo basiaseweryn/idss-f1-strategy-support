@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,1,3,Nico Rosberg,rosberg,Mercedes,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,2,4,Kevin Magnussen,kevin_magnussen,McLaren,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,3,10,Jenson Button,button,McLaren,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,4,5,Fernando Alonso,alonso,Ferrari,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,5,15,Valtteri Bottas,bottas,Williams,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,6,7,Nico Hülkenberg,hulkenberg,Force India,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,7,11,Kimi Räikkönen,raikkonen,Ferrari,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,8,6,Jean-Éric Vergne,vergne,Toro Rosso,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,9,8,Daniil Kvyat,kvyat,Toro Rosso,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,10,16,Sergio Pérez,perez,Force India,57,Finished
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,11,13,Adrian Sutil,sutil,Sauber,56,+1 Lap
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,12,20,Esteban Gutiérrez,gutierrez,Sauber,56,+1 Lap
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,13,17,Max Chilton,chilton,Marussia,55,+2 Laps
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,14,18,Jules Bianchi,jules_bianchi,Marussia,49,+8 Laps
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,15,22,Romain Grosjean,grosjean,Lotus F1,43,ERS
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,16,21,Pastor Maldonado,maldonado,Lotus F1,29,ERS
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,17,19,Marcus Ericsson,ericsson,Caterham,27,Oil pressure
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,18,12,Sebastian Vettel,vettel,Red Bull,3,Engine
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,19,1,Lewis Hamilton,hamilton,Mercedes,2,Engine
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,20,9,Felipe Massa,massa,Williams,0,Collision
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,21,14,Kamui Kobayashi,kobayashi,Caterham,0,Collision
+2014,1,Australian Grand Prix,2014-03-16,06:00:00Z,22,2,Daniel Ricciardo,ricciardo,Red Bull,57,Disqualified

@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,78,Finished
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,3,3,Daniel Ricciardo,ricciardo,Red Bull,78,Finished
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,4,5,Fernando Alonso,alonso,Ferrari,78,Finished
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,5,11,Nico Hülkenberg,hulkenberg,Force India,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,6,12,Jenson Button,button,McLaren,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,7,16,Felipe Massa,massa,Williams,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,8,14,Romain Grosjean,grosjean,Lotus F1,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,9,21,Jules Bianchi,jules_bianchi,Marussia,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,10,8,Kevin Magnussen,kevin_magnussen,McLaren,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,11,22,Marcus Ericsson,ericsson,Caterham,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,12,6,Kimi Räikkönen,raikkonen,Ferrari,77,+1 Lap
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,13,20,Kamui Kobayashi,kobayashi,Caterham,75,+2 Laps
+2014,6,Monaco Grand Prix,2014-05-25,12:00:00Z,14,19,Max Chilton,chilton,Marussia,75,+3 Laps

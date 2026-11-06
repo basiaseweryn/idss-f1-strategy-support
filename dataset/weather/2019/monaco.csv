@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,6,Monaco Grand Prix,2019-05-26,2019-05-26T13:00,GMT,19.9,74,0.4,4.8
+2019,6,Monaco Grand Prix,2019-05-26,2019-05-26T14:00,GMT,21.1,67,0.0,3.2
+2019,6,Monaco Grand Prix,2019-05-26,2019-05-26T15:00,GMT,20.8,71,0.0,4.7
+2019,6,Monaco Grand Prix,2019-05-26,2019-05-26T16:00,GMT,20.8,71,0.0,4.7

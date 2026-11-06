@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,15,Russian Grand Prix,2015-10-11,2015-10-11T11:00,GMT,17.7,49,0.0,7.9
+2015,15,Russian Grand Prix,2015-10-11,2015-10-11T12:00,GMT,17.7,50,0.0,7.2
+2015,15,Russian Grand Prix,2015-10-11,2015-10-11T13:00,GMT,17.9,48,0.0,6.4
+2015,15,Russian Grand Prix,2015-10-11,2015-10-11T14:00,GMT,17.7,48,0.0,5.6

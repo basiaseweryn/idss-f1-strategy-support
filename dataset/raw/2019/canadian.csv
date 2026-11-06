@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,2,1,Sebastian Vettel,vettel,Ferrari,70,Finished
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,3,3,Charles Leclerc,leclerc,Ferrari,70,Finished
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,4,6,Valtteri Bottas,bottas,Mercedes,70,Finished
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,5,9,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,6,4,Daniel Ricciardo,ricciardo,Renault,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,7,7,Nico Hülkenberg,hulkenberg,Renault,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,8,5,Pierre Gasly,gasly,Red Bull,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,9,17,Lance Stroll,stroll,Racing Point,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,10,10,Daniil Kvyat,kvyat,Toro Rosso,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,11,11,Carlos Sainz,sainz,McLaren,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,12,15,Sergio Pérez,perez,Racing Point,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,13,12,Antonio Giovinazzi,giovinazzi,Alfa Romeo,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,14,14,Romain Grosjean,grosjean,Haas F1 Team,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,15,16,Kimi Räikkönen,raikkonen,Alfa Romeo,69,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,16,18,George Russell,russell,Williams,68,+2 Laps
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,17,0,Kevin Magnussen,kevin_magnussen,Haas F1 Team,68,+2 Laps
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,18,19,Robert Kubica,kubica,Williams,67,+3 Laps
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,19,13,Alexander Albon,albon,Toro Rosso,59,Collision damage
+2019,7,Canadian Grand Prix,2019-06-09,18:10:00Z,20,8,Lando Norris,norris,McLaren,8,Suspension

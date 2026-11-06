@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,9,Tuscan Grand Prix,2020-09-13,2020-09-13T13:00,GMT,29.8,41,0.0,14.3
+2020,9,Tuscan Grand Prix,2020-09-13,2020-09-13T14:00,GMT,29.4,42,0.0,15.5
+2020,9,Tuscan Grand Prix,2020-09-13,2020-09-13T15:00,GMT,29.0,43,0.0,15.1
+2020,9,Tuscan Grand Prix,2020-09-13,2020-09-13T16:00,GMT,28.1,44,0.0,14.0

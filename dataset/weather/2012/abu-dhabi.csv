@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,18,Abu Dhabi Grand Prix,2012-11-04,2012-11-04T13:00,GMT,31.1,41,0.0,20.2
+2012,18,Abu Dhabi Grand Prix,2012-11-04,2012-11-04T14:00,GMT,30.1,45,0.0,21.7
+2012,18,Abu Dhabi Grand Prix,2012-11-04,2012-11-04T15:00,GMT,29.6,47,0.0,20.6
+2012,18,Abu Dhabi Grand Prix,2012-11-04,2012-11-04T16:00,GMT,29.0,50,0.0,18.6

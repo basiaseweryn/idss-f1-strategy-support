@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,1,1,Sebastian Vettel,vettel,Red Bull,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,2,2,Nico Rosberg,rosberg,Mercedes,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,3,17,Romain Grosjean,grosjean,Lotus F1,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,4,5,Felipe Massa,massa,Ferrari,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,5,9,Sergio Pérez,perez,McLaren,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,6,3,Lewis Hamilton,hamilton,Mercedes,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,7,6,Kimi Räikkönen,raikkonen,Lotus F1,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,8,12,Paul di Resta,resta,Force India,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,9,13,Adrian Sutil,sutil,Force India,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,10,11,Daniel Ricciardo,ricciardo,Toro Rosso,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,11,8,Fernando Alonso,alonso,Ferrari,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,12,18,Pastor Maldonado,maldonado,Williams,60,Finished
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,13,14,Jean-Éric Vergne,vergne,Toro Rosso,59,+1 Lap
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,14,10,Jenson Button,button,McLaren,59,+1 Lap
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,15,16,Esteban Gutiérrez,gutierrez,Sauber,59,+1 Lap
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,16,15,Valtteri Bottas,bottas,Williams,59,+1 Lap
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,17,22,Max Chilton,chilton,Marussia,58,+2 Laps
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,18,19,Jules Bianchi,jules_bianchi,Marussia,58,+2 Laps
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,19,7,Nico Hülkenberg,hulkenberg,Sauber,54,Mechanical
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,20,4,Mark Webber,webber,Red Bull,39,Alternator
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,21,21,Charles Pic,pic,Caterham,35,Hydraulics
+2013,16,Indian Grand Prix,2013-10-27,09:30:00Z,22,20,Giedo van der Garde,garde,Caterham,1,Collision

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,1,2,Max Verstappen,max_verstappen,Red Bull,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,2,20,Sebastian Vettel,vettel,Ferrari,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,3,14,Daniil Kvyat,kvyat,Toro Rosso,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,4,15,Lance Stroll,stroll,Racing Point,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,5,7,Carlos Sainz,sainz,McLaren,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,6,16,Alexander Albon,albon,Toro Rosso,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,7,6,Romain Grosjean,grosjean,Haas F1 Team,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,8,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,9,1,Lewis Hamilton,hamilton,Mercedes,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,10,18,Robert Kubica,kubica,Williams,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,11,17,George Russell,russell,Williams,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,12,5,Kimi Räikkönen,raikkonen,Alfa Romeo,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,13,11,Antonio Giovinazzi,giovinazzi,Alfa Romeo,64,Finished
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,14,4,Pierre Gasly,gasly,Red Bull,61,Collision
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,15,3,Valtteri Bottas,bottas,Mercedes,56,Accident
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,16,9,Nico Hülkenberg,hulkenberg,Renault,39,Accident
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,17,10,Charles Leclerc,leclerc,Ferrari,27,Accident
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,18,19,Lando Norris,norris,McLaren,25,Power loss
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,19,13,Daniel Ricciardo,ricciardo,Renault,13,Exhaust
+2019,11,German Grand Prix,2019-07-28,13:10:00Z,20,8,Sergio Pérez,perez,Racing Point,1,Spun off

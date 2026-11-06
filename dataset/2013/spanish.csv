@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,1,5,Fernando Alonso,alonso,Ferrari,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,2,4,Kimi Räikkönen,raikkonen,Lotus F1,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,3,9,Felipe Massa,massa,Ferrari,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,4,3,Sebastian Vettel,vettel,Red Bull,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,5,7,Mark Webber,webber,Red Bull,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,6,1,Nico Rosberg,rosberg,Mercedes,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,7,10,Paul di Resta,resta,Force India,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,8,14,Jenson Button,button,McLaren,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,9,8,Sergio Pérez,perez,McLaren,66,Finished
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,10,11,Daniel Ricciardo,ricciardo,Toro Rosso,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,11,19,Esteban Gutiérrez,gutierrez,Sauber,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,12,2,Lewis Hamilton,hamilton,Mercedes,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,13,13,Adrian Sutil,sutil,Force India,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,14,17,Pastor Maldonado,maldonado,Williams,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,15,15,Nico Hülkenberg,hulkenberg,Sauber,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,16,16,Valtteri Bottas,bottas,Williams,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,17,22,Charles Pic,pic,Caterham,65,+1 Lap
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,18,20,Jules Bianchi,jules_bianchi,Marussia,64,+2 Laps
+2013,5,Spanish Grand Prix,2013-05-12,12:00:00Z,19,21,Max Chilton,chilton,Marussia,64,+2 Laps

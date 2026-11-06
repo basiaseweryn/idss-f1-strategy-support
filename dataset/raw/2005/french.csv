@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,1,1,Fernando Alonso,Renault,70,Finished
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,2,13,Kimi Räikkönen,McLaren,70,Finished
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,3,3,Michael Schumacher,Ferrari,70,Finished
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,4,7,Jenson Button,BAR,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,5,2,Jarno Trulli,Toyota,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,6,6,Giancarlo Fisichella,Renault,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,7,11,Ralf Schumacher,Toyota,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,8,10,Jacques Villeneuve,Sauber,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,9,5,Rubens Barrichello,Ferrari,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,10,15,David Coulthard,Red Bull,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,11,4,Takuma Sato,BAR,69,+1 Lap
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,12,12,Mark Webber,Williams,68,+2 Laps
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,13,19,Tiago Monteiro,Jordan,67,+3 Laps
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,14,14,Nick Heidfeld,Williams,66,+4 Laps
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,15,17,Narain Karthikeyan,Jordan,66,+4 Laps
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,16,8,Juan Pablo Montoya,McLaren,46,Engine
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,17,20,Christijan Albers,Minardi,37,Puncture
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,18,18,Patrick Friesacher,Minardi,33,Puncture
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,19,9,Felipe Massa,Sauber,30,Hydraulics
+2005,10,French Grand Prix,2005-07-03,14:00:00Z,20,16,Christian Klien,Red Bull,1,Fuel pressure

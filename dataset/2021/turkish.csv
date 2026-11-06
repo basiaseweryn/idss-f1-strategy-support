@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,1,1,Valtteri Bottas,Mercedes,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,2,2,Max Verstappen,Red Bull,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,3,6,Sergio Pérez,Red Bull,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,4,3,Charles Leclerc,Ferrari,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,5,11,Lewis Hamilton,Mercedes,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,6,4,Pierre Gasly,AlphaTauri,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,7,7,Lando Norris,McLaren,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,8,19,Carlos Sainz,Ferrari,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,9,8,Lance Stroll,Aston Martin,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,10,12,Esteban Ocon,Alpine F1 Team,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,11,16,Antonio Giovinazzi,Alfa Romeo,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,12,17,Kimi Räikkönen,Alfa Romeo,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,13,20,Daniel Ricciardo,McLaren,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,14,9,Yuki Tsunoda,AlphaTauri,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,15,13,George Russell,Williams,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,16,5,Fernando Alonso,Alpine F1 Team,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,17,15,Nicholas Latifi,Williams,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,18,10,Sebastian Vettel,Aston Martin,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,19,14,Mick Schumacher,Haas F1 Team,56,+2 Laps
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00Z,20,18,Nikita Mazepin,Haas F1 Team,56,+2 Laps

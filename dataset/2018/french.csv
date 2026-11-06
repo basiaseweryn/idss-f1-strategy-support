@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,2,4,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,3,6,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,4,5,Daniel Ricciardo,ricciardo,Red Bull,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,5,3,Sebastian Vettel,vettel,Ferrari,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,6,9,Kevin Magnussen,kevin_magnussen,Haas F1 Team,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,7,2,Valtteri Bottas,bottas,Mercedes,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,8,7,Carlos Sainz,sainz,Renault,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,9,12,Nico Hülkenberg,hulkenberg,Renault,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,10,8,Charles Leclerc,leclerc,Sauber,53,Finished
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,11,10,Romain Grosjean,grosjean,Haas F1 Team,52,+1 Lap
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,12,17,Stoffel Vandoorne,vandoorne,McLaren,52,+1 Lap
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,13,15,Marcus Ericsson,ericsson,Sauber,52,+1 Lap
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,14,20,Brendon Hartley,brendon_hartley,Toro Rosso,52,+1 Lap
+2018,8,French Grand Prix,2018-06-24,14:10:00Z,15,18,Sergey Sirotkin,sirotkin,Williams,52,+1 Lap

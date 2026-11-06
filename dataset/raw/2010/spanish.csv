@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,1,1,Mark Webber,Red Bull,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,2,4,Fernando Alonso,Ferrari,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,3,2,Sebastian Vettel,Red Bull,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,4,6,Michael Schumacher,Mercedes,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,5,5,Jenson Button,McLaren,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,6,9,Felipe Massa,Ferrari,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,7,11,Adrian Sutil,Force India,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,8,7,Robert Kubica,Renault,66,Finished
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,9,17,Rubens Barrichello,Williams,65,+1 Lap
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,10,15,Jaime Alguersuari,Toro Rosso,65,+1 Lap
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,11,19,Vitaly Petrov,Renault,65,+1 Lap
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,12,10,Kamui Kobayashi,Sauber,65,+1 Lap
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,13,8,Nico Rosberg,Mercedes,65,+1 Lap
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,14,3,Lewis Hamilton,McLaren,64,Puncture
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,15,16,Vitantonio Liuzzi,Force India,64,Engine
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,16,13,Nico Hülkenberg,Williams,64,+2 Laps
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,17,18,Jarno Trulli,Lotus,63,+3 Laps
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,18,22,Timo Glock,Virgin,63,+3 Laps
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,19,23,Lucas di Grassi,Virgin,62,+4 Laps
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,20,14,Sébastien Buemi,Toro Rosso,42,Hydraulics
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,21,24,Karun Chandhok,HRT,27,Suspension
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,22,12,Pedro de la Rosa,Sauber,18,Collision
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,23,21,Bruno Senna,HRT,0,Accident
+2010,5,Spanish Grand Prix,2010-05-09,12:00:00Z,24,20,Heikki Kovalainen,Lotus,0,Gearbox

@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,1,2,Sebastian Vettel,vettel,Red Bull,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,2,1,Mark Webber,webber,Red Bull,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,3,3,Nico Rosberg,rosberg,Mercedes,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,4,6,Romain Grosjean,grosjean,Lotus F1,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,5,10,Fernando Alonso,alonso,Ferrari,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,6,11,Paul di Resta,resta,Force India,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,7,4,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,8,7,Felipe Massa,massa,Ferrari,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,9,8,Sergio Pérez,perez,McLaren,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,10,17,Adrian Sutil,sutil,Force India,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,11,14,Pastor Maldonado,maldonado,Williams,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,12,12,Jenson Button,button,McLaren,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,13,16,Esteban Gutiérrez,gutierrez,Sauber,55,Finished
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,14,5,Nico Hülkenberg,hulkenberg,Sauber,54,+1 Lap
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,15,15,Valtteri Bottas,bottas,Williams,54,+1 Lap
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,16,9,Daniel Ricciardo,ricciardo,Toro Rosso,54,+1 Lap
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,17,13,Jean-Éric Vergne,vergne,Toro Rosso,54,+1 Lap
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,18,18,Giedo van der Garde,garde,Caterham,54,+1 Lap
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,19,19,Charles Pic,pic,Caterham,54,+1 Lap
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,20,21,Jules Bianchi,jules_bianchi,Marussia,53,+2 Laps
+2013,17,Abu Dhabi Grand Prix,2013-11-03,13:00:00Z,21,20,Max Chilton,chilton,Marussia,53,+2 Laps

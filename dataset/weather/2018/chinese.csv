@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,3,Chinese Grand Prix,2018-04-15,2018-04-15T06:00,GMT,18.3,32,0.0,14.6
+2018,3,Chinese Grand Prix,2018-04-15,2018-04-15T07:00,GMT,18.2,33,0.0,14.0
+2018,3,Chinese Grand Prix,2018-04-15,2018-04-15T08:00,GMT,17.9,33,0.0,11.0
+2018,3,Chinese Grand Prix,2018-04-15,2018-04-15T09:00,GMT,17.1,42,0.0,7.0

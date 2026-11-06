@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,20,Mexico City Grand Prix,2022-10-30,2022-10-30T20:00,GMT,23.5,40,0.1,10.4
+2022,20,Mexico City Grand Prix,2022-10-30,2022-10-30T21:00,GMT,22.8,40,0.7,8.5
+2022,20,Mexico City Grand Prix,2022-10-30,2022-10-30T22:00,GMT,21.0,48,0.0,22.4
+2022,20,Mexico City Grand Prix,2022-10-30,2022-10-30T23:00,GMT,20.3,49,0.0,21.2

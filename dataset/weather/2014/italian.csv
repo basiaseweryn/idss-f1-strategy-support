@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,13,Italian Grand Prix,2014-09-07,2014-09-07T12:00,GMT,24.0,67,0.0,5.4
+2014,13,Italian Grand Prix,2014-09-07,2014-09-07T13:00,GMT,24.3,67,0.0,5.7
+2014,13,Italian Grand Prix,2014-09-07,2014-09-07T14:00,GMT,24.5,66,0.0,5.0
+2014,13,Italian Grand Prix,2014-09-07,2014-09-07T15:00,GMT,24.3,67,0.0,1.8

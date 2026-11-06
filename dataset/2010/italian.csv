@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,1,1,Fernando Alonso,Ferrari,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,2,2,Jenson Button,McLaren,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,3,3,Felipe Massa,Ferrari,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,4,6,Sebastian Vettel,Red Bull,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,5,7,Nico Rosberg,Mercedes,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,6,4,Mark Webber,Red Bull,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,7,8,Nico Hülkenberg,Williams,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,8,9,Robert Kubica,Renault,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,9,12,Michael Schumacher,Mercedes,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,10,10,Rubens Barrichello,Williams,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,11,14,Sébastien Buemi,Toro Rosso,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,12,19,Vitantonio Liuzzi,Force India,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,13,20,Vitaly Petrov,Renault,53,Finished
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,14,16,Pedro de la Rosa,Sauber,52,+1 Lap
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,15,15,Jaime Alguersuari,Toro Rosso,52,+1 Lap
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,16,11,Adrian Sutil,Force India,52,+1 Lap
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,17,24,Timo Glock,Virgin,51,+2 Laps
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,18,18,Heikki Kovalainen,Lotus,51,+2 Laps
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,19,23,Sakon Yamamoto,HRT,51,+2 Laps
+2010,14,Italian Grand Prix,2010-09-12,12:00:00Z,20,21,Lucas di Grassi,Virgin,50,+3 Laps

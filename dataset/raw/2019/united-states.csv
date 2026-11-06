@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,1,1,Valtteri Bottas,bottas,Mercedes,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,2,5,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,3,3,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,4,4,Charles Leclerc,leclerc,Ferrari,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,5,6,Alexander Albon,albon,Red Bull,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,6,9,Daniel Ricciardo,ricciardo,Renault,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,7,8,Lando Norris,norris,McLaren,56,Finished
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,8,7,Carlos Sainz,sainz,McLaren,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,9,11,Nico Hülkenberg,hulkenberg,Renault,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,10,0,Sergio Pérez,perez,Racing Point,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,11,17,Kimi Räikkönen,raikkonen,Alfa Romeo,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,12,13,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,13,14,Lance Stroll,stroll,Racing Point,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,14,16,Antonio Giovinazzi,giovinazzi,Alfa Romeo,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,15,15,Romain Grosjean,grosjean,Haas F1 Team,55,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,16,10,Pierre Gasly,gasly,Toro Rosso,54,Suspension
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,17,18,George Russell,russell,Williams,54,+2 Laps
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,18,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,52,Brakes
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,19,19,Robert Kubica,kubica,Williams,31,Oil leak
+2019,19,United States Grand Prix,2019-11-03,19:10:00Z,20,2,Sebastian Vettel,vettel,Ferrari,7,Suspension

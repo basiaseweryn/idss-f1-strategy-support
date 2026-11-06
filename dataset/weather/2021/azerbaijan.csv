@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,6,Azerbaijan Grand Prix,2021-06-06,2021-06-06T12:00,GMT,23.2,56,0.0,20.8
+2021,6,Azerbaijan Grand Prix,2021-06-06,2021-06-06T13:00,GMT,22.7,59,0.0,20.1
+2021,6,Azerbaijan Grand Prix,2021-06-06,2021-06-06T14:00,GMT,21.4,67,0.0,21.0
+2021,6,Azerbaijan Grand Prix,2021-06-06,2021-06-06T15:00,GMT,20.0,78,0.0,20.9

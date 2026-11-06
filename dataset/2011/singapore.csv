@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,61,Finished
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,2,3,Jenson Button,button,McLaren,61,Finished
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,3,2,Mark Webber,webber,Red Bull,61,Finished
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,4,5,Fernando Alonso,alonso,Ferrari,61,Finished
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,5,4,Lewis Hamilton,hamilton,McLaren,61,Finished
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,6,10,Paul di Resta,resta,Force India,61,Finished
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,7,7,Nico Rosberg,rosberg,Mercedes,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,8,9,Adrian Sutil,sutil,Force India,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,9,6,Felipe Massa,massa,Ferrari,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,10,11,Sergio Pérez,perez,Sauber,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,11,13,Pastor Maldonado,maldonado,Williams,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,12,14,Sébastien Buemi,buemi,Toro Rosso,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,13,12,Rubens Barrichello,barrichello,Williams,60,+1 Lap
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,14,17,Kamui Kobayashi,kobayashi,Sauber,59,+2 Laps
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,15,15,Bruno Senna,bruno_senna,Renault,59,+2 Laps
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,16,19,Heikki Kovalainen,kovalainen,Lotus,59,+2 Laps
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,17,18,Vitaly Petrov,petrov,Renault,59,+2 Laps
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,18,22,Jérôme d'Ambrosio,ambrosio,Virgin,59,+2 Laps
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,19,23,Daniel Ricciardo,ricciardo,HRT,57,+4 Laps
+2011,14,Singapore Grand Prix,2011-09-25,12:00:00Z,20,24,Vitantonio Liuzzi,liuzzi,HRT,57,+4 Laps

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,16,Italian Grand Prix,2024-09-01,2024-09-01T13:00,GMT,28.6,56,0.0,5.9,346,994.0
+2024,16,Italian Grand Prix,2024-09-01,2024-09-01T14:00,GMT,28.8,54,0.7,7.1,24,993.7
+2024,16,Italian Grand Prix,2024-09-01,2024-09-01T15:00,GMT,27.7,58,0.0,4.6,72,993.2
+2024,16,Italian Grand Prix,2024-09-01,2024-09-01T16:00,GMT,28.1,58,0.0,4.0,85,992.7

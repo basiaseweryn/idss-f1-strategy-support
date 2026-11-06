@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,4,Spanish Grand Prix,2007-05-13,2007-05-13T12:00,GMT,24.7,49,0.0,20.4,206,997.3
+2007,4,Spanish Grand Prix,2007-05-13,2007-05-13T13:00,GMT,24.9,49,0.0,21.4,205,997.1
+2007,4,Spanish Grand Prix,2007-05-13,2007-05-13T14:00,GMT,24.8,49,0.0,21.3,206,996.8
+2007,4,Spanish Grand Prix,2007-05-13,2007-05-13T15:00,GMT,24.6,50,0.0,20.6,207,996.5

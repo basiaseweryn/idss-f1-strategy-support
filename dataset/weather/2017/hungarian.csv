@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2017,11,Hungarian Grand Prix,2017-07-30,2017-07-30T12:00,GMT,29.2,41,0.0,12.4
+2017,11,Hungarian Grand Prix,2017-07-30,2017-07-30T13:00,GMT,29.6,40,0.0,13.3
+2017,11,Hungarian Grand Prix,2017-07-30,2017-07-30T14:00,GMT,29.7,40,0.0,13.0
+2017,11,Hungarian Grand Prix,2017-07-30,2017-07-30T15:00,GMT,29.7,41,0.0,13.0

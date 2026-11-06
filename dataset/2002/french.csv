@@ -1,0 +1,11 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,11,French Grand Prix,2002-07-21,,1,2,Michael Schumacher,Ferrari,72,Finished
+2002,11,French Grand Prix,2002-07-21,,2,4,Kimi Räikkönen,McLaren,72,Finished
+2002,11,French Grand Prix,2002-07-21,,3,6,David Coulthard,McLaren,72,Finished
+2002,11,French Grand Prix,2002-07-21,,4,1,Juan Pablo Montoya,Williams,72,Finished
+2002,11,French Grand Prix,2002-07-21,,5,5,Ralf Schumacher,Williams,72,Finished
+2002,11,French Grand Prix,2002-07-21,,6,7,Jenson Button,Renault,71,+1 Lap
+2002,11,French Grand Prix,2002-07-21,,7,10,Nick Heidfeld,Sauber,71,+1 Lap
+2002,11,French Grand Prix,2002-07-21,,8,18,Mark Webber,Minardi,71,+1 Lap
+2002,11,French Grand Prix,2002-07-21,,9,15,Pedro de la Rosa,Jaguar,70,+2 Laps
+2002,11,French Grand Prix,2002-07-21,,10,19,Alex Yoong,Minardi,68,+4 Laps

@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,1,1,Carlos Sainz,Ferrari,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,2,4,Lando Norris,McLaren,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,3,5,Lewis Hamilton,Mercedes,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,4,3,Charles Leclerc,Ferrari,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,5,11,Max Verstappen,Red Bull,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,6,12,Pierre Gasly,Alpine F1 Team,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,7,17,Oscar Piastri,McLaren,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,8,13,Sergio Pérez,Red Bull,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,9,10,Liam Lawson,AlphaTauri,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,10,6,Kevin Magnussen,Haas F1 Team,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,11,14,Alexander Albon,Williams,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,12,19,Guanyu Zhou,Alfa Romeo,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,13,9,Nico Hülkenberg,Haas F1 Team,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,14,18,Logan Sargeant,Williams,62,Finished
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00Z,15,7,Fernando Alonso,Aston Martin,62,Finished

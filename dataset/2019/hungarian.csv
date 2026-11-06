@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,1,3,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,2,1,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,3,5,Sebastian Vettel,vettel,Ferrari,70,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,4,4,Charles Leclerc,leclerc,Ferrari,70,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,5,8,Carlos Sainz,sainz,McLaren,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,6,6,Pierre Gasly,gasly,Red Bull,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,7,10,Kimi Räikkönen,raikkonen,Alfa Romeo,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,8,2,Valtteri Bottas,bottas,Mercedes,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,9,7,Lando Norris,norris,McLaren,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,10,12,Alexander Albon,albon,Toro Rosso,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,11,16,Sergio Pérez,perez,Racing Point,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,12,11,Nico Hülkenberg,hulkenberg,Renault,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,13,14,Kevin Magnussen,kevin_magnussen,Haas F1 Team,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,14,20,Daniel Ricciardo,ricciardo,Renault,69,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,15,13,Daniil Kvyat,kvyat,Toro Rosso,68,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,16,15,George Russell,russell,Williams,68,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,17,18,Lance Stroll,stroll,Racing Point,68,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,18,17,Antonio Giovinazzi,giovinazzi,Alfa Romeo,68,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,13:10:00Z,19,19,Robert Kubica,kubica,Williams,67,+3 Laps

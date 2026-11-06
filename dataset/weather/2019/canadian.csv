@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,7,Canadian Grand Prix,2019-06-09,2019-06-09T18:00,GMT,26.1,29,0.0,14.1
+2019,7,Canadian Grand Prix,2019-06-09,2019-06-09T19:00,GMT,26.6,30,0.0,12.3
+2019,7,Canadian Grand Prix,2019-06-09,2019-06-09T20:00,GMT,26.8,33,0.0,10.8
+2019,7,Canadian Grand Prix,2019-06-09,2019-06-09T21:00,GMT,26.2,36,0.0,11.7

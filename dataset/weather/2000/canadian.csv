@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T00:00,America/Toronto,14.6,58,0.0,10.4,316,1017.7
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T01:00,America/Toronto,13.7,61,0.0,9.4,328,1018.5
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T02:00,America/Toronto,13.4,65,0.0,7.5,343,1018.9
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T03:00,America/Toronto,12.3,70,0.0,5.8,353,1019.4
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T04:00,America/Toronto,11.1,79,0.0,8.0,5,1019.3
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T05:00,America/Toronto,11.0,80,0.0,7.7,11,1019.7
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T06:00,America/Toronto,13.1,68,0.0,9.3,13,1020.8
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T07:00,America/Toronto,14.1,55,0.0,10.5,41,1020.4
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T08:00,America/Toronto,14.7,52,0.0,7.4,51,1020.6
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T09:00,America/Toronto,15.0,53,0.2,3.9,56,1021.0
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T10:00,America/Toronto,15.3,54,0.2,4.3,95,1020.8
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T11:00,America/Toronto,15.5,53,0.3,5.6,135,1020.7
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T12:00,America/Toronto,14.8,57,0.3,5.7,162,1020.4
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T13:00,America/Toronto,14.4,65,0.5,4.6,198,1020.5
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T14:00,America/Toronto,14.7,68,0.3,1.9,248,1020.1
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T15:00,America/Toronto,14.8,68,0.1,1.8,307,1019.8
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T16:00,America/Toronto,14.9,67,0.0,1.0,135,1019.5
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T17:00,America/Toronto,15.0,67,0.0,3.1,159,1018.7
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T18:00,America/Toronto,15.0,67,0.0,2.5,188,1018.3
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T19:00,America/Toronto,14.8,69,0.0,2.2,261,1018.4
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T20:00,America/Toronto,14.6,69,0.0,4.4,279,1018.0
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T21:00,America/Toronto,14.5,71,0.0,4.5,256,1018.8
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T22:00,America/Toronto,14.2,75,0.0,5.2,254,1018.7
+2000,8,Canadian Grand Prix,2000-06-18,2000-06-18T23:00,America/Toronto,13.9,77,0.0,6.0,253,1018.9

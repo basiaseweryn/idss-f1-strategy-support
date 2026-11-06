@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,20,Brazilian Grand Prix,2019-11-17,2019-11-17T17:00,GMT,19.1,71,0.0,26.3
+2019,20,Brazilian Grand Prix,2019-11-17,2019-11-17T18:00,GMT,18.7,71,0.0,23.6
+2019,20,Brazilian Grand Prix,2019-11-17,2019-11-17T19:00,GMT,17.8,77,0.0,22.2
+2019,20,Brazilian Grand Prix,2019-11-17,2019-11-17T20:00,GMT,17.5,76,0.0,21.5

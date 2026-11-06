@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,18,United States Grand Prix,2018-10-21,2018-10-21T18:00,GMT,20.0,48,0.0,17.9
+2018,18,United States Grand Prix,2018-10-21,2018-10-21T19:00,GMT,20.7,45,0.0,17.1
+2018,18,United States Grand Prix,2018-10-21,2018-10-21T20:00,GMT,21.0,44,0.0,16.8
+2018,18,United States Grand Prix,2018-10-21,2018-10-21T21:00,GMT,21.1,43,0.0,17.5

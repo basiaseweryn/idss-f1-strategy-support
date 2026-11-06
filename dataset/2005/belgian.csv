@@ -1,0 +1,14 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,1,2,Kimi Räikkönen,McLaren,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,2,4,Fernando Alonso,Renault,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,3,8,Jenson Button,BAR,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,4,9,Mark Webber,Williams,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,5,12,Rubens Barrichello,Ferrari,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,6,14,Jacques Villeneuve,Sauber,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,7,5,Ralf Schumacher,Toyota,44,Finished
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,8,19,Tiago Monteiro,Jordan,43,+1 Lap
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,9,16,Christian Klien,Red Bull,43,+1 Lap
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,10,7,Felipe Massa,Sauber,43,+1 Lap
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,11,20,Narain Karthikeyan,Jordan,43,+1 Lap
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,12,18,Christijan Albers,Minardi,42,+2 Laps
+2005,16,Belgian Grand Prix,2005-09-11,14:00:00Z,13,17,Robert Doornbos,Minardi,41,+3 Laps

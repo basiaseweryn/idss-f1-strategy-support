@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2025,4,Bahrain Grand Prix,2025-04-13,2025-04-13T15:00,GMT,25.2,61,0.0,16.5,349,1008.6
+2025,4,Bahrain Grand Prix,2025-04-13,2025-04-13T16:00,GMT,24.8,61,0.0,14.6,350,1008.7
+2025,4,Bahrain Grand Prix,2025-04-13,2025-04-13T17:00,GMT,24.8,57,0.0,16.2,351,1009.3
+2025,4,Bahrain Grand Prix,2025-04-13,2025-04-13T18:00,GMT,24.6,57,0.0,14.2,348,1009.8

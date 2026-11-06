@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,20,Brazilian Grand Prix,2016-11-13,2016-11-13T16:00,GMT,18.0,91,0.7,12.7
+2016,20,Brazilian Grand Prix,2016-11-13,2016-11-13T17:00,GMT,18.2,89,0.7,12.5
+2016,20,Brazilian Grand Prix,2016-11-13,2016-11-13T18:00,GMT,17.6,94,0.5,11.8
+2016,20,Brazilian Grand Prix,2016-11-13,2016-11-13T19:00,GMT,17.7,93,1.0,11.4

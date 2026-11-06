@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,8,British Grand Prix,2006-06-11,2006-06-11T12:00,GMT,23.4,61,0.0,11.7,214,1003.0
+2006,8,British Grand Prix,2006-06-11,2006-06-11T13:00,GMT,23.7,59,0.0,12.5,213,1003.1
+2006,8,British Grand Prix,2006-06-11,2006-06-11T14:00,GMT,23.9,57,0.0,12.4,210,1003.0
+2006,8,British Grand Prix,2006-06-11,2006-06-11T15:00,GMT,23.7,57,0.0,11.9,205,1003.2

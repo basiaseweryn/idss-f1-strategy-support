@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,1,1,Charles Leclerc,leclerc,Ferrari,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,2,3,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,3,4,Valtteri Bottas,bottas,Mercedes,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,4,2,Sebastian Vettel,vettel,Ferrari,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,5,17,Alexander Albon,albon,Red Bull,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,6,7,Sergio Pérez,perez,Racing Point,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,7,19,Daniil Kvyat,kvyat,Toro Rosso,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,8,12,Nico Hülkenberg,hulkenberg,Renault,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,9,13,Pierre Gasly,gasly,Toro Rosso,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,10,16,Lance Stroll,stroll,Racing Point,44,Finished
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,11,11,Lando Norris,norris,McLaren,43,Engine
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,12,8,Kevin Magnussen,kevin_magnussen,Haas F1 Team,43,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,13,9,Romain Grosjean,grosjean,Haas F1 Team,43,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,14,10,Daniel Ricciardo,ricciardo,Renault,43,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,15,14,George Russell,russell,Williams,43,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,16,6,Kimi Räikkönen,raikkonen,Alfa Romeo,43,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,17,0,Robert Kubica,kubica,Williams,43,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,18,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,42,Accident
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,19,15,Carlos Sainz,sainz,McLaren,1,Power loss
+2019,13,Belgian Grand Prix,2019-09-01,13:10:00Z,20,5,Max Verstappen,max_verstappen,Red Bull,0,Accident

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,7,Canadian Grand Prix,2016-06-12,2016-06-12T18:00,GMT,12.2,56,0.0,26.8
+2016,7,Canadian Grand Prix,2016-06-12,2016-06-12T19:00,GMT,12.3,54,0.0,25.3
+2016,7,Canadian Grand Prix,2016-06-12,2016-06-12T20:00,GMT,12.4,55,0.0,23.8
+2016,7,Canadian Grand Prix,2016-06-12,2016-06-12T21:00,GMT,12.0,59,0.0,24.8

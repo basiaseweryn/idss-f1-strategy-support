@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2009,5,Spanish Grand Prix,2009-05-10,2009-05-10T12:00,GMT,21.3,68,0.0,9.7,135,1002.0
+2009,5,Spanish Grand Prix,2009-05-10,2009-05-10T13:00,GMT,21.5,68,0.0,10.0,128,1001.7
+2009,5,Spanish Grand Prix,2009-05-10,2009-05-10T14:00,GMT,21.5,69,0.0,14.0,136,1001.3
+2009,5,Spanish Grand Prix,2009-05-10,2009-05-10T15:00,GMT,21.4,69,0.0,14.6,142,1001.3

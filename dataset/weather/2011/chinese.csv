@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,3,Chinese Grand Prix,2011-04-17,2011-04-17T07:00,GMT,22.3,26,0.0,8.3
+2011,3,Chinese Grand Prix,2011-04-17,2011-04-17T08:00,GMT,22.1,26,0.0,10.2
+2011,3,Chinese Grand Prix,2011-04-17,2011-04-17T09:00,GMT,21.1,29,0.0,10.9
+2011,3,Chinese Grand Prix,2011-04-17,2011-04-17T10:00,GMT,18.7,38,0.0,10.0

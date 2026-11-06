@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,14,Belgian Grand Prix,2007-09-16,2007-09-16T12:00,GMT,18.4,63,0.0,17.3,225,971.7
+2007,14,Belgian Grand Prix,2007-09-16,2007-09-16T13:00,GMT,18.5,62,0.0,17.6,226,971.3
+2007,14,Belgian Grand Prix,2007-09-16,2007-09-16T14:00,GMT,18.5,64,0.0,17.6,226,970.1
+2007,14,Belgian Grand Prix,2007-09-16,2007-09-16T15:00,GMT,18.5,67,0.0,16.5,226,969.7

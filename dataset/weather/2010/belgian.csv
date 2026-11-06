@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,13,Belgian Grand Prix,2010-08-29,2010-08-29T12:00,GMT,14.3,87,0.2,26.3,251,968.5
+2010,13,Belgian Grand Prix,2010-08-29,2010-08-29T13:00,GMT,14.6,83,0.2,27.2,250,967.9
+2010,13,Belgian Grand Prix,2010-08-29,2010-08-29T14:00,GMT,13.2,79,0.7,24.5,248,966.6
+2010,13,Belgian Grand Prix,2010-08-29,2010-08-29T15:00,GMT,11.8,89,0.9,27.1,248,966.3

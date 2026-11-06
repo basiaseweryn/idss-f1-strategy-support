@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,2,4,Valtteri Bottas,bottas,Mercedes,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,3,2,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,4,6,Alexander Albon,albon,Red Bull,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,5,9,Lando Norris,norris,McLaren,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,6,17,Sergio Pérez,perez,Racing Point,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,7,12,Lance Stroll,stroll,Racing Point,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,8,8,Daniel Ricciardo,ricciardo,Renault,71,Finished
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,9,3,Carlos Sainz,sainz,McLaren,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,10,13,Daniil Kvyat,kvyat,AlphaTauri,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,11,16,Kimi Räikkönen,raikkonen,Alfa Romeo,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,12,15,Kevin Magnussen,kevin_magnussen,Haas F1 Team,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,13,0,Romain Grosjean,grosjean,Haas F1 Team,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,14,19,Antonio Giovinazzi,giovinazzi,Alfa Romeo,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,15,7,Pierre Gasly,gasly,AlphaTauri,70,+1 Lap
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,16,11,George Russell,russell,Williams,69,+2 Laps
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00Z,17,18,Nicholas Latifi,latifi,Williams,69,+2 Laps

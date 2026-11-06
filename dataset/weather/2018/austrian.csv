@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,9,Austrian Grand Prix,2018-07-01,2018-07-01T13:00,GMT,18.6,60,0.0,8.7
+2018,9,Austrian Grand Prix,2018-07-01,2018-07-01T14:00,GMT,19.5,56,0.0,5.8
+2018,9,Austrian Grand Prix,2018-07-01,2018-07-01T15:00,GMT,19.3,56,0.0,7.4
+2018,9,Austrian Grand Prix,2018-07-01,2018-07-01T16:00,GMT,17.4,69,0.0,10.7

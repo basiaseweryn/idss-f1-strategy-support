@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,1,1,Sebastian Vettel,vettel,Ferrari,57,Finished
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,2,3,Valtteri Bottas,bottas,Mercedes,57,Finished
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,3,9,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,4,5,Pierre Gasly,gasly,Toro Rosso,57,Finished
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,5,6,Kevin Magnussen,kevin_magnussen,Haas F1 Team,57,Finished
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,6,7,Nico Hülkenberg,hulkenberg,Renault,57,Finished
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,7,13,Fernando Alonso,alonso,McLaren,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,8,14,Stoffel Vandoorne,vandoorne,McLaren,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,9,17,Marcus Ericsson,ericsson,Sauber,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,10,8,Esteban Ocon,ocon,Force India,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,11,10,Carlos Sainz,sainz,Renault,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,12,19,Charles Leclerc,leclerc,Sauber,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,13,16,Romain Grosjean,grosjean,Haas F1 Team,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,14,20,Lance Stroll,stroll,Williams,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,15,18,Sergey Sirotkin,sirotkin,Williams,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,16,12,Sergio Pérez,perez,Force India,56,+1 Lap
+2018,2,Bahrain Grand Prix,2018-04-08,15:10:00Z,17,11,Brendon Hartley,brendon_hartley,Toro Rosso,56,+1 Lap

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,14,Belgian Grand Prix,2024-07-28,2024-07-28T13:00,GMT,19.4,62,0.0,8.7,330,981.4
+2024,14,Belgian Grand Prix,2024-07-28,2024-07-28T14:00,GMT,19.7,61,0.0,7.8,338,981.4
+2024,14,Belgian Grand Prix,2024-07-28,2024-07-28T15:00,GMT,19.3,62,0.0,8.3,342,981.2
+2024,14,Belgian Grand Prix,2024-07-28,2024-07-28T16:00,GMT,19.5,61,0.0,8.3,355,980.8

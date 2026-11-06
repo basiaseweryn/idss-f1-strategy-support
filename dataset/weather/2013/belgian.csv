@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,11,Belgian Grand Prix,2013-08-25,2013-08-25T12:00,GMT,16.8,75,0.1,5.4
+2013,11,Belgian Grand Prix,2013-08-25,2013-08-25T13:00,GMT,17.5,75,0.0,6.6
+2013,11,Belgian Grand Prix,2013-08-25,2013-08-25T14:00,GMT,17.5,76,0.0,8.4
+2013,11,Belgian Grand Prix,2013-08-25,2013-08-25T15:00,GMT,17.6,77,0.0,9.5

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,7,Canadian Grand Prix,2013-06-09,2013-06-09T18:00,GMT,21.8,53,0.2,17.6
+2013,7,Canadian Grand Prix,2013-06-09,2013-06-09T19:00,GMT,22.7,48,0.0,16.7
+2013,7,Canadian Grand Prix,2013-06-09,2013-06-09T20:00,GMT,23.1,46,0.0,14.0
+2013,7,Canadian Grand Prix,2013-06-09,2013-06-09T21:00,GMT,23.1,46,0.0,11.4

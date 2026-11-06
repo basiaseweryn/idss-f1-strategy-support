@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2017,14,Singapore Grand Prix,2017-09-17,2017-09-17T12:00,GMT,27.2,83,0.6,15.1
+2017,14,Singapore Grand Prix,2017-09-17,2017-09-17T13:00,GMT,26.4,87,1.0,14.4
+2017,14,Singapore Grand Prix,2017-09-17,2017-09-17T14:00,GMT,26.4,87,0.4,8.3
+2017,14,Singapore Grand Prix,2017-09-17,2017-09-17T15:00,GMT,26.4,87,0.9,10.2

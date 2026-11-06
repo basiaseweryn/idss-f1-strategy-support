@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,2,1,Valtteri Bottas,bottas,Mercedes,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,3,5,Daniel Ricciardo,ricciardo,Renault,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,4,8,Daniil Kvyat,kvyat,AlphaTauri,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,5,7,Charles Leclerc,leclerc,Ferrari,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,6,11,Sergio Pérez,perez,Racing Point,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,7,10,Carlos Sainz,sainz,McLaren,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,8,9,Lando Norris,norris,McLaren,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,9,18,Kimi Räikkönen,raikkonen,Alfa Romeo,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,10,20,Antonio Giovinazzi,giovinazzi,Alfa Romeo,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,11,19,Nicholas Latifi,latifi,Williams,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,12,14,Sebastian Vettel,vettel,Ferrari,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,13,15,Lance Stroll,stroll,Racing Point,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,14,16,Romain Grosjean,grosjean,Haas F1 Team,63,Finished
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00Z,15,6,Alexander Albon,albon,Red Bull,63,Finished

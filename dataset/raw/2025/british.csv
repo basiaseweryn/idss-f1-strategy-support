@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,1,3,Lando Norris,McLaren,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,2,2,Oscar Piastri,McLaren,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,3,19,Nico Hülkenberg,Sauber,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,4,5,Lewis Hamilton,Ferrari,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,5,1,Max Verstappen,Red Bull,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,6,8,Pierre Gasly,Alpine F1 Team,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,7,17,Lance Stroll,Aston Martin,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,8,13,Alexander Albon,Williams,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,9,7,Fernando Alonso,Aston Martin,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,10,4,George Russell,Mercedes,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,11,18,Oliver Bearman,Haas F1 Team,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,12,9,Carlos Sainz,Williams,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,13,14,Esteban Ocon,Haas F1 Team,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,14,6,Charles Leclerc,Ferrari,52,Finished
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,15,11,Yuki Tsunoda,Red Bull,51,Lapped
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,16,10,Andrea Kimi Antonelli,Mercedes,23,Retired
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,17,12,Isack Hadjar,RB F1 Team,17,Retired
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,18,16,Gabriel Bortoleto,Sauber,3,Retired
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,19,15,Liam Lawson,RB F1 Team,0,Retired
+2025,12,British Grand Prix,2025-07-06,14:00:00Z,20,20,Franco Colapinto,Alpine F1 Team,0,Did not start

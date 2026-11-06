@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,1,4,Max Verstappen,max_verstappen,Red Bull,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,2,5,Kimi Räikkönen,raikkonen,Ferrari,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,3,6,Sebastian Vettel,vettel,Ferrari,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,4,3,Daniel Ricciardo,ricciardo,Red Bull,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,5,7,Valtteri Bottas,bottas,Williams,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,6,8,Carlos Sainz,sainz,Toro Rosso,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,7,9,Sergio Pérez,perez,Force India,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,8,18,Felipe Massa,massa,Williams,66,Finished
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,9,12,Jenson Button,button,McLaren,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,10,13,Daniil Kvyat,kvyat,Toro Rosso,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,11,16,Esteban Gutiérrez,gutierrez,Haas F1 Team,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,12,19,Marcus Ericsson,ericsson,Sauber,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,13,17,Jolyon Palmer,jolyon_palmer,Renault,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,14,15,Kevin Magnussen,kevin_magnussen,Renault,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,15,20,Felipe Nasr,nasr,Sauber,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,16,21,Pascal Wehrlein,wehrlein,Manor Marussia,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,17,22,Rio Haryanto,haryanto,Manor Marussia,65,+1 Lap
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,18,14,Romain Grosjean,grosjean,Haas F1 Team,56,Engine
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,19,10,Fernando Alonso,alonso,McLaren,45,Engine
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,20,11,Nico Hülkenberg,hulkenberg,Force India,20,Engine
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,21,1,Lewis Hamilton,hamilton,Mercedes,0,Collision
+2016,5,Spanish Grand Prix,2016-05-15,12:00:00Z,22,2,Nico Rosberg,rosberg,Mercedes,0,Collision

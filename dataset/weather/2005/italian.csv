@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2005,15,Italian Grand Prix,2005-09-04,2005-09-04T14:00,GMT,23.5,70,0.0,8.6,105,999.4
+2005,15,Italian Grand Prix,2005-09-04,2005-09-04T15:00,GMT,22.6,71,0.7,7.6,109,999.1
+2005,15,Italian Grand Prix,2005-09-04,2005-09-04T16:00,GMT,22.0,73,0.2,8.7,107,998.8
+2005,15,Italian Grand Prix,2005-09-04,2005-09-04T17:00,GMT,21.7,74,0.0,12.8,79,999.1

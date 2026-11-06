@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,2,3,Nico Rosberg,rosberg,Mercedes,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,3,2,Sebastian Vettel,vettel,Red Bull,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,4,4,Fernando Alonso,alonso,Ferrari,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,5,7,Nico Hülkenberg,hulkenberg,Force India,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,6,10,Jenson Button,button,McLaren,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,7,13,Felipe Massa,massa,Williams,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,8,18,Valtteri Bottas,bottas,Williams,56,Finished
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,9,8,Kevin Magnussen,kevin_magnussen,McLaren,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,10,11,Daniil Kvyat,kvyat,Toro Rosso,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,11,15,Romain Grosjean,grosjean,Lotus F1,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,12,6,Kimi Räikkönen,raikkonen,Ferrari,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,13,20,Kamui Kobayashi,kobayashi,Caterham,55,+1 Lap
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,14,22,Marcus Ericsson,ericsson,Caterham,54,+2 Laps
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,15,21,Max Chilton,chilton,Marussia,54,+2 Laps
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,16,5,Daniel Ricciardo,ricciardo,Red Bull,49,Technical
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,17,12,Esteban Gutiérrez,gutierrez,Sauber,35,Gearbox
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,18,17,Adrian Sutil,sutil,Sauber,32,Electrical
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,19,9,Jean-Éric Vergne,vergne,Toro Rosso,18,Power Unit
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,20,19,Jules Bianchi,jules_bianchi,Marussia,8,Brakes
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,21,16,Pastor Maldonado,maldonado,Lotus F1,7,Engine
+2014,2,Malaysian Grand Prix,2014-03-30,08:00:00Z,22,14,Sergio Pérez,perez,Force India,0,Withdrew

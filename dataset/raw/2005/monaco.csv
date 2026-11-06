@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,1,1,Kimi Räikkönen,McLaren,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,2,6,Nick Heidfeld,Williams,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,3,3,Mark Webber,Williams,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,4,2,Fernando Alonso,Renault,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,5,16,Juan Pablo Montoya,McLaren,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,6,18,Ralf Schumacher,Toyota,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,7,8,Michael Schumacher,Ferrari,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,8,10,Rubens Barrichello,Ferrari,78,Finished
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,9,11,Felipe Massa,Sauber,77,+1 Lap
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,10,5,Jarno Trulli,Toyota,77,+1 Lap
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,11,9,Jacques Villeneuve,Sauber,77,+1 Lap
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,12,4,Giancarlo Fisichella,Renault,77,+1 Lap
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,13,15,Tiago Monteiro,Jordan,75,+3 Laps
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,14,14,Christijan Albers,Minardi,73,+5 Laps
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,15,12,Vitantonio Liuzzi,Red Bull,59,Accident
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,16,13,Patrick Friesacher,Minardi,29,Accident
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,17,7,David Coulthard,Red Bull,23,Accident
+2005,6,Monaco Grand Prix,2005-05-22,14:00:00Z,18,17,Narain Karthikeyan,Jordan,18,Hydraulics

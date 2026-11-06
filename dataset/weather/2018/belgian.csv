@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,13,Belgian Grand Prix,2018-08-26,2018-08-26T13:00,GMT,16.7,46,0.0,16.0
+2018,13,Belgian Grand Prix,2018-08-26,2018-08-26T14:00,GMT,17.0,42,0.0,18.5
+2018,13,Belgian Grand Prix,2018-08-26,2018-08-26T15:00,GMT,16.8,42,0.0,19.9
+2018,13,Belgian Grand Prix,2018-08-26,2018-08-26T16:00,GMT,17.0,39,0.0,13.2

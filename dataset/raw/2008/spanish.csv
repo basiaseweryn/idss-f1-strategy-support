@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,1,1,Kimi Räikkönen,Ferrari,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,2,3,Felipe Massa,Ferrari,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,3,5,Lewis Hamilton,McLaren,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,4,4,Robert Kubica,BMW Sauber,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,5,7,Mark Webber,Red Bull,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,6,13,Jenson Button,Honda,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,7,12,Kazuki Nakajima,Williams,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,8,8,Jarno Trulli,Toyota,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,9,9,Nick Heidfeld,BMW Sauber,66,Finished
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,10,19,Giancarlo Fisichella,Force India,65,+1 Lap
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,11,14,Timo Glock,Toyota,65,+1 Lap
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,12,17,David Coulthard,Red Bull,65,+1 Lap
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,13,22,Takuma Sato,Super Aguri,65,+1 Lap
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,14,15,Nico Rosberg,Williams,41,Engine
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,15,2,Fernando Alonso,Renault,34,Engine
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,16,11,Rubens Barrichello,Honda,34,Collision
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,17,6,Heikki Kovalainen,McLaren,21,Accident
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,18,21,Anthony Davidson,Super Aguri,8,Radiator
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,19,16,Sébastien Bourdais,Toro Rosso,7,Collision
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,20,10,Nelson Piquet Jr.,Renault,6,Collision
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,21,20,Adrian Sutil,Force India,0,Collision
+2008,4,Spanish Grand Prix,2008-04-27,12:00:00Z,22,18,Sebastian Vettel,Toro Rosso,0,Collision

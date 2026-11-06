@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,1,1,Fernando Alonso,Renault,66,Finished
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,2,3,Michael Schumacher,Ferrari,66,Finished
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,3,2,Giancarlo Fisichella,Renault,66,Finished
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,4,4,Felipe Massa,Ferrari,66,Finished
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,5,9,Kimi Räikkönen,McLaren,66,Finished
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,6,8,Jenson Button,Honda,66,Finished
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,7,5,Rubens Barrichello,Honda,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,8,10,Nick Heidfeld,BMW Sauber,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,9,11,Mark Webber,Williams,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,10,7,Jarno Trulli,Toyota,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,11,13,Nico Rosberg,Williams,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,12,22,Jacques Villeneuve,BMW Sauber,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,13,14,Christian Klien,Red Bull,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,14,21,David Coulthard,Red Bull,65,+1 Lap
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,15,15,Vitantonio Liuzzi,Toro Rosso,63,Hydraulics
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,16,17,Tiago Monteiro,MF1,63,+3 Laps
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,17,19,Takuma Sato,Super Aguri,62,+4 Laps
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,18,18,Christijan Albers,MF1,48,Broken wing
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,19,16,Scott Speed,Toro Rosso,47,Engine
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,20,6,Ralf Schumacher,Toyota,31,Electronics
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,21,12,Juan Pablo Montoya,McLaren,17,Spun off
+2006,6,Spanish Grand Prix,2006-05-14,14:00:00Z,22,20,Franck Montagny,Super Aguri,10,Driveshaft

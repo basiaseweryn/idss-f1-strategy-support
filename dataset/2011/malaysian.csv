@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,2,4,Jenson Button,button,McLaren,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,3,6,Nick Heidfeld,heidfeld,Renault,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,4,3,Mark Webber,webber,Red Bull,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,5,7,Felipe Massa,massa,Ferrari,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,6,5,Fernando Alonso,alonso,Ferrari,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,7,10,Kamui Kobayashi,kobayashi,Sauber,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,8,2,Lewis Hamilton,hamilton,McLaren,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,9,11,Michael Schumacher,michael_schumacher,Mercedes,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,10,14,Paul di Resta,resta,Force India,56,Finished
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,11,17,Adrian Sutil,sutil,Force India,55,+1 Lap
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,12,9,Nico Rosberg,rosberg,Mercedes,55,+1 Lap
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,13,12,Sébastien Buemi,buemi,Toro Rosso,55,+1 Lap
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,14,13,Jaime Alguersuari,alguersuari,Toro Rosso,55,+1 Lap
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,15,19,Heikki Kovalainen,kovalainen,Lotus,55,+1 Lap
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,16,21,Timo Glock,glock,Virgin,54,+2 Laps
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,18,23,Vitantonio Liuzzi,liuzzi,HRT,46,+10 Laps
+2011,2,Malaysian Grand Prix,2011-04-10,08:00:00Z,23,24,Narain Karthikeyan,karthikeyan,HRT,14,+42 Laps

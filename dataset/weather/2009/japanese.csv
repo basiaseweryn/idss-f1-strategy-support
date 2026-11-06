@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2009,15,Japanese Grand Prix,2009-10-04,2009-10-04T05:00,GMT,24.9,49,0.0,5.4,323,1010.2
+2009,15,Japanese Grand Prix,2009-10-04,2009-10-04T06:00,GMT,24.9,49,0.0,6.5,326,1010.2
+2009,15,Japanese Grand Prix,2009-10-04,2009-10-04T07:00,GMT,24.7,48,0.0,6.8,335,1010.7
+2009,15,Japanese Grand Prix,2009-10-04,2009-10-04T08:00,GMT,23.6,55,0.0,4.8,347,1011.0

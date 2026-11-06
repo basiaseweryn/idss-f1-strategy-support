@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2017,4,Russian Grand Prix,2017-04-30,2017-04-30T12:00,GMT,22.8,58,0.0,5.2
+2017,4,Russian Grand Prix,2017-04-30,2017-04-30T13:00,GMT,24.2,52,0.0,2.5
+2017,4,Russian Grand Prix,2017-04-30,2017-04-30T14:00,GMT,22.6,66,0.0,6.8
+2017,4,Russian Grand Prix,2017-04-30,2017-04-30T15:00,GMT,21.1,78,0.0,6.1

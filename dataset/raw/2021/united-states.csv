@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,3,3,Sergio Pérez,perez,Red Bull,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,4,4,Charles Leclerc,leclerc,Ferrari,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,5,6,Daniel Ricciardo,ricciardo,McLaren,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,6,9,Valtteri Bottas,bottas,Mercedes,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,7,5,Carlos Sainz,sainz,Ferrari,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,8,7,Lando Norris,norris,McLaren,56,Finished
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,9,10,Yuki Tsunoda,tsunoda,AlphaTauri,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,10,18,Sebastian Vettel,vettel,Aston Martin,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,11,12,Antonio Giovinazzi,giovinazzi,Alfa Romeo,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,12,13,Lance Stroll,stroll,Aston Martin,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,13,15,Kimi Räikkönen,raikkonen,Alfa Romeo,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,14,20,George Russell,russell,Williams,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,15,14,Nicholas Latifi,latifi,Williams,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,16,16,Mick Schumacher,mick_schumacher,Haas F1 Team,54,+2 Laps
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,17,17,Nikita Mazepin,mazepin,Haas F1 Team,54,+2 Laps
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,18,19,Fernando Alonso,alonso,Alpine F1 Team,49,Rear wing
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,19,11,Esteban Ocon,ocon,Alpine F1 Team,40,Mechanical
+2021,17,United States Grand Prix,2021-10-24,19:00:00Z,20,8,Pierre Gasly,gasly,AlphaTauri,14,Suspension

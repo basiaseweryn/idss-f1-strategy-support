@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,1,1,Valtteri Bottas,bottas,Mercedes,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,3,3,Sebastian Vettel,vettel,Ferrari,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,4,4,Max Verstappen,max_verstappen,Red Bull,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,5,8,Charles Leclerc,leclerc,Ferrari,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,6,5,Sergio Pérez,perez,Racing Point,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,7,9,Carlos Sainz,sainz,McLaren,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,8,7,Lando Norris,norris,McLaren,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,9,13,Lance Stroll,stroll,Racing Point,51,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,10,0,Kimi Räikkönen,raikkonen,Alfa Romeo,50,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,11,11,Alexander Albon,albon,Toro Rosso,50,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,12,17,Antonio Giovinazzi,giovinazzi,Alfa Romeo,50,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,13,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,50,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,14,15,Nico Hülkenberg,hulkenberg,Renault,50,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,15,16,George Russell,russell,Williams,49,+2 Laps
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,16,0,Robert Kubica,kubica,Williams,49,+2 Laps
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,17,0,Pierre Gasly,gasly,Red Bull,38,Transmission
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,18,14,Romain Grosjean,grosjean,Haas F1 Team,38,Brakes
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,19,6,Daniil Kvyat,kvyat,Toro Rosso,33,Collision
+2019,4,Azerbaijan Grand Prix,2019-04-28,12:10:00Z,20,10,Daniel Ricciardo,ricciardo,Renault,31,Collision

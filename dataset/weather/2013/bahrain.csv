@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,4,Bahrain Grand Prix,2013-04-21,2013-04-21T12:00,GMT,26.6,65,0.0,37.8
+2013,4,Bahrain Grand Prix,2013-04-21,2013-04-21T13:00,GMT,26.5,57,0.0,39.0
+2013,4,Bahrain Grand Prix,2013-04-21,2013-04-21T14:00,GMT,26.0,57,0.0,36.8
+2013,4,Bahrain Grand Prix,2013-04-21,2013-04-21T15:00,GMT,25.5,59,0.0,37.3

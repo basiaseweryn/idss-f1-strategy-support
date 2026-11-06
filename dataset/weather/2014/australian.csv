@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,1,Australian Grand Prix,2014-03-16,2014-03-16T06:00,GMT,19.6,42,0.0,18.7
+2014,1,Australian Grand Prix,2014-03-16,2014-03-16T07:00,GMT,17.4,52,0.5,14.8
+2014,1,Australian Grand Prix,2014-03-16,2014-03-16T08:00,GMT,17.9,46,0.0,10.7
+2014,1,Australian Grand Prix,2014-03-16,2014-03-16T09:00,GMT,17.2,49,0.0,7.9

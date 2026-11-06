@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2008,16,Japanese Grand Prix,2008-10-12,2008-10-12T04:00,GMT,17.5,62,0.0,6.8,122,948.8
+2008,16,Japanese Grand Prix,2008-10-12,2008-10-12T05:00,GMT,16.8,64,0.0,6.6,135,948.5
+2008,16,Japanese Grand Prix,2008-10-12,2008-10-12T06:00,GMT,16.0,68,0.0,6.6,151,948.5
+2008,16,Japanese Grand Prix,2008-10-12,2008-10-12T07:00,GMT,15.8,71,0.0,6.8,148,948.8

@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T00:00,Europe/Madrid,13.6,90,0.0,10.5,229,1002.9
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T01:00,Europe/Madrid,13.3,92,0.0,9.5,241,1002.2
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T02:00,Europe/Madrid,12.9,93,0.0,7.5,253,1001.5
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T03:00,Europe/Madrid,12.5,95,0.0,7.5,253,1000.7
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T04:00,Europe/Madrid,12.2,95,0.0,7.8,257,999.9
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T05:00,Europe/Madrid,12.0,96,0.0,8.1,257,999.6
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T06:00,Europe/Madrid,11.7,97,0.0,9.3,257,999.0
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T07:00,Europe/Madrid,12.1,97,0.0,10.5,254,999.2
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T08:00,Europe/Madrid,14.2,87,0.0,13.3,251,999.4
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T09:00,Europe/Madrid,15.8,76,0.0,16.6,246,999.4
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T10:00,Europe/Madrid,16.9,71,0.0,17.8,238,999.3
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T11:00,Europe/Madrid,17.9,67,0.0,16.7,245,998.8
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T12:00,Europe/Madrid,18.8,64,0.0,17.3,228,998.6
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T13:00,Europe/Madrid,18.7,66,0.0,18.3,216,998.3
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T14:00,Europe/Madrid,18.7,67,0.0,19.7,208,997.8
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T15:00,Europe/Madrid,18.6,68,0.0,19.4,202,997.6
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T16:00,Europe/Madrid,18.4,69,0.0,18.2,198,997.3
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T17:00,Europe/Madrid,17.9,73,0.0,16.1,196,997.0
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T18:00,Europe/Madrid,17.1,77,0.0,12.6,193,996.9
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T19:00,Europe/Madrid,16.1,83,0.0,8.7,185,997.3
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T20:00,Europe/Madrid,14.6,88,0.0,4.5,166,997.7
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T21:00,Europe/Madrid,13.9,93,0.0,3.4,72,998.5
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T22:00,Europe/Madrid,13.5,95,0.0,5.7,35,999.1
+2002,5,Spanish Grand Prix,2002-04-28,2002-04-28T23:00,Europe/Madrid,13.1,96,0.0,6.1,45,999.9

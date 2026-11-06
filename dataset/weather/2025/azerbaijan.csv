@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2025,17,Azerbaijan Grand Prix,2025-09-21,2025-09-21T11:00,GMT,18.8,66,0.0,25.7,353,1019.8
+2025,17,Azerbaijan Grand Prix,2025-09-21,2025-09-21T12:00,GMT,18.9,66,0.0,24.7,352,1020.1
+2025,17,Azerbaijan Grand Prix,2025-09-21,2025-09-21T13:00,GMT,18.3,68,0.0,23.7,349,1021.2
+2025,17,Azerbaijan Grand Prix,2025-09-21,2025-09-21T14:00,GMT,17.8,70,0.0,21.8,347,1022.3

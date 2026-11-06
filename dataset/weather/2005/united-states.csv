@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2005,9,United States Grand Prix,2005-06-19,2005-06-19T14:00,GMT,19.5,70,0.0,9.6,56,995.3
+2005,9,United States Grand Prix,2005-06-19,2005-06-19T15:00,GMT,20.8,59,0.0,11.0,58,995.5
+2005,9,United States Grand Prix,2005-06-19,2005-06-19T16:00,GMT,21.2,58,0.0,11.3,59,995.7
+2005,9,United States Grand Prix,2005-06-19,2005-06-19T17:00,GMT,21.7,57,0.0,10.5,59,995.9

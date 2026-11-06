@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,6,Monaco Grand Prix,2015-05-24,2015-05-24T12:00,GMT,18.1,77,0.0,6.6
+2015,6,Monaco Grand Prix,2015-05-24,2015-05-24T13:00,GMT,18.6,75,0.0,8.8
+2015,6,Monaco Grand Prix,2015-05-24,2015-05-24T14:00,GMT,19.3,72,0.0,9.8
+2015,6,Monaco Grand Prix,2015-05-24,2015-05-24T15:00,GMT,19.4,71,0.0,8.2

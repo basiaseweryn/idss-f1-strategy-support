@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,1,3,Fernando Alonso,alonso,Ferrari,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,2,2,Sebastian Vettel,vettel,Red Bull,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,3,1,Mark Webber,webber,Red Bull,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,4,10,Lewis Hamilton,hamilton,McLaren,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,5,4,Felipe Massa,massa,Ferrari,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,6,9,Nico Rosberg,rosberg,Mercedes,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,7,12,Sergio Pérez,perez,Sauber,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,8,16,Nick Heidfeld,heidfeld,Renault,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,9,13,Michael Schumacher,michael_schumacher,Mercedes,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,10,18,Jaime Alguersuari,alguersuari,Toro Rosso,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,11,11,Adrian Sutil,sutil,Force India,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,12,14,Vitaly Petrov,petrov,Renault,52,Finished
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,13,15,Rubens Barrichello,barrichello,Williams,51,+1 Lap
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,14,7,Pastor Maldonado,maldonado,Williams,51,+1 Lap
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,15,6,Paul di Resta,resta,Force India,51,+1 Lap
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,16,20,Timo Glock,glock,Virgin,50,+2 Laps
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,17,22,Jérôme d'Ambrosio,ambrosio,Virgin,50,+2 Laps
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,18,23,Vitantonio Liuzzi,liuzzi,HRT,50,+2 Laps
+2011,9,British Grand Prix,2011-07-10,12:00:00Z,19,24,Daniel Ricciardo,ricciardo,HRT,49,+3 Laps

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2004,18,Brazilian Grand Prix,2004-10-24,,1,2,Juan Pablo Montoya,Williams,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,2,3,Kimi Räikkönen,McLaren,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,3,1,Rubens Barrichello,Ferrari,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,4,8,Fernando Alonso,Renault,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,5,7,Ralf Schumacher,Williams,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,6,6,Takuma Sato,BAR,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,7,18,Michael Schumacher,Ferrari,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,8,4,Felipe Massa,Sauber,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,9,10,Giancarlo Fisichella,Sauber,71,Finished
+2004,18,Brazilian Grand Prix,2004-10-24,,10,13,Jacques Villeneuve,Renault,70,+1 Lap
+2004,18,Brazilian Grand Prix,2004-10-24,,11,12,David Coulthard,McLaren,70,+1 Lap
+2004,18,Brazilian Grand Prix,2004-10-24,,12,9,Jarno Trulli,Toyota,70,+1 Lap
+2004,18,Brazilian Grand Prix,2004-10-24,,13,14,Ricardo Zonta,Toyota,70,+1 Lap
+2004,18,Brazilian Grand Prix,2004-10-24,,14,15,Christian Klien,Jaguar,69,+2 Laps
+2004,18,Brazilian Grand Prix,2004-10-24,,15,17,Timo Glock,Jordan,69,+2 Laps
+2004,18,Brazilian Grand Prix,2004-10-24,,16,19,Zsolt Baumgartner,Minardi,67,+4 Laps
+2004,18,Brazilian Grand Prix,2004-10-24,,17,20,Gianmaria Bruni,Minardi,67,+4 Laps
+2004,18,Brazilian Grand Prix,2004-10-24,,18,11,Mark Webber,Jaguar,23,Collision
+2004,18,Brazilian Grand Prix,2004-10-24,,19,16,Nick Heidfeld,Jordan,15,Clutch
+2004,18,Brazilian Grand Prix,2004-10-24,,20,5,Jenson Button,BAR,3,Engine

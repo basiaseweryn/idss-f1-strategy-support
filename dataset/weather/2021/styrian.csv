@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,8,Styrian Grand Prix,2021-06-27,2021-06-27T13:00,GMT,26.9,38,0.0,5.4
+2021,8,Styrian Grand Prix,2021-06-27,2021-06-27T14:00,GMT,25.6,43,0.1,5.6
+2021,8,Styrian Grand Prix,2021-06-27,2021-06-27T15:00,GMT,23.5,64,0.7,8.8
+2021,8,Styrian Grand Prix,2021-06-27,2021-06-27T16:00,GMT,22.5,70,0.1,6.9

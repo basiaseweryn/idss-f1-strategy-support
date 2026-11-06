@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,15,Bahrain Grand Prix,2020-11-29,2020-11-29T14:00,GMT,26.1,44,0.0,7.9
+2020,15,Bahrain Grand Prix,2020-11-29,2020-11-29T15:00,GMT,25.5,49,0.0,9.8
+2020,15,Bahrain Grand Prix,2020-11-29,2020-11-29T16:00,GMT,24.2,67,0.0,13.9
+2020,15,Bahrain Grand Prix,2020-11-29,2020-11-29T17:00,GMT,23.6,72,0.0,14.7

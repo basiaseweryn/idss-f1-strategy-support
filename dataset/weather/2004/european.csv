@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2004,7,European Grand Prix,2004-05-30,2004-05-30T00:00,Europe/Berlin,8.7,72,0.0,9.9,147,949.6
+2004,7,European Grand Prix,2004-05-30,2004-05-30T01:00,Europe/Berlin,8.1,72,0.0,9.6,146,949.2
+2004,7,European Grand Prix,2004-05-30,2004-05-30T02:00,Europe/Berlin,7.7,73,0.0,9.6,146,949.1
+2004,7,European Grand Prix,2004-05-30,2004-05-30T03:00,Europe/Berlin,7.2,73,0.0,9.9,147,948.4
+2004,7,European Grand Prix,2004-05-30,2004-05-30T04:00,Europe/Berlin,6.8,74,0.0,9.8,152,948.3
+2004,7,European Grand Prix,2004-05-30,2004-05-30T05:00,Europe/Berlin,6.6,76,0.0,9.8,152,948.4
+2004,7,European Grand Prix,2004-05-30,2004-05-30T06:00,Europe/Berlin,7.8,77,0.0,7.3,147,948.5
+2004,7,European Grand Prix,2004-05-30,2004-05-30T07:00,Europe/Berlin,11.8,64,0.0,9.6,146,949.4
+2004,7,European Grand Prix,2004-05-30,2004-05-30T08:00,Europe/Berlin,14.2,55,0.0,10.7,147,949.9
+2004,7,European Grand Prix,2004-05-30,2004-05-30T09:00,Europe/Berlin,15.2,51,0.0,13.2,151,949.9
+2004,7,European Grand Prix,2004-05-30,2004-05-30T10:00,Europe/Berlin,16.4,46,0.0,14.5,157,949.8
+2004,7,European Grand Prix,2004-05-30,2004-05-30T11:00,Europe/Berlin,17.3,43,0.0,11.6,164,949.8
+2004,7,European Grand Prix,2004-05-30,2004-05-30T12:00,Europe/Berlin,18.3,41,0.0,11.1,167,949.4
+2004,7,European Grand Prix,2004-05-30,2004-05-30T13:00,Europe/Berlin,18.9,40,0.0,10.9,172,949.2
+2004,7,European Grand Prix,2004-05-30,2004-05-30T14:00,Europe/Berlin,19.4,39,0.0,10.8,182,949.0
+2004,7,European Grand Prix,2004-05-30,2004-05-30T15:00,Europe/Berlin,19.6,38,0.0,10.7,194,948.4
+2004,7,European Grand Prix,2004-05-30,2004-05-30T16:00,Europe/Berlin,19.5,39,0.0,10.4,200,947.6
+2004,7,European Grand Prix,2004-05-30,2004-05-30T17:00,Europe/Berlin,18.2,47,0.0,9.7,228,947.1
+2004,7,European Grand Prix,2004-05-30,2004-05-30T18:00,Europe/Berlin,16.2,62,0.2,11.6,275,946.6
+2004,7,European Grand Prix,2004-05-30,2004-05-30T19:00,Europe/Berlin,14.4,76,0.6,12.7,285,946.9
+2004,7,European Grand Prix,2004-05-30,2004-05-30T20:00,Europe/Berlin,13.6,76,0.1,8.6,292,946.9
+2004,7,European Grand Prix,2004-05-30,2004-05-30T21:00,Europe/Berlin,12.8,83,0.0,4.3,294,947.1
+2004,7,European Grand Prix,2004-05-30,2004-05-30T22:00,Europe/Berlin,12.1,84,0.1,1.8,349,946.8
+2004,7,European Grand Prix,2004-05-30,2004-05-30T23:00,Europe/Berlin,11.1,92,1.0,3.3,131,946.3

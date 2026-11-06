@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,66,Finished
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,3,3,Sebastian Vettel,vettel,Ferrari,66,Finished
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,4,4,Valtteri Bottas,bottas,Williams,66,Finished
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,5,7,Kimi Räikkönen,raikkonen,Ferrari,66,Finished
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,6,9,Felipe Massa,massa,Williams,66,Finished
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,7,10,Daniel Ricciardo,ricciardo,Red Bull,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,8,11,Romain Grosjean,grosjean,Lotus F1,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,9,5,Carlos Sainz,sainz,Toro Rosso,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,10,8,Daniil Kvyat,kvyat,Red Bull,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,11,6,Max Verstappen,max_verstappen,Toro Rosso,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,12,15,Felipe Nasr,nasr,Sauber,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,13,18,Sergio Pérez,perez,Force India,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,14,16,Marcus Ericsson,ericsson,Sauber,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,15,17,Nico Hülkenberg,hulkenberg,Force India,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,16,14,Jenson Button,button,McLaren,65,+1 Lap
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,17,19,Will Stevens,stevens,Manor Marussia,63,+3 Laps
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,18,20,Roberto Merhi,merhi,Manor Marussia,62,+4 Laps
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,19,12,Pastor Maldonado,maldonado,Lotus F1,45,Accident
+2015,5,Spanish Grand Prix,2015-05-10,12:00:00Z,20,13,Fernando Alonso,alonso,McLaren,26,Brakes

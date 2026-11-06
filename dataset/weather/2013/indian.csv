@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,16,Indian Grand Prix,2013-10-27,2013-10-27T09:00,GMT,29.4,40,0.0,8.4
+2013,16,Indian Grand Prix,2013-10-27,2013-10-27T10:00,GMT,29.2,39,0.0,12.3
+2013,16,Indian Grand Prix,2013-10-27,2013-10-27T11:00,GMT,28.7,40,0.0,9.2
+2013,16,Indian Grand Prix,2013-10-27,2013-10-27T12:00,GMT,27.1,47,0.0,7.7

@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,2,4,Fernando Alonso,alonso,Ferrari,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,3,2,Mark Webber,webber,Red Bull,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,4,3,Lewis Hamilton,hamilton,McLaren,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,5,5,Felipe Massa,massa,Ferrari,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,6,6,Jenson Button,button,McLaren,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,7,7,Nico Rosberg,rosberg,Mercedes,57,Finished
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,8,18,Jaime Alguersuari,alguersuari,Toro Rosso,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,9,10,Adrian Sutil,sutil,Force India,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,10,9,Nick Heidfeld,heidfeld,Renault,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,11,16,Sergio Pérez,perez,Sauber,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,12,13,Rubens Barrichello,barrichello,Williams,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,13,17,Sébastien Buemi,buemi,Toro Rosso,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,14,12,Paul di Resta,resta,Force India,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,15,11,Vitaly Petrov,petrov,Renault,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,16,14,Kamui Kobayashi,kobayashi,Sauber,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,17,8,Michael Schumacher,michael_schumacher,Mercedes,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,18,15,Pastor Maldonado,maldonado,Williams,56,+1 Lap
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,19,19,Heikki Kovalainen,kovalainen,Lotus,55,+2 Laps
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,20,20,Jarno Trulli,trulli,Lotus,55,+2 Laps
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,21,21,Timo Glock,glock,Virgin,55,+2 Laps
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,22,23,Jérôme d'Ambrosio,ambrosio,Virgin,55,+2 Laps
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,23,22,Vitantonio Liuzzi,liuzzi,HRT,54,+3 Laps
+2011,8,European Grand Prix,2011-06-26,12:00:00Z,24,24,Narain Karthikeyan,karthikeyan,HRT,54,+3 Laps

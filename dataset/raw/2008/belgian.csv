@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,1,2,Felipe Massa,Ferrari,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,2,5,Nick Heidfeld,BMW Sauber,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,3,1,Lewis Hamilton,McLaren,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,4,6,Fernando Alonso,Renault,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,5,10,Sebastian Vettel,Toro Rosso,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,6,8,Robert Kubica,BMW Sauber,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,7,9,Sébastien Bourdais,Toro Rosso,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,8,7,Mark Webber,Red Bull,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,9,13,Timo Glock,Toyota,44,Finished
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,10,3,Heikki Kovalainen,McLaren,43,Gearbox
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,11,14,David Coulthard,Red Bull,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,12,15,Nico Rosberg,Williams,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,13,18,Adrian Sutil,Force India,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,14,19,Kazuki Nakajima,Williams,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,15,17,Jenson Button,Honda,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,16,11,Jarno Trulli,Toyota,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,17,20,Giancarlo Fisichella,Force India,43,+1 Lap
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,18,4,Kimi Räikkönen,Ferrari,42,Spun off
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,19,16,Rubens Barrichello,Honda,19,Gearbox
+2008,13,Belgian Grand Prix,2008-09-07,12:00:00Z,20,12,Nelson Piquet Jr.,Renault,13,Spun off

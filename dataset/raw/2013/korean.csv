@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,2,9,Kimi Räikkönen,raikkonen,Lotus F1,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,3,3,Romain Grosjean,grosjean,Lotus F1,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,4,7,Nico Hülkenberg,hulkenberg,Sauber,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,5,2,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,6,5,Fernando Alonso,alonso,Ferrari,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,7,4,Nico Rosberg,rosberg,Mercedes,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,8,11,Jenson Button,button,McLaren,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,9,6,Felipe Massa,massa,Ferrari,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,10,10,Sergio Pérez,perez,McLaren,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,11,8,Esteban Gutiérrez,gutierrez,Sauber,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,12,17,Valtteri Bottas,bottas,Williams,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,13,18,Pastor Maldonado,maldonado,Williams,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,14,19,Charles Pic,pic,Caterham,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,15,20,Giedo van der Garde,garde,Caterham,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,16,22,Jules Bianchi,jules_bianchi,Marussia,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,17,21,Max Chilton,chilton,Marussia,55,Finished
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,18,16,Jean-Éric Vergne,vergne,Toro Rosso,53,+2 Laps
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,19,12,Daniel Ricciardo,ricciardo,Toro Rosso,52,+3 Laps
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,20,14,Adrian Sutil,sutil,Force India,50,Collision
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,21,13,Mark Webber,webber,Red Bull,36,Collision
+2013,14,Korean Grand Prix,2013-10-06,06:00:00Z,22,15,Paul di Resta,resta,Force India,24,Spun off

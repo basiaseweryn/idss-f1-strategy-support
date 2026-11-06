@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,1,2,Sebastian Vettel,vettel,Ferrari,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,2,1,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,3,7,Max Verstappen,max_verstappen,Red Bull,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,4,19,Valtteri Bottas,bottas,Mercedes,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,5,4,Sergio Pérez,perez,Force India,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,6,3,Esteban Ocon,ocon,Force India,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,7,5,Romain Grosjean,grosjean,Haas F1 Team,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,8,9,Kevin Magnussen,kevin_magnussen,Haas F1 Team,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,9,10,Pierre Gasly,gasly,Toro Rosso,44,Finished
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,10,13,Marcus Ericsson,ericsson,Sauber,43,+1 Lap
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,11,14,Carlos Sainz,sainz,Renault,43,+1 Lap
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,12,16,Sergey Sirotkin,sirotkin,Williams,43,+1 Lap
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,13,17,Lance Stroll,stroll,Williams,43,+1 Lap
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,14,11,Brendon Hartley,brendon_hartley,Toro Rosso,43,+1 Lap
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,15,18,Stoffel Vandoorne,vandoorne,McLaren,43,+1 Lap
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,16,8,Daniel Ricciardo,ricciardo,Red Bull,28,Retired
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,17,6,Kimi Räikkönen,raikkonen,Ferrari,8,Brakes
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,18,12,Charles Leclerc,leclerc,Sauber,0,Accident
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,19,15,Fernando Alonso,alonso,McLaren,0,Accident
+2018,13,Belgian Grand Prix,2018-08-26,13:10:00Z,20,20,Nico Hülkenberg,hulkenberg,Renault,0,Accident

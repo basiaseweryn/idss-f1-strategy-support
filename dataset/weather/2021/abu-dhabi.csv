@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,22,Abu Dhabi Grand Prix,2021-12-12,2021-12-12T13:00,GMT,24.8,52,0.0,17.4
+2021,22,Abu Dhabi Grand Prix,2021-12-12,2021-12-12T14:00,GMT,24.3,56,0.0,16.2
+2021,22,Abu Dhabi Grand Prix,2021-12-12,2021-12-12T15:00,GMT,24.0,60,0.0,13.6
+2021,22,Abu Dhabi Grand Prix,2021-12-12,2021-12-12T16:00,GMT,23.6,61,0.0,14.0

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2005,19,Chinese Grand Prix,2005-10-16,2005-10-16T14:00,GMT,15.9,67,0.0,2.3,219,1017.9
+2005,19,Chinese Grand Prix,2005-10-16,2005-10-16T15:00,GMT,15.7,69,0.0,1.1,252,1018.2
+2005,19,Chinese Grand Prix,2005-10-16,2005-10-16T16:00,GMT,15.2,72,0.0,0.8,333,1017.9
+2005,19,Chinese Grand Prix,2005-10-16,2005-10-16T17:00,GMT,14.9,74,0.0,2.3,321,1018.3

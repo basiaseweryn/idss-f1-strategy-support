@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,1,1,Michael Schumacher,Ferrari,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,2,2,Felipe Massa,Ferrari,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,3,3,Giancarlo Fisichella,Renault,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,4,22,Jarno Trulli,Toyota,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,5,5,Fernando Alonso,Renault,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,6,4,Rubens Barrichello,Honda,73,Finished
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,7,17,David Coulthard,Red Bull,72,+1 Lap
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,8,20,Vitantonio Liuzzi,Toro Rosso,72,+1 Lap
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,9,21,Nico Rosberg,Williams,72,+1 Lap
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,10,8,Ralf Schumacher,Toyota,62,+11 Laps
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,11,14,Christijan Albers,MF1,37,Transmission
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,12,6,Jacques Villeneuve,BMW Sauber,23,Engine
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,13,15,Tiago Monteiro,MF1,9,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,14,18,Takuma Sato,Super Aguri,6,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,15,7,Jenson Button,Honda,3,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,16,9,Kimi Räikkönen,McLaren,0,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,17,10,Nick Heidfeld,BMW Sauber,0,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,18,11,Juan Pablo Montoya,McLaren,0,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,19,12,Mark Webber,Williams,0,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,20,13,Scott Speed,Toro Rosso,0,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,21,16,Christian Klien,Red Bull,0,Accident
+2006,10,United States Grand Prix,2006-07-02,14:00:00Z,22,19,Franck Montagny,Super Aguri,0,Accident

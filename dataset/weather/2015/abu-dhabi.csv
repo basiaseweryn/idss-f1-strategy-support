@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,19,Abu Dhabi Grand Prix,2015-11-29,2015-11-29T13:00,GMT,27.1,47,0.0,20.0
+2015,19,Abu Dhabi Grand Prix,2015-11-29,2015-11-29T14:00,GMT,26.3,51,0.0,17.4
+2015,19,Abu Dhabi Grand Prix,2015-11-29,2015-11-29T15:00,GMT,25.6,54,0.0,14.2
+2015,19,Abu Dhabi Grand Prix,2015-11-29,2015-11-29T16:00,GMT,24.8,57,0.0,12.1

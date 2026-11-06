@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,1,4,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,2,3,Kimi Räikkönen,raikkonen,Ferrari,71,Finished
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,3,6,Sebastian Vettel,vettel,Ferrari,71,Finished
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,4,5,Romain Grosjean,grosjean,Haas F1 Team,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,5,8,Kevin Magnussen,kevin_magnussen,Haas F1 Team,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,6,11,Esteban Ocon,ocon,Force India,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,7,16,Sergio Pérez,perez,Force India,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,8,13,Fernando Alonso,alonso,McLaren,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,9,18,Charles Leclerc,leclerc,Sauber,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,10,20,Marcus Ericsson,ericsson,Sauber,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,11,12,Pierre Gasly,gasly,Toro Rosso,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,12,9,Carlos Sainz,sainz,Renault,70,+1 Lap
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,13,17,Sergey Sirotkin,sirotkin,Williams,69,+2 Laps
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,14,14,Lance Stroll,stroll,Williams,69,+2 Laps
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,15,15,Stoffel Vandoorne,vandoorne,McLaren,65,Collision damage
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,16,2,Lewis Hamilton,hamilton,Mercedes,62,Fuel pressure
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,17,19,Brendon Hartley,brendon_hartley,Toro Rosso,54,Hydraulics
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,18,7,Daniel Ricciardo,ricciardo,Red Bull,53,Exhaust
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,19,1,Valtteri Bottas,bottas,Mercedes,13,Hydraulics
+2018,9,Austrian Grand Prix,2018-07-01,13:10:00Z,20,10,Nico Hülkenberg,hulkenberg,Renault,11,Engine

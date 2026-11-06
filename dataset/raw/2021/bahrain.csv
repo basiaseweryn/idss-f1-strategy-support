@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,2,1,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,3,3,Valtteri Bottas,bottas,Mercedes,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,4,7,Lando Norris,norris,McLaren,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,5,0,Sergio Pérez,perez,Red Bull,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,6,4,Charles Leclerc,leclerc,Ferrari,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,7,6,Daniel Ricciardo,ricciardo,McLaren,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,8,8,Carlos Sainz,sainz,Ferrari,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,9,13,Yuki Tsunoda,tsunoda,AlphaTauri,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,10,10,Lance Stroll,stroll,Aston Martin,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,11,14,Kimi Räikkönen,raikkonen,Alfa Romeo,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,12,12,Antonio Giovinazzi,giovinazzi,Alfa Romeo,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,13,16,Esteban Ocon,ocon,Alpine F1 Team,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,14,15,George Russell,russell,Williams,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,15,20,Sebastian Vettel,vettel,Aston Martin,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,16,18,Mick Schumacher,mick_schumacher,Haas F1 Team,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,17,5,Pierre Gasly,gasly,AlphaTauri,52,Retired
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,18,17,Nicholas Latifi,latifi,Williams,51,Retired
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,19,9,Fernando Alonso,alonso,Alpine F1 Team,32,Brakes
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00Z,20,19,Nikita Mazepin,mazepin,Haas F1 Team,0,Accident

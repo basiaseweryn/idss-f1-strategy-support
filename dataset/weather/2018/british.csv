@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,10,British Grand Prix,2018-07-08,2018-07-08T13:00,GMT,27.4,39,0.0,12.8
+2018,10,British Grand Prix,2018-07-08,2018-07-08T14:00,GMT,28.3,35,0.0,13.6
+2018,10,British Grand Prix,2018-07-08,2018-07-08T15:00,GMT,29.0,30,0.0,13.6
+2018,10,British Grand Prix,2018-07-08,2018-07-08T16:00,GMT,28.1,33,0.0,20.3

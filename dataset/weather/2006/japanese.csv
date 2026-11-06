@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,17,Japanese Grand Prix,2006-10-08,2006-10-08T14:00,GMT,16.3,70,0.0,17.6,314,1010.0
+2006,17,Japanese Grand Prix,2006-10-08,2006-10-08T15:00,GMT,16.0,72,0.0,16.5,314,1010.3
+2006,17,Japanese Grand Prix,2006-10-08,2006-10-08T16:00,GMT,15.7,74,0.0,17.1,314,1010.8
+2006,17,Japanese Grand Prix,2006-10-08,2006-10-08T17:00,GMT,15.4,76,0.0,17.8,313,1010.7

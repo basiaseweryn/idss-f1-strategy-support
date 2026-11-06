@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,18,Mexico City Grand Prix,2021-11-07,2021-11-07T19:00,GMT,21.3,31,0.0,3.6
+2021,18,Mexico City Grand Prix,2021-11-07,2021-11-07T20:00,GMT,22.3,25,0.0,3.0
+2021,18,Mexico City Grand Prix,2021-11-07,2021-11-07T21:00,GMT,23.1,23,0.0,5.1
+2021,18,Mexico City Grand Prix,2021-11-07,2021-11-07T22:00,GMT,23.2,22,0.0,7.3

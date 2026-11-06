@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,9,Austrian Grand Prix,2016-07-03,2016-07-03T12:00,GMT,14.0,78,0.0,5.5
+2016,9,Austrian Grand Prix,2016-07-03,2016-07-03T13:00,GMT,14.0,78,0.1,4.7
+2016,9,Austrian Grand Prix,2016-07-03,2016-07-03T14:00,GMT,14.3,76,0.0,4.4
+2016,9,Austrian Grand Prix,2016-07-03,2016-07-03T15:00,GMT,14.3,76,0.0,4.1

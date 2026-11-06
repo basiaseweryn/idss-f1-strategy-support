@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,3,3,Max Verstappen,max_verstappen,Red Bull,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,4,4,Daniel Ricciardo,ricciardo,Renault,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,5,6,Esteban Ocon,ocon,Renault,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,6,5,Alexander Albon,albon,Red Bull,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,7,10,Lando Norris,norris,McLaren,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,8,12,Pierre Gasly,gasly,AlphaTauri,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,9,9,Lance Stroll,stroll,Racing Point,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,10,8,Sergio Pérez,perez,Racing Point,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,11,11,Daniil Kvyat,kvyat,AlphaTauri,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,12,16,Kimi Räikkönen,raikkonen,Alfa Romeo,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,13,14,Sebastian Vettel,vettel,Ferrari,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,14,13,Charles Leclerc,leclerc,Ferrari,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,15,17,Romain Grosjean,grosjean,Haas F1 Team,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,16,19,Nicholas Latifi,latifi,Williams,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,17,20,Kevin Magnussen,kevin_magnussen,Haas F1 Team,44,Finished
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,18,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,9,Accident
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,19,15,George Russell,russell,Williams,9,Debris
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00Z,20,7,Carlos Sainz,sainz,McLaren,0,Exhaust

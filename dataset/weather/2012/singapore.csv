@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,14,Singapore Grand Prix,2012-09-23,2012-09-23T12:00,GMT,27.0,84,0.0,4.5
+2012,14,Singapore Grand Prix,2012-09-23,2012-09-23T13:00,GMT,26.8,86,0.0,2.4
+2012,14,Singapore Grand Prix,2012-09-23,2012-09-23T14:00,GMT,26.4,86,0.1,4.2
+2012,14,Singapore Grand Prix,2012-09-23,2012-09-23T15:00,GMT,26.2,86,0.0,5.4

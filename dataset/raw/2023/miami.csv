@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,1,9,Max Verstappen,max_verstappen,Red Bull,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,2,1,Sergio Pérez,perez,Red Bull,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,3,2,Fernando Alonso,alonso,Aston Martin,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,4,6,George Russell,russell,Mercedes,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,5,3,Carlos Sainz,sainz,Ferrari,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,6,13,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,7,7,Charles Leclerc,leclerc,Ferrari,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,8,5,Pierre Gasly,gasly,Alpine F1 Team,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,9,8,Esteban Ocon,ocon,Alpine F1 Team,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,10,4,Kevin Magnussen,kevin_magnussen,Haas F1 Team,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,11,17,Yuki Tsunoda,tsunoda,AlphaTauri,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,12,18,Lance Stroll,stroll,Aston Martin,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,13,10,Valtteri Bottas,bottas,Alfa Romeo,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,14,11,Alexander Albon,albon,Williams,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,15,12,Nico Hülkenberg,hulkenberg,Haas F1 Team,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,16,14,Guanyu Zhou,zhou,Alfa Romeo,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,17,16,Lando Norris,norris,McLaren,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,18,15,Nyck de Vries,de_vries,AlphaTauri,57,Finished
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,19,19,Oscar Piastri,piastri,McLaren,56,Lapped
+2023,5,Miami Grand Prix,2023-05-07,19:30:00Z,20,20,Logan Sargeant,sargeant,Williams,56,Lapped

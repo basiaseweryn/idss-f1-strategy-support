@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,1,1,Lando Norris,McLaren,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,2,3,Carlos Sainz,Ferrari,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,3,19,Charles Leclerc,Ferrari,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,4,16,Lewis Hamilton,Mercedes,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,5,6,George Russell,Mercedes,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,6,4,Max Verstappen,Red Bull,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,7,5,Pierre Gasly,Alpine F1 Team,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,8,7,Nico Hülkenberg,Haas F1 Team,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,9,8,Fernando Alonso,Aston Martin,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,10,2,Oscar Piastri,McLaren,58,Finished
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,11,18,Alexander Albon,Williams,57,Lapped
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,12,11,Yuki Tsunoda,RB F1 Team,57,Lapped
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,13,15,Guanyu Zhou,Sauber,57,Lapped
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,14,13,Lance Stroll,Aston Martin,57,Lapped
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,15,17,Jack Doohan,Alpine F1 Team,57,Lapped
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,16,14,Kevin Magnussen,Haas F1 Team,57,Lapped
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,17,12,Liam Lawson,RB F1 Team,55,Retired
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,18,9,Valtteri Bottas,Sauber,30,Retired
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,19,20,Franco Colapinto,Williams,26,Retired
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00Z,20,10,Sergio Pérez,Red Bull,0,Retired

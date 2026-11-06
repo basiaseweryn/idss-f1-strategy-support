@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,9,Austrian Grand Prix,2023-07-02,2023-07-02T13:00,GMT,23.9,44,0.0,7.0
+2023,9,Austrian Grand Prix,2023-07-02,2023-07-02T14:00,GMT,24.0,45,0.0,8.6
+2023,9,Austrian Grand Prix,2023-07-02,2023-07-02T15:00,GMT,22.7,50,0.0,6.9
+2023,9,Austrian Grand Prix,2023-07-02,2023-07-02T16:00,GMT,21.5,57,0.0,2.9

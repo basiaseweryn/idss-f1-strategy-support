@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,1,7,Kimi Räikkönen,McLaren,70,Finished
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,2,2,Michael Schumacher,Ferrari,70,Finished
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,3,20,Rubens Barrichello,Ferrari,70,Finished
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,4,11,Felipe Massa,Sauber,70,Finished
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,5,14,Mark Webber,Williams,70,Finished
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,6,10,Ralf Schumacher,Toyota,69,+1 Lap
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,7,12,David Coulthard,Red Bull,69,+1 Lap
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,8,16,Christian Klien,Red Bull,69,+1 Lap
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,9,8,Jacques Villeneuve,Sauber,69,+1 Lap
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,10,18,Tiago Monteiro,Jordan,67,+3 Laps
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,11,15,Christijan Albers,Minardi,67,+3 Laps
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,12,9,Jarno Trulli,Toyota,62,Brakes
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,13,1,Jenson Button,BAR,46,Accident
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,14,13,Nick Heidfeld,Williams,43,Engine
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,15,6,Takuma Sato,BAR,40,Brakes
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,16,19,Patrick Friesacher,Minardi,39,Hydraulics
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,17,3,Fernando Alonso,Renault,38,Suspension
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,18,4,Giancarlo Fisichella,Renault,32,Hydraulics
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,19,17,Narain Karthikeyan,Jordan,24,Suspension
+2005,8,Canadian Grand Prix,2005-06-12,13:00:00Z,20,5,Juan Pablo Montoya,McLaren,52,Disqualified

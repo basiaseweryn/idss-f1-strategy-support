@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2003,1,Australian Grand Prix,2003-03-09,,1,11,David Coulthard,McLaren,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,2,3,Juan Pablo Montoya,Williams,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,3,15,Kimi Räikkönen,McLaren,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,4,1,Michael Schumacher,Ferrari,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,5,12,Jarno Trulli,Renault,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,6,4,Heinz-Harald Frentzen,Sauber,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,7,10,Fernando Alonso,Renault,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,8,9,Ralf Schumacher,Williams,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,9,6,Jacques Villeneuve,BAR,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,10,8,Jenson Button,BAR,58,Finished
+2003,1,Australian Grand Prix,2003-03-09,,11,20,Jos Verstappen,Minardi,57,+1 Lap
+2003,1,Australian Grand Prix,2003-03-09,,12,13,Giancarlo Fisichella,Jordan,52,Gearbox
+2003,1,Australian Grand Prix,2003-03-09,,13,18,Antônio Pizzonia,Jaguar,52,Suspension
+2003,1,Australian Grand Prix,2003-03-09,,14,5,Olivier Panis,Toyota,31,Fuel pressure
+2003,1,Australian Grand Prix,2003-03-09,,15,7,Nick Heidfeld,Sauber,20,Suspension
+2003,1,Australian Grand Prix,2003-03-09,,16,19,Justin Wilson,Minardi,16,Radiator
+2003,1,Australian Grand Prix,2003-03-09,,17,14,Mark Webber,Jaguar,15,Suspension
+2003,1,Australian Grand Prix,2003-03-09,,18,16,Cristiano da Matta,Toyota,7,Spun off
+2003,1,Australian Grand Prix,2003-03-09,,19,17,Ralph Firman,Jordan,6,Accident
+2003,1,Australian Grand Prix,2003-03-09,,20,2,Rubens Barrichello,Ferrari,5,Accident

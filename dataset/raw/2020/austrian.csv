@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,1,1,Valtteri Bottas,bottas,Mercedes,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,2,7,Charles Leclerc,leclerc,Ferrari,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,3,3,Lando Norris,norris,McLaren,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,4,5,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,5,8,Carlos Sainz,sainz,McLaren,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,6,6,Sergio Pérez,perez,Racing Point,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,7,12,Pierre Gasly,gasly,AlphaTauri,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,8,14,Esteban Ocon,ocon,Renault,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,9,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,10,11,Sebastian Vettel,vettel,Ferrari,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,11,20,Nicholas Latifi,latifi,Williams,71,Finished
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,12,13,Daniil Kvyat,kvyat,AlphaTauri,69,Suspension
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,13,4,Alexander Albon,albon,Red Bull,67,Electronics
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,14,19,Kimi Räikkönen,raikkonen,Alfa Romeo,53,Wheel
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,15,17,George Russell,russell,Williams,49,Fuel pressure
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,16,15,Romain Grosjean,grosjean,Haas F1 Team,49,Brakes
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,17,16,Kevin Magnussen,kevin_magnussen,Haas F1 Team,24,Brakes
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,18,9,Lance Stroll,stroll,Racing Point,20,Engine
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,19,10,Daniel Ricciardo,ricciardo,Renault,17,Overheating
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00Z,20,2,Max Verstappen,max_verstappen,Red Bull,11,Electronics

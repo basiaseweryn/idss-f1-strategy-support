@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2025,18,Singapore Grand Prix,2025-10-05,2025-10-05T12:00,GMT,27.8,83,0.0,5.8,194,1010.0
+2025,18,Singapore Grand Prix,2025-10-05,2025-10-05T13:00,GMT,27.4,87,0.1,2.8,225,1010.8
+2025,18,Singapore Grand Prix,2025-10-05,2025-10-05T14:00,GMT,27.3,88,0.0,2.4,99,1011.3
+2025,18,Singapore Grand Prix,2025-10-05,2025-10-05T15:00,GMT,26.7,90,0.0,3.3,49,1011.7

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2003,5,Spanish Grand Prix,2003-05-04,,1,1,Michael Schumacher,Ferrari,65,Finished
+2003,5,Spanish Grand Prix,2003-05-04,,2,3,Fernando Alonso,Renault,65,Finished
+2003,5,Spanish Grand Prix,2003-05-04,,3,2,Rubens Barrichello,Ferrari,65,Finished
+2003,5,Spanish Grand Prix,2003-05-04,,4,9,Juan Pablo Montoya,Williams,65,Finished
+2003,5,Spanish Grand Prix,2003-05-04,,5,7,Ralf Schumacher,Williams,64,+1 Lap
+2003,5,Spanish Grand Prix,2003-05-04,,6,13,Cristiano da Matta,Toyota,64,+1 Lap
+2003,5,Spanish Grand Prix,2003-05-04,,7,12,Mark Webber,Jaguar,64,+1 Lap
+2003,5,Spanish Grand Prix,2003-05-04,,8,15,Ralph Firman,Jordan,63,+2 Laps
+2003,5,Spanish Grand Prix,2003-05-04,,9,5,Jenson Button,BAR,63,+2 Laps
+2003,5,Spanish Grand Prix,2003-05-04,,10,14,Nick Heidfeld,Sauber,63,+2 Laps
+2003,5,Spanish Grand Prix,2003-05-04,,11,18,Justin Wilson,Minardi,63,+2 Laps
+2003,5,Spanish Grand Prix,2003-05-04,,12,19,Jos Verstappen,Minardi,62,+3 Laps
+2003,5,Spanish Grand Prix,2003-05-04,,13,17,Giancarlo Fisichella,Jordan,43,Engine
+2003,5,Spanish Grand Prix,2003-05-04,,14,6,Olivier Panis,Toyota,41,Gearbox
+2003,5,Spanish Grand Prix,2003-05-04,,15,10,Heinz-Harald Frentzen,Sauber,38,Suspension
+2003,5,Spanish Grand Prix,2003-05-04,,16,8,David Coulthard,McLaren,17,Collision
+2003,5,Spanish Grand Prix,2003-05-04,,17,11,Jacques Villeneuve,BAR,12,Electrical
+2003,5,Spanish Grand Prix,2003-05-04,,18,4,Jarno Trulli,Renault,0,Collision
+2003,5,Spanish Grand Prix,2003-05-04,,19,16,Antônio Pizzonia,Jaguar,0,Launch control
+2003,5,Spanish Grand Prix,2003-05-04,,20,20,Kimi Räikkönen,McLaren,0,Collision

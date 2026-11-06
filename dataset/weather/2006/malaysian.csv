@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,2,Malaysian Grand Prix,2006-03-19,2006-03-19T15:00,GMT,25.9,91,0.0,7.0,69,1005.2
+2006,2,Malaysian Grand Prix,2006-03-19,2006-03-19T16:00,GMT,25.6,91,0.0,7.6,82,1005.1
+2006,2,Malaysian Grand Prix,2006-03-19,2006-03-19T17:00,GMT,25.4,90,0.0,7.6,82,1004.2
+2006,2,Malaysian Grand Prix,2006-03-19,2006-03-19T18:00,GMT,25.1,90,0.0,6.2,83,1003.5

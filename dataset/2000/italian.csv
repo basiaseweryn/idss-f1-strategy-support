@@ -1,0 +1,13 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,14,Italian Grand Prix,2000-09-10,,1,1,Michael Schumacher,Ferrari,53,Finished
+2000,14,Italian Grand Prix,2000-09-10,,2,3,Mika Häkkinen,McLaren,53,Finished
+2000,14,Italian Grand Prix,2000-09-10,,3,7,Ralf Schumacher,Williams,53,Finished
+2000,14,Italian Grand Prix,2000-09-10,,4,11,Jos Verstappen,Arrows,53,Finished
+2000,14,Italian Grand Prix,2000-09-10,,5,13,Alexander Wurz,Benetton,53,Finished
+2000,14,Italian Grand Prix,2000-09-10,,6,17,Ricardo Zonta,BAR,53,Finished
+2000,14,Italian Grand Prix,2000-09-10,,7,15,Mika Salo,Sauber,52,+1 Lap
+2000,14,Italian Grand Prix,2000-09-10,,8,16,Pedro Diniz,Sauber,52,+1 Lap
+2000,14,Italian Grand Prix,2000-09-10,,9,21,Marc Gené,Minardi,52,+1 Lap
+2000,14,Italian Grand Prix,2000-09-10,,10,22,Gastón Mazzacane,Minardi,52,+1 Lap
+2000,14,Italian Grand Prix,2000-09-10,,11,9,Giancarlo Fisichella,Benetton,52,+1 Lap
+2000,14,Italian Grand Prix,2000-09-10,,12,19,Jean Alesi,Prost,51,+2 Laps

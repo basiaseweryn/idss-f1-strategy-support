@@ -1,0 +1,22 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,2,3,Romain Grosjean,grosjean,Lotus F1,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,3,2,Mark Webber,webber,Red Bull,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,4,5,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,5,6,Fernando Alonso,alonso,Ferrari,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,6,4,Nico Hülkenberg,hulkenberg,Sauber,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,7,7,Sergio Pérez,perez,McLaren,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,8,9,Valtteri Bottas,bottas,Williams,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,9,12,Nico Rosberg,rosberg,Mercedes,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,10,15,Jenson Button,button,McLaren,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,11,10,Daniel Ricciardo,ricciardo,Toro Rosso,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,12,14,Jean-Éric Vergne,vergne,Toro Rosso,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,13,13,Felipe Massa,massa,Ferrari,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,14,20,Esteban Gutiérrez,gutierrez,Sauber,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,15,8,Heikki Kovalainen,kovalainen,Lotus F1,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,16,11,Paul di Resta,resta,Force India,56,Finished
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,17,17,Pastor Maldonado,maldonado,Williams,55,+1 Lap
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,18,19,Jules Bianchi,jules_bianchi,Marussia,55,+1 Lap
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,19,18,Giedo van der Garde,garde,Caterham,55,+1 Lap
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,20,22,Charles Pic,pic,Caterham,55,+1 Lap
+2013,18,United States Grand Prix,2013-11-17,19:00:00Z,21,21,Max Chilton,chilton,Marussia,54,+2 Laps

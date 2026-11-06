@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,17,United States Grand Prix,2021-10-24,2021-10-24T19:00,GMT,28.8,61,0.0,16.1
+2021,17,United States Grand Prix,2021-10-24,2021-10-24T20:00,GMT,29.6,57,0.0,16.1
+2021,17,United States Grand Prix,2021-10-24,2021-10-24T21:00,GMT,29.9,55,0.0,15.8
+2021,17,United States Grand Prix,2021-10-24,2021-10-24T22:00,GMT,29.8,55,0.0,13.1

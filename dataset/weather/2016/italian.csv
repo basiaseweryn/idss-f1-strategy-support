@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,14,Italian Grand Prix,2016-09-04,2016-09-04T12:00,GMT,27.4,59,0.0,4.3
+2016,14,Italian Grand Prix,2016-09-04,2016-09-04T13:00,GMT,27.5,59,0.0,4.4
+2016,14,Italian Grand Prix,2016-09-04,2016-09-04T14:00,GMT,27.5,59,0.0,3.2
+2016,14,Italian Grand Prix,2016-09-04,2016-09-04T15:00,GMT,27.4,59,0.0,2.3

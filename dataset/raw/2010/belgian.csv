@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,1,2,Lewis Hamilton,McLaren,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,2,1,Mark Webber,Red Bull,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,3,3,Robert Kubica,Renault,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,4,6,Felipe Massa,Ferrari,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,5,8,Adrian Sutil,Force India,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,6,14,Nico Rosberg,Mercedes,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,7,21,Michael Schumacher,Mercedes,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,8,17,Kamui Kobayashi,Sauber,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,9,23,Vitaly Petrov,Renault,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,10,12,Vitantonio Liuzzi,Force India,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,11,24,Pedro de la Rosa,Sauber,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,12,16,Sébastien Buemi,Toro Rosso,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,13,11,Jaime Alguersuari,Toro Rosso,44,Finished
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,14,9,Nico Hülkenberg,Williams,43,+1 Lap
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,15,4,Sebastian Vettel,Red Bull,43,+1 Lap
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,16,13,Heikki Kovalainen,Lotus,43,+1 Lap
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,17,22,Lucas di Grassi,Virgin,43,+1 Lap
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,18,20,Timo Glock,Virgin,43,+1 Lap
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,19,15,Jarno Trulli,Lotus,43,+1 Lap
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,20,19,Sakon Yamamoto,HRT,42,+2 Laps
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,21,10,Fernando Alonso,Ferrari,37,Accident
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,22,5,Jenson Button,McLaren,15,Collision
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,23,18,Bruno Senna,HRT,5,Retired
+2010,13,Belgian Grand Prix,2010-08-29,12:00:00Z,24,7,Rubens Barrichello,Williams,0,Collision

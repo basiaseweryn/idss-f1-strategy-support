@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,2,5,Fernando Alonso,alonso,Ferrari,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,3,2,Mark Webber,webber,Red Bull,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,4,4,Felipe Massa,massa,Ferrari,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,5,3,Nico Hülkenberg,hulkenberg,Sauber,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,6,6,Nico Rosberg,rosberg,Mercedes,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,7,7,Daniel Ricciardo,ricciardo,Toro Rosso,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,8,13,Romain Grosjean,grosjean,Lotus F1,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,9,12,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,10,9,Jenson Button,button,McLaren,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,11,11,Kimi Räikkönen,raikkonen,Lotus F1,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,12,8,Sergio Pérez,perez,McLaren,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,13,16,Esteban Gutiérrez,gutierrez,Sauber,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,14,14,Pastor Maldonado,maldonado,Williams,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,15,18,Valtteri Bottas,bottas,Williams,53,Finished
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,16,17,Adrian Sutil,sutil,Force India,52,+1 Lap
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,17,20,Charles Pic,pic,Caterham,52,+1 Lap
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,18,19,Giedo van der Garde,garde,Caterham,52,+1 Lap
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,19,21,Jules Bianchi,jules_bianchi,Marussia,52,+1 Lap
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,20,22,Max Chilton,chilton,Marussia,52,+1 Lap
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,21,10,Jean-Éric Vergne,vergne,Toro Rosso,14,Transmission
+2013,12,Italian Grand Prix,2013-09-08,12:00:00Z,22,15,Paul di Resta,resta,Force India,0,Accident

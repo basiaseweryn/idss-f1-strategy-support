@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,1,10,Pierre Gasly,gasly,AlphaTauri,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,2,3,Carlos Sainz,sainz,McLaren,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,3,8,Lance Stroll,stroll,Racing Point,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,4,6,Lando Norris,norris,McLaren,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,5,2,Valtteri Bottas,bottas,Mercedes,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,6,7,Daniel Ricciardo,ricciardo,Renault,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,7,1,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,8,12,Esteban Ocon,ocon,Renault,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,9,11,Daniil Kvyat,kvyat,AlphaTauri,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,10,4,Sergio Pérez,perez,Racing Point,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,11,20,Nicholas Latifi,latifi,Williams,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,12,16,Romain Grosjean,grosjean,Haas F1 Team,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,13,14,Kimi Räikkönen,raikkonen,Alfa Romeo,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,14,19,George Russell,russell,Williams,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,15,9,Alexander Albon,albon,Red Bull,53,Finished
+2020,8,Italian Grand Prix,2020-09-06,13:10:00Z,16,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,53,Finished

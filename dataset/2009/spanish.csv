@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,1,1,Jenson Button,Brawn,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,2,3,Rubens Barrichello,Brawn,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,3,5,Mark Webber,Red Bull,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,4,2,Sebastian Vettel,Red Bull,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,5,8,Fernando Alonso,Renault,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,6,4,Felipe Massa,Ferrari,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,7,13,Nick Heidfeld,BMW Sauber,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,8,9,Nico Rosberg,Williams,66,Finished
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,9,14,Lewis Hamilton,McLaren,65,+1 Lap
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,10,6,Timo Glock,Toyota,65,+1 Lap
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,11,10,Robert Kubica,BMW Sauber,65,+1 Lap
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,12,12,Nelson Piquet Jr.,Renault,65,+1 Lap
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,13,11,Kazuki Nakajima,Williams,65,+1 Lap
+2009,5,Spanish Grand Prix,2009-05-10,12:00:00Z,14,20,Giancarlo Fisichella,Force India,65,+1 Lap

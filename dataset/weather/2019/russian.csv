@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,16,Russian Grand Prix,2019-09-29,2019-09-29T11:00,GMT,19.9,80,0.3,8.3
+2019,16,Russian Grand Prix,2019-09-29,2019-09-29T12:00,GMT,19.7,79,0.2,9.7
+2019,16,Russian Grand Prix,2019-09-29,2019-09-29T13:00,GMT,19.6,80,0.1,7.6
+2019,16,Russian Grand Prix,2019-09-29,2019-09-29T14:00,GMT,19.1,81,0.1,4.0

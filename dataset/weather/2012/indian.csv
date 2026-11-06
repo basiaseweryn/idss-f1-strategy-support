@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,17,Indian Grand Prix,2012-10-28,2012-10-28T09:00,GMT,28.0,38,0.0,8.2
+2012,17,Indian Grand Prix,2012-10-28,2012-10-28T10:00,GMT,27.9,38,0.0,8.4
+2012,17,Indian Grand Prix,2012-10-28,2012-10-28T11:00,GMT,27.3,41,0.0,5.2
+2012,17,Indian Grand Prix,2012-10-28,2012-10-28T12:00,GMT,25.8,47,0.0,8.7

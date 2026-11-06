@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,7,Emilia Romagna Grand Prix,2024-05-19,2024-05-19T13:00,GMT,23.2,57,0.1,3.5,66,1006.8
+2024,7,Emilia Romagna Grand Prix,2024-05-19,2024-05-19T14:00,GMT,23.5,56,0.0,4.1,75,1006.1
+2024,7,Emilia Romagna Grand Prix,2024-05-19,2024-05-19T15:00,GMT,23.7,55,0.0,5.5,101,1005.8
+2024,7,Emilia Romagna Grand Prix,2024-05-19,2024-05-19T16:00,GMT,23.3,57,0.0,9.8,107,1005.4

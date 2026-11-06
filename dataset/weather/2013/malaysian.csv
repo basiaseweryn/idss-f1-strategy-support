@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,2,Malaysian Grand Prix,2013-03-24,2013-03-24T08:00,GMT,28.5,77,0.3,8.3
+2013,2,Malaysian Grand Prix,2013-03-24,2013-03-24T09:00,GMT,28.2,78,0.3,4.2
+2013,2,Malaysian Grand Prix,2013-03-24,2013-03-24T10:00,GMT,28.3,78,0.0,6.9
+2013,2,Malaysian Grand Prix,2013-03-24,2013-03-24T11:00,GMT,26.9,83,2.6,7.2

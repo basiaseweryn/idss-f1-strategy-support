@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,2,4,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,3,12,George Russell,russell,Mercedes,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,4,11,Sergio Pérez,perez,Red Bull,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,5,2,Carlos Sainz,sainz,Ferrari,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,6,5,Lance Stroll,stroll,Aston Martin,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,7,8,Fernando Alonso,alonso,Aston Martin,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,8,6,Esteban Ocon,ocon,Alpine F1 Team,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,9,13,Guanyu Zhou,zhou,Alfa Romeo,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,10,10,Pierre Gasly,gasly,Alpine F1 Team,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,11,19,Charles Leclerc,leclerc,Ferrari,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,12,15,Yuki Tsunoda,tsunoda,AlphaTauri,66,Finished
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,13,9,Oscar Piastri,piastri,McLaren,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,14,14,Nyck de Vries,de_vries,AlphaTauri,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,15,7,Nico Hülkenberg,hulkenberg,Haas F1 Team,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,16,18,Alexander Albon,albon,Williams,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,17,3,Lando Norris,norris,McLaren,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,18,17,Kevin Magnussen,kevin_magnussen,Haas F1 Team,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,19,16,Valtteri Bottas,bottas,Alfa Romeo,65,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00Z,20,20,Logan Sargeant,sargeant,Williams,65,Lapped

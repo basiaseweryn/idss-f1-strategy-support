@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2003,7,Monaco Grand Prix,2003-06-01,,1,3,Juan Pablo Montoya,Williams,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,2,2,Kimi Räikkönen,McLaren,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,3,5,Michael Schumacher,Ferrari,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,4,1,Ralf Schumacher,Williams,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,5,8,Fernando Alonso,Renault,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,6,4,Jarno Trulli,Renault,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,7,6,David Coulthard,McLaren,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,8,7,Rubens Barrichello,Ferrari,78,Finished
+2003,7,Monaco Grand Prix,2003-06-01,,9,10,Cristiano da Matta,Toyota,77,+1 Lap
+2003,7,Monaco Grand Prix,2003-06-01,,10,12,Giancarlo Fisichella,Jordan,77,+1 Lap
+2003,7,Monaco Grand Prix,2003-06-01,,11,14,Nick Heidfeld,Sauber,76,+2 Laps
+2003,7,Monaco Grand Prix,2003-06-01,,12,16,Ralph Firman,Jordan,76,+2 Laps
+2003,7,Monaco Grand Prix,2003-06-01,,13,17,Olivier Panis,Toyota,74,+4 Laps
+2003,7,Monaco Grand Prix,2003-06-01,,14,11,Jacques Villeneuve,BAR,63,Engine
+2003,7,Monaco Grand Prix,2003-06-01,,15,19,Justin Wilson,Minardi,29,Fuel system
+2003,7,Monaco Grand Prix,2003-06-01,,16,18,Jos Verstappen,Minardi,28,Fuel system
+2003,7,Monaco Grand Prix,2003-06-01,,17,9,Mark Webber,Jaguar,16,Hydraulics
+2003,7,Monaco Grand Prix,2003-06-01,,18,13,Antônio Pizzonia,Jaguar,10,Electrical
+2003,7,Monaco Grand Prix,2003-06-01,,19,15,Heinz-Harald Frentzen,Sauber,0,Accident
+2003,7,Monaco Grand Prix,2003-06-01,,20,20,Jenson Button,BAR,0,Injured

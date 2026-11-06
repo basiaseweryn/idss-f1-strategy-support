@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,10,French Grand Prix,2001-07-01,,1,2,Michael Schumacher,Ferrari,72,Finished
+2001,10,French Grand Prix,2001-07-01,,2,1,Ralf Schumacher,Williams,72,Finished
+2001,10,French Grand Prix,2001-07-01,,3,8,Rubens Barrichello,Ferrari,72,Finished
+2001,10,French Grand Prix,2001-07-01,,4,3,David Coulthard,McLaren,72,Finished
+2001,10,French Grand Prix,2001-07-01,,5,5,Jarno Trulli,Jordan,72,Finished
+2001,10,French Grand Prix,2001-07-01,,6,9,Nick Heidfeld,Sauber,71,+1 Lap
+2001,10,French Grand Prix,2001-07-01,,7,13,Kimi Räikkönen,Sauber,71,+1 Lap
+2001,10,French Grand Prix,2001-07-01,,8,7,Heinz-Harald Frentzen,Jordan,71,+1 Lap
+2001,10,French Grand Prix,2001-07-01,,9,11,Olivier Panis,BAR,71,+1 Lap
+2001,10,French Grand Prix,2001-07-01,,10,15,Luciano Burti,Prost,71,+1 Lap
+2001,10,French Grand Prix,2001-07-01,,11,16,Giancarlo Fisichella,Benetton,71,+1 Lap
+2001,10,French Grand Prix,2001-07-01,,12,19,Jean Alesi,Prost,70,+2 Laps
+2001,10,French Grand Prix,2001-07-01,,13,18,Jos Verstappen,Arrows,70,+2 Laps
+2001,10,French Grand Prix,2001-07-01,,14,14,Pedro de la Rosa,Jaguar,70,+2 Laps
+2001,10,French Grand Prix,2001-07-01,,15,22,Tarso Marques,Minardi,69,+3 Laps
+2001,10,French Grand Prix,2001-07-01,,16,17,Jenson Button,Benetton,68,Fuel pressure
+2001,10,French Grand Prix,2001-07-01,,17,21,Fernando Alonso,Minardi,65,Engine
+2001,10,French Grand Prix,2001-07-01,,18,12,Eddie Irvine,Jaguar,54,Engine
+2001,10,French Grand Prix,2001-07-01,,19,6,Juan Pablo Montoya,Williams,52,Engine
+2001,10,French Grand Prix,2001-07-01,,20,20,Enrique Bernoldi,Arrows,17,Engine
+2001,10,French Grand Prix,2001-07-01,,21,10,Jacques Villeneuve,BAR,5,Engine
+2001,10,French Grand Prix,2001-07-01,,22,4,Mika Häkkinen,McLaren,0,Gearbox

@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,1,5,Sergio Pérez,perez,Racing Point,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,2,11,Esteban Ocon,ocon,Renault,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,3,10,Lance Stroll,stroll,Racing Point,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,4,8,Carlos Sainz,sainz,McLaren,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,5,7,Daniel Ricciardo,ricciardo,Renault,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,6,12,Alexander Albon,albon,Red Bull,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,7,6,Daniil Kvyat,kvyat,AlphaTauri,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,8,1,Valtteri Bottas,bottas,Mercedes,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,9,2,George Russell,russell,Mercedes,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,10,19,Lando Norris,norris,McLaren,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,11,9,Pierre Gasly,gasly,AlphaTauri,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,12,13,Sebastian Vettel,vettel,Ferrari,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,13,14,Antonio Giovinazzi,giovinazzi,Alfa Romeo,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,14,18,Kimi Räikkönen,raikkonen,Alfa Romeo,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,15,15,Kevin Magnussen,kevin_magnussen,Haas F1 Team,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,16,17,Jack Aitken,aitken,Williams,87,Finished
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00Z,17,20,Pietro Fittipaldi,pietro_fittipaldi,Haas F1 Team,87,Finished

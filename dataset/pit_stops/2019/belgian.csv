@@ -1,0 +1,25 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2019,13,Belgian Grand Prix,ricciardo,1,1,15:16:08,27.620
+2019,13,Belgian Grand Prix,raikkonen,1,1,15:16:10,39.046
+2019,13,Belgian Grand Prix,sainz,1,1,15:16:37,59.291
+2019,13,Belgian Grand Prix,raikkonen,2,2,15:19:12,25.005
+2019,13,Belgian Grand Prix,hulkenberg,1,11,15:37:54,23.475
+2019,13,Belgian Grand Prix,gasly,1,13,15:41:31,22.772
+2019,13,Belgian Grand Prix,stroll,1,14,15:43:25,22.774
+2019,13,Belgian Grand Prix,vettel,1,15,15:44:47,22.863
+2019,13,Belgian Grand Prix,perez,1,15,15:45:09,23.133
+2019,13,Belgian Grand Prix,grosjean,1,16,15:46:59,22.912
+2019,13,Belgian Grand Prix,norris,1,19,15:52:24,23.182
+2019,13,Belgian Grand Prix,leclerc,1,21,15:55:38,22.449
+2019,13,Belgian Grand Prix,hamilton,1,22,15:57:31,23.497
+2019,13,Belgian Grand Prix,bottas,1,23,15:59:25,22.579
+2019,13,Belgian Grand Prix,albon,1,23,16:00:08,22.506
+2019,13,Belgian Grand Prix,kvyat,1,24,16:01:55,22.834
+2019,13,Belgian Grand Prix,kevin_magnussen,1,25,16:04:08,22.584
+2019,13,Belgian Grand Prix,giovinazzi,1,29,16:11:12,23.044
+2019,13,Belgian Grand Prix,stroll,2,30,16:13:12,25.250
+2019,13,Belgian Grand Prix,russell,1,30,16:13:41,22.442
+2019,13,Belgian Grand Prix,hulkenberg,2,31,16:15:01,
+2019,13,Belgian Grand Prix,raikkonen,3,31,16:15:33,26.891
+2019,13,Belgian Grand Prix,kubica,1,31,16:15:35,24.247
+2019,13,Belgian Grand Prix,vettel,2,33,16:17:35,22.786

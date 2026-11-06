@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,1,2,Sebastian Vettel,vettel,Red Bull,66,Finished
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,2,3,Lewis Hamilton,hamilton,McLaren,66,Finished
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,3,5,Jenson Button,button,McLaren,66,Finished
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,4,1,Mark Webber,webber,Red Bull,66,Finished
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,5,4,Fernando Alonso,alonso,Ferrari,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,6,10,Michael Schumacher,michael_schumacher,Mercedes,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,7,7,Nico Rosberg,rosberg,Mercedes,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,8,24,Nick Heidfeld,heidfeld,Renault,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,9,12,Sergio Pérez,perez,Sauber,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,10,14,Kamui Kobayashi,kobayashi,Sauber,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,11,6,Vitaly Petrov,petrov,Renault,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,12,16,Paul di Resta,resta,Force India,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,13,17,Adrian Sutil,sutil,Force India,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,14,11,Sébastien Buemi,buemi,Toro Rosso,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,15,9,Pastor Maldonado,maldonado,Williams,65,+1 Lap
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,16,13,Jaime Alguersuari,alguersuari,Toro Rosso,64,+2 Laps
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,17,19,Rubens Barrichello,barrichello,Williams,64,+2 Laps
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,18,18,Jarno Trulli,trulli,Lotus,64,+2 Laps
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,19,20,Timo Glock,glock,Virgin,63,+3 Laps
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,20,23,Jérôme d'Ambrosio,ambrosio,Virgin,62,+4 Laps
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,21,22,Narain Karthikeyan,karthikeyan,HRT,61,+5 Laps
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,22,8,Felipe Massa,massa,Ferrari,58,Gearbox
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,23,15,Heikki Kovalainen,kovalainen,Lotus,48,Accident
+2011,5,Spanish Grand Prix,2011-05-22,12:00:00Z,24,21,Vitantonio Liuzzi,liuzzi,HRT,28,Gearbox

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,7,Monaco Grand Prix,2022-05-29,2022-05-29T13:00,GMT,23.4,70,0.1,15.0
+2022,7,Monaco Grand Prix,2022-05-29,2022-05-29T14:00,GMT,23.0,72,0.1,15.3
+2022,7,Monaco Grand Prix,2022-05-29,2022-05-29T15:00,GMT,22.9,70,0.0,14.0
+2022,7,Monaco Grand Prix,2022-05-29,2022-05-29T16:00,GMT,22.5,70,0.1,12.5

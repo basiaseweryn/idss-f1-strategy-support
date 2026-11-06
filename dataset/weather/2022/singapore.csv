@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,17,Singapore Grand Prix,2022-10-02,2022-10-02T12:00,GMT,25.5,87,0.1,6.6
+2022,17,Singapore Grand Prix,2022-10-02,2022-10-02T13:00,GMT,26.0,85,0.1,6.2
+2022,17,Singapore Grand Prix,2022-10-02,2022-10-02T14:00,GMT,25.6,89,0.0,4.3
+2022,17,Singapore Grand Prix,2022-10-02,2022-10-02T15:00,GMT,26.7,83,0.0,2.1

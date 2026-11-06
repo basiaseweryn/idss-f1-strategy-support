@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,1,10,Daniel Ricciardo,ricciardo,Red Bull,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,2,2,Valtteri Bottas,bottas,Mercedes,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,3,8,Lance Stroll,stroll,Williams,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,4,4,Sebastian Vettel,vettel,Ferrari,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,5,1,Lewis Hamilton,hamilton,Mercedes,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,6,7,Esteban Ocon,ocon,Force India,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,7,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,8,15,Carlos Sainz,sainz,Toro Rosso,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,9,19,Fernando Alonso,alonso,McLaren,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,10,14,Pascal Wehrlein,wehrlein,Sauber,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,11,17,Marcus Ericsson,ericsson,Sauber,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,12,18,Stoffel Vandoorne,vandoorne,McLaren,51,Finished
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,13,16,Romain Grosjean,grosjean,Haas F1 Team,50,+1 Lap
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,14,3,Kimi Räikkönen,raikkonen,Ferrari,46,Water pressure
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,15,6,Sergio Pérez,perez,Force India,39,Seat
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,16,9,Felipe Massa,massa,Williams,25,Suspension
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,17,13,Nico Hülkenberg,hulkenberg,Renault,24,Accident
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,18,5,Max Verstappen,max_verstappen,Red Bull,12,Oil pressure
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,19,11,Daniil Kvyat,kvyat,Toro Rosso,9,Battery
+2017,8,Azerbaijan Grand Prix,2017-06-25,13:00:00Z,20,20,Jolyon Palmer,jolyon_palmer,Renault,7,Power Unit

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,7,Canadian Grand Prix,2014-06-08,2014-06-08T18:00,GMT,26.7,48,0.0,10.3
+2014,7,Canadian Grand Prix,2014-06-08,2014-06-08T19:00,GMT,27.2,41,0.0,8.7
+2014,7,Canadian Grand Prix,2014-06-08,2014-06-08T20:00,GMT,27.4,40,0.0,8.5
+2014,7,Canadian Grand Prix,2014-06-08,2014-06-08T21:00,GMT,27.3,40,0.0,7.5

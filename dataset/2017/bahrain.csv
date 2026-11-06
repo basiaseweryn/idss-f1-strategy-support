@@ -1,0 +1,14 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,1,3,Sebastian Vettel,vettel,Ferrari,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,3,1,Valtteri Bottas,bottas,Mercedes,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,4,5,Kimi Räikkönen,raikkonen,Ferrari,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,5,4,Daniel Ricciardo,ricciardo,Red Bull,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,6,8,Felipe Massa,massa,Williams,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,7,18,Sergio Pérez,perez,Force India,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,8,9,Romain Grosjean,grosjean,Haas F1 Team,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,9,7,Nico Hülkenberg,hulkenberg,Renault,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,10,14,Esteban Ocon,ocon,Force India,57,Finished
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,11,13,Pascal Wehrlein,wehrlein,Sauber,56,+1 Lap
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,12,11,Daniil Kvyat,kvyat,Toro Rosso,56,+1 Lap
+2017,3,Bahrain Grand Prix,2017-04-16,15:00:00Z,13,10,Jolyon Palmer,jolyon_palmer,Renault,56,+1 Lap

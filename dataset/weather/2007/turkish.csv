@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,12,Turkish Grand Prix,2007-08-26,2007-08-26T12:00,GMT,33.0,30,0.0,18.7,16,997.5
+2007,12,Turkish Grand Prix,2007-08-26,2007-08-26T13:00,GMT,32.8,30,0.0,20.4,17,997.1
+2007,12,Turkish Grand Prix,2007-08-26,2007-08-26T14:00,GMT,32.0,32,0.0,20.5,18,997.3
+2007,12,Turkish Grand Prix,2007-08-26,2007-08-26T15:00,GMT,30.7,39,0.0,20.0,18,997.0

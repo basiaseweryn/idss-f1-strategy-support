@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2017,8,Azerbaijan Grand Prix,2017-06-25,2017-06-25T13:00,GMT,27.1,65,0.0,3.4
+2017,8,Azerbaijan Grand Prix,2017-06-25,2017-06-25T14:00,GMT,25.4,69,0.0,18.9
+2017,8,Azerbaijan Grand Prix,2017-06-25,2017-06-25T15:00,GMT,23.7,74,0.0,22.0
+2017,8,Azerbaijan Grand Prix,2017-06-25,2017-06-25T16:00,GMT,22.3,85,0.0,22.3

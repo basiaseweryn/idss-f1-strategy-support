@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,12,Hungarian Grand Prix,2019-08-04,2019-08-04T13:00,GMT,22.8,53,0.0,2.9
+2019,12,Hungarian Grand Prix,2019-08-04,2019-08-04T14:00,GMT,23.2,50,0.0,4.7
+2019,12,Hungarian Grand Prix,2019-08-04,2019-08-04T15:00,GMT,23.3,46,0.0,3.5
+2019,12,Hungarian Grand Prix,2019-08-04,2019-08-04T16:00,GMT,23.2,45,0.0,0.5

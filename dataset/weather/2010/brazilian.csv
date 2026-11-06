@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,18,Brazilian Grand Prix,2010-11-07,2010-11-07T16:00,GMT,23.3,58,0.0,9.8,98,926.5
+2010,18,Brazilian Grand Prix,2010-11-07,2010-11-07T17:00,GMT,22.7,63,0.0,11.6,116,925.9
+2010,18,Brazilian Grand Prix,2010-11-07,2010-11-07T18:00,GMT,21.9,72,0.0,12.7,125,925.4
+2010,18,Brazilian Grand Prix,2010-11-07,2010-11-07T19:00,GMT,21.5,74,0.0,14.6,128,925.1

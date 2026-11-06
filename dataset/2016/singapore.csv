@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,2,2,Daniel Ricciardo,ricciardo,Red Bull,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,3,3,Lewis Hamilton,hamilton,Mercedes,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,4,5,Kimi Räikkönen,raikkonen,Ferrari,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,5,22,Sebastian Vettel,vettel,Ferrari,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,6,4,Max Verstappen,max_verstappen,Red Bull,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,7,9,Fernando Alonso,alonso,McLaren,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,8,17,Sergio Pérez,perez,Force India,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,9,7,Daniil Kvyat,kvyat,Toro Rosso,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,10,15,Kevin Magnussen,kevin_magnussen,Renault,61,Finished
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,11,13,Esteban Gutiérrez,gutierrez,Haas F1 Team,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,12,11,Felipe Massa,massa,Williams,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,13,16,Felipe Nasr,nasr,Sauber,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,14,6,Carlos Sainz,sainz,Toro Rosso,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,15,18,Jolyon Palmer,jolyon_palmer,Renault,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,16,19,Pascal Wehrlein,wehrlein,Manor Marussia,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,17,14,Marcus Ericsson,ericsson,Sauber,60,+1 Lap
+2016,15,Singapore Grand Prix,2016-09-18,12:00:00Z,18,21,Esteban Ocon,ocon,Manor Marussia,59,+2 Laps

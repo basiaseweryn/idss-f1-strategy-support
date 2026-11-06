@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,1,Australian Grand Prix,2002-03-03,,1,2,Michael Schumacher,Ferrari,58,Finished
+2002,1,Australian Grand Prix,2002-03-03,,2,6,Juan Pablo Montoya,Williams,58,Finished
+2002,1,Australian Grand Prix,2002-03-03,,3,5,Kimi Räikkönen,McLaren,58,Finished
+2002,1,Australian Grand Prix,2002-03-03,,4,19,Eddie Irvine,Jaguar,57,+1 Lap
+2002,1,Australian Grand Prix,2002-03-03,,5,18,Mark Webber,Minardi,56,+2 Laps
+2002,1,Australian Grand Prix,2002-03-03,,6,14,Mika Salo,Toyota,56,+2 Laps
+2002,1,Australian Grand Prix,2002-03-03,,7,21,Alex Yoong,Minardi,55,+3 Laps
+2002,1,Australian Grand Prix,2002-03-03,,8,20,Pedro de la Rosa,Jaguar,53,+5 Laps
+2002,1,Australian Grand Prix,2002-03-03,,9,4,David Coulthard,McLaren,33,Gearbox
+2002,1,Australian Grand Prix,2002-03-03,,10,13,Jacques Villeneuve,BAR,27,Broken wing
+2002,1,Australian Grand Prix,2002-03-03,,11,15,Heinz-Harald Frentzen,Arrows,16,Disqualified
+2002,1,Australian Grand Prix,2002-03-03,,12,17,Enrique Bernoldi,Arrows,15,Disqualified
+2002,1,Australian Grand Prix,2002-03-03,,13,22,Takuma Sato,Jordan,12,Electrical
+2002,1,Australian Grand Prix,2002-03-03,,14,7,Jarno Trulli,Renault,8,Spun off
+2002,1,Australian Grand Prix,2002-03-03,,15,1,Rubens Barrichello,Ferrari,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,16,3,Ralf Schumacher,Williams,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,17,8,Giancarlo Fisichella,Jordan,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,18,9,Felipe Massa,Sauber,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,19,10,Nick Heidfeld,Sauber,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,20,11,Jenson Button,Renault,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,21,12,Olivier Panis,BAR,0,Collision
+2002,1,Australian Grand Prix,2002-03-03,,22,16,Allan McNish,Toyota,0,Collision

@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,1,1,Max Verstappen,Red Bull,71,Finished
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,2,3,Lewis Hamilton,Mercedes,71,Finished
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,3,4,Sergio Pérez,Red Bull,71,Finished
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,4,2,George Russell,Mercedes,71,Finished
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,5,5,Carlos Sainz,Ferrari,71,Finished
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,6,7,Charles Leclerc,Ferrari,71,Finished
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,7,11,Daniel Ricciardo,McLaren,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,8,10,Esteban Ocon,Alpine F1 Team,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,9,8,Lando Norris,McLaren,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,10,6,Valtteri Bottas,Alfa Romeo,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,11,14,Pierre Gasly,AlphaTauri,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,12,17,Alexander Albon,Williams,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,13,12,Guanyu Zhou,Alfa Romeo,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,14,16,Sebastian Vettel,Aston Martin,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,15,20,Lance Stroll,Aston Martin,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,16,15,Mick Schumacher,Haas F1 Team,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,17,19,Kevin Magnussen,Haas F1 Team,70,+1 Lap
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00Z,18,18,Nicholas Latifi,Williams,69,+2 Laps

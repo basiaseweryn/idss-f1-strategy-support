@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,2,1,Valtteri Bottas,bottas,Mercedes,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,3,3,Sebastian Vettel,vettel,Ferrari,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,4,4,Kimi Räikkönen,raikkonen,Ferrari,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,5,19,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,6,18,Daniel Ricciardo,ricciardo,Red Bull,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,7,7,Charles Leclerc,leclerc,Sauber,53,Finished
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,8,5,Kevin Magnussen,kevin_magnussen,Haas F1 Team,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,9,6,Esteban Ocon,ocon,Force India,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,10,8,Sergio Pérez,perez,Force India,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,11,9,Romain Grosjean,grosjean,Haas F1 Team,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,12,12,Nico Hülkenberg,hulkenberg,Renault,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,13,10,Marcus Ericsson,ericsson,Sauber,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,14,16,Fernando Alonso,alonso,McLaren,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,15,14,Lance Stroll,stroll,Williams,52,+1 Lap
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,16,15,Stoffel Vandoorne,vandoorne,McLaren,51,+2 Laps
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,17,11,Carlos Sainz,sainz,Renault,51,+2 Laps
+2018,16,Russian Grand Prix,2018-09-30,11:10:00Z,18,13,Sergey Sirotkin,sirotkin,Williams,51,+2 Laps

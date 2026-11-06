@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,1,1,Kimi Räikkönen,McLaren,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,2,3,Fernando Alonso,Renault,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,3,4,Juan Pablo Montoya,McLaren,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,4,2,Giancarlo Fisichella,Renault,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,5,13,Jenson Button,BAR,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,6,5,Jarno Trulli,Toyota,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,7,12,David Coulthard,Red Bull,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,8,10,Christian Klien,Red Bull,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,9,20,Takuma Sato,BAR,58,Finished
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,10,11,Rubens Barrichello,Ferrari,57,+1 Lap
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,11,16,Jacques Villeneuve,Sauber,57,+1 Lap
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,12,9,Ralf Schumacher,Toyota,57,+1 Lap
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,13,17,Robert Doornbos,Minardi,55,+3 Laps
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,14,18,Narain Karthikeyan,Jordan,55,+3 Laps
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,15,14,Tiago Monteiro,Jordan,55,+3 Laps
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,16,15,Christijan Albers,Minardi,48,Retired
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,17,19,Michael Schumacher,Ferrari,32,Retired
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,18,6,Nick Heidfeld,Williams,29,Tyre
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,19,8,Felipe Massa,Sauber,28,Engine
+2005,14,Turkish Grand Prix,2005-08-21,15:00:00Z,20,7,Mark Webber,Williams,20,Tyre

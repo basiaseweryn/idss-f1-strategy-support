@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,1,2,Felipe Massa,Ferrari,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,2,4,Kimi Räikkönen,Ferrari,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,3,1,Robert Kubica,BMW Sauber,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,4,6,Nick Heidfeld,BMW Sauber,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,5,5,Heikki Kovalainen,McLaren,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,6,7,Jarno Trulli,Toyota,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,7,11,Mark Webber,Red Bull,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,8,8,Nico Rosberg,Williams,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,9,13,Timo Glock,Toyota,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,10,10,Fernando Alonso,Renault,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,11,12,Rubens Barrichello,Honda,57,Finished
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,12,18,Giancarlo Fisichella,Force India,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,13,3,Lewis Hamilton,McLaren,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,14,16,Kazuki Nakajima,Williams,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,15,15,Sébastien Bourdais,Toro Rosso,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,16,21,Anthony Davidson,Super Aguri,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,17,22,Takuma Sato,Super Aguri,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,18,17,David Coulthard,Red Bull,56,+1 Lap
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,19,20,Adrian Sutil,Force India,56,+2 Laps
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,20,14,Nelson Piquet Jr.,Renault,40,Gearbox
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,21,9,Jenson Button,Honda,19,Collision
+2008,3,Bahrain Grand Prix,2008-04-06,11:30:00Z,22,19,Sebastian Vettel,Toro Rosso,0,Engine

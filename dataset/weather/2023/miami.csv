@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2023,5,Miami Grand Prix,2023-05-07,2023-05-07T19:00,GMT,26.8,59,0.1,24.6
+2023,5,Miami Grand Prix,2023-05-07,2023-05-07T20:00,GMT,26.9,59,0.1,25.6
+2023,5,Miami Grand Prix,2023-05-07,2023-05-07T21:00,GMT,26.3,61,0.0,23.6
+2023,5,Miami Grand Prix,2023-05-07,2023-05-07T22:00,GMT,25.4,63,0.0,23.1

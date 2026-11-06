@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,6,Monaco Grand Prix,2012-05-27,2012-05-27T12:00,GMT,20.4,80,0.0,8.7
+2012,6,Monaco Grand Prix,2012-05-27,2012-05-27T13:00,GMT,20.1,78,0.4,6.3
+2012,6,Monaco Grand Prix,2012-05-27,2012-05-27T14:00,GMT,20.0,77,0.1,4.4
+2012,6,Monaco Grand Prix,2012-05-27,2012-05-27T15:00,GMT,19.9,78,0.0,2.6

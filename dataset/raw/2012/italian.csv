@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,1,1,Lewis Hamilton,hamilton,McLaren,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,2,12,Sergio Pérez,perez,Sauber,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,3,10,Fernando Alonso,alonso,Ferrari,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,4,3,Felipe Massa,massa,Ferrari,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,5,7,Kimi Räikkönen,raikkonen,Lotus F1,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,6,4,Michael Schumacher,michael_schumacher,Mercedes,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,7,6,Nico Rosberg,rosberg,Mercedes,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,8,9,Paul di Resta,resta,Force India,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,9,8,Kamui Kobayashi,kobayashi,Sauber,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,10,13,Bruno Senna,bruno_senna,Williams,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,11,22,Pastor Maldonado,maldonado,Williams,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,12,14,Daniel Ricciardo,ricciardo,Toro Rosso,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,13,15,Jérôme d'Ambrosio,ambrosio,Lotus F1,53,Finished
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,14,17,Heikki Kovalainen,kovalainen,Caterham,52,+1 Lap
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,15,18,Vitaly Petrov,petrov,Caterham,52,+1 Lap
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,16,20,Charles Pic,pic,Marussia,52,+1 Lap
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,17,19,Timo Glock,glock,Marussia,52,+1 Lap
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,18,23,Pedro de la Rosa,rosa,HRT,52,+1 Lap
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,19,21,Narain Karthikeyan,karthikeyan,HRT,52,+1 Lap
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,20,11,Mark Webber,webber,Red Bull,51,Vibrations
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,21,24,Nico Hülkenberg,hulkenberg,Force India,50,Brakes
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,22,5,Sebastian Vettel,vettel,Red Bull,47,Alternator
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,23,2,Jenson Button,button,McLaren,32,Fuel pressure
+2012,13,Italian Grand Prix,2012-09-09,12:00:00Z,24,16,Jean-Éric Vergne,vergne,Toro Rosso,8,Suspension

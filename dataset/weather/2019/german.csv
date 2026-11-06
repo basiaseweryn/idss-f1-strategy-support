@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,11,German Grand Prix,2019-07-28,2019-07-28T13:00,GMT,24.1,71,0.1,8.0
+2019,11,German Grand Prix,2019-07-28,2019-07-28T14:00,GMT,25.0,67,0.1,11.0
+2019,11,German Grand Prix,2019-07-28,2019-07-28T15:00,GMT,22.3,74,0.7,16.8
+2019,11,German Grand Prix,2019-07-28,2019-07-28T16:00,GMT,21.9,76,0.5,18.7

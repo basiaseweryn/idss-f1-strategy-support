@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,2,2,Sergio Pérez,perez,Red Bull,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,3,5,Fernando Alonso,alonso,Aston Martin,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,4,4,Carlos Sainz,sainz,Ferrari,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,5,7,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,6,8,Lance Stroll,stroll,Aston Martin,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,7,6,George Russell,russell,Mercedes,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,8,12,Valtteri Bottas,bottas,Alfa Romeo,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,9,20,Pierre Gasly,gasly,Alpine F1 Team,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,10,15,Alexander Albon,albon,Williams,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,11,14,Yuki Tsunoda,tsunoda,AlphaTauri,57,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,12,16,Logan Sargeant,sargeant,Williams,56,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,13,17,Kevin Magnussen,kevin_magnussen,Haas F1 Team,56,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,14,19,Nyck de Vries,de_vries,AlphaTauri,56,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,15,10,Nico Hülkenberg,hulkenberg,Haas F1 Team,56,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,16,13,Guanyu Zhou,zhou,Alfa Romeo,56,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,17,11,Lando Norris,norris,McLaren,55,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,18,9,Esteban Ocon,ocon,Alpine F1 Team,41,Retired
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,19,3,Charles Leclerc,leclerc,Ferrari,39,Retired
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00Z,20,18,Oscar Piastri,piastri,McLaren,13,Retired

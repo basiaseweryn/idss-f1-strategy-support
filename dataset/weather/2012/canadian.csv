@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,7,Canadian Grand Prix,2012-06-10,2012-06-10T18:00,GMT,25.0,37,0.0,5.1
+2012,7,Canadian Grand Prix,2012-06-10,2012-06-10T19:00,GMT,25.6,39,0.0,6.3
+2012,7,Canadian Grand Prix,2012-06-10,2012-06-10T20:00,GMT,25.8,38,0.0,6.5
+2012,7,Canadian Grand Prix,2012-06-10,2012-06-10T21:00,GMT,25.7,38,0.0,6.3

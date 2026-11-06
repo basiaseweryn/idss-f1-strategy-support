@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,1,2,Sebastian Vettel,vettel,Red Bull,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,2,8,Kimi Räikkönen,raikkonen,Lotus F1,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,3,11,Romain Grosjean,grosjean,Lotus F1,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,4,5,Paul di Resta,resta,Force India,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,5,9,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,6,12,Sergio Pérez,perez,McLaren,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,7,7,Mark Webber,webber,Red Bull,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,8,3,Fernando Alonso,alonso,Ferrari,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,9,1,Nico Rosberg,rosberg,Mercedes,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,10,10,Jenson Button,button,McLaren,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,11,17,Pastor Maldonado,maldonado,Williams,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,12,14,Nico Hülkenberg,hulkenberg,Sauber,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,13,6,Adrian Sutil,sutil,Force India,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,14,15,Valtteri Bottas,bottas,Williams,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,15,4,Felipe Massa,massa,Ferrari,57,Finished
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,16,13,Daniel Ricciardo,ricciardo,Toro Rosso,56,+1 Lap
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,17,18,Charles Pic,pic,Caterham,56,+1 Lap
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,18,22,Esteban Gutiérrez,gutierrez,Sauber,56,+1 Lap
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,19,19,Jules Bianchi,jules_bianchi,Marussia,56,+1 Lap
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,20,21,Max Chilton,chilton,Marussia,56,+1 Lap
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,21,20,Giedo van der Garde,garde,Caterham,55,+2 Laps
+2013,4,Bahrain Grand Prix,2013-04-21,12:00:00Z,22,16,Jean-Éric Vergne,vergne,Toro Rosso,16,Puncture

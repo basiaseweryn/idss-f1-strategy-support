@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,1,1,Lewis Hamilton,McLaren,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,2,6,Timo Glock,Toyota,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,3,5,Fernando Alonso,Renault,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,4,2,Sebastian Vettel,Red Bull,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,5,11,Jenson Button,Brawn,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,6,9,Rubens Barrichello,Brawn,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,7,8,Heikki Kovalainen,McLaren,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,8,7,Robert Kubica,BMW Sauber,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,9,10,Kazuki Nakajima,Williams,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,10,12,Kimi Räikkönen,Ferrari,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,11,3,Nico Rosberg,Williams,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,12,14,Jarno Trulli,Toyota,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,13,17,Giancarlo Fisichella,Ferrari,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,14,19,Vitantonio Liuzzi,Force India,61,Finished
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,15,16,Jaime Alguersuari,Toro Rosso,47,Brakes
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,16,13,Sébastien Buemi,Toro Rosso,47,Gearbox
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,17,4,Mark Webber,Red Bull,45,Brakes
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,18,15,Adrian Sutil,Force India,23,Collision
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,19,20,Nick Heidfeld,BMW Sauber,19,Collision
+2009,14,Singapore Grand Prix,2009-09-27,12:00:00Z,20,18,Romain Grosjean,Renault,3,Brakes

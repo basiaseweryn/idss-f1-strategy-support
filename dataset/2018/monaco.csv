@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,1,1,Daniel Ricciardo,ricciardo,Red Bull,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,2,2,Sebastian Vettel,vettel,Ferrari,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,3,3,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,4,4,Kimi Räikkönen,raikkonen,Ferrari,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,5,5,Valtteri Bottas,bottas,Mercedes,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,6,6,Esteban Ocon,ocon,Force India,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,7,10,Pierre Gasly,gasly,Toro Rosso,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,8,11,Nico Hülkenberg,hulkenberg,Renault,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,9,20,Max Verstappen,max_verstappen,Red Bull,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,10,8,Carlos Sainz,sainz,Renault,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,11,16,Marcus Ericsson,ericsson,Sauber,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,12,9,Sergio Pérez,perez,Force India,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,13,19,Kevin Magnussen,kevin_magnussen,Haas F1 Team,78,Finished
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,14,12,Stoffel Vandoorne,vandoorne,McLaren,77,+1 Lap
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,15,18,Romain Grosjean,grosjean,Haas F1 Team,77,+1 Lap
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,16,13,Sergey Sirotkin,sirotkin,Williams,77,+1 Lap
+2018,6,Monaco Grand Prix,2018-05-27,13:10:00Z,17,17,Lance Stroll,stroll,Williams,76,+2 Laps

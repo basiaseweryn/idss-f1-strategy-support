@@ -1,0 +1,18 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,3,5,Sebastian Vettel,vettel,Ferrari,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,4,6,Max Verstappen,max_verstappen,Red Bull,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,5,3,Daniel Ricciardo,ricciardo,Red Bull,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,6,4,Kimi Räikkönen,raikkonen,Ferrari,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,7,7,Nico Hülkenberg,hulkenberg,Force India,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,8,8,Sergio Pérez,perez,Force India,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,9,10,Felipe Massa,massa,Williams,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,10,9,Fernando Alonso,alonso,McLaren,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,11,14,Romain Grosjean,grosjean,Haas F1 Team,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,12,13,Esteban Gutiérrez,gutierrez,Haas F1 Team,55,Finished
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,13,20,Esteban Ocon,ocon,Manor Marussia,54,+1 Lap
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,14,16,Pascal Wehrlein,wehrlein,Manor Marussia,54,+1 Lap
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,15,22,Marcus Ericsson,ericsson,Sauber,54,+1 Lap
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,16,19,Felipe Nasr,nasr,Sauber,54,+1 Lap
+2016,21,Abu Dhabi Grand Prix,2016-11-27,13:00:00Z,17,15,Jolyon Palmer,jolyon_palmer,Renault,54,+1 Lap

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,3,5,Valtteri Bottas,bottas,Mercedes,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,4,4,Sergio Pérez,perez,Red Bull,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,5,3,Lando Norris,norris,McLaren,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,6,12,Carlos Sainz,sainz,Ferrari,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,7,7,Charles Leclerc,leclerc,Ferrari,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,8,9,Lance Stroll,stroll,Aston Martin,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,9,8,Fernando Alonso,alonso,Alpine F1 Team,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,10,11,Yuki Tsunoda,tsunoda,AlphaTauri,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,11,18,Kimi Räikkönen,raikkonen,Alfa Romeo,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,12,14,Sebastian Vettel,vettel,Aston Martin,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,13,13,Daniel Ricciardo,ricciardo,McLaren,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,14,17,Esteban Ocon,ocon,Alpine F1 Team,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,15,15,Antonio Giovinazzi,giovinazzi,Alfa Romeo,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,16,19,Mick Schumacher,mick_schumacher,Haas F1 Team,69,+2 Laps
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,17,16,Nicholas Latifi,latifi,Williams,68,+3 Laps
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,18,20,Nikita Mazepin,mazepin,Haas F1 Team,68,+3 Laps
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,19,10,George Russell,russell,Williams,36,Engine
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00Z,20,6,Pierre Gasly,gasly,AlphaTauri,1,Collision

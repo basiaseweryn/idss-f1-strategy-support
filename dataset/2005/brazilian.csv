@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,1,2,Juan Pablo Montoya,McLaren,71,Finished
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,2,5,Kimi Räikkönen,McLaren,71,Finished
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,3,1,Fernando Alonso,Renault,71,Finished
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,4,7,Michael Schumacher,Ferrari,71,Finished
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,5,3,Giancarlo Fisichella,Renault,71,Finished
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,6,9,Rubens Barrichello,Ferrari,71,Finished
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,7,4,Jenson Button,BAR,70,+1 Lap
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,8,10,Ralf Schumacher,Toyota,70,+1 Lap
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,9,6,Christian Klien,Red Bull,70,+1 Lap
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,10,19,Takuma Sato,BAR,70,+1 Lap
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,11,8,Felipe Massa,Sauber,70,+1 Lap
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,12,20,Jacques Villeneuve,Sauber,70,+1 Lap
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,13,17,Jarno Trulli,Toyota,69,+2 Laps
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,14,16,Christijan Albers,Minardi,69,+2 Laps
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,15,15,Narain Karthikeyan,Jordan,68,+3 Laps
+2005,17,Brazilian Grand Prix,2005-09-25,14:00:00Z,17,12,Mark Webber,Williams,45,+26 Laps

@@ -1,0 +1,11 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,1,1,Max Verstappen,Red Bull,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,2,5,Sergio Pérez,Red Bull,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,3,4,Carlos Sainz,Ferrari,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,4,2,Charles Leclerc,Ferrari,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,5,3,George Russell,Mercedes,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,6,7,Lando Norris,McLaren,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,7,9,Lewis Hamilton,Mercedes,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,8,8,Oscar Piastri,McLaren,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,9,6,Fernando Alonso,Aston Martin,57,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00Z,10,12,Lance Stroll,Aston Martin,57,Finished

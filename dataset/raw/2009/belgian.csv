@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,1,6,Kimi Räikkönen,Ferrari,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,2,1,Giancarlo Fisichella,Force India,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,3,8,Sebastian Vettel,Red Bull,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,4,5,Robert Kubica,BMW Sauber,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,5,3,Nick Heidfeld,BMW Sauber,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,6,15,Heikki Kovalainen,McLaren,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,7,4,Rubens Barrichello,Brawn,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,8,10,Nico Rosberg,Williams,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,9,9,Mark Webber,Red Bull,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,10,7,Timo Glock,Toyota,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,11,11,Adrian Sutil,Force India,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,12,16,Sébastien Buemi,Toro Rosso,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,13,18,Kazuki Nakajima,Williams,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,14,20,Luca Badoer,Ferrari,44,Finished
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,15,13,Fernando Alonso,Renault,26,Retired
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,16,2,Jarno Trulli,Toyota,21,Brakes
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,17,14,Jenson Button,Brawn,0,Collision
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,18,19,Romain Grosjean,Renault,0,Collision
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,19,12,Lewis Hamilton,McLaren,0,Collision
+2009,12,Belgian Grand Prix,2009-08-30,12:00:00Z,20,17,Jaime Alguersuari,Toro Rosso,0,Collision

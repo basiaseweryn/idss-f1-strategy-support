@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,2,2,Max Verstappen,max_verstappen,Red Bull,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,3,3,Valtteri Bottas,bottas,Mercedes,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,4,4,Charles Leclerc,leclerc,Ferrari,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,5,8,Sergio Pérez,perez,Red Bull,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,6,7,Daniel Ricciardo,ricciardo,McLaren,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,7,6,Carlos Sainz,sainz,Ferrari,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,8,9,Lando Norris,norris,McLaren,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,9,5,Esteban Ocon,ocon,Alpine F1 Team,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,10,12,Pierre Gasly,gasly,AlphaTauri,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,11,11,Lance Stroll,stroll,Aston Martin,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,12,17,Kimi Räikkönen,raikkonen,Alfa Romeo,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,13,13,Sebastian Vettel,vettel,Aston Martin,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,14,15,George Russell,russell,Williams,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,15,14,Antonio Giovinazzi,giovinazzi,Alfa Romeo,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,16,19,Nicholas Latifi,latifi,Williams,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,17,10,Fernando Alonso,alonso,Alpine F1 Team,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,18,18,Mick Schumacher,mick_schumacher,Haas F1 Team,64,+2 Laps
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,19,20,Nikita Mazepin,mazepin,Haas F1 Team,64,+2 Laps
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00Z,20,16,Yuki Tsunoda,tsunoda,AlphaTauri,6,Electrical

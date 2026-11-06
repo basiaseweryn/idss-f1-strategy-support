@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,1,1,Jenson Button,button,McLaren,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,2,10,Sebastian Vettel,vettel,Red Bull,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,3,3,Kimi Räikkönen,raikkonen,Lotus F1,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,4,11,Nico Hülkenberg,hulkenberg,Force India,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,5,14,Felipe Massa,massa,Ferrari,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,6,12,Mark Webber,webber,Red Bull,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,7,13,Michael Schumacher,michael_schumacher,Mercedes,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,8,15,Jean-Éric Vergne,vergne,Toro Rosso,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,9,16,Daniel Ricciardo,ricciardo,Toro Rosso,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,10,9,Paul di Resta,resta,Force India,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,11,23,Nico Rosberg,rosberg,Mercedes,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,12,17,Bruno Senna,bruno_senna,Williams,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,13,2,Kamui Kobayashi,kobayashi,Sauber,44,Finished
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,14,19,Vitaly Petrov,petrov,Caterham,43,+1 Lap
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,15,20,Timo Glock,glock,Marussia,43,+1 Lap
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,16,22,Charles Pic,pic,Marussia,43,+1 Lap
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,17,18,Heikki Kovalainen,kovalainen,Caterham,43,+1 Lap
+2012,12,Belgian Grand Prix,2012-09-02,12:00:00Z,18,21,Pedro de la Rosa,rosa,HRT,43,+1 Lap

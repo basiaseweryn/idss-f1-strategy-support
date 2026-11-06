@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,1,1,Lewis Hamilton,McLaren,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,2,11,Heikki Kovalainen,Renault,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,3,3,Kimi Räikkönen,Ferrari,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,4,12,David Coulthard,Red Bull,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,5,10,Giancarlo Fisichella,Renault,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,6,4,Felipe Massa,Ferrari,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,7,9,Robert Kubica,BMW Sauber,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,8,20,Adrian Sutil,Spyker,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,9,14,Vitantonio Liuzzi,Toro Rosso,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,10,17,Rubens Barrichello,Honda,67,Finished
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,11,6,Jenson Button,Honda,66,Suspension
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,12,22,Sakon Yamamoto,Spyker,66,+1 Lap
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,13,13,Jarno Trulli,Toyota,66,+1 Lap
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,14,5,Nick Heidfeld,BMW Sauber,65,Technical
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,15,21,Takuma Sato,Super Aguri,65,Collision
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,16,15,Ralf Schumacher,Toyota,55,Puncture
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,17,19,Anthony Davidson,Super Aguri,54,Throttle
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,18,16,Nico Rosberg,Williams,49,Electronics
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,19,8,Sebastian Vettel,Toro Rosso,46,Collision
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,20,7,Mark Webber,Red Bull,45,Collision
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,21,2,Fernando Alonso,McLaren,41,Accident
+2007,15,Japanese Grand Prix,2007-09-30,04:30:00Z,22,18,Alexander Wurz,Williams,19,Collision

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2010,12,Hungarian Grand Prix,2010-08-01,2010-08-01T12:00,GMT,27.0,58,0.0,10.4,284,988.4
+2010,12,Hungarian Grand Prix,2010-08-01,2010-08-01T13:00,GMT,27.2,57,0.0,11.3,287,988.2
+2010,12,Hungarian Grand Prix,2010-08-01,2010-08-01T14:00,GMT,27.1,57,0.0,11.4,288,987.9
+2010,12,Hungarian Grand Prix,2010-08-01,2010-08-01T15:00,GMT,26.9,57,0.0,11.2,291,987.7

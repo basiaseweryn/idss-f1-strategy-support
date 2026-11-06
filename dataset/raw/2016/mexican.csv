@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,3,4,Daniel Ricciardo,ricciardo,Red Bull,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,4,3,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,5,7,Sebastian Vettel,vettel,Ferrari,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,6,6,Kimi Räikkönen,raikkonen,Ferrari,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,7,5,Nico Hülkenberg,hulkenberg,Force India,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,8,8,Valtteri Bottas,bottas,Williams,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,9,9,Felipe Massa,massa,Williams,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,10,12,Sergio Pérez,perez,Force India,71,Finished
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,11,15,Marcus Ericsson,ericsson,Sauber,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,12,13,Jenson Button,button,McLaren,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,13,11,Fernando Alonso,alonso,McLaren,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,14,21,Jolyon Palmer,jolyon_palmer,Renault,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,15,19,Felipe Nasr,nasr,Sauber,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,16,10,Carlos Sainz,sainz,Toro Rosso,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,17,14,Kevin Magnussen,kevin_magnussen,Renault,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,18,18,Daniil Kvyat,kvyat,Toro Rosso,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,19,17,Esteban Gutiérrez,gutierrez,Haas F1 Team,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,20,22,Romain Grosjean,grosjean,Haas F1 Team,70,+1 Lap
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,21,20,Esteban Ocon,ocon,Manor Marussia,69,+2 Laps
+2016,19,Mexican Grand Prix,2016-10-30,19:00:00Z,22,16,Pascal Wehrlein,wehrlein,Manor Marussia,0,Collision

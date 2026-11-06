@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,1,1,Kimi Räikkönen,Ferrari,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,2,2,Felipe Massa,Ferrari,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,3,3,Fernando Alonso,McLaren,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,4,4,Lewis Hamilton,McLaren,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,5,6,Nick Heidfeld,BMW Sauber,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,6,5,Nico Rosberg,Williams,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,7,7,Mark Webber,Red Bull,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,8,9,Heikki Kovalainen,Renault,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,9,14,Robert Kubica,BMW Sauber,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,10,10,Ralf Schumacher,Toyota,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,11,8,Jarno Trulli,Toyota,44,Finished
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,12,13,Vitantonio Liuzzi,Toro Rosso,43,+1 Lap
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,13,17,Rubens Barrichello,Honda,43,+1 Lap
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,14,19,Adrian Sutil,Spyker,43,+1 Lap
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,15,18,Takuma Sato,Super Aguri,43,+1 Lap
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,16,20,Anthony Davidson,Super Aguri,43,+1 Lap
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,17,21,Sakon Yamamoto,Spyker,43,+1 Lap
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,18,12,Jenson Button,Honda,36,Hydraulics
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,19,15,Alexander Wurz,Williams,34,Fuel pressure
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,20,11,David Coulthard,Red Bull,29,Hydraulics
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,21,16,Sebastian Vettel,Toro Rosso,8,Steering
+2007,14,Belgian Grand Prix,2007-09-16,12:00:00Z,22,22,Giancarlo Fisichella,Renault,1,Suspension

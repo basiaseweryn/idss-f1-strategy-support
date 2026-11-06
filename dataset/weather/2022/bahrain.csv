@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2022,1,Bahrain Grand Prix,2022-03-20,2022-03-20T15:00,GMT,21.2,45,0.0,17.5
+2022,1,Bahrain Grand Prix,2022-03-20,2022-03-20T16:00,GMT,20.6,46,0.0,15.5
+2022,1,Bahrain Grand Prix,2022-03-20,2022-03-20T17:00,GMT,19.9,49,0.0,12.5
+2022,1,Bahrain Grand Prix,2022-03-20,2022-03-20T18:00,GMT,19.1,52,0.0,10.4

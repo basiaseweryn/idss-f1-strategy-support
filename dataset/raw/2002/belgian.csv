@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,14,Belgian Grand Prix,2002-09-01,,1,1,Michael Schumacher,Ferrari,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,2,3,Rubens Barrichello,Ferrari,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,3,5,Juan Pablo Montoya,Williams,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,4,6,David Coulthard,McLaren,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,5,4,Ralf Schumacher,Williams,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,6,8,Eddie Irvine,Jaguar,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,7,9,Mika Salo,Toyota,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,8,12,Jacques Villeneuve,BAR,44,Finished
+2002,14,Belgian Grand Prix,2002-09-01,,9,13,Allan McNish,Toyota,43,+1 Lap
+2002,14,Belgian Grand Prix,2002-09-01,,10,18,Nick Heidfeld,Sauber,43,+1 Lap
+2002,14,Belgian Grand Prix,2002-09-01,,11,16,Takuma Sato,Jordan,43,+1 Lap
+2002,14,Belgian Grand Prix,2002-09-01,,12,15,Olivier Panis,BAR,39,Engine
+2002,14,Belgian Grand Prix,2002-09-01,,13,14,Giancarlo Fisichella,Jordan,38,Engine
+2002,14,Belgian Grand Prix,2002-09-01,,14,11,Pedro de la Rosa,Jaguar,37,Suspension
+2002,14,Belgian Grand Prix,2002-09-01,,15,17,Felipe Massa,Sauber,37,Engine
+2002,14,Belgian Grand Prix,2002-09-01,,16,2,Kimi Räikkönen,McLaren,35,Engine
+2002,14,Belgian Grand Prix,2002-09-01,,17,7,Jarno Trulli,Renault,35,Engine
+2002,14,Belgian Grand Prix,2002-09-01,,18,20,Anthony Davidson,Minardi,17,Spun off
+2002,14,Belgian Grand Prix,2002-09-01,,19,10,Jenson Button,Renault,10,Engine
+2002,14,Belgian Grand Prix,2002-09-01,,20,19,Mark Webber,Minardi,4,Gearbox

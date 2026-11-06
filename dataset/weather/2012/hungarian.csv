@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2012,11,Hungarian Grand Prix,2012-07-29,2012-07-29T12:00,GMT,31.5,42,0.0,9.6
+2012,11,Hungarian Grand Prix,2012-07-29,2012-07-29T13:00,GMT,32.1,40,0.0,10.1
+2012,11,Hungarian Grand Prix,2012-07-29,2012-07-29T14:00,GMT,32.3,39,0.0,9.7
+2012,11,Hungarian Grand Prix,2012-07-29,2012-07-29T15:00,GMT,28.6,52,0.8,6.7

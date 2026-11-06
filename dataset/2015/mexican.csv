@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,3,6,Valtteri Bottas,bottas,Williams,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,4,4,Daniil Kvyat,kvyat,Red Bull,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,5,5,Daniel Ricciardo,ricciardo,Red Bull,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,6,7,Felipe Massa,massa,Williams,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,7,10,Nico Hülkenberg,hulkenberg,Force India,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,8,9,Sergio Pérez,perez,Force India,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,9,8,Max Verstappen,max_verstappen,Toro Rosso,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,10,12,Romain Grosjean,grosjean,Lotus F1,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,11,13,Pastor Maldonado,maldonado,Lotus F1,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,12,14,Marcus Ericsson,ericsson,Sauber,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,13,11,Carlos Sainz,sainz,Toro Rosso,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,14,20,Jenson Button,button,McLaren,71,Finished
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,15,16,Alexander Rossi,rossi,Manor Marussia,69,+2 Laps
+2015,17,Mexican Grand Prix,2015-11-01,19:00:00Z,16,17,Will Stevens,stevens,Manor Marussia,69,+2 Laps

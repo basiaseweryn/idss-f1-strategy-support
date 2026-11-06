@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,1,2,Felipe Massa,Ferrari,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,2,1,Kimi Räikkönen,Ferrari,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,3,4,Jarno Trulli,Toyota,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,4,10,Heikki Kovalainen,McLaren,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,5,5,Robert Kubica,BMW Sauber,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,6,6,Mark Webber,Red Bull,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,7,9,Nelson Piquet Jr.,Renault,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,8,3,Fernando Alonso,Renault,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,9,7,David Coulthard,Red Bull,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,10,13,Lewis Hamilton,McLaren,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,11,8,Timo Glock,Toyota,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,12,12,Sebastian Vettel,Toro Rosso,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,13,11,Nick Heidfeld,BMW Sauber,70,Finished
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,14,20,Rubens Barrichello,Honda,69,+1 Lap
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,15,15,Kazuki Nakajima,Williams,69,+1 Lap
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,16,19,Nico Rosberg,Williams,69,+1 Lap
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,17,14,Sébastien Bourdais,Toro Rosso,69,+1 Lap
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,18,17,Giancarlo Fisichella,Force India,69,+1 Lap
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,19,18,Adrian Sutil,Force India,69,+1 Lap
+2008,8,French Grand Prix,2008-06-22,12:00:00Z,20,16,Jenson Button,Honda,16,Collision

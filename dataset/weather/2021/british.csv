@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,10,British Grand Prix,2021-07-18,2021-07-18T14:00,GMT,28.1,46,0.0,5.8
+2021,10,British Grand Prix,2021-07-18,2021-07-18T15:00,GMT,28.2,45,0.0,6.4
+2021,10,British Grand Prix,2021-07-18,2021-07-18T16:00,GMT,28.1,46,0.0,6.4
+2021,10,British Grand Prix,2021-07-18,2021-07-18T17:00,GMT,27.9,47,0.0,6.9

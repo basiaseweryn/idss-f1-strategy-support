@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,1,1,Sebastian Vettel,vettel,Red Bull,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,2,2,Mark Webber,webber,Red Bull,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,3,5,Fernando Alonso,alonso,Ferrari,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,4,4,Lewis Hamilton,hamilton,McLaren,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,5,3,Nico Rosberg,rosberg,Mercedes,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,6,6,Jenson Button,button,McLaren,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,7,9,Nick Heidfeld,heidfeld,Renault,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,8,7,Vitaly Petrov,petrov,Renault,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,9,16,Sébastien Buemi,buemi,Toro Rosso,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,10,24,Kamui Kobayashi,kobayashi,Sauber,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,11,10,Felipe Massa,massa,Ferrari,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,12,8,Michael Schumacher,michael_schumacher,Mercedes,58,Finished
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,13,12,Adrian Sutil,sutil,Force India,57,+1 Lap
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,14,15,Sergio Pérez,perez,Sauber,57,+1 Lap
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,15,11,Rubens Barrichello,barrichello,Williams,57,+1 Lap
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,16,17,Jaime Alguersuari,alguersuari,Toro Rosso,57,+1 Lap
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,17,14,Pastor Maldonado,maldonado,Williams,57,+1 Lap
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,18,19,Jarno Trulli,trulli,Lotus,57,+1 Lap
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,19,18,Heikki Kovalainen,kovalainen,Lotus,56,+2 Laps
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,20,23,Jérôme d'Ambrosio,ambrosio,Virgin,56,+2 Laps
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,21,22,Narain Karthikeyan,karthikeyan,HRT,55,+3 Laps
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,22,20,Vitantonio Liuzzi,liuzzi,HRT,53,+5 Laps
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,23,13,Paul di Resta,resta,Force India,44,Retired
+2011,4,Turkish Grand Prix,2011-05-08,12:00:00Z,24,21,Timo Glock,glock,Virgin,0,Gearbox

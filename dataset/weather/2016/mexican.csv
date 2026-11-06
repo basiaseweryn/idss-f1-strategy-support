@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,19,Mexican Grand Prix,2016-10-30,2016-10-30T19:00,GMT,19.3,48,0.0,8.7
+2016,19,Mexican Grand Prix,2016-10-30,2016-10-30T20:00,GMT,19.6,47,0.0,10.5
+2016,19,Mexican Grand Prix,2016-10-30,2016-10-30T21:00,GMT,19.3,47,0.0,11.5
+2016,19,Mexican Grand Prix,2016-10-30,2016-10-30T22:00,GMT,18.6,50,0.0,10.5

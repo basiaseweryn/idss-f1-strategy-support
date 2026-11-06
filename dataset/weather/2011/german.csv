@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,10,German Grand Prix,2011-07-24,2011-07-24T12:00,GMT,12.5,86,0.2,17.8
+2011,10,German Grand Prix,2011-07-24,2011-07-24T13:00,GMT,12.5,80,0.2,18.4
+2011,10,German Grand Prix,2011-07-24,2011-07-24T14:00,GMT,11.6,79,0.6,19.1
+2011,10,German Grand Prix,2011-07-24,2011-07-24T15:00,GMT,11.0,83,0.6,14.7

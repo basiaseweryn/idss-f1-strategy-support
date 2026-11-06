@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,4,Azerbaijan Grand Prix,2018-04-29,2018-04-29T12:00,GMT,15.6,58,0.0,41.8
+2018,4,Azerbaijan Grand Prix,2018-04-29,2018-04-29T13:00,GMT,14.9,61,0.0,40.7
+2018,4,Azerbaijan Grand Prix,2018-04-29,2018-04-29T14:00,GMT,13.9,64,0.0,37.1
+2018,4,Azerbaijan Grand Prix,2018-04-29,2018-04-29T15:00,GMT,13.0,66,0.0,32.4

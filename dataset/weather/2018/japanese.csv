@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2018,17,Japanese Grand Prix,2018-10-07,2018-10-07T05:00,GMT,26.3,58,0.0,17.8
+2018,17,Japanese Grand Prix,2018-10-07,2018-10-07T06:00,GMT,25.7,59,0.0,18.2
+2018,17,Japanese Grand Prix,2018-10-07,2018-10-07T07:00,GMT,24.7,63,0.0,15.6
+2018,17,Japanese Grand Prix,2018-10-07,2018-10-07T08:00,GMT,23.1,67,0.0,17.0

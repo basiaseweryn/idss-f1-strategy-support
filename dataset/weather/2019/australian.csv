@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,1,Australian Grand Prix,2019-03-17,2019-03-17T05:00,GMT,24.4,53,0.0,13.8
+2019,1,Australian Grand Prix,2019-03-17,2019-03-17T06:00,GMT,23.3,59,0.0,15.2
+2019,1,Australian Grand Prix,2019-03-17,2019-03-17T07:00,GMT,22.9,70,0.0,13.0
+2019,1,Australian Grand Prix,2019-03-17,2019-03-17T08:00,GMT,22.2,75,0.0,11.1

@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,1,6,Michael Schumacher,Ferrari,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,2,1,Fernando Alonso,Renault,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,3,2,Giancarlo Fisichella,Renault,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,4,4,Jenson Button,Honda,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,5,7,Pedro de la Rosa,McLaren,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,6,3,Rubens Barrichello,Honda,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,7,8,Nick Heidfeld,BMW Sauber,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,8,14,Mark Webber,Williams,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,9,12,David Coulthard,Red Bull,56,Finished
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,10,13,Vitantonio Liuzzi,Toro Rosso,55,+1 Lap
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,11,15,Nico Rosberg,Williams,55,+1 Lap
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,12,10,Robert Doornbos,Red Bull,55,+1 Lap
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,13,9,Robert Kubica,BMW Sauber,55,+1 Lap
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,14,11,Scott Speed,Toro Rosso,55,+1 Lap
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,15,22,Christijan Albers,Spyker MF1,53,+3 Laps
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,16,19,Sakon Yamamoto,Super Aguri,52,+4 Laps
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,17,16,Ralf Schumacher,Toyota,49,Oil pressure
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,18,20,Felipe Massa,Ferrari,44,Collision
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,19,17,Jarno Trulli,Toyota,38,Pneumatics
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,20,18,Tiago Monteiro,Spyker MF1,37,Spun off
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,21,5,Kimi Räikkönen,McLaren,18,Throttle
+2006,16,Chinese Grand Prix,2006-10-01,14:00:00Z,22,21,Takuma Sato,Super Aguri,55,Disqualified

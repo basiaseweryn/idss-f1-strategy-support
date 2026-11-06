@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,1,2,Lewis Hamilton,hamilton,McLaren,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,2,5,Fernando Alonso,alonso,Ferrari,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,3,3,Jenson Button,button,McLaren,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,4,4,Mark Webber,webber,Red Bull,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,5,6,Felipe Massa,massa,Ferrari,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,6,7,Nico Rosberg,rosberg,Mercedes,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,7,8,Michael Schumacher,michael_schumacher,Mercedes,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,8,9,Adrian Sutil,sutil,Force India,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,9,10,Paul di Resta,resta,Force India,55,Finished
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,10,16,Kamui Kobayashi,kobayashi,Sauber,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,11,11,Sergio Pérez,perez,Sauber,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,12,24,Rubens Barrichello,barrichello,Williams,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,13,12,Vitaly Petrov,petrov,Renault,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,14,23,Pastor Maldonado,maldonado,Williams,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,15,15,Jaime Alguersuari,alguersuari,Toro Rosso,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,16,14,Bruno Senna,bruno_senna,Renault,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,17,17,Heikki Kovalainen,kovalainen,Lotus,54,+1 Lap
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,18,18,Jarno Trulli,trulli,Lotus,53,+2 Laps
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,19,19,Timo Glock,glock,Virgin,53,+2 Laps
+2011,18,Abu Dhabi Grand Prix,2011-11-13,13:00:00Z,20,22,Vitantonio Liuzzi,liuzzi,HRT,53,+2 Laps

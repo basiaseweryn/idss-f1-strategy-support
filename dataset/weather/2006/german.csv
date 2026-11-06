@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2006,12,German Grand Prix,2006-07-30,2006-07-30T14:00,GMT,30.5,34,0.0,7.3,237,999.7
+2006,12,German Grand Prix,2006-07-30,2006-07-30T15:00,GMT,30.8,34,0.0,7.2,233,999.5
+2006,12,German Grand Prix,2006-07-30,2006-07-30T16:00,GMT,30.5,34,0.0,8.4,230,999.1
+2006,12,German Grand Prix,2006-07-30,2006-07-30T17:00,GMT,29.2,37,0.0,10.8,249,999.3

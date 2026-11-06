@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T00:00,Europe/Brussels,12.7,91,0.0,13.4,5,979.6
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T01:00,Europe/Brussels,12.2,93,0.0,13.4,6,979.8
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T02:00,Europe/Brussels,11.6,95,0.0,13.8,7,979.8
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T03:00,Europe/Brussels,11.3,95,0.0,12.1,12,979.9
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T04:00,Europe/Brussels,10.9,96,0.0,12.0,16,980.0
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T05:00,Europe/Brussels,10.6,96,0.0,11.4,13,980.2
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T06:00,Europe/Brussels,10.3,96,0.0,12.8,16,980.6
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T07:00,Europe/Brussels,10.8,94,0.0,14.8,23,981.2
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T08:00,Europe/Brussels,12.1,88,0.0,16.6,30,981.7
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T09:00,Europe/Brussels,13.1,81,0.0,16.3,31,982.1
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T10:00,Europe/Brussels,14.0,70,0.0,18.1,35,982.0
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T11:00,Europe/Brussels,14.7,64,0.0,16.8,45,982.2
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T12:00,Europe/Brussels,14.9,63,0.0,16.8,43,982.3
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T13:00,Europe/Brussels,15.2,63,0.0,16.9,34,982.4
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T14:00,Europe/Brussels,15.4,62,0.0,17.7,27,982.6
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T15:00,Europe/Brussels,15.2,64,0.0,18.2,30,982.3
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T16:00,Europe/Brussels,15.1,65,0.0,16.6,39,982.0
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T17:00,Europe/Brussels,14.9,65,0.0,14.8,41,981.8
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T18:00,Europe/Brussels,14.6,67,0.0,13.6,32,982.0
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T19:00,Europe/Brussels,13.9,69,0.0,12.4,30,982.1
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T20:00,Europe/Brussels,13.3,71,0.0,12.3,38,982.4
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T21:00,Europe/Brussels,12.7,74,0.0,12.0,46,982.5
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T22:00,Europe/Brussels,12.3,75,0.0,11.2,50,982.4
+2002,14,Belgian Grand Prix,2002-09-01,2002-09-01T23:00,Europe/Brussels,11.8,78,0.0,12.4,60,982.4

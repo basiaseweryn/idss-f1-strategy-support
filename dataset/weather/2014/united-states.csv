@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,17,United States Grand Prix,2014-11-02,2014-11-02T20:00,GMT,23.1,38,0.0,20.1
+2014,17,United States Grand Prix,2014-11-02,2014-11-02T21:00,GMT,23.3,37,0.0,21.1
+2014,17,United States Grand Prix,2014-11-02,2014-11-02T22:00,GMT,23.0,39,0.0,19.6
+2014,17,United States Grand Prix,2014-11-02,2014-11-02T23:00,GMT,22.0,43,0.0,16.9

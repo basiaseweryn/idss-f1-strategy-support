@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,2,3,Carlos Sainz,sainz,Ferrari,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,3,4,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,4,8,George Russell,russell,Mercedes,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,5,19,Charles Leclerc,leclerc,Ferrari,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,6,7,Esteban Ocon,ocon,Alpine F1 Team,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,7,11,Valtteri Bottas,bottas,Alfa Romeo,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,8,10,Guanyu Zhou,zhou,Alfa Romeo,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,9,2,Fernando Alonso,alonso,Alpine F1 Team,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,10,17,Lance Stroll,stroll,Aston Martin,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,11,9,Daniel Ricciardo,ricciardo,McLaren,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,12,16,Sebastian Vettel,vettel,Aston Martin,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,13,12,Alexander Albon,albon,Williams,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,14,15,Pierre Gasly,gasly,AlphaTauri,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,15,14,Lando Norris,norris,McLaren,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,16,18,Nicholas Latifi,latifi,Williams,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,17,5,Kevin Magnussen,kevin_magnussen,Haas F1 Team,70,Finished
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,18,20,Yuki Tsunoda,tsunoda,AlphaTauri,47,Accident
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,19,6,Mick Schumacher,mick_schumacher,Haas F1 Team,18,Engine
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00Z,20,13,Sergio Pérez,perez,Red Bull,7,Gearbox

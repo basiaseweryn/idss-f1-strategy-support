@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,1,1,Max Verstappen,Red Bull,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,2,2,Lando Norris,McLaren,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,3,3,Oscar Piastri,McLaren,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,4,4,Charles Leclerc,Ferrari,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,5,5,George Russell,Mercedes,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,6,6,Andrea Kimi Antonelli,Mercedes,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,7,8,Lewis Hamilton,Ferrari,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,8,7,Isack Hadjar,RB F1 Team,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,9,9,Alexander Albon,Williams,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,10,10,Oliver Bearman,Haas F1 Team,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,11,12,Fernando Alonso,Aston Martin,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,12,14,Yuki Tsunoda,Red Bull,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,13,11,Pierre Gasly,Alpine F1 Team,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,14,15,Carlos Sainz,Williams,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,15,19,Jack Doohan,Alpine F1 Team,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,16,16,Nico Hülkenberg,Sauber,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,17,13,Liam Lawson,RB F1 Team,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,18,18,Esteban Ocon,Haas F1 Team,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,19,17,Gabriel Bortoleto,Sauber,53,Finished
+2025,3,Japanese Grand Prix,2025-04-06,05:00:00Z,20,20,Lance Stroll,Aston Martin,52,Lapped

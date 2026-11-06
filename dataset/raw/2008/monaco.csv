@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,1,3,Lewis Hamilton,McLaren,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,2,5,Robert Kubica,BMW Sauber,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,3,1,Felipe Massa,Ferrari,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,4,9,Mark Webber,Red Bull,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,5,19,Sebastian Vettel,Toro Rosso,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,6,14,Rubens Barrichello,Honda,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,7,13,Kazuki Nakajima,Williams,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,8,4,Heikki Kovalainen,McLaren,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,9,2,Kimi Räikkönen,Ferrari,76,Finished
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,10,7,Fernando Alonso,Renault,75,+1 Lap
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,11,11,Jenson Button,Honda,75,+1 Lap
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,12,10,Timo Glock,Toyota,75,+1 Lap
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,13,8,Jarno Trulli,Toyota,75,+1 Lap
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,14,12,Nick Heidfeld,BMW Sauber,72,+4 Laps
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,15,18,Adrian Sutil,Force India,67,Collision
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,16,6,Nico Rosberg,Williams,59,Accident
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,17,17,Nelson Piquet Jr.,Renault,47,Accident
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,18,20,Giancarlo Fisichella,Force India,36,Gearbox
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,19,15,David Coulthard,Red Bull,7,Accident
+2008,6,Monaco Grand Prix,2008-05-25,12:00:00Z,20,16,Sébastien Bourdais,Toro Rosso,7,Collision

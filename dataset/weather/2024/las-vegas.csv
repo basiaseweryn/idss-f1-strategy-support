@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,22,Las Vegas Grand Prix,2024-11-23,2024-11-23T06:00,GMT,10.9,21,0.0,1.1,9,938.9
+2024,22,Las Vegas Grand Prix,2024-11-23,2024-11-23T07:00,GMT,10.3,21,0.0,1.7,18,938.6
+2024,22,Las Vegas Grand Prix,2024-11-23,2024-11-23T08:00,GMT,9.8,23,0.0,1.5,60,938.2
+2024,22,Las Vegas Grand Prix,2024-11-23,2024-11-23T09:00,GMT,8.9,25,0.0,2.1,15,937.7

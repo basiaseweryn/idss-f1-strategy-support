@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,1,15,Fernando Alonso,Renault,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,2,8,Nico Rosberg,Williams,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,3,2,Lewis Hamilton,McLaren,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,4,7,Timo Glock,Toyota,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,5,6,Sebastian Vettel,Toro Rosso,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,6,9,Nick Heidfeld,BMW Sauber,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,7,14,David Coulthard,Red Bull,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,8,10,Kazuki Nakajima,Williams,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,9,12,Jenson Button,Honda,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,10,5,Heikki Kovalainen,McLaren,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,11,4,Robert Kubica,BMW Sauber,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,12,17,Sébastien Bourdais,Toro Rosso,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,13,1,Felipe Massa,Ferrari,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,14,20,Giancarlo Fisichella,Force India,61,Finished
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,15,3,Kimi Räikkönen,Ferrari,57,Accident
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,16,11,Jarno Trulli,Toyota,50,Hydraulics
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,17,19,Adrian Sutil,Force India,49,Accident
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,18,13,Mark Webber,Red Bull,29,Transmission
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,19,18,Rubens Barrichello,Honda,14,Mechanical
+2008,15,Singapore Grand Prix,2008-09-28,12:00:00Z,20,16,Nelson Piquet Jr.,Renault,13,Accident

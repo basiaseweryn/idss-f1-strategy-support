@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,1,1,Max Verstappen,max_verstappen,Red Bull,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,3,5,Carlos Sainz,sainz,Ferrari,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,4,8,Yuki Tsunoda,tsunoda,AlphaTauri,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,5,12,Pierre Gasly,gasly,AlphaTauri,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,6,6,Valtteri Bottas,bottas,Mercedes,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,7,3,Lando Norris,norris,McLaren,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,8,11,Fernando Alonso,alonso,Alpine F1 Team,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,9,9,Esteban Ocon,ocon,Alpine F1 Team,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,10,7,Charles Leclerc,leclerc,Ferrari,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,11,15,Sebastian Vettel,vettel,Aston Martin,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,12,10,Daniel Ricciardo,ricciardo,McLaren,57,+1 Lap
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,13,13,Lance Stroll,stroll,Aston Martin,57,+1 Lap
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,14,19,Mick Schumacher,mick_schumacher,Haas F1 Team,57,+1 Lap
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,15,4,Sergio Pérez,perez,Red Bull,55,Engine
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,16,16,Nicholas Latifi,latifi,Williams,50,Accident
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,17,14,Antonio Giovinazzi,giovinazzi,Alfa Romeo,33,Gearbox
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,18,17,George Russell,russell,Williams,26,Gearbox
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,19,18,Kimi Räikkönen,raikkonen,Alfa Romeo,25,Brakes
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00Z,20,20,Nikita Mazepin,mazepin,Haas F1 Team,0,Illness

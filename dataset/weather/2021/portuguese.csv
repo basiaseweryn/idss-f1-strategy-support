@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2021,3,Portuguese Grand Prix,2021-05-02,2021-05-02T14:00,GMT,19.3,41,0.0,11.6
+2021,3,Portuguese Grand Prix,2021-05-02,2021-05-02T15:00,GMT,18.9,43,0.0,17.1
+2021,3,Portuguese Grand Prix,2021-05-02,2021-05-02T16:00,GMT,17.4,52,0.0,22.9
+2021,3,Portuguese Grand Prix,2021-05-02,2021-05-02T17:00,GMT,15.9,57,0.0,24.4

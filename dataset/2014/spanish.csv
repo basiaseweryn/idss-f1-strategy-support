@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,66,Finished
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,2,2,Nico Rosberg,rosberg,Mercedes,66,Finished
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,3,3,Daniel Ricciardo,ricciardo,Red Bull,66,Finished
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,4,15,Sebastian Vettel,vettel,Red Bull,66,Finished
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,5,4,Valtteri Bottas,bottas,Williams,66,Finished
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,6,7,Fernando Alonso,alonso,Ferrari,66,Finished
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,7,6,Kimi Räikkönen,raikkonen,Ferrari,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,8,5,Romain Grosjean,grosjean,Lotus F1,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,9,11,Sergio Pérez,perez,Force India,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,10,10,Nico Hülkenberg,hulkenberg,Force India,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,11,8,Jenson Button,button,McLaren,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,12,14,Kevin Magnussen,kevin_magnussen,McLaren,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,13,9,Felipe Massa,massa,Williams,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,14,12,Daniil Kvyat,kvyat,Toro Rosso,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,15,22,Pastor Maldonado,maldonado,Lotus F1,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,16,13,Esteban Gutiérrez,gutierrez,Sauber,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,17,16,Adrian Sutil,sutil,Sauber,65,+1 Lap
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,18,18,Jules Bianchi,jules_bianchi,Marussia,64,+2 Laps
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,19,17,Max Chilton,chilton,Marussia,64,+2 Laps
+2014,5,Spanish Grand Prix,2014-05-11,12:00:00Z,20,19,Marcus Ericsson,ericsson,Caterham,64,+2 Laps

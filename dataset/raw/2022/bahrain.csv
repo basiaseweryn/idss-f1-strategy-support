@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,1,1,Charles Leclerc,leclerc,Ferrari,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,2,3,Carlos Sainz,sainz,Ferrari,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,3,5,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,4,9,George Russell,russell,Mercedes,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,5,7,Kevin Magnussen,kevin_magnussen,Haas F1 Team,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,6,6,Valtteri Bottas,bottas,Alfa Romeo,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,7,11,Esteban Ocon,ocon,Alpine F1 Team,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,8,16,Yuki Tsunoda,tsunoda,AlphaTauri,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,9,8,Fernando Alonso,alonso,Alpine F1 Team,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,10,15,Guanyu Zhou,zhou,Alfa Romeo,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,11,12,Mick Schumacher,mick_schumacher,Haas F1 Team,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,12,19,Lance Stroll,stroll,Aston Martin,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,13,14,Alexander Albon,albon,Williams,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,14,18,Daniel Ricciardo,ricciardo,McLaren,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,15,13,Lando Norris,norris,McLaren,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,16,20,Nicholas Latifi,latifi,Williams,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,17,17,Nico Hülkenberg,hulkenberg,Aston Martin,57,Finished
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,18,4,Sergio Pérez,perez,Red Bull,56,Fuel pressure
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,19,2,Max Verstappen,max_verstappen,Red Bull,54,Fuel pressure
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00Z,20,10,Pierre Gasly,gasly,AlphaTauri,44,Power Unit

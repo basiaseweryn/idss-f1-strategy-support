@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2009,14,Singapore Grand Prix,2009-09-27,2009-09-27T12:00,GMT,28.4,75,0.0,6.9,186,1007.5
+2009,14,Singapore Grand Prix,2009-09-27,2009-09-27T13:00,GMT,28.0,77,0.0,5.9,169,1008.0
+2009,14,Singapore Grand Prix,2009-09-27,2009-09-27T14:00,GMT,27.5,81,0.0,6.4,164,1008.5
+2009,14,Singapore Grand Prix,2009-09-27,2009-09-27T15:00,GMT,27.2,83,0.0,7.1,165,1008.9

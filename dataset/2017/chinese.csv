@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,2,2,Sebastian Vettel,vettel,Ferrari,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,3,16,Max Verstappen,max_verstappen,Red Bull,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,4,5,Daniel Ricciardo,ricciardo,Red Bull,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,5,4,Kimi Räikkönen,raikkonen,Ferrari,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,6,3,Valtteri Bottas,bottas,Mercedes,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,7,11,Carlos Sainz,sainz,Toro Rosso,56,Finished
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,8,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,9,8,Sergio Pérez,perez,Force India,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,10,17,Esteban Ocon,ocon,Force India,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,11,19,Romain Grosjean,grosjean,Haas F1 Team,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,12,7,Nico Hülkenberg,hulkenberg,Renault,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,13,20,Jolyon Palmer,jolyon_palmer,Renault,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,14,6,Felipe Massa,massa,Williams,55,+1 Lap
+2017,2,Chinese Grand Prix,2017-04-09,06:00:00Z,15,14,Marcus Ericsson,ericsson,Sauber,55,+1 Lap

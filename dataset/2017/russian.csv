@@ -1,0 +1,17 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,1,3,Valtteri Bottas,bottas,Mercedes,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,2,1,Sebastian Vettel,vettel,Ferrari,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,3,2,Kimi Räikkönen,raikkonen,Ferrari,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,4,4,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,5,7,Max Verstappen,max_verstappen,Red Bull,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,6,9,Sergio Pérez,perez,Force India,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,7,10,Esteban Ocon,ocon,Force India,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,8,8,Nico Hülkenberg,hulkenberg,Renault,52,Finished
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,9,6,Felipe Massa,massa,Williams,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,10,14,Carlos Sainz,sainz,Toro Rosso,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,11,11,Lance Stroll,stroll,Williams,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,12,12,Daniil Kvyat,kvyat,Toro Rosso,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,13,13,Kevin Magnussen,kevin_magnussen,Haas F1 Team,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,14,20,Stoffel Vandoorne,vandoorne,McLaren,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,15,18,Marcus Ericsson,ericsson,Sauber,51,+1 Lap
+2017,4,Russian Grand Prix,2017-04-30,12:00:00Z,16,17,Pascal Wehrlein,wehrlein,Sauber,50,+2 Laps

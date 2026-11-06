@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,2,4,Sebastian Vettel,vettel,Ferrari,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,3,2,Valtteri Bottas,bottas,Mercedes,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,4,3,Max Verstappen,max_verstappen,Red Bull,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,5,8,Pierre Gasly,gasly,Red Bull,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,6,9,Carlos Sainz,sainz,McLaren,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,7,7,Daniil Kvyat,kvyat,Toro Rosso,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,8,10,Alexander Albon,albon,Toro Rosso,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,9,6,Daniel Ricciardo,ricciardo,Renault,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,10,13,Romain Grosjean,grosjean,Haas F1 Team,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,11,12,Lando Norris,norris,McLaren,78,Finished
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,12,16,Sergio Pérez,perez,Racing Point,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,13,11,Nico Hülkenberg,hulkenberg,Renault,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,14,5,Kevin Magnussen,kevin_magnussen,Haas F1 Team,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,15,19,George Russell,russell,Williams,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,16,17,Lance Stroll,stroll,Racing Point,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,17,14,Kimi Räikkönen,raikkonen,Alfa Romeo,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,18,20,Robert Kubica,kubica,Williams,77,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,19,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,76,+2 Laps
+2019,6,Monaco Grand Prix,2019-05-26,13:10:00Z,20,15,Charles Leclerc,leclerc,Ferrari,16,Collision

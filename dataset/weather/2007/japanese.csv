@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2007,15,Japanese Grand Prix,2007-09-30,2007-09-30T04:00,GMT,14.7,99,0.8,7.6,355,949.8
+2007,15,Japanese Grand Prix,2007-09-30,2007-09-30T05:00,GMT,14.9,99,0.4,7.6,357,949.2
+2007,15,Japanese Grand Prix,2007-09-30,2007-09-30T06:00,GMT,14.9,99,0.5,7.6,8,948.8
+2007,15,Japanese Grand Prix,2007-09-30,2007-09-30T07:00,GMT,14.5,99,5.2,7.9,3,948.5

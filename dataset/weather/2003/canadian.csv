@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T00:00,America/Toronto,12.0,98,0.0,7.9,273,1011.3
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T01:00,America/Toronto,11.7,99,0.0,6.5,270,1011.0
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T02:00,America/Toronto,12.1,99,0.2,7.9,267,1011.3
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T03:00,America/Toronto,13.1,96,0.0,10.4,284,1011.1
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T04:00,America/Toronto,13.5,93,0.0,14.0,312,1011.5
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T05:00,America/Toronto,13.3,89,0.0,13.5,326,1011.7
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T06:00,America/Toronto,13.8,85,0.0,12.8,322,1012.5
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T07:00,America/Toronto,14.8,77,0.0,16.1,333,1013.1
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T08:00,America/Toronto,15.5,72,0.0,18.6,338,1013.4
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T09:00,America/Toronto,16.4,65,0.0,18.6,338,1014.1
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T10:00,America/Toronto,17.2,61,0.0,17.6,337,1014.4
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T11:00,America/Toronto,17.9,56,0.0,18.3,340,1014.7
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T12:00,America/Toronto,18.6,52,0.0,18.2,342,1015.1
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T13:00,America/Toronto,19.2,48,0.0,18.6,345,1015.4
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T14:00,America/Toronto,19.2,49,0.0,18.1,354,1015.9
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T15:00,America/Toronto,18.6,52,0.0,18.4,2,1016.5
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T16:00,America/Toronto,18.2,54,0.0,17.4,7,1016.8
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T17:00,America/Toronto,17.7,57,0.0,13.7,18,1017.5
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T18:00,America/Toronto,17.3,60,0.0,13.1,21,1018.8
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T19:00,America/Toronto,16.7,62,0.0,11.2,21,1019.0
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T20:00,America/Toronto,15.8,64,0.0,7.6,19,1019.8
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T21:00,America/Toronto,15.2,68,0.0,6.8,18,1020.5
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T22:00,America/Toronto,14.1,73,0.0,6.3,31,1021.2
+2003,8,Canadian Grand Prix,2003-06-15,2003-06-15T23:00,America/Toronto,13.1,79,0.0,5.9,43,1021.6

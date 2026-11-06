@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,2,Malaysian Grand Prix,2015-03-29,2015-03-29T07:00,GMT,30.5,61,0.0,3.8
+2015,2,Malaysian Grand Prix,2015-03-29,2015-03-29T08:00,GMT,30.5,62,0.0,8.9
+2015,2,Malaysian Grand Prix,2015-03-29,2015-03-29T09:00,GMT,29.3,67,0.1,7.4
+2015,2,Malaysian Grand Prix,2015-03-29,2015-03-29T10:00,GMT,28.5,72,0.2,4.0

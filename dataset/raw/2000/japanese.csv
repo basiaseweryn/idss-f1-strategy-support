@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,16,Japanese Grand Prix,2000-10-08,,1,1,Michael Schumacher,Ferrari,53,Finished
+2000,16,Japanese Grand Prix,2000-10-08,,2,2,Mika Häkkinen,McLaren,53,Finished
+2000,16,Japanese Grand Prix,2000-10-08,,3,3,David Coulthard,McLaren,53,Finished
+2000,16,Japanese Grand Prix,2000-10-08,,4,4,Rubens Barrichello,Ferrari,53,Finished
+2000,16,Japanese Grand Prix,2000-10-08,,5,5,Jenson Button,Williams,53,Finished
+2000,16,Japanese Grand Prix,2000-10-08,,6,9,Jacques Villeneuve,BAR,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,7,10,Johnny Herbert,Jaguar,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,8,7,Eddie Irvine,Jaguar,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,9,18,Ricardo Zonta,BAR,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,10,19,Mika Salo,Sauber,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,11,20,Pedro Diniz,Sauber,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,12,13,Pedro de la Rosa,Arrows,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,13,15,Jarno Trulli,Jordan,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,14,12,Giancarlo Fisichella,Benetton,52,+1 Lap
+2000,16,Japanese Grand Prix,2000-10-08,,15,22,Gastón Mazzacane,Minardi,51,+2 Laps
+2000,16,Japanese Grand Prix,2000-10-08,,16,21,Marc Gené,Minardi,46,Engine
+2000,16,Japanese Grand Prix,2000-10-08,,17,6,Ralf Schumacher,Williams,41,Spun off
+2000,16,Japanese Grand Prix,2000-10-08,,18,16,Nick Heidfeld,Prost,41,Suspension
+2000,16,Japanese Grand Prix,2000-10-08,,19,11,Alexander Wurz,Benetton,37,Spun off
+2000,16,Japanese Grand Prix,2000-10-08,,20,8,Heinz-Harald Frentzen,Jordan,29,Hydraulics
+2000,16,Japanese Grand Prix,2000-10-08,,21,17,Jean Alesi,Prost,19,Engine
+2000,16,Japanese Grand Prix,2000-10-08,,22,14,Jos Verstappen,Arrows,9,Electrical

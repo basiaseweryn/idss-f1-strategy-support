@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,1,3,Fernando Alonso,Renault,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,2,4,Kimi Räikkönen,McLaren,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,3,6,Ralf Schumacher,Toyota,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,4,8,Nick Heidfeld,BMW Sauber,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,5,2,Giancarlo Fisichella,Renault,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,6,19,Jacques Villeneuve,BMW Sauber,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,7,16,Rubens Barrichello,Honda,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,8,11,David Coulthard,Red Bull,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,9,18,Scott Speed,Toro Rosso,57,Finished
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,10,1,Jenson Button,Honda,56,+1 Lap
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,11,17,Christijan Albers,MF1,56,+1 Lap
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,12,21,Takuma Sato,Super Aguri,55,+2 Laps
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,13,22,Yuji Ide,Super Aguri,54,+3 Laps
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,14,5,Juan Pablo Montoya,McLaren,46,Electrical
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,15,20,Tiago Monteiro,MF1,39,Mechanical
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,16,12,Vitantonio Liuzzi,Toro Rosso,37,Accident
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,17,10,Michael Schumacher,Ferrari,32,Accident
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,18,7,Mark Webber,Williams,22,Transmission
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,19,13,Christian Klien,Red Bull,4,Accident
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,20,9,Jarno Trulli,Toyota,0,Accident
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,21,14,Nico Rosberg,Williams,0,Accident
+2006,3,Australian Grand Prix,2006-04-02,14:00:00Z,22,15,Felipe Massa,Ferrari,0,Accident

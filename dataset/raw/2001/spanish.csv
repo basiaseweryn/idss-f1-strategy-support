@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,5,Spanish Grand Prix,2001-04-29,,1,1,Michael Schumacher,Ferrari,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,2,12,Juan Pablo Montoya,Williams,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,3,7,Jacques Villeneuve,BAR,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,4,6,Jarno Trulli,Jordan,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,5,3,David Coulthard,McLaren,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,6,10,Nick Heidfeld,Sauber,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,7,11,Olivier Panis,BAR,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,8,9,Kimi Räikkönen,Sauber,65,Finished
+2001,5,Spanish Grand Prix,2001-04-29,,9,2,Mika Häkkinen,McLaren,64,Clutch
+2001,5,Spanish Grand Prix,2001-04-29,,10,15,Jean Alesi,Prost,64,+1 Lap
+2001,5,Spanish Grand Prix,2001-04-29,,11,14,Luciano Burti,Prost,64,+1 Lap
+2001,5,Spanish Grand Prix,2001-04-29,,12,17,Jos Verstappen,Arrows,63,+2 Laps
+2001,5,Spanish Grand Prix,2001-04-29,,13,18,Fernando Alonso,Minardi,63,+2 Laps
+2001,5,Spanish Grand Prix,2001-04-29,,14,19,Giancarlo Fisichella,Benetton,63,+2 Laps
+2001,5,Spanish Grand Prix,2001-04-29,,15,21,Jenson Button,Benetton,62,+3 Laps
+2001,5,Spanish Grand Prix,2001-04-29,,16,22,Tarso Marques,Minardi,62,+3 Laps
+2001,5,Spanish Grand Prix,2001-04-29,,17,4,Rubens Barrichello,Ferrari,49,Suspension
+2001,5,Spanish Grand Prix,2001-04-29,,18,13,Eddie Irvine,Jaguar,48,Engine
+2001,5,Spanish Grand Prix,2001-04-29,,19,5,Ralf Schumacher,Williams,20,Brakes
+2001,5,Spanish Grand Prix,2001-04-29,,20,16,Enrique Bernoldi,Arrows,8,Fuel pressure
+2001,5,Spanish Grand Prix,2001-04-29,,21,20,Pedro de la Rosa,Jaguar,5,Collision
+2001,5,Spanish Grand Prix,2001-04-29,,22,8,Heinz-Harald Frentzen,Jordan,5,Collision

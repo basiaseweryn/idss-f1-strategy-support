@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,55,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,2,2,Max Verstappen,max_verstappen,Red Bull,55,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,3,3,Charles Leclerc,leclerc,Ferrari,55,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,4,20,Valtteri Bottas,bottas,Mercedes,55,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,5,4,Sebastian Vettel,vettel,Ferrari,55,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,6,5,Alexander Albon,albon,Red Bull,55,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,7,10,Sergio Pérez,perez,Racing Point,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,8,6,Lando Norris,norris,McLaren,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,9,13,Daniil Kvyat,kvyat,Toro Rosso,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,10,8,Carlos Sainz,sainz,McLaren,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,11,7,Daniel Ricciardo,ricciardo,Renault,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,12,9,Nico Hülkenberg,hulkenberg,Renault,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,13,17,Kimi Räikkönen,raikkonen,Alfa Romeo,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,14,14,Kevin Magnussen,kevin_magnussen,Haas F1 Team,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,15,15,Romain Grosjean,grosjean,Haas F1 Team,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,16,16,Antonio Giovinazzi,giovinazzi,Alfa Romeo,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,17,18,George Russell,russell,Williams,54,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,18,11,Pierre Gasly,gasly,Toro Rosso,53,+2 Laps
+2019,21,Abu Dhabi Grand Prix,2019-12-01,13:10:00Z,19,19,Robert Kubica,kubica,Williams,53,+2 Laps

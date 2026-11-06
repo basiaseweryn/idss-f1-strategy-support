@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,9,Austrian Grand Prix,2019-06-30,2019-06-30T13:00,GMT,33.8,16,0.0,8.6
+2019,9,Austrian Grand Prix,2019-06-30,2019-06-30T14:00,GMT,33.3,18,0.0,10.9
+2019,9,Austrian Grand Prix,2019-06-30,2019-06-30T15:00,GMT,32.0,26,0.0,11.4
+2019,9,Austrian Grand Prix,2019-06-30,2019-06-30T16:00,GMT,30.6,30,0.0,9.9

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2011,6,Monaco Grand Prix,2011-05-29,2011-05-29T12:00,GMT,22.6,64,0.0,7.7
+2011,6,Monaco Grand Prix,2011-05-29,2011-05-29T13:00,GMT,22.6,65,0.0,7.3
+2011,6,Monaco Grand Prix,2011-05-29,2011-05-29T14:00,GMT,22.5,63,0.0,6.0
+2011,6,Monaco Grand Prix,2011-05-29,2011-05-29T15:00,GMT,22.4,61,0.0,6.3

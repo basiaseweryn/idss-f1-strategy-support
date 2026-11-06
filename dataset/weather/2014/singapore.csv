@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,14,Singapore Grand Prix,2014-09-21,2014-09-21T12:00,GMT,27.6,75,0.0,6.9
+2014,14,Singapore Grand Prix,2014-09-21,2014-09-21T13:00,GMT,27.1,78,0.0,4.8
+2014,14,Singapore Grand Prix,2014-09-21,2014-09-21T14:00,GMT,26.3,85,0.0,2.6
+2014,14,Singapore Grand Prix,2014-09-21,2014-09-21T15:00,GMT,26.1,84,0.0,2.9

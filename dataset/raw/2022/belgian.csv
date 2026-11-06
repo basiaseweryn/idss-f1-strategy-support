@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,1,14,Max Verstappen,max_verstappen,Red Bull,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,2,2,Sergio Pérez,perez,Red Bull,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,3,1,Carlos Sainz,sainz,Ferrari,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,4,5,George Russell,russell,Mercedes,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,5,3,Fernando Alonso,alonso,Alpine F1 Team,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,6,15,Charles Leclerc,leclerc,Ferrari,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,7,16,Esteban Ocon,ocon,Alpine F1 Team,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,8,10,Sebastian Vettel,vettel,Aston Martin,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,9,0,Pierre Gasly,gasly,AlphaTauri,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,10,6,Alexander Albon,albon,Williams,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,11,9,Lance Stroll,stroll,Aston Martin,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,12,17,Lando Norris,norris,McLaren,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,13,0,Yuki Tsunoda,tsunoda,AlphaTauri,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,14,18,Guanyu Zhou,zhou,Alfa Romeo,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,15,7,Daniel Ricciardo,ricciardo,McLaren,44,Finished
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,16,12,Kevin Magnussen,kevin_magnussen,Haas F1 Team,43,+1 Lap
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,17,19,Mick Schumacher,mick_schumacher,Haas F1 Team,43,+1 Lap
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,18,11,Nicholas Latifi,latifi,Williams,43,+1 Lap
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,19,13,Valtteri Bottas,bottas,Alfa Romeo,1,Accident
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00Z,20,4,Lewis Hamilton,hamilton,Mercedes,0,Collision damage

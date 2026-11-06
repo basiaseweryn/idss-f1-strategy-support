@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,1,1,Nico Rosberg,rosberg,Mercedes,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,2,5,Daniel Ricciardo,ricciardo,Red Bull,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,3,21,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,4,7,Nico Hülkenberg,hulkenberg,Force India,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,5,6,Sergio Pérez,perez,Force India,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,6,4,Sebastian Vettel,vettel,Ferrari,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,7,22,Fernando Alonso,alonso,McLaren,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,8,8,Valtteri Bottas,bottas,Williams,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,9,3,Kimi Räikkönen,raikkonen,Ferrari,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,10,10,Felipe Massa,massa,Williams,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,11,2,Max Verstappen,max_verstappen,Red Bull,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,12,18,Esteban Gutiérrez,gutierrez,Haas F1 Team,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,13,11,Romain Grosjean,grosjean,Haas F1 Team,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,14,19,Daniil Kvyat,kvyat,Toro Rosso,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,15,13,Jolyon Palmer,jolyon_palmer,Renault,44,Finished
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,16,17,Esteban Ocon,ocon,Manor Marussia,43,+1 Lap
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,17,16,Felipe Nasr,nasr,Sauber,43,+1 Lap
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,18,12,Kevin Magnussen,kevin_magnussen,Renault,5,Accident
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,19,20,Marcus Ericsson,ericsson,Sauber,3,Gearbox
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,20,14,Carlos Sainz,sainz,Toro Rosso,1,Puncture
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,21,9,Jenson Button,button,McLaren,1,Collision damage
+2016,13,Belgian Grand Prix,2016-08-28,12:00:00Z,22,15,Pascal Wehrlein,wehrlein,Manor Marussia,0,Collision damage

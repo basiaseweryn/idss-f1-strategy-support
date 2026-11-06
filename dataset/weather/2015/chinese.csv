@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,3,Chinese Grand Prix,2015-04-12,2015-04-12T06:00,GMT,19.0,46,0.0,11.3
+2015,3,Chinese Grand Prix,2015-04-12,2015-04-12T07:00,GMT,19.4,48,0.0,10.6
+2015,3,Chinese Grand Prix,2015-04-12,2015-04-12T08:00,GMT,19.1,49,0.0,10.5
+2015,3,Chinese Grand Prix,2015-04-12,2015-04-12T09:00,GMT,18.2,56,0.0,10.3

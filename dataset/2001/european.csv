@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2001,9,European Grand Prix,2001-06-24,,1,1,Michael Schumacher,Ferrari,67,Finished
+2001,9,European Grand Prix,2001-06-24,,2,3,Juan Pablo Montoya,Williams,67,Finished
+2001,9,European Grand Prix,2001-06-24,,3,5,David Coulthard,McLaren,67,Finished
+2001,9,European Grand Prix,2001-06-24,,4,2,Ralf Schumacher,Williams,67,Finished
+2001,9,European Grand Prix,2001-06-24,,5,4,Rubens Barrichello,Ferrari,67,Finished
+2001,9,European Grand Prix,2001-06-24,,6,6,Mika Häkkinen,McLaren,67,Finished
+2001,9,European Grand Prix,2001-06-24,,7,12,Eddie Irvine,Jaguar,67,Finished
+2001,9,European Grand Prix,2001-06-24,,8,16,Pedro de la Rosa,Jaguar,66,+1 Lap
+2001,9,European Grand Prix,2001-06-24,,9,11,Jacques Villeneuve,BAR,66,+1 Lap
+2001,9,European Grand Prix,2001-06-24,,10,9,Kimi Räikkönen,Sauber,66,+1 Lap
+2001,9,European Grand Prix,2001-06-24,,11,15,Giancarlo Fisichella,Benetton,66,+1 Lap
+2001,9,European Grand Prix,2001-06-24,,12,17,Luciano Burti,Prost,65,+2 Laps
+2001,9,European Grand Prix,2001-06-24,,13,20,Jenson Button,Benetton,65,+2 Laps
+2001,9,European Grand Prix,2001-06-24,,14,21,Fernando Alonso,Minardi,65,+2 Laps

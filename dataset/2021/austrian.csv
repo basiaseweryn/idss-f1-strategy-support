@@ -1,0 +1,19 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,1,1,Max Verstappen,Red Bull,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,2,5,Valtteri Bottas,Mercedes,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,3,2,Lando Norris,McLaren,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,4,4,Lewis Hamilton,Mercedes,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,5,10,Carlos Sainz,Ferrari,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,6,3,Sergio Pérez,Red Bull,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,7,13,Daniel Ricciardo,McLaren,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,8,12,Charles Leclerc,Ferrari,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,9,6,Pierre Gasly,AlphaTauri,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,10,14,Fernando Alonso,Alpine F1 Team,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,11,8,George Russell,Williams,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,12,7,Yuki Tsunoda,AlphaTauri,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,13,9,Lance Stroll,Aston Martin,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,14,15,Antonio Giovinazzi,Alfa Romeo,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,15,16,Kimi Räikkönen,Alfa Romeo,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,16,18,Nicholas Latifi,Williams,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,18,19,Mick Schumacher,Haas F1 Team,69,+2 Laps
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00Z,19,20,Nikita Mazepin,Haas F1 Team,69,+2 Laps

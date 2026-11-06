@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,1,2,Sebastian Vettel,vettel,Ferrari,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,2,1,Kimi Räikkönen,raikkonen,Ferrari,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,3,5,Daniel Ricciardo,ricciardo,Red Bull,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,4,3,Valtteri Bottas,bottas,Mercedes,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,5,4,Max Verstappen,max_verstappen,Red Bull,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,6,6,Carlos Sainz,sainz,Toro Rosso,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,7,13,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,8,8,Romain Grosjean,grosjean,Haas F1 Team,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,9,14,Felipe Massa,massa,Williams,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,10,11,Kevin Magnussen,kevin_magnussen,Haas F1 Team,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,11,16,Jolyon Palmer,jolyon_palmer,Renault,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,12,15,Esteban Ocon,ocon,Force India,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,13,7,Sergio Pérez,perez,Force India,78,Finished
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,14,9,Daniil Kvyat,kvyat,Toro Rosso,71,Collision damage
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,15,17,Lance Stroll,stroll,Williams,71,Brakes
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,16,12,Stoffel Vandoorne,vandoorne,McLaren,66,Accident
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,17,19,Marcus Ericsson,ericsson,Sauber,63,Accident
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,18,20,Jenson Button,button,McLaren,57,Collision damage
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,19,18,Pascal Wehrlein,wehrlein,Sauber,57,Collision
+2017,6,Monaco Grand Prix,2017-05-28,12:00:00Z,20,10,Nico Hülkenberg,hulkenberg,Renault,15,Gearbox

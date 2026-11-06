@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2008,18,Brazilian Grand Prix,2008-11-02,2008-11-02T17:00,GMT,25.0,75,0.2,15.0,300,926.5
+2008,18,Brazilian Grand Prix,2008-11-02,2008-11-02T18:00,GMT,25.7,71,0.1,11.4,281,927.6
+2008,18,Brazilian Grand Prix,2008-11-02,2008-11-02T19:00,GMT,22.6,87,1.5,8.3,268,926.5
+2008,18,Brazilian Grand Prix,2008-11-02,2008-11-02T20:00,GMT,22.2,87,0.7,7.9,267,926.8

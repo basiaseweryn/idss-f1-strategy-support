@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2014,10,German Grand Prix,2014-07-20,2014-07-20T12:00,GMT,26.8,50,0.0,16.3
+2014,10,German Grand Prix,2014-07-20,2014-07-20T13:00,GMT,25.8,53,0.0,12.3
+2014,10,German Grand Prix,2014-07-20,2014-07-20T14:00,GMT,25.0,56,0.0,10.2
+2014,10,German Grand Prix,2014-07-20,2014-07-20T15:00,GMT,24.4,59,0.0,7.7

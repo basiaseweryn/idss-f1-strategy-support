@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2003,10,French Grand Prix,2003-07-06,,1,1,Ralf Schumacher,Williams,70,Finished
+2003,10,French Grand Prix,2003-07-06,,2,2,Juan Pablo Montoya,Williams,70,Finished
+2003,10,French Grand Prix,2003-07-06,,3,3,Michael Schumacher,Ferrari,70,Finished
+2003,10,French Grand Prix,2003-07-06,,4,4,Kimi Räikkönen,McLaren,70,Finished
+2003,10,French Grand Prix,2003-07-06,,5,5,David Coulthard,McLaren,70,Finished
+2003,10,French Grand Prix,2003-07-06,,6,9,Mark Webber,Jaguar,70,Finished
+2003,10,French Grand Prix,2003-07-06,,7,8,Rubens Barrichello,Ferrari,69,+1 Lap
+2003,10,French Grand Prix,2003-07-06,,8,10,Olivier Panis,Toyota,69,+1 Lap
+2003,10,French Grand Prix,2003-07-06,,9,12,Jacques Villeneuve,BAR,69,+1 Lap
+2003,10,French Grand Prix,2003-07-06,,10,11,Antônio Pizzonia,Jaguar,69,+1 Lap
+2003,10,French Grand Prix,2003-07-06,,11,13,Cristiano da Matta,Toyota,69,+1 Lap
+2003,10,French Grand Prix,2003-07-06,,12,16,Heinz-Harald Frentzen,Sauber,68,+2 Laps
+2003,10,French Grand Prix,2003-07-06,,13,15,Nick Heidfeld,Sauber,68,+2 Laps
+2003,10,French Grand Prix,2003-07-06,,14,20,Justin Wilson,Minardi,67,+3 Laps
+2003,10,French Grand Prix,2003-07-06,,15,18,Ralph Firman,Jordan,67,+3 Laps
+2003,10,French Grand Prix,2003-07-06,,16,19,Jos Verstappen,Minardi,66,+4 Laps
+2003,10,French Grand Prix,2003-07-06,,17,6,Jarno Trulli,Renault,45,Engine
+2003,10,French Grand Prix,2003-07-06,,18,7,Fernando Alonso,Renault,43,Engine
+2003,10,French Grand Prix,2003-07-06,,19,17,Giancarlo Fisichella,Jordan,42,Engine
+2003,10,French Grand Prix,2003-07-06,,20,14,Jenson Button,BAR,23,Fuel

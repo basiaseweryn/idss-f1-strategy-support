@@ -1,0 +1,25 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T00:00,Europe/Madrid,9.6,90,0.0,2.6,74,1000.1
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T01:00,Europe/Madrid,8.8,93,0.0,3.1,69,1000.2
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T02:00,Europe/Madrid,8.3,95,0.0,2.5,45,999.7
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T03:00,Europe/Madrid,8.6,94,0.0,3.7,11,999.3
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T04:00,Europe/Madrid,8.8,95,0.0,4.3,360,999.0
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T05:00,Europe/Madrid,8.6,95,0.0,4.8,347,998.8
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T06:00,Europe/Madrid,8.6,96,0.0,3.9,338,998.9
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T07:00,Europe/Madrid,9.1,96,0.0,4.5,331,998.6
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T08:00,Europe/Madrid,11.5,76,0.0,4.1,315,998.8
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T09:00,Europe/Madrid,12.7,68,0.0,3.3,283,998.7
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T10:00,Europe/Madrid,13.9,63,0.0,4.6,225,998.5
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T11:00,Europe/Madrid,14.9,59,0.0,7.4,209,998.6
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T12:00,Europe/Madrid,15.5,59,0.0,9.7,207,997.9
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T13:00,Europe/Madrid,16.5,55,0.0,11.3,202,997.5
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T14:00,Europe/Madrid,16.8,55,0.0,13.7,194,996.8
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T15:00,Europe/Madrid,16.4,58,0.0,17.3,182,996.4
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T16:00,Europe/Madrid,15.7,64,0.0,18.0,178,996.0
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T17:00,Europe/Madrid,15.2,69,0.0,15.5,177,995.6
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T18:00,Europe/Madrid,14.6,74,0.0,12.2,182,995.5
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T19:00,Europe/Madrid,13.8,79,0.0,8.4,190,995.5
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T20:00,Europe/Madrid,12.8,85,0.0,5.2,192,995.6
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T21:00,Europe/Madrid,12.3,88,0.0,2.1,149,996.1
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T22:00,Europe/Madrid,11.8,91,0.0,2.1,59,996.2
+2004,5,Spanish Grand Prix,2004-05-09,2004-05-09T23:00,Europe/Madrid,11.4,92,0.0,5.2,12,996.1

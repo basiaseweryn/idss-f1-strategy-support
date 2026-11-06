@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,1,1,Lewis Hamilton,McLaren,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,2,4,Jenson Button,McLaren,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,3,3,Fernando Alonso,Ferrari,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,4,2,Sebastian Vettel,Red Bull,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,5,7,Mark Webber,Red Bull,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,6,10,Nico Rosberg,Mercedes,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,7,8,Robert Kubica,Renault,70,Finished
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,8,15,Sébastien Buemi,Toro Rosso,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,9,5,Vitantonio Liuzzi,Force India,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,10,9,Adrian Sutil,Force India,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,11,13,Michael Schumacher,Mercedes,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,12,16,Jaime Alguersuari,Toro Rosso,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,13,12,Nico Hülkenberg,Williams,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,14,11,Rubens Barrichello,Williams,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,15,6,Felipe Massa,Ferrari,69,+1 Lap
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,16,19,Heikki Kovalainen,Lotus,68,+2 Laps
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,17,14,Vitaly Petrov,Renault,68,+2 Laps
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,18,24,Karun Chandhok,HRT,66,+4 Laps
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,19,23,Lucas di Grassi,Virgin,65,+5 Laps
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,20,21,Timo Glock,Virgin,55,Mechanical
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,21,20,Jarno Trulli,Lotus,47,Brakes
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,22,17,Pedro de la Rosa,Sauber,31,Engine
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,23,22,Bruno Senna,HRT,14,Hydraulics
+2010,8,Canadian Grand Prix,2010-06-13,16:00:00Z,24,18,Kamui Kobayashi,Sauber,1,Accident

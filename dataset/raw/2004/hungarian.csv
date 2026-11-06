@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2004,13,Hungarian Grand Prix,2004-08-15,,1,1,Michael Schumacher,Ferrari,70,Finished
+2004,13,Hungarian Grand Prix,2004-08-15,,2,2,Rubens Barrichello,Ferrari,70,Finished
+2004,13,Hungarian Grand Prix,2004-08-15,,3,5,Fernando Alonso,Renault,70,Finished
+2004,13,Hungarian Grand Prix,2004-08-15,,4,7,Juan Pablo Montoya,Williams,70,Finished
+2004,13,Hungarian Grand Prix,2004-08-15,,5,4,Jenson Button,BAR,70,Finished
+2004,13,Hungarian Grand Prix,2004-08-15,,6,3,Takuma Sato,BAR,69,+1 Lap
+2004,13,Hungarian Grand Prix,2004-08-15,,7,6,Antônio Pizzonia,Williams,69,+1 Lap
+2004,13,Hungarian Grand Prix,2004-08-15,,8,8,Giancarlo Fisichella,Sauber,69,+1 Lap
+2004,13,Hungarian Grand Prix,2004-08-15,,9,12,David Coulthard,McLaren,69,+1 Lap
+2004,13,Hungarian Grand Prix,2004-08-15,,10,11,Mark Webber,Jaguar,69,+1 Lap
+2004,13,Hungarian Grand Prix,2004-08-15,,11,13,Olivier Panis,Toyota,69,+1 Lap
+2004,13,Hungarian Grand Prix,2004-08-15,,12,16,Nick Heidfeld,Jordan,68,+2 Laps
+2004,13,Hungarian Grand Prix,2004-08-15,,13,14,Christian Klien,Jaguar,68,+2 Laps
+2004,13,Hungarian Grand Prix,2004-08-15,,14,19,Gianmaria Bruni,Minardi,66,+4 Laps
+2004,13,Hungarian Grand Prix,2004-08-15,,15,18,Zsolt Baumgartner,Minardi,65,+5 Laps
+2004,13,Hungarian Grand Prix,2004-08-15,,16,17,Giorgio Pantano,Jordan,48,Gearbox
+2004,13,Hungarian Grand Prix,2004-08-15,,17,9,Jarno Trulli,Renault,41,Engine
+2004,13,Hungarian Grand Prix,2004-08-15,,18,15,Ricardo Zonta,Toyota,31,Electronics
+2004,13,Hungarian Grand Prix,2004-08-15,,19,20,Felipe Massa,Sauber,21,Brakes
+2004,13,Hungarian Grand Prix,2004-08-15,,20,10,Kimi Räikkönen,McLaren,13,Electrical

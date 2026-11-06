@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,1,2,Mark Webber,webber,Red Bull,71,Finished
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,2,1,Sebastian Vettel,vettel,Red Bull,71,Finished
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,3,3,Jenson Button,button,McLaren,71,Finished
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,4,5,Fernando Alonso,alonso,Ferrari,71,Finished
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,5,7,Felipe Massa,massa,Ferrari,71,Finished
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,6,8,Adrian Sutil,sutil,Force India,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,7,6,Nico Rosberg,rosberg,Mercedes,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,8,11,Paul di Resta,resta,Force India,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,9,16,Kamui Kobayashi,kobayashi,Sauber,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,10,15,Vitaly Petrov,petrov,Renault,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,11,13,Jaime Alguersuari,alguersuari,Toro Rosso,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,12,14,Sébastien Buemi,buemi,Toro Rosso,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,13,17,Sergio Pérez,perez,Sauber,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,14,12,Rubens Barrichello,barrichello,Williams,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,15,10,Michael Schumacher,michael_schumacher,Mercedes,70,+1 Lap
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,16,19,Heikki Kovalainen,kovalainen,Lotus,69,+2 Laps
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,17,9,Bruno Senna,bruno_senna,Renault,69,+2 Laps
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,18,20,Jarno Trulli,trulli,Lotus,69,+2 Laps
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,19,23,Jérôme d'Ambrosio,ambrosio,Virgin,68,+3 Laps
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,20,22,Daniel Ricciardo,ricciardo,HRT,68,+3 Laps
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,21,21,Vitantonio Liuzzi,liuzzi,HRT,61,Retired
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,22,4,Lewis Hamilton,hamilton,McLaren,46,Gearbox
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,23,18,Pastor Maldonado,maldonado,Williams,26,Retired
+2011,19,Brazilian Grand Prix,2011-11-27,16:00:00Z,24,24,Timo Glock,glock,Virgin,21,Retired

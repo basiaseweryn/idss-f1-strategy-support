@@ -1,0 +1,20 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,2,1,Nico Rosberg,rosberg,Mercedes,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,3,9,Sebastian Vettel,vettel,Red Bull,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,4,6,Daniel Ricciardo,ricciardo,Red Bull,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,5,8,Jenson Button,button,McLaren,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,6,3,Valtteri Bottas,bottas,Williams,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,7,4,Felipe Massa,massa,Williams,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,8,13,Nico Hülkenberg,hulkenberg,Force India,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,9,20,Jean-Éric Vergne,vergne,Toro Rosso,44,Finished
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,10,11,Sergio Pérez,perez,Force India,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,11,12,Daniil Kvyat,kvyat,Toro Rosso,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,12,10,Kimi Räikkönen,raikkonen,Ferrari,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,13,15,Esteban Gutiérrez,gutierrez,Sauber,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,14,7,Kevin Magnussen,kevin_magnussen,McLaren,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,15,16,Romain Grosjean,grosjean,Lotus F1,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,16,22,Pastor Maldonado,maldonado,Lotus F1,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,17,17,Marcus Ericsson,ericsson,Caterham,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,18,21,Max Chilton,chilton,Marussia,43,+1 Lap
+2014,15,Japanese Grand Prix,2014-10-05,06:00:00Z,19,19,Kamui Kobayashi,kobayashi,Caterham,43,+1 Lap

@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,wind_direction_10m,surface_pressure
+2024,9,Canadian Grand Prix,2024-06-09,2024-06-09T18:00,GMT,16.1,77,2.2,17.9,261,996.2
+2024,9,Canadian Grand Prix,2024-06-09,2024-06-09T19:00,GMT,18.2,66,0.3,25.6,259,995.6
+2024,9,Canadian Grand Prix,2024-06-09,2024-06-09T20:00,GMT,17.6,69,0.1,19.8,254,995.6
+2024,9,Canadian Grand Prix,2024-06-09,2024-06-09T21:00,GMT,18.5,64,0.0,20.2,268,995.1

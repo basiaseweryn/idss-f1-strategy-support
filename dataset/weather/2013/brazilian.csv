@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2013,19,Brazilian Grand Prix,2013-11-24,2013-11-24T16:00,GMT,20.3,92,1.7,12.5
+2013,19,Brazilian Grand Prix,2013-11-24,2013-11-24T17:00,GMT,19.9,92,1.6,14.8
+2013,19,Brazilian Grand Prix,2013-11-24,2013-11-24T18:00,GMT,19.7,91,0.6,15.1
+2013,19,Brazilian Grand Prix,2013-11-24,2013-11-24T19:00,GMT,18.7,95,0.6,15.6

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,1,4,Max Verstappen,max_verstappen,Red Bull,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,2,2,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,3,1,Valtteri Bottas,bottas,Mercedes,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,4,8,Charles Leclerc,leclerc,Ferrari,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,5,9,Alexander Albon,albon,Red Bull,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,6,6,Lance Stroll,stroll,Racing Point,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,7,3,Nico Hülkenberg,hulkenberg,Racing Point,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,8,14,Esteban Ocon,ocon,Renault,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,9,10,Lando Norris,norris,McLaren,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,10,16,Daniil Kvyat,kvyat,AlphaTauri,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,11,7,Pierre Gasly,gasly,AlphaTauri,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,12,11,Sebastian Vettel,vettel,Ferrari,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,13,12,Carlos Sainz,sainz,McLaren,52,Finished
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,14,5,Daniel Ricciardo,ricciardo,Renault,51,+1 Lap
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,15,20,Kimi Räikkönen,raikkonen,Alfa Romeo,51,+1 Lap
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,16,13,Romain Grosjean,grosjean,Haas F1 Team,51,+1 Lap
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,17,19,Antonio Giovinazzi,giovinazzi,Alfa Romeo,51,+1 Lap
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,18,15,George Russell,russell,Williams,51,+1 Lap
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,19,18,Nicholas Latifi,latifi,Williams,51,+1 Lap
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00Z,20,17,Kevin Magnussen,kevin_magnussen,Haas F1 Team,43,Retired

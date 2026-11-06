@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2016,21,Abu Dhabi Grand Prix,2016-11-27,2016-11-27T13:00,GMT,28.8,33,0.0,20.2
+2016,21,Abu Dhabi Grand Prix,2016-11-27,2016-11-27T14:00,GMT,26.9,47,0.0,20.6
+2016,21,Abu Dhabi Grand Prix,2016-11-27,2016-11-27T15:00,GMT,25.7,58,0.0,20.8
+2016,21,Abu Dhabi Grand Prix,2016-11-27,2016-11-27T16:00,GMT,24.9,63,0.0,18.7

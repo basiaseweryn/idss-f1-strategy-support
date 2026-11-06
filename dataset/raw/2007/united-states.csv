@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,1,1,Lewis Hamilton,McLaren,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,2,2,Fernando Alonso,McLaren,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,3,3,Felipe Massa,Ferrari,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,4,4,Kimi Räikkönen,Ferrari,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,5,6,Heikki Kovalainen,Renault,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,6,8,Jarno Trulli,Toyota,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,7,9,Mark Webber,Red Bull,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,8,7,Sebastian Vettel,BMW Sauber,73,Finished
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,9,10,Giancarlo Fisichella,Renault,72,+1 Lap
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,10,17,Alexander Wurz,Williams,72,+1 Lap
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,11,16,Anthony Davidson,Super Aguri,72,+1 Lap
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,12,13,Jenson Button,Honda,72,+1 Lap
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,13,20,Scott Speed,Toro Rosso,71,+2 Laps
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,14,21,Adrian Sutil,Spyker,71,+2 Laps
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,15,22,Christijan Albers,Spyker,70,+3 Laps
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,16,14,Nico Rosberg,Williams,68,Engine
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,17,19,Vitantonio Liuzzi,Toro Rosso,68,Water pressure
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,18,5,Nick Heidfeld,BMW Sauber,56,Transmission
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,19,18,Takuma Sato,Super Aguri,13,Spun off
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,20,11,David Coulthard,Red Bull,0,Collision
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,21,15,Rubens Barrichello,Honda,0,Collision
+2007,7,United States Grand Prix,2007-06-17,17:00:00Z,22,12,Ralf Schumacher,Toyota,0,Collision

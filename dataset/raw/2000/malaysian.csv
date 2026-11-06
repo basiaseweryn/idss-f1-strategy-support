@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,17,Malaysian Grand Prix,2000-10-22,,1,1,Michael Schumacher,Ferrari,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,2,3,David Coulthard,McLaren,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,3,4,Rubens Barrichello,Ferrari,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,4,2,Mika Häkkinen,McLaren,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,5,6,Jacques Villeneuve,BAR,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,6,7,Eddie Irvine,Jaguar,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,7,5,Alexander Wurz,Benetton,56,Finished
+2000,17,Malaysian Grand Prix,2000-10-22,,8,17,Mika Salo,Sauber,55,+1 Lap
+2000,17,Malaysian Grand Prix,2000-10-22,,9,13,Giancarlo Fisichella,Benetton,55,+1 Lap
+2000,17,Malaysian Grand Prix,2000-10-22,,10,15,Jos Verstappen,Arrows,55,+1 Lap
+2000,17,Malaysian Grand Prix,2000-10-22,,11,18,Jean Alesi,Prost,55,+1 Lap
+2000,17,Malaysian Grand Prix,2000-10-22,,12,9,Jarno Trulli,Jordan,55,+1 Lap
+2000,17,Malaysian Grand Prix,2000-10-22,,13,22,Gastón Mazzacane,Minardi,50,Engine
+2000,17,Malaysian Grand Prix,2000-10-22,,14,12,Johnny Herbert,Jaguar,48,Suspension
+2000,17,Malaysian Grand Prix,2000-10-22,,15,11,Ricardo Zonta,BAR,46,Engine
+2000,17,Malaysian Grand Prix,2000-10-22,,16,8,Ralf Schumacher,Williams,43,Engine
+2000,17,Malaysian Grand Prix,2000-10-22,,17,21,Marc Gené,Minardi,36,Wheel
+2000,17,Malaysian Grand Prix,2000-10-22,,18,16,Jenson Button,Williams,18,Engine
+2000,17,Malaysian Grand Prix,2000-10-22,,19,10,Heinz-Harald Frentzen,Jordan,7,Electrical
+2000,17,Malaysian Grand Prix,2000-10-22,,20,14,Pedro de la Rosa,Arrows,0,Collision
+2000,17,Malaysian Grand Prix,2000-10-22,,21,19,Nick Heidfeld,Prost,0,Collision
+2000,17,Malaysian Grand Prix,2000-10-22,,22,20,Pedro Diniz,Sauber,0,Collision

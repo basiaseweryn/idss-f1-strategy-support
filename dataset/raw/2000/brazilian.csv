@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,2,Brazilian Grand Prix,2000-03-26,,1,3,Michael Schumacher,Ferrari,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,2,5,Giancarlo Fisichella,Benetton,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,3,7,Heinz-Harald Frentzen,Jordan,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,4,12,Jarno Trulli,Jordan,71,Finished
+2000,2,Brazilian Grand Prix,2000-03-26,,5,11,Ralf Schumacher,Williams,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,6,9,Jenson Button,Williams,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,7,14,Jos Verstappen,Arrows,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,8,16,Pedro de la Rosa,Arrows,70,+1 Lap
+2000,2,Brazilian Grand Prix,2000-03-26,,9,8,Ricardo Zonta,BAR,69,+2 Laps
+2000,2,Brazilian Grand Prix,2000-03-26,,10,20,Gastón Mazzacane,Minardi,69,+2 Laps
+2000,2,Brazilian Grand Prix,2000-03-26,,11,2,David Coulthard,McLaren,71,Disqualified
+2000,2,Brazilian Grand Prix,2000-03-26,,12,17,Johnny Herbert,Jaguar,51,Gearbox
+2000,2,Brazilian Grand Prix,2000-03-26,,13,18,Marc Gené,Minardi,31,Engine
+2000,2,Brazilian Grand Prix,2000-03-26,,14,1,Mika Häkkinen,McLaren,30,Oil pressure
+2000,2,Brazilian Grand Prix,2000-03-26,,15,4,Rubens Barrichello,Ferrari,27,Hydraulics
+2000,2,Brazilian Grand Prix,2000-03-26,,16,6,Eddie Irvine,Jaguar,20,Spun off
+2000,2,Brazilian Grand Prix,2000-03-26,,17,10,Jacques Villeneuve,BAR,16,Gearbox
+2000,2,Brazilian Grand Prix,2000-03-26,,18,15,Jean Alesi,Prost,11,Electrical
+2000,2,Brazilian Grand Prix,2000-03-26,,19,19,Nick Heidfeld,Prost,9,Engine
+2000,2,Brazilian Grand Prix,2000-03-26,,20,13,Alexander Wurz,Benetton,6,Engine
+2000,2,Brazilian Grand Prix,2000-03-26,,21,0,Pedro Diniz,Sauber,0,Safety concerns
+2000,2,Brazilian Grand Prix,2000-03-26,,22,0,Mika Salo,Sauber,0,Safety concerns

@@ -1,0 +1,15 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,1,1,Felipe Massa,Ferrari,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,2,4,Lewis Hamilton,McLaren,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,3,2,Fernando Alonso,McLaren,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,4,5,Robert Kubica,BMW Sauber,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,5,9,David Coulthard,Red Bull,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,6,11,Nico Rosberg,Williams,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,7,8,Heikki Kovalainen,Renault,65,Finished
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,8,13,Takuma Sato,Super Aguri,64,+1 Lap
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,9,10,Giancarlo Fisichella,Renault,64,+1 Lap
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,10,12,Rubens Barrichello,Honda,64,+1 Lap
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,11,15,Anthony Davidson,Super Aguri,64,+1 Lap
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,12,14,Jenson Button,Honda,64,+1 Lap
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,13,20,Adrian Sutil,Spyker,63,+2 Laps
+2007,4,Spanish Grand Prix,2007-05-13,12:00:00Z,14,21,Christijan Albers,Spyker,63,+2 Laps

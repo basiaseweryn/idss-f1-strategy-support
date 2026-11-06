@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2004,6,Monaco Grand Prix,2004-05-23,,1,1,Jarno Trulli,Renault,77,Finished
+2004,6,Monaco Grand Prix,2004-05-23,,2,2,Jenson Button,BAR,77,Finished
+2004,6,Monaco Grand Prix,2004-05-23,,3,6,Rubens Barrichello,Ferrari,77,Finished
+2004,6,Monaco Grand Prix,2004-05-23,,4,9,Juan Pablo Montoya,Williams,76,+1 Lap
+2004,6,Monaco Grand Prix,2004-05-23,,5,16,Felipe Massa,Sauber,76,+1 Lap
+2004,6,Monaco Grand Prix,2004-05-23,,6,15,Cristiano da Matta,Toyota,76,+1 Lap
+2004,6,Monaco Grand Prix,2004-05-23,,7,17,Nick Heidfeld,Jordan,75,+2 Laps
+2004,6,Monaco Grand Prix,2004-05-23,,8,13,Olivier Panis,Toyota,74,+3 Laps
+2004,6,Monaco Grand Prix,2004-05-23,,9,19,Zsolt Baumgartner,Minardi,71,+6 Laps
+2004,6,Monaco Grand Prix,2004-05-23,,10,12,Ralf Schumacher,Williams,69,Gearbox
+2004,6,Monaco Grand Prix,2004-05-23,,11,4,Michael Schumacher,Ferrari,45,Collision
+2004,6,Monaco Grand Prix,2004-05-23,,12,3,Fernando Alonso,Renault,41,Accident
+2004,6,Monaco Grand Prix,2004-05-23,,13,5,Kimi Räikkönen,McLaren,27,Pneumatics
+2004,6,Monaco Grand Prix,2004-05-23,,14,20,Gianmaria Bruni,Minardi,15,Gearbox
+2004,6,Monaco Grand Prix,2004-05-23,,15,18,Giorgio Pantano,Jordan,12,Transmission
+2004,6,Monaco Grand Prix,2004-05-23,,16,11,Mark Webber,Jaguar,11,Gearbox
+2004,6,Monaco Grand Prix,2004-05-23,,17,7,Takuma Sato,BAR,2,Engine
+2004,6,Monaco Grand Prix,2004-05-23,,18,8,David Coulthard,McLaren,2,Collision
+2004,6,Monaco Grand Prix,2004-05-23,,19,10,Giancarlo Fisichella,Sauber,2,Collision
+2004,6,Monaco Grand Prix,2004-05-23,,20,14,Christian Klien,Jaguar,0,Accident

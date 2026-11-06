@@ -1,0 +1,13 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,1,1,Max Verstappen,Red Bull,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,2,3,Lewis Hamilton,Mercedes,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,3,4,Fernando Alonso,Aston Martin,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,4,6,Lance Stroll,Aston Martin,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,5,20,Sergio Pérez,Red Bull,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,6,13,Lando Norris,McLaren,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,7,10,Nico Hülkenberg,Haas F1 Team,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,8,16,Oscar Piastri,McLaren,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,9,17,Guanyu Zhou,Alfa Romeo,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,10,12,Yuki Tsunoda,AlphaTauri,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,11,19,Valtteri Bottas,Alfa Romeo,58,Finished
+2023,3,Australian Grand Prix,2023-04-02,05:00:00Z,12,5,Carlos Sainz,Ferrari,58,Finished

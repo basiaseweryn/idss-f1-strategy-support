@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2000,8,Canadian Grand Prix,2000-06-18,,1,1,Michael Schumacher,Ferrari,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,2,3,Rubens Barrichello,Ferrari,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,3,10,Giancarlo Fisichella,Benetton,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,4,4,Mika Häkkinen,McLaren,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,5,13,Jos Verstappen,Arrows,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,6,7,Jarno Trulli,Jordan,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,7,2,David Coulthard,McLaren,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,8,8,Ricardo Zonta,BAR,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,9,14,Alexander Wurz,Benetton,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,10,19,Pedro Diniz,Sauber,69,Finished
+2000,8,Canadian Grand Prix,2000-06-18,,11,18,Jenson Button,Williams,68,+1 Lap
+2000,8,Canadian Grand Prix,2000-06-18,,12,22,Gastón Mazzacane,Minardi,68,+1 Lap
+2000,8,Canadian Grand Prix,2000-06-18,,13,16,Eddie Irvine,Jaguar,66,+3 Laps
+2000,8,Canadian Grand Prix,2000-06-18,,14,12,Ralf Schumacher,Williams,64,Collision
+2000,8,Canadian Grand Prix,2000-06-18,,15,6,Jacques Villeneuve,BAR,64,Collision
+2000,8,Canadian Grand Prix,2000-06-18,,16,20,Marc Gené,Minardi,64,Spun off
+2000,8,Canadian Grand Prix,2000-06-18,,17,9,Pedro de la Rosa,Arrows,48,Collision
+2000,8,Canadian Grand Prix,2000-06-18,,18,15,Mika Salo,Sauber,42,Electrical
+2000,8,Canadian Grand Prix,2000-06-18,,19,17,Jean Alesi,Prost,38,Electrical
+2000,8,Canadian Grand Prix,2000-06-18,,20,21,Nick Heidfeld,Prost,34,Engine
+2000,8,Canadian Grand Prix,2000-06-18,,21,5,Heinz-Harald Frentzen,Jordan,32,Brakes
+2000,8,Canadian Grand Prix,2000-06-18,,22,11,Johnny Herbert,Jaguar,14,Gearbox

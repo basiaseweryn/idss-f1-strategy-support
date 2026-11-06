@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,1,2,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,2,3,Lando Norris,norris,McLaren,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,3,9,Sergio Pérez,perez,Red Bull,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,4,1,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,5,4,Oscar Piastri,piastri,McLaren,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,6,18,George Russell,russell,Mercedes,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,7,6,Charles Leclerc,leclerc,Ferrari,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,8,11,Carlos Sainz,sainz,Ferrari,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,9,8,Fernando Alonso,alonso,Aston Martin,70,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,10,14,Lance Stroll,stroll,Aston Martin,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,11,16,Alexander Albon,albon,Williams,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,12,7,Valtteri Bottas,bottas,Alfa Romeo,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,13,13,Daniel Ricciardo,ricciardo,AlphaTauri,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,14,10,Nico Hülkenberg,hulkenberg,Haas F1 Team,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,15,17,Yuki Tsunoda,tsunoda,AlphaTauri,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,16,5,Guanyu Zhou,zhou,Alfa Romeo,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,17,19,Kevin Magnussen,kevin_magnussen,Haas F1 Team,69,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,18,20,Logan Sargeant,sargeant,Williams,67,Retired
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,19,12,Esteban Ocon,ocon,Alpine F1 Team,2,Retired
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00Z,20,15,Pierre Gasly,gasly,Alpine F1 Team,1,Retired

@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,2,2,Valtteri Bottas,bottas,Mercedes,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,3,4,Alexander Albon,albon,Red Bull,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,4,8,Daniel Ricciardo,ricciardo,Renault,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,5,7,Sergio Pérez,perez,Racing Point,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,6,11,Lando Norris,norris,McLaren,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,7,12,Daniil Kvyat,kvyat,AlphaTauri,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,8,5,Charles Leclerc,leclerc,Ferrari,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,9,13,Kimi Räikkönen,raikkonen,Alfa Romeo,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,10,14,Sebastian Vettel,vettel,Ferrari,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,11,18,George Russell,russell,Williams,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,12,15,Romain Grosjean,grosjean,Haas F1 Team,59,Finished
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,13,6,Lance Stroll,stroll,Racing Point,42,Puncture
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,14,10,Esteban Ocon,ocon,Renault,7,Brakes
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,15,19,Nicholas Latifi,latifi,Williams,6,Collision
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,16,20,Kevin Magnussen,kevin_magnussen,Haas F1 Team,5,Collision
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,17,17,Antonio Giovinazzi,giovinazzi,Alfa Romeo,5,Collision
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,18,9,Carlos Sainz,sainz,McLaren,5,Collision
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,19,3,Max Verstappen,max_verstappen,Red Bull,0,Collision
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00Z,20,16,Pierre Gasly,gasly,AlphaTauri,0,Collision

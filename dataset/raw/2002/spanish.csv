@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2002,5,Spanish Grand Prix,2002-04-28,,1,1,Michael Schumacher,Ferrari,65,Finished
+2002,5,Spanish Grand Prix,2002-04-28,,2,4,Juan Pablo Montoya,Williams,65,Finished
+2002,5,Spanish Grand Prix,2002-04-28,,3,7,David Coulthard,McLaren,65,Finished
+2002,5,Spanish Grand Prix,2002-04-28,,4,8,Nick Heidfeld,Sauber,65,Finished
+2002,5,Spanish Grand Prix,2002-04-28,,5,11,Felipe Massa,Sauber,65,Finished
+2002,5,Spanish Grand Prix,2002-04-28,,6,10,Heinz-Harald Frentzen,Arrows,65,Finished
+2002,5,Spanish Grand Prix,2002-04-28,,7,15,Jacques Villeneuve,BAR,64,+1 Lap
+2002,5,Spanish Grand Prix,2002-04-28,,8,19,Allan McNish,Toyota,64,+1 Lap
+2002,5,Spanish Grand Prix,2002-04-28,,9,17,Mika Salo,Toyota,64,+1 Lap
+2002,5,Spanish Grand Prix,2002-04-28,,10,9,Jarno Trulli,Renault,63,Engine
+2002,5,Spanish Grand Prix,2002-04-28,,11,3,Ralf Schumacher,Williams,63,Engine
+2002,5,Spanish Grand Prix,2002-04-28,,12,6,Jenson Button,Renault,60,Hydraulics
+2002,5,Spanish Grand Prix,2002-04-28,,13,13,Olivier Panis,BAR,43,Exhaust
+2002,5,Spanish Grand Prix,2002-04-28,,14,22,Eddie Irvine,Jaguar,41,Hydraulics
+2002,5,Spanish Grand Prix,2002-04-28,,15,14,Enrique Bernoldi,Arrows,40,Hydraulics
+2002,5,Spanish Grand Prix,2002-04-28,,16,18,Takuma Sato,Jordan,10,Spun off
+2002,5,Spanish Grand Prix,2002-04-28,,17,12,Giancarlo Fisichella,Jordan,5,Hydraulics
+2002,5,Spanish Grand Prix,2002-04-28,,18,5,Kimi Räikkönen,McLaren,4,Rear wing
+2002,5,Spanish Grand Prix,2002-04-28,,19,16,Pedro de la Rosa,Jaguar,2,Spun off
+2002,5,Spanish Grand Prix,2002-04-28,,20,2,Rubens Barrichello,Ferrari,0,Gearbox
+2002,5,Spanish Grand Prix,2002-04-28,,21,20,Mark Webber,Minardi,0,Safety
+2002,5,Spanish Grand Prix,2002-04-28,,22,21,Alex Yoong,Minardi,0,Safety

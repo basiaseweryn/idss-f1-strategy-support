@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2015,7,Canadian Grand Prix,2015-06-07,2015-06-07T18:00,GMT,20.6,39,0.0,15.6
+2015,7,Canadian Grand Prix,2015-06-07,2015-06-07T19:00,GMT,20.6,38,0.0,16.1
+2015,7,Canadian Grand Prix,2015-06-07,2015-06-07T20:00,GMT,20.6,38,0.0,16.1
+2015,7,Canadian Grand Prix,2015-06-07,2015-06-07T21:00,GMT,20.3,40,0.0,15.6

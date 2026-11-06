@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,1,1,Charles Leclerc,leclerc,Ferrari,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,2,3,Valtteri Bottas,bottas,Mercedes,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,3,2,Lewis Hamilton,hamilton,Mercedes,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,4,5,Daniel Ricciardo,ricciardo,Renault,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,5,6,Nico Hülkenberg,hulkenberg,Renault,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,6,8,Alexander Albon,albon,Red Bull,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,7,18,Sergio Pérez,perez,Racing Point,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,8,19,Max Verstappen,max_verstappen,Red Bull,53,Finished
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,9,10,Antonio Giovinazzi,giovinazzi,Alfa Romeo,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,10,16,Lando Norris,norris,McLaren,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,11,17,Pierre Gasly,gasly,Toro Rosso,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,12,9,Lance Stroll,stroll,Racing Point,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,13,4,Sebastian Vettel,vettel,Ferrari,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,14,14,George Russell,russell,Williams,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,15,0,Kimi Räikkönen,raikkonen,Alfa Romeo,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,16,13,Romain Grosjean,grosjean,Haas F1 Team,52,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,17,15,Robert Kubica,kubica,Williams,51,+2 Laps
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,18,11,Kevin Magnussen,kevin_magnussen,Haas F1 Team,43,Hydraulics
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,19,12,Daniil Kvyat,kvyat,Toro Rosso,29,Engine
+2019,14,Italian Grand Prix,2019-09-08,13:10:00Z,20,7,Carlos Sainz,sainz,McLaren,27,Wheel

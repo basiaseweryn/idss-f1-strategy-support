@@ -1,0 +1,16 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,1,3,Fernando Alonso,Ferrari,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,2,2,Felipe Massa,Ferrari,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,3,4,Lewis Hamilton,McLaren,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,4,1,Sebastian Vettel,Red Bull,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,5,5,Nico Rosberg,Mercedes,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,6,7,Michael Schumacher,Mercedes,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,7,8,Jenson Button,McLaren,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,8,6,Mark Webber,Red Bull,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,9,12,Vitantonio Liuzzi,Force India,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,10,11,Rubens Barrichello,Williams,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,11,9,Robert Kubica,Renault,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,12,10,Adrian Sutil,Force India,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,13,18,Jaime Alguersuari,Toro Rosso,49,Finished
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,14,13,Nico Hülkenberg,Williams,48,+1 Lap
+2010,1,Bahrain Grand Prix,2010-03-14,12:00:00Z,15,21,Heikki Kovalainen,Lotus,47,+2 Laps

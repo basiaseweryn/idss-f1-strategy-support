@@ -1,0 +1,26 @@
+season,round,race_name,driver_id,stop,lap,time,duration
+2022,12,French Grand Prix,kevin_magnussen,1,8,15:17:07,36.779
+2022,12,French Grand Prix,mick_schumacher,1,9,15:18:50,36.704
+2022,12,French Grand Prix,zhou,1,9,15:18:55,36.444
+2022,12,French Grand Prix,tsunoda,1,11,15:22:23,37.648
+2022,12,French Grand Prix,max_verstappen,1,16,15:29:58,35.266
+2022,12,French Grand Prix,hamilton,1,18,15:33:29,37.189
+2022,12,French Grand Prix,perez,1,18,15:33:34,38.061
+2022,12,French Grand Prix,russell,1,18,15:33:35,38.277
+2022,12,French Grand Prix,alonso,1,18,15:33:47,36.524
+2022,12,French Grand Prix,norris,1,18,15:33:55,37.539
+2022,12,French Grand Prix,ocon,1,18,15:34:00,44.747
+2022,12,French Grand Prix,sainz,1,18,15:34:02,41.458
+2022,12,French Grand Prix,ricciardo,1,18,15:34:05,36.264
+2022,12,French Grand Prix,stroll,1,18,15:34:07,39.844
+2022,12,French Grand Prix,albon,1,18,15:34:13,37.380
+2022,12,French Grand Prix,gasly,1,18,15:34:17,35.969
+2022,12,French Grand Prix,bottas,1,18,15:34:25,37.855
+2022,12,French Grand Prix,kevin_magnussen,2,18,15:34:37,36.403
+2022,12,French Grand Prix,mick_schumacher,2,18,15:34:48,37.003
+2022,12,French Grand Prix,vettel,1,19,15:36:34,36.671
+2022,12,French Grand Prix,latifi,1,19,15:36:38,37.497
+2022,12,French Grand Prix,zhou,2,22,15:42:44,50.790
+2022,12,French Grand Prix,bottas,2,36,16:05:53,36.520
+2022,12,French Grand Prix,latifi,2,38,16:09:37,36.942
+2022,12,French Grand Prix,sainz,2,42,16:15:12,42.292

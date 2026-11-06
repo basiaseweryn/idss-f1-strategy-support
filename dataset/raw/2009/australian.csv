@@ -1,0 +1,21 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,1,1,Jenson Button,Brawn,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,2,2,Rubens Barrichello,Brawn,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,3,20,Jarno Trulli,Toyota,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,4,19,Timo Glock,Toyota,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,5,10,Fernando Alonso,Renault,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,6,5,Nico Rosberg,Williams,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,7,13,Sébastien Buemi,Toro Rosso,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,8,17,Sébastien Bourdais,Toro Rosso,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,9,16,Adrian Sutil,Force India,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,10,9,Nick Heidfeld,BMW Sauber,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,11,15,Giancarlo Fisichella,Force India,58,Finished
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,12,8,Mark Webber,Red Bull,57,+1 Lap
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,13,3,Sebastian Vettel,Red Bull,56,Collision
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,14,4,Robert Kubica,BMW Sauber,55,Collision
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,15,7,Kimi Räikkönen,Ferrari,55,Differential
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,16,6,Felipe Massa,Ferrari,45,Suspension
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,17,14,Nelson Piquet Jr.,Renault,24,Spun off
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,18,11,Kazuki Nakajima,Williams,17,Accident
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,19,12,Heikki Kovalainen,McLaren,0,Collision
+2009,1,Australian Grand Prix,2009-03-29,06:00:00Z,20,18,Lewis Hamilton,McLaren,58,Disqualified

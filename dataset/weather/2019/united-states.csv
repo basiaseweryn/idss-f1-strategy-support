@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2019,19,United States Grand Prix,2019-11-03,2019-11-03T19:00,GMT,19.2,34,0.0,16.2
+2019,19,United States Grand Prix,2019-11-03,2019-11-03T20:00,GMT,19.7,33,0.0,17.9
+2019,19,United States Grand Prix,2019-11-03,2019-11-03T21:00,GMT,19.8,36,0.0,17.3
+2019,19,United States Grand Prix,2019-11-03,2019-11-03T22:00,GMT,19.7,45,0.0,17.7

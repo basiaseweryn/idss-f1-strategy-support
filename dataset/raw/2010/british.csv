@@ -1,0 +1,25 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,1,2,Mark Webber,Red Bull,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,2,4,Lewis Hamilton,McLaren,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,3,5,Nico Rosberg,Mercedes,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,4,14,Jenson Button,McLaren,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,5,8,Rubens Barrichello,Williams,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,6,12,Kamui Kobayashi,Sauber,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,7,1,Sebastian Vettel,Red Bull,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,8,11,Adrian Sutil,Force India,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,9,10,Michael Schumacher,Mercedes,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,10,13,Nico Hülkenberg,Williams,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,11,20,Vitantonio Liuzzi,Force India,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,12,16,Sébastien Buemi,Toro Rosso,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,13,15,Vitaly Petrov,Renault,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,14,3,Fernando Alonso,Ferrari,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,15,7,Felipe Massa,Ferrari,52,Finished
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,16,21,Jarno Trulli,Lotus,51,+1 Lap
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,17,18,Heikki Kovalainen,Lotus,51,+1 Lap
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,18,19,Timo Glock,Virgin,50,+2 Laps
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,19,23,Karun Chandhok,HRT,50,+2 Laps
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,20,24,Sakon Yamamoto,HRT,50,+2 Laps
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,21,17,Jaime Alguersuari,Toro Rosso,44,Brakes
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,22,9,Pedro de la Rosa,Sauber,29,Collision
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,23,6,Robert Kubica,Renault,19,Driveshaft
+2010,10,British Grand Prix,2010-07-11,12:00:00Z,24,22,Lucas di Grassi,Virgin,9,Hydraulics

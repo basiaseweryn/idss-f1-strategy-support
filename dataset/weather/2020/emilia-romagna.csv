@@ -1,0 +1,5 @@
+season,round,race_name,race_date,observed_at,timezone,temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m
+2020,13,Emilia Romagna Grand Prix,2020-11-01,2020-11-01T12:00,GMT,17.8,67,0.0,5.6
+2020,13,Emilia Romagna Grand Prix,2020-11-01,2020-11-01T13:00,GMT,17.5,71,0.0,4.9
+2020,13,Emilia Romagna Grand Prix,2020-11-01,2020-11-01T14:00,GMT,17.4,72,0.0,0.8
+2020,13,Emilia Romagna Grand Prix,2020-11-01,2020-11-01T15:00,GMT,16.9,85,0.0,1.6

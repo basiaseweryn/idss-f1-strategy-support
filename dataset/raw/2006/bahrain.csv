@@ -1,0 +1,23 @@
+season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,1,4,Fernando Alonso,Renault,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,2,1,Michael Schumacher,Ferrari,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,3,22,Kimi Räikkönen,McLaren,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,4,3,Jenson Button,Honda,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,5,5,Juan Pablo Montoya,McLaren,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,6,7,Mark Webber,Williams,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,7,12,Nico Rosberg,Williams,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,8,8,Christian Klien,Red Bull,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,9,2,Felipe Massa,Ferrari,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,10,13,David Coulthard,Red Bull,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,11,15,Vitantonio Liuzzi,Toro Rosso,57,Finished
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,12,10,Nick Heidfeld,BMW Sauber,56,+1 Lap
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,13,16,Scott Speed,Toro Rosso,56,+1 Lap
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,14,17,Ralf Schumacher,Toyota,56,+1 Lap
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,15,6,Rubens Barrichello,Honda,56,+1 Lap
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,16,14,Jarno Trulli,Toyota,56,+1 Lap
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,17,19,Tiago Monteiro,MF1,55,+2 Laps
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,18,20,Takuma Sato,Super Aguri,53,+4 Laps
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,19,21,Yuji Ide,Super Aguri,35,Mechanical
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,20,11,Jacques Villeneuve,BMW Sauber,29,Engine
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,21,9,Giancarlo Fisichella,Renault,21,Hydraulics
+2006,1,Bahrain Grand Prix,2006-03-12,14:30:00Z,22,18,Christijan Albers,MF1,0,Driveshaft
