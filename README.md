@@ -75,7 +75,31 @@ These numbers should be re-measured once the full re-download finishes.
 
 ### Charts
 
-`modeling/plots.py` saves six PNGs to `figures/`: walk-forward error, predicted vs actual, feature importance, places gained by number of stops, places gained by first-stop timing, and dry vs wet races. Regenerate them after the download completes.
+`modeling/plots.py` saves six PNGs to `figures/`. The ones below cover seasons 2011–2022 only (2023–2025 are still downloading), so regenerate them after the download completes. On this data the forest averages 2.51 places of error against 2.94 for the baseline.
+
+**Walk-forward error.** The forest beats the "always predict the average" baseline in every test season.
+
+![Walk-forward error](figures/walk_forward_error.png)
+
+**Predicted vs actual.** Points on the dashed line would be perfect predictions. The model captures the trend but not the extremes.
+
+![Predicted vs actual](figures/predicted_vs_actual.png)
+
+**Feature importance.** Grid position dominates. Weather and stop timing follow; the number of stops matters least.
+
+![Feature importance](figures/feature_importance.png)
+
+**Places gained by number of stops.**
+
+![Places gained by number of stops](figures/gain_by_stops.png)
+
+**Places gained by timing of the first stop.** Association only: late first stops are rare and often belong to drivers who started far back.
+
+![Places gained by first-stop timing](figures/gain_by_stop_timing.png)
+
+**Dry vs wet races.** Wet races (rain in the race window) have slightly more stops and more places gained on average.
+
+![Dry vs wet races](figures/weather_effect.png)
 
 ## Limitations (say these when presenting)
 
@@ -103,7 +127,7 @@ Status at the time of writing; tick items off as they are finished.
 - [ ] Compare against a simple baseline that uses grid position only, to show what pit stops and weather add.
 
 **Presentation**
-- [ ] Regenerate the charts in `figures/` on the final data.
+- [ ] Regenerate the charts in `figures/` on the final data (current ones cover 2011–2022) and update the numbers in the Charts section.
 - [ ] Run the notebook top to bottom in a fresh kernel (select `.venv-1`) to confirm it works end to end.
 - [ ] Agree on how to explain the "explains, does not forecast" limitation.
 

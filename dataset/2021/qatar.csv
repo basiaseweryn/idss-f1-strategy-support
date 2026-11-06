@@ -1,19 +1,19 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,1,1,Lewis Hamilton,Mercedes,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,2,7,Max Verstappen,Red Bull,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,3,3,Fernando Alonso,Alpine F1 Team,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,4,11,Sergio Pérez,Red Bull,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,5,9,Esteban Ocon,Alpine F1 Team,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,6,12,Lance Stroll,Aston Martin,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,7,5,Carlos Sainz,Ferrari,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,8,13,Charles Leclerc,Ferrari,57,Finished
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,9,4,Lando Norris,McLaren,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,10,10,Sebastian Vettel,Aston Martin,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,11,2,Pierre Gasly,AlphaTauri,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,12,14,Daniel Ricciardo,McLaren,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,13,8,Yuki Tsunoda,AlphaTauri,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,14,16,Kimi Räikkönen,Alfa Romeo,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,15,18,Antonio Giovinazzi,Alfa Romeo,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,16,19,Mick Schumacher,Haas F1 Team,56,+1 Lap
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,17,15,George Russell,Williams,55,+2 Laps
-2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,18,20,Nikita Mazepin,Haas F1 Team,55,+2 Laps
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,2,7,Max Verstappen,max_verstappen,Red Bull,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,3,3,Fernando Alonso,alonso,Alpine F1 Team,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,4,11,Sergio Pérez,perez,Red Bull,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,5,9,Esteban Ocon,ocon,Alpine F1 Team,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,6,12,Lance Stroll,stroll,Aston Martin,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,7,5,Carlos Sainz,sainz,Ferrari,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,8,13,Charles Leclerc,leclerc,Ferrari,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,9,4,Lando Norris,norris,McLaren,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,10,10,Sebastian Vettel,vettel,Aston Martin,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,11,2,Pierre Gasly,gasly,AlphaTauri,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,12,14,Daniel Ricciardo,ricciardo,McLaren,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,13,8,Yuki Tsunoda,tsunoda,AlphaTauri,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,14,16,Kimi Räikkönen,raikkonen,Alfa Romeo,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,15,18,Antonio Giovinazzi,giovinazzi,Alfa Romeo,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,16,19,Mick Schumacher,mick_schumacher,Haas F1 Team,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,17,15,George Russell,russell,Williams,55,+2 Laps
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00Z,18,20,Nikita Mazepin,mazepin,Haas F1 Team,55,+2 Laps

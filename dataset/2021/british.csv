@@ -1,19 +1,19 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,1,2,Lewis Hamilton,Mercedes,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,2,4,Charles Leclerc,Ferrari,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,3,3,Valtteri Bottas,Mercedes,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,4,5,Lando Norris,McLaren,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,5,6,Daniel Ricciardo,McLaren,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,6,10,Carlos Sainz,Ferrari,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,7,7,Fernando Alonso,Alpine F1 Team,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,8,14,Lance Stroll,Aston Martin,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,9,9,Esteban Ocon,Alpine F1 Team,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,10,16,Yuki Tsunoda,AlphaTauri,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,11,11,Pierre Gasly,AlphaTauri,52,Finished
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,12,12,George Russell,Williams,51,+1 Lap
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,13,15,Antonio Giovinazzi,Alfa Romeo,51,+1 Lap
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,14,17,Nicholas Latifi,Williams,51,+1 Lap
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,15,13,Kimi Räikkönen,Alfa Romeo,51,+1 Lap
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,16,0,Sergio Pérez,Red Bull,51,+1 Lap
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,17,19,Nikita Mazepin,Haas F1 Team,51,+1 Lap
-2021,10,British Grand Prix,2021-07-18,14:00:00Z,18,18,Mick Schumacher,Haas F1 Team,51,+1 Lap
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,1,2,Lewis Hamilton,hamilton,Mercedes,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,2,4,Charles Leclerc,leclerc,Ferrari,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,3,3,Valtteri Bottas,bottas,Mercedes,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,4,5,Lando Norris,norris,McLaren,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,5,6,Daniel Ricciardo,ricciardo,McLaren,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,6,10,Carlos Sainz,sainz,Ferrari,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,7,7,Fernando Alonso,alonso,Alpine F1 Team,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,8,14,Lance Stroll,stroll,Aston Martin,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,9,9,Esteban Ocon,ocon,Alpine F1 Team,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,10,16,Yuki Tsunoda,tsunoda,AlphaTauri,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,11,11,Pierre Gasly,gasly,AlphaTauri,52,Finished
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,12,12,George Russell,russell,Williams,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,13,15,Antonio Giovinazzi,giovinazzi,Alfa Romeo,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,14,17,Nicholas Latifi,latifi,Williams,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,15,13,Kimi Räikkönen,raikkonen,Alfa Romeo,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,16,0,Sergio Pérez,perez,Red Bull,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,17,19,Nikita Mazepin,mazepin,Haas F1 Team,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,14:00:00Z,18,18,Mick Schumacher,mick_schumacher,Haas F1 Team,51,+1 Lap

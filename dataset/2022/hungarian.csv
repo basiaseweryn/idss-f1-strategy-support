@@ -1,20 +1,20 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,1,10,Max Verstappen,Red Bull,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,2,7,Lewis Hamilton,Mercedes,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,3,1,George Russell,Mercedes,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,4,2,Carlos Sainz,Ferrari,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,5,11,Sergio Pérez,Red Bull,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,6,3,Charles Leclerc,Ferrari,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,7,4,Lando Norris,McLaren,70,Finished
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,8,6,Fernando Alonso,Alpine F1 Team,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,9,5,Esteban Ocon,Alpine F1 Team,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,10,18,Sebastian Vettel,Aston Martin,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,11,14,Lance Stroll,Aston Martin,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,12,0,Pierre Gasly,AlphaTauri,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,13,12,Guanyu Zhou,Alfa Romeo,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,14,15,Mick Schumacher,Haas F1 Team,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,15,9,Daniel Ricciardo,McLaren,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,16,13,Kevin Magnussen,Haas F1 Team,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,17,17,Alexander Albon,Williams,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,18,19,Nicholas Latifi,Williams,69,+1 Lap
-2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,19,16,Yuki Tsunoda,AlphaTauri,68,+2 Laps
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,1,10,Max Verstappen,max_verstappen,Red Bull,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,2,7,Lewis Hamilton,hamilton,Mercedes,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,3,1,George Russell,russell,Mercedes,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,4,2,Carlos Sainz,sainz,Ferrari,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,5,11,Sergio Pérez,perez,Red Bull,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,6,3,Charles Leclerc,leclerc,Ferrari,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,7,4,Lando Norris,norris,McLaren,70,Finished
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,8,6,Fernando Alonso,alonso,Alpine F1 Team,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,9,5,Esteban Ocon,ocon,Alpine F1 Team,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,10,18,Sebastian Vettel,vettel,Aston Martin,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,11,14,Lance Stroll,stroll,Aston Martin,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,12,0,Pierre Gasly,gasly,AlphaTauri,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,13,12,Guanyu Zhou,zhou,Alfa Romeo,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,14,15,Mick Schumacher,mick_schumacher,Haas F1 Team,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,15,9,Daniel Ricciardo,ricciardo,McLaren,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,16,13,Kevin Magnussen,kevin_magnussen,Haas F1 Team,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,17,17,Alexander Albon,albon,Williams,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,18,19,Nicholas Latifi,latifi,Williams,69,+1 Lap
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00Z,19,16,Yuki Tsunoda,tsunoda,AlphaTauri,68,+2 Laps

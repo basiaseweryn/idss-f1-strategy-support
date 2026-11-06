@@ -1,18 +1,18 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,1,2,Charles Leclerc,Ferrari,71,Finished
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,2,1,Max Verstappen,Red Bull,71,Finished
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,3,8,Lewis Hamilton,Mercedes,71,Finished
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,4,4,George Russell,Mercedes,71,Finished
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,5,6,Esteban Ocon,Alpine F1 Team,71,Finished
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,6,9,Mick Schumacher,Haas F1 Team,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,7,10,Lando Norris,McLaren,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,8,7,Kevin Magnussen,Haas F1 Team,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,9,11,Daniel Ricciardo,McLaren,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,10,19,Fernando Alonso,Alpine F1 Team,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,11,0,Valtteri Bottas,Alfa Romeo,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,12,15,Alexander Albon,Williams,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,13,12,Lance Stroll,Aston Martin,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,14,13,Guanyu Zhou,Alfa Romeo,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,15,14,Pierre Gasly,AlphaTauri,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,16,16,Yuki Tsunoda,AlphaTauri,70,+1 Lap
-2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,17,18,Sebastian Vettel,Aston Martin,70,+1 Lap
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,1,2,Charles Leclerc,leclerc,Ferrari,71,Finished
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,2,1,Max Verstappen,max_verstappen,Red Bull,71,Finished
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,3,8,Lewis Hamilton,hamilton,Mercedes,71,Finished
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,4,4,George Russell,russell,Mercedes,71,Finished
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,5,6,Esteban Ocon,ocon,Alpine F1 Team,71,Finished
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,6,9,Mick Schumacher,mick_schumacher,Haas F1 Team,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,7,10,Lando Norris,norris,McLaren,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,8,7,Kevin Magnussen,kevin_magnussen,Haas F1 Team,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,9,11,Daniel Ricciardo,ricciardo,McLaren,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,10,19,Fernando Alonso,alonso,Alpine F1 Team,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,11,0,Valtteri Bottas,bottas,Alfa Romeo,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,12,15,Alexander Albon,albon,Williams,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,13,12,Lance Stroll,stroll,Aston Martin,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,14,13,Guanyu Zhou,zhou,Alfa Romeo,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,15,14,Pierre Gasly,gasly,AlphaTauri,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,16,16,Yuki Tsunoda,tsunoda,AlphaTauri,70,+1 Lap
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00Z,17,18,Sebastian Vettel,vettel,Aston Martin,70,+1 Lap

@@ -1,16 +1,16 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,1,1,Lewis Hamilton,Mercedes,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,2,3,Max Verstappen,Red Bull,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,3,2,Valtteri Bottas,Mercedes,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,4,9,Esteban Ocon,Alpine F1 Team,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,5,11,Daniel Ricciardo,McLaren,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,6,6,Pierre Gasly,AlphaTauri,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,7,4,Charles Leclerc,Ferrari,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,8,15,Carlos Sainz,Ferrari,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,9,10,Antonio Giovinazzi,Alfa Romeo,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,10,7,Lando Norris,McLaren,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,11,18,Lance Stroll,Aston Martin,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,12,16,Nicholas Latifi,Williams,50,Finished
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,13,13,Fernando Alonso,Alpine F1 Team,49,+1 Lap
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,14,8,Yuki Tsunoda,AlphaTauri,49,+1 Lap
-2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,15,12,Kimi Räikkönen,Alfa Romeo,49,+1 Lap
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,1,1,Lewis Hamilton,hamilton,Mercedes,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,2,3,Max Verstappen,max_verstappen,Red Bull,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,3,2,Valtteri Bottas,bottas,Mercedes,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,4,9,Esteban Ocon,ocon,Alpine F1 Team,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,5,11,Daniel Ricciardo,ricciardo,McLaren,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,6,6,Pierre Gasly,gasly,AlphaTauri,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,7,4,Charles Leclerc,leclerc,Ferrari,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,8,15,Carlos Sainz,sainz,Ferrari,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,9,10,Antonio Giovinazzi,giovinazzi,Alfa Romeo,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,10,7,Lando Norris,norris,McLaren,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,11,18,Lance Stroll,stroll,Aston Martin,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,12,16,Nicholas Latifi,latifi,Williams,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,13,13,Fernando Alonso,alonso,Alpine F1 Team,49,+1 Lap
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,14,8,Yuki Tsunoda,tsunoda,AlphaTauri,49,+1 Lap
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00Z,15,12,Kimi Räikkönen,raikkonen,Alfa Romeo,49,+1 Lap

@@ -1,19 +1,19 @@
-season,round,race_name,race_date,race_time_utc,position,grid,driver,constructor,laps,status
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,1,2,Max Verstappen,Red Bull,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,2,4,Carlos Sainz,Ferrari,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,3,5,Lando Norris,McLaren,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,4,9,Sergio Pérez,Red Bull,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,5,8,Sebastian Vettel,Aston Martin,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,6,6,Pierre Gasly,AlphaTauri,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,7,7,Lewis Hamilton,Mercedes,78,Finished
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,8,13,Lance Stroll,Aston Martin,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,9,11,Esteban Ocon,Alpine F1 Team,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,10,10,Antonio Giovinazzi,Alfa Romeo,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,11,14,Kimi Räikkönen,Alfa Romeo,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,12,12,Daniel Ricciardo,McLaren,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,13,17,Fernando Alonso,Alpine F1 Team,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,14,15,George Russell,Williams,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,15,18,Nicholas Latifi,Williams,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,16,16,Yuki Tsunoda,AlphaTauri,77,+1 Lap
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,17,19,Nikita Mazepin,Haas F1 Team,75,+3 Laps
-2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,18,20,Mick Schumacher,Haas F1 Team,75,+3 Laps
+season,round,race_name,race_date,race_time_utc,position,grid,driver,driver_id,constructor,laps,status
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,1,2,Max Verstappen,max_verstappen,Red Bull,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,2,4,Carlos Sainz,sainz,Ferrari,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,3,5,Lando Norris,norris,McLaren,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,4,9,Sergio Pérez,perez,Red Bull,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,5,8,Sebastian Vettel,vettel,Aston Martin,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,6,6,Pierre Gasly,gasly,AlphaTauri,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,7,7,Lewis Hamilton,hamilton,Mercedes,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,8,13,Lance Stroll,stroll,Aston Martin,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,9,11,Esteban Ocon,ocon,Alpine F1 Team,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,10,10,Antonio Giovinazzi,giovinazzi,Alfa Romeo,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,11,14,Kimi Räikkönen,raikkonen,Alfa Romeo,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,12,12,Daniel Ricciardo,ricciardo,McLaren,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,13,17,Fernando Alonso,alonso,Alpine F1 Team,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,14,15,George Russell,russell,Williams,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,15,18,Nicholas Latifi,latifi,Williams,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,16,16,Yuki Tsunoda,tsunoda,AlphaTauri,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,17,19,Nikita Mazepin,mazepin,Haas F1 Team,75,+3 Laps
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00Z,18,20,Mick Schumacher,mick_schumacher,Haas F1 Team,75,+3 Laps
