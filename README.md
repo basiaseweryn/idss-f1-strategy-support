@@ -7,8 +7,10 @@ Predicts how many places a Formula 1 driver gains (or loses) between the grid an
 Use the `.venv-1` interpreter (pandas, scikit-learn and matplotlib are installed there). Run commands from the project root.
 
 ```
-.venv-1/bin/python -m unittest tests.test_walk_forward tests.test_data_cleaning   # tests
+.venv-1/bin/python -m unittest discover -s tests                                  # tests
+.venv-1/bin/python -m data_cleaning.quality_report --start-year 2011 --end-year 2025
 .venv-1/bin/python -m modeling.walk_forward                                       # walk-forward results
+.venv-1/bin/python -m modeling.feature_experiments                                # feature comparison
 ```
 
 Or open `notebooks/pipeline_f1_data.ipynb` and run the cells in order. It covers download, cleaning, the model and the charts, with a description above each step.
@@ -23,8 +25,10 @@ The full download is slow on purpose (see "Rate limiting"). Set `START_YEAR` and
 | `data_cleaning/missing_values.py` | Drops rows with a missing `position` or `grid` |
 | `data_cleaning/dnf.py` | Keeps only finishers (`Finished` and `+N Lap`) |
 | `data_cleaning/run_cleaning.py` | Runs both cleaning steps in order |
+| `data_cleaning/quality_report.py` | Reports race-level coverage and cleaning checks |
 | `modeling/features.py` | Builds one row per finisher with features and target |
 | `modeling/walk_forward.py` | Random forest with walk-forward validation |
+| `modeling/feature_experiments.py` | Matched-sample walk-forward comparison of candidate features |
 | `modeling/plots.py` | Six charts, saved to `figures/` |
 | `notebooks/pipeline_f1_data.ipynb` | Runs the whole pipeline |
 | `tests/` | Unit tests for cleaning, weather windows and the no-lookahead rule |
@@ -55,6 +59,20 @@ Jolpica returns `429 Too Many Requests` if called too fast. The downloader waits
 
 The raw files are never modified, so cleaning can be re-run at any time. If you re-download, re-run cleaning too, otherwise the cleaned files go stale.
 
+### Race-by-race quality report
+
+Run the command in Quick start or the independent **Data quality report** notebook cell. It saves `dataset/quality_report.csv` (overwriting a previous report), with one row per downloaded raw race file. To choose another destination, pass `--output path/to/report.csv`. No API calls or changes to race files are made.
+
+- `missing_by_column` counts blank or null-like values in each raw column; `removed_missing_positions` and `removed_non_finishers` count the two cleaning steps in order. `removed_statuses` breaks down the latter by status. A row failing both rules is counted in the first step only. These breakdowns are JSON objects inside CSV cells.
+- `clean_status` is `current` when the saved file exactly matches the current cleaning rules, `different` if its contents or columns differ, and `missing_file` if it is absent. Re-run cleaning after reviewing the data if necessary.
+- `driver_id_column` flags older raw files that lack driver IDs. `duplicate_driver_rows` counts extra result rows sharing a non-empty driver ID; the count is blank when the column is missing. `invalid_grid_rows` flags non-integer, negative or larger-than-field grid values; grid 0 is retained as a pit-lane start. These checks are warnings, not automatic deletions.
+- `pit_status` distinguishes `missing_file`, `empty`, `available` and `not_expected` (no file before 2011). The report also counts pit rows without a matching raw driver ID (blank if that column is missing), laps outside 1 to the maximum recorded race laps, and drivers with duplicate/invalid stop numbers or decreasing stop laps. A missing file or empty file is **not** evidence of zero stops; even a non-empty file may be incomplete.
+- `weather_status` distinguishes `missing_file`, `empty`, `incomplete` and `available`; incomplete means at least one temperature, humidity, precipitation or wind value is missing or non-numeric. Weather availability does not verify that all expected hours are present.
+
+The report covers only raw files already downloaded, not races missing entirely from disk. Its checks highlight issues for review and do not prove data is correct, complete or suitable for a pre-race prediction. Do not equate every classified non-finisher status with a driver who physically stopped racing: the project intentionally retains only `Finished` and `+N Lap(s)`.
+
+**Snapshot from the local data:** a report run over 2000–2025 found 503 raw race files. Of these, 433 cleaned files match the current rules and 70 differ (all in 2023–2025). The 2021 Belgian Grand Prix pit file is empty, and one 2002 San Marino grid value was flagged for review. The 193 older raw files without driver IDs cannot be checked for duplicate or unmatched driver IDs. All 503 weather files have numeric values in the checked columns, but this does not establish complete hourly coverage. These numbers describe the files present at the time of the run; regenerate the report as data changes.
+
 ## Model
 
 - **Target:** `places_gained = grid_position - classified_position`. Positive means places gained. A pit-lane start (grid 0) is treated as starting behind the whole field.
@@ -73,9 +91,35 @@ Measured on 2014–2025 before the switch to API-downloaded pit stops, and equal
 
 These numbers should be re-measured once the full re-download finishes.
 
+### Feature exploration experiment
+
+Run `python -m modeling.feature_experiments` from the project root, or run the notebook's **Feature exploration and walk-forward comparison** cell by itself. Use `--start-year`, `--end-year` and `--output` to choose another period or destination. The experiment rebuilds the quality report from files on disk and does not change the existing production model, cleaning or race files.
+
+The same driver-results and expanding-window season folds are used for each random forest (300 trees, minimum leaf size 5, seed 0): grid only; current features; current plus pit; current plus weather; and current plus both. Each test season is trained only on earlier seasons. The summary averages **season MAEs equally**, not individual driver errors equally; lower is better. The per-season CSV includes the training-mean baseline and the paired change against the current feature set.
+
+Candidate features:
+- **Pit:** `mean_stop_gap`, the average number of laps between consecutive stops, with `-1` for fewer than two stops.
+- **Weather:** ranges (maximum minus minimum) for temperature, humidity and wind, plus `wet_hours`, the number of saved hourly observations with precipitation greater than zero. They describe the saved window, not precise race or tyre-change timing. A full local day may be used when the race start is unknown.
+
+**Local run, 2011–2025 requested:** 4,123 finisher results from 239 races were included. The 70 differing cleaned files in 2023–2025 and the empty 2021 Belgian pit file were excluded; the actual test seasons were 2014–2022, trained from 2011 onward. Inclusion requires current cleaning, available driver IDs, pit and weather files, and no flags for the listed grid, driver or pit checks. The experiment validates the selected files' season and round; an inclusion does **not** prove weather-window or pit-stop completeness. The report lists each race and its exclusion reasons.
+
+| Feature set | Mean season MAE (places) | Change vs current | Seasons improved / 9 |
+|---|---:|---:|---:|
+| Grid only | 2.4764 | -0.0275 | 7 |
+| Current | 2.5039 | 0.0000 | — |
+| Current + pit gap | 2.5097 | +0.0058 | 5 |
+| Current + weather | 2.4861 | -0.0178 | 6 |
+| Current + both | 2.4947 | -0.0092 | 5 |
+
+These are small, mixed differences, not evidence that an extra feature is useful in future seasons. Here grid alone performed best on average; adding the stop gap alone was slightly worse. Among the included races, 74 had at least one saved wet hour, and 1,274 driver-results had fewer than two recorded stops. Weather summaries are repeated for each driver in the feature distribution output. Pit and weather data are not guaranteed complete, and a driver with no recorded stop in a race with some pit data is currently treated as having zero stops. Pit-lane starting positions and completed-race distance use the existing model's approximations. The results are **retrospective**, not a pre-race forecast, and cannot establish that a pit strategy caused gains. Since these seasons were used to explore features, keep later seasons as a genuinely untouched evaluation after the data is reviewed.
+
+![Feature experiment comparison](dataset/feature_experiments/feature_comparison.png)
+
+Outputs are in `dataset/feature_experiments/`: `race_inclusion.csv`, `feature_distributions.csv`, `walk_forward_comparison.csv`, `summary.csv`, and `feature_comparison.png`. Re-running overwrites these files. Regenerate after the data changes; the table above is a snapshot, not a live result.
+
 ### Charts
 
-`modeling/plots.py` saves six PNGs to `figures/`. The ones below cover seasons 2011–2022 only (2023–2025 are still downloading), so regenerate them after the download completes. On this data the forest averages 2.51 places of error against 2.94 for the baseline.
+`modeling/plots.py` saves six PNGs to `figures/`. The ones below cover seasons 2011–2022 only, so regenerate them after reviewing and refreshing the data. On this data the forest averages 2.51 places of error against 2.94 for the baseline.
 
 **Walk-forward error.** The forest beats the "always predict the average" baseline in every test season.
 
@@ -115,12 +159,18 @@ These numbers should be re-measured once the full re-download finishes.
 Status at the time of writing; tick items off as they are finished.
 
 **Data**
-- [ ] Finish the throttled download for 2011–2025 (2023 partly done, 2024 and 2025 not started). Check `ls dataset/pit_stops` for progress.
-- [ ] Run `clean_seasons(2011, 2025)` once the download finishes (2021 onwards cleaned files are stale or missing).
+- [x] Add a race-by-race coverage and cleaning quality report.
+- [ ] Review flagged races and verify downloaded race coverage against the official schedule; investigate missing, empty or incomplete pit and weather files.
+- [ ] Add further domain checks, including race identity joins and expected weather-window coverage.
+- [ ] Verify the throttled download for 2011–2025 against the race schedule; raw and pit files now exist through 2025, but the report does not verify calendar completeness.
+- [ ] Review the 70 differing cleaned files, then re-run `clean_seasons(2023, 2025)` if the current raw data and cleaning rules are intended.
 - [ ] Decide whether to add 2026: needs `END_YEAR = 2026`, which also means downloading weather for it.
-- [ ] Check the 2021 season: one round had no pit-stop data in the old file and was excluded.
+- [ ] Investigate the empty 2021 Belgian Grand Prix pit file and the flagged 2002 San Marino grid value.
 
 **Model**
+- [x] Explore weather variation and stop-gap features using matched walk-forward folds; document their availability.
+- [ ] Review the flagged 2023–2025 cleaned data and evaluate the proposed features on later untouched seasons before adopting them.
+- [ ] Add exploration of feature distributions, missingness and cleaning losses, with separate model-interpretation checks.
 - [ ] Re-run walk-forward on the full API data and record the final numbers in this README.
 - [ ] Tune the forest (number of trees, leaf size, depth) inside the walk-forward loop, never on the test season.
 - [ ] Try extra features: tyre compounds from `dataset/stints.csv` (2023 onwards only), pit-stop duration, team, qualifying gap.

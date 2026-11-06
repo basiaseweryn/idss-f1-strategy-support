@@ -1,0 +1,311 @@
+season,round_number,race_name,race_file,exclusion_reasons
+2011,18,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2011,1,Australian Grand Prix,australian.csv,
+2011,12,Belgian Grand Prix,belgian.csv,
+2011,19,Brazilian Grand Prix,brazilian.csv,
+2011,9,British Grand Prix,british.csv,
+2011,7,Canadian Grand Prix,canadian.csv,
+2011,3,Chinese Grand Prix,chinese.csv,
+2011,8,European Grand Prix,european.csv,
+2011,10,German Grand Prix,german.csv,
+2011,11,Hungarian Grand Prix,hungarian.csv,
+2011,17,Indian Grand Prix,indian.csv,
+2011,13,Italian Grand Prix,italian.csv,
+2011,15,Japanese Grand Prix,japanese.csv,
+2011,16,Korean Grand Prix,korean.csv,
+2011,2,Malaysian Grand Prix,malaysian.csv,
+2011,6,Monaco Grand Prix,monaco.csv,
+2011,14,Singapore Grand Prix,singapore.csv,
+2011,5,Spanish Grand Prix,spanish.csv,
+2011,4,Turkish Grand Prix,turkish.csv,
+2012,18,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2012,1,Australian Grand Prix,australian.csv,
+2012,4,Bahrain Grand Prix,bahrain.csv,
+2012,12,Belgian Grand Prix,belgian.csv,
+2012,20,Brazilian Grand Prix,brazilian.csv,
+2012,9,British Grand Prix,british.csv,
+2012,7,Canadian Grand Prix,canadian.csv,
+2012,3,Chinese Grand Prix,chinese.csv,
+2012,8,European Grand Prix,european.csv,
+2012,10,German Grand Prix,german.csv,
+2012,11,Hungarian Grand Prix,hungarian.csv,
+2012,17,Indian Grand Prix,indian.csv,
+2012,13,Italian Grand Prix,italian.csv,
+2012,15,Japanese Grand Prix,japanese.csv,
+2012,16,Korean Grand Prix,korean.csv,
+2012,2,Malaysian Grand Prix,malaysian.csv,
+2012,6,Monaco Grand Prix,monaco.csv,
+2012,14,Singapore Grand Prix,singapore.csv,
+2012,5,Spanish Grand Prix,spanish.csv,
+2012,19,United States Grand Prix,united-states.csv,
+2013,17,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2013,1,Australian Grand Prix,australian.csv,
+2013,4,Bahrain Grand Prix,bahrain.csv,
+2013,11,Belgian Grand Prix,belgian.csv,
+2013,19,Brazilian Grand Prix,brazilian.csv,
+2013,8,British Grand Prix,british.csv,
+2013,7,Canadian Grand Prix,canadian.csv,
+2013,3,Chinese Grand Prix,chinese.csv,
+2013,9,German Grand Prix,german.csv,
+2013,10,Hungarian Grand Prix,hungarian.csv,
+2013,16,Indian Grand Prix,indian.csv,
+2013,12,Italian Grand Prix,italian.csv,
+2013,15,Japanese Grand Prix,japanese.csv,
+2013,14,Korean Grand Prix,korean.csv,
+2013,2,Malaysian Grand Prix,malaysian.csv,
+2013,6,Monaco Grand Prix,monaco.csv,
+2013,13,Singapore Grand Prix,singapore.csv,
+2013,5,Spanish Grand Prix,spanish.csv,
+2013,18,United States Grand Prix,united-states.csv,
+2014,19,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2014,1,Australian Grand Prix,australian.csv,
+2014,8,Austrian Grand Prix,austrian.csv,
+2014,3,Bahrain Grand Prix,bahrain.csv,
+2014,12,Belgian Grand Prix,belgian.csv,
+2014,18,Brazilian Grand Prix,brazilian.csv,
+2014,9,British Grand Prix,british.csv,
+2014,7,Canadian Grand Prix,canadian.csv,
+2014,4,Chinese Grand Prix,chinese.csv,
+2014,10,German Grand Prix,german.csv,
+2014,11,Hungarian Grand Prix,hungarian.csv,
+2014,13,Italian Grand Prix,italian.csv,
+2014,15,Japanese Grand Prix,japanese.csv,
+2014,2,Malaysian Grand Prix,malaysian.csv,
+2014,6,Monaco Grand Prix,monaco.csv,
+2014,16,Russian Grand Prix,russian.csv,
+2014,14,Singapore Grand Prix,singapore.csv,
+2014,5,Spanish Grand Prix,spanish.csv,
+2014,17,United States Grand Prix,united-states.csv,
+2015,19,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2015,1,Australian Grand Prix,australian.csv,
+2015,8,Austrian Grand Prix,austrian.csv,
+2015,4,Bahrain Grand Prix,bahrain.csv,
+2015,11,Belgian Grand Prix,belgian.csv,
+2015,18,Brazilian Grand Prix,brazilian.csv,
+2015,9,British Grand Prix,british.csv,
+2015,7,Canadian Grand Prix,canadian.csv,
+2015,3,Chinese Grand Prix,chinese.csv,
+2015,10,Hungarian Grand Prix,hungarian.csv,
+2015,12,Italian Grand Prix,italian.csv,
+2015,14,Japanese Grand Prix,japanese.csv,
+2015,2,Malaysian Grand Prix,malaysian.csv,
+2015,17,Mexican Grand Prix,mexican.csv,
+2015,6,Monaco Grand Prix,monaco.csv,
+2015,15,Russian Grand Prix,russian.csv,
+2015,13,Singapore Grand Prix,singapore.csv,
+2015,5,Spanish Grand Prix,spanish.csv,
+2015,16,United States Grand Prix,united-states.csv,
+2016,21,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2016,1,Australian Grand Prix,australian.csv,
+2016,9,Austrian Grand Prix,austrian.csv,
+2016,2,Bahrain Grand Prix,bahrain.csv,
+2016,13,Belgian Grand Prix,belgian.csv,
+2016,20,Brazilian Grand Prix,brazilian.csv,
+2016,10,British Grand Prix,british.csv,
+2016,7,Canadian Grand Prix,canadian.csv,
+2016,3,Chinese Grand Prix,chinese.csv,
+2016,8,European Grand Prix,european.csv,
+2016,12,German Grand Prix,german.csv,
+2016,11,Hungarian Grand Prix,hungarian.csv,
+2016,14,Italian Grand Prix,italian.csv,
+2016,17,Japanese Grand Prix,japanese.csv,
+2016,16,Malaysian Grand Prix,malaysian.csv,
+2016,19,Mexican Grand Prix,mexican.csv,
+2016,6,Monaco Grand Prix,monaco.csv,
+2016,4,Russian Grand Prix,russian.csv,
+2016,15,Singapore Grand Prix,singapore.csv,
+2016,5,Spanish Grand Prix,spanish.csv,
+2016,18,United States Grand Prix,united-states.csv,
+2017,20,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2017,1,Australian Grand Prix,australian.csv,
+2017,9,Austrian Grand Prix,austrian.csv,
+2017,8,Azerbaijan Grand Prix,azerbaijan.csv,
+2017,3,Bahrain Grand Prix,bahrain.csv,
+2017,12,Belgian Grand Prix,belgian.csv,
+2017,19,Brazilian Grand Prix,brazilian.csv,
+2017,10,British Grand Prix,british.csv,
+2017,7,Canadian Grand Prix,canadian.csv,
+2017,2,Chinese Grand Prix,chinese.csv,
+2017,11,Hungarian Grand Prix,hungarian.csv,
+2017,13,Italian Grand Prix,italian.csv,
+2017,16,Japanese Grand Prix,japanese.csv,
+2017,15,Malaysian Grand Prix,malaysian.csv,
+2017,18,Mexican Grand Prix,mexican.csv,
+2017,6,Monaco Grand Prix,monaco.csv,
+2017,4,Russian Grand Prix,russian.csv,
+2017,14,Singapore Grand Prix,singapore.csv,
+2017,5,Spanish Grand Prix,spanish.csv,
+2017,17,United States Grand Prix,united-states.csv,
+2018,21,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2018,1,Australian Grand Prix,australian.csv,
+2018,9,Austrian Grand Prix,austrian.csv,
+2018,4,Azerbaijan Grand Prix,azerbaijan.csv,
+2018,2,Bahrain Grand Prix,bahrain.csv,
+2018,13,Belgian Grand Prix,belgian.csv,
+2018,20,Brazilian Grand Prix,brazilian.csv,
+2018,10,British Grand Prix,british.csv,
+2018,7,Canadian Grand Prix,canadian.csv,
+2018,3,Chinese Grand Prix,chinese.csv,
+2018,8,French Grand Prix,french.csv,
+2018,11,German Grand Prix,german.csv,
+2018,12,Hungarian Grand Prix,hungarian.csv,
+2018,14,Italian Grand Prix,italian.csv,
+2018,17,Japanese Grand Prix,japanese.csv,
+2018,19,Mexican Grand Prix,mexican.csv,
+2018,6,Monaco Grand Prix,monaco.csv,
+2018,16,Russian Grand Prix,russian.csv,
+2018,15,Singapore Grand Prix,singapore.csv,
+2018,5,Spanish Grand Prix,spanish.csv,
+2018,18,United States Grand Prix,united-states.csv,
+2019,21,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2019,1,Australian Grand Prix,australian.csv,
+2019,9,Austrian Grand Prix,austrian.csv,
+2019,4,Azerbaijan Grand Prix,azerbaijan.csv,
+2019,2,Bahrain Grand Prix,bahrain.csv,
+2019,13,Belgian Grand Prix,belgian.csv,
+2019,20,Brazilian Grand Prix,brazilian.csv,
+2019,10,British Grand Prix,british.csv,
+2019,7,Canadian Grand Prix,canadian.csv,
+2019,3,Chinese Grand Prix,chinese.csv,
+2019,8,French Grand Prix,french.csv,
+2019,11,German Grand Prix,german.csv,
+2019,12,Hungarian Grand Prix,hungarian.csv,
+2019,14,Italian Grand Prix,italian.csv,
+2019,17,Japanese Grand Prix,japanese.csv,
+2019,18,Mexican Grand Prix,mexican.csv,
+2019,6,Monaco Grand Prix,monaco.csv,
+2019,16,Russian Grand Prix,russian.csv,
+2019,15,Singapore Grand Prix,singapore.csv,
+2019,5,Spanish Grand Prix,spanish.csv,
+2019,19,United States Grand Prix,united-states.csv,
+2020,5,70th Anniversary Grand Prix,70th-anniversary.csv,
+2020,17,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2020,1,Austrian Grand Prix,austrian.csv,
+2020,15,Bahrain Grand Prix,bahrain.csv,
+2020,7,Belgian Grand Prix,belgian.csv,
+2020,4,British Grand Prix,british.csv,
+2020,11,Eifel Grand Prix,eifel.csv,
+2020,13,Emilia Romagna Grand Prix,emilia-romagna.csv,
+2020,3,Hungarian Grand Prix,hungarian.csv,
+2020,8,Italian Grand Prix,italian.csv,
+2020,12,Portuguese Grand Prix,portuguese.csv,
+2020,10,Russian Grand Prix,russian.csv,
+2020,16,Sakhir Grand Prix,sakhir.csv,
+2020,6,Spanish Grand Prix,spanish.csv,
+2020,2,Styrian Grand Prix,styrian.csv,
+2020,14,Turkish Grand Prix,turkish.csv,
+2020,9,Tuscan Grand Prix,tuscan.csv,
+2021,22,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2021,9,Austrian Grand Prix,austrian.csv,
+2021,6,Azerbaijan Grand Prix,azerbaijan.csv,
+2021,1,Bahrain Grand Prix,bahrain.csv,
+2021,12,Belgian Grand Prix,belgian.csv,pit_status=empty
+2021,10,British Grand Prix,british.csv,
+2021,13,Dutch Grand Prix,dutch.csv,
+2021,2,Emilia Romagna Grand Prix,emilia-romagna.csv,
+2021,7,French Grand Prix,french.csv,
+2021,11,Hungarian Grand Prix,hungarian.csv,
+2021,14,Italian Grand Prix,italian.csv,
+2021,18,Mexico City Grand Prix,mexico-city.csv,
+2021,5,Monaco Grand Prix,monaco.csv,
+2021,3,Portuguese Grand Prix,portuguese.csv,
+2021,20,Qatar Grand Prix,qatar.csv,
+2021,15,Russian Grand Prix,russian.csv,
+2021,19,São Paulo Grand Prix,sao-paulo.csv,
+2021,21,Saudi Arabian Grand Prix,saudi-arabian.csv,
+2021,4,Spanish Grand Prix,spanish.csv,
+2021,8,Styrian Grand Prix,styrian.csv,
+2021,16,Turkish Grand Prix,turkish.csv,
+2021,17,United States Grand Prix,united-states.csv,
+2022,22,Abu Dhabi Grand Prix,abu-dhabi.csv,
+2022,3,Australian Grand Prix,australian.csv,
+2022,11,Austrian Grand Prix,austrian.csv,
+2022,8,Azerbaijan Grand Prix,azerbaijan.csv,
+2022,1,Bahrain Grand Prix,bahrain.csv,
+2022,14,Belgian Grand Prix,belgian.csv,
+2022,10,British Grand Prix,british.csv,
+2022,9,Canadian Grand Prix,canadian.csv,
+2022,15,Dutch Grand Prix,dutch.csv,
+2022,4,Emilia Romagna Grand Prix,emilia-romagna.csv,
+2022,12,French Grand Prix,french.csv,
+2022,13,Hungarian Grand Prix,hungarian.csv,
+2022,16,Italian Grand Prix,italian.csv,
+2022,18,Japanese Grand Prix,japanese.csv,
+2022,20,Mexico City Grand Prix,mexico-city.csv,
+2022,5,Miami Grand Prix,miami.csv,
+2022,7,Monaco Grand Prix,monaco.csv,
+2022,21,São Paulo Grand Prix,sao-paulo.csv,
+2022,2,Saudi Arabian Grand Prix,saudi-arabian.csv,
+2022,17,Singapore Grand Prix,singapore.csv,
+2022,6,Spanish Grand Prix,spanish.csv,
+2022,19,United States Grand Prix,united-states.csv,
+2023,22,Abu Dhabi Grand Prix,abu-dhabi.csv,clean_status=different
+2023,3,Australian Grand Prix,australian.csv,clean_status=different
+2023,9,Austrian Grand Prix,austrian.csv,clean_status=different
+2023,4,Azerbaijan Grand Prix,azerbaijan.csv,clean_status=different
+2023,1,Bahrain Grand Prix,bahrain.csv,clean_status=different
+2023,12,Belgian Grand Prix,belgian.csv,clean_status=different
+2023,10,British Grand Prix,british.csv,clean_status=different
+2023,8,Canadian Grand Prix,canadian.csv,clean_status=different
+2023,13,Dutch Grand Prix,dutch.csv,clean_status=different
+2023,11,Hungarian Grand Prix,hungarian.csv,clean_status=different
+2023,14,Italian Grand Prix,italian.csv,clean_status=different
+2023,16,Japanese Grand Prix,japanese.csv,clean_status=different
+2023,21,Las Vegas Grand Prix,las-vegas.csv,clean_status=different
+2023,19,Mexico City Grand Prix,mexico-city.csv,clean_status=different
+2023,5,Miami Grand Prix,miami.csv,clean_status=different
+2023,6,Monaco Grand Prix,monaco.csv,clean_status=different
+2023,17,Qatar Grand Prix,qatar.csv,clean_status=different
+2023,20,São Paulo Grand Prix,sao-paulo.csv,clean_status=different
+2023,2,Saudi Arabian Grand Prix,saudi-arabian.csv,clean_status=different
+2023,15,Singapore Grand Prix,singapore.csv,clean_status=different
+2023,7,Spanish Grand Prix,spanish.csv,clean_status=different
+2023,18,United States Grand Prix,united-states.csv,clean_status=different
+2024,24,Abu Dhabi Grand Prix,abu-dhabi.csv,clean_status=different
+2024,3,Australian Grand Prix,australian.csv,clean_status=different
+2024,11,Austrian Grand Prix,austrian.csv,clean_status=different
+2024,17,Azerbaijan Grand Prix,azerbaijan.csv,clean_status=different
+2024,1,Bahrain Grand Prix,bahrain.csv,clean_status=different
+2024,14,Belgian Grand Prix,belgian.csv,clean_status=different
+2024,12,British Grand Prix,british.csv,clean_status=different
+2024,9,Canadian Grand Prix,canadian.csv,clean_status=different
+2024,5,Chinese Grand Prix,chinese.csv,clean_status=different
+2024,15,Dutch Grand Prix,dutch.csv,clean_status=different
+2024,7,Emilia Romagna Grand Prix,emilia-romagna.csv,clean_status=different
+2024,13,Hungarian Grand Prix,hungarian.csv,clean_status=different
+2024,16,Italian Grand Prix,italian.csv,clean_status=different
+2024,4,Japanese Grand Prix,japanese.csv,clean_status=different
+2024,22,Las Vegas Grand Prix,las-vegas.csv,clean_status=different
+2024,20,Mexico City Grand Prix,mexico-city.csv,clean_status=different
+2024,6,Miami Grand Prix,miami.csv,clean_status=different
+2024,8,Monaco Grand Prix,monaco.csv,clean_status=different
+2024,23,Qatar Grand Prix,qatar.csv,clean_status=different
+2024,21,São Paulo Grand Prix,sao-paulo.csv,clean_status=different
+2024,2,Saudi Arabian Grand Prix,saudi-arabian.csv,clean_status=different
+2024,18,Singapore Grand Prix,singapore.csv,clean_status=different
+2024,10,Spanish Grand Prix,spanish.csv,clean_status=different
+2024,19,United States Grand Prix,united-states.csv,clean_status=different
+2025,24,Abu Dhabi Grand Prix,abu-dhabi.csv,clean_status=different
+2025,1,Australian Grand Prix,australian.csv,clean_status=different
+2025,11,Austrian Grand Prix,austrian.csv,clean_status=different
+2025,17,Azerbaijan Grand Prix,azerbaijan.csv,clean_status=different
+2025,4,Bahrain Grand Prix,bahrain.csv,clean_status=different
+2025,13,Belgian Grand Prix,belgian.csv,clean_status=different
+2025,12,British Grand Prix,british.csv,clean_status=different
+2025,10,Canadian Grand Prix,canadian.csv,clean_status=different
+2025,2,Chinese Grand Prix,chinese.csv,clean_status=different
+2025,15,Dutch Grand Prix,dutch.csv,clean_status=different
+2025,7,Emilia Romagna Grand Prix,emilia-romagna.csv,clean_status=different
+2025,14,Hungarian Grand Prix,hungarian.csv,clean_status=different
+2025,16,Italian Grand Prix,italian.csv,clean_status=different
+2025,3,Japanese Grand Prix,japanese.csv,clean_status=different
+2025,22,Las Vegas Grand Prix,las-vegas.csv,clean_status=different
+2025,20,Mexico City Grand Prix,mexico-city.csv,clean_status=different
+2025,6,Miami Grand Prix,miami.csv,clean_status=different
+2025,8,Monaco Grand Prix,monaco.csv,clean_status=different
+2025,23,Qatar Grand Prix,qatar.csv,clean_status=different
+2025,21,São Paulo Grand Prix,sao-paulo.csv,clean_status=different
+2025,5,Saudi Arabian Grand Prix,saudi-arabian.csv,clean_status=different
+2025,18,Singapore Grand Prix,singapore.csv,clean_status=different
+2025,9,Spanish Grand Prix,spanish.csv,clean_status=different
+2025,19,United States Grand Prix,united-states.csv,clean_status=different

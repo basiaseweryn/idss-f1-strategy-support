@@ -8,6 +8,11 @@ from pathlib import Path
 FINISHED_STATUS = re.compile(r"\+\d+\s+laps?", re.IGNORECASE)
 
 
+def is_finisher(status):
+    status = (status or "").strip()
+    return status.casefold() == "finished" or bool(FINISHED_STATUS.fullmatch(status))
+
+
 def remove_dnf(input_path, output_path):
     input_path, output_path = Path(input_path), Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -19,8 +24,7 @@ def remove_dnf(input_path, output_path):
         rows = [
             row
             for row in reader
-            if row["status"].strip().casefold() == "finished"
-            or FINISHED_STATUS.fullmatch(row["status"].strip())
+            if is_finisher(row["status"])
         ]
     with output_path.open("w", newline="", encoding="utf-8") as target:
         writer = csv.DictWriter(target, fieldnames=fields)
