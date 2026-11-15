@@ -11,7 +11,8 @@
 *.run.xml
 *.synctex.gz
 documentation/report.pdf
-
+notebooks/f1_cache/
 .vscode/
 
 documentation/report_compilation_result/
+**/f1_cache/
