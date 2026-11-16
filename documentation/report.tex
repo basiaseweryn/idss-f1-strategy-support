@@ -143,6 +143,22 @@ We will aggregate the data by lap, car and race which form a "race state" case a
 
 \section{Functional architecture of the IDSS prototype}
 \section{Data pre-processing summary}
+The objective of the data pre-processing was to gather detailed race data from seasons 2021-2026 and aggregate it to race states: rows containing information about each lap, each car, during each race.
+The data needed to contain information about the weather conditions, tire compounds used, tire degradation, safety car appearances, and rival strategies.
+
+The data was gathered from 2 sources:
+\begin{itemize}
+    \item\textbf{FastF1 API} - a Python library that allows to gather detailed race data from seasons 2018-2026, with data until the end of the 2022 season, available free of charge. The data is gathered from the official Formula 1 website (https://docs.fastf1.dev/).
+    \item \textbf{OpenF1 API} - an open source API that allows to gather similar data after 2022 season, free of charge (https://openf1.org/).
+\end{itemize}
+
+The above 2 sources were used to avoid the need for paid subscriptions (gathering full data from FastF1 API needed a paid subscription to F1TV).
+
+The data for each session was fetched from the above mentioned APIs, relevant features were selected and data was aggregated to race states. Features representing track state (green flag, yellow flag etc.) that originally contained a number for each state were mapped into descriptive words for better interpretability.
+The data from each source was saved into a separate CSV file and then merged into one dataset, with normalized Grand Prix names (originally FastF1 contained Grand Prix names and OpenF1 contained circuit names). 
+Sanity checks, such as checking for missing values and outliers, checking if variable ranges were appropriate, checking if any values were left unmapped, were performed to ensure that the data was consistent and accurate.
+The final dataset was saved into a CSV file to be used for further analysis and model building.
+
 \section{Flowchart of the data-driven IDSS model/s gathering}
 \section{Data post-processing and validation}
 \section{Description of model-driven IDSS techniques used}
