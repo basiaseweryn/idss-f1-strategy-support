@@ -13,11 +13,9 @@
 \usepackage{amsmath}
 \usepackage[hidelinks]{hyperref}
 \usepackage{subcaption}
-\usepackage{booktabs}
-\usepackage{tabularx}
 \usepackage{array}
 \usepackage{ragged2e}
-\usepackage{booktabs}
+
 
 \title{
 \Huge IDSS PW3 \\
@@ -162,6 +160,75 @@ The final dataset was saved into a CSV file to be used for further analysis and 
 \section{Flowchart of the data-driven IDSS model/s gathering}
 \section{Data post-processing and validation}
 \section{Description of model-driven IDSS techniques used}
+
+\subsection{System Specification: Inputs, Outputs, and Optimization Goal}
+
+To formalize the pit stop strategy decision support problem for Reinforcement Learning (RL), the system interface is structured into \textbf{static} and \textbf{live} state inputs, two \textbf{decision output modes}, and an explicit \textbf{optimization objective}.
+
+\subsubsection{System Inputs (State Representation)}
+
+\begin{table}[H]
+\centering
+\caption{Overview of live (dynamic) and static input features for the strategy decision model.}
+\label{tab:rl_inputs}
+\begin{tabular}{@{}l l p{0.48\textwidth}@{}}
+\toprule
+\textbf{Category} & \textbf{Feature} & \textbf{Description / Example} \\
+\midrule
+\textbf{Live}
+ & Gap to Adjacent Cars & Time distance to the car ahead and behind (in seconds). \\
+ & Previous Gap / Gap Trend & Previous time gap to the car ahead and behind, capturing closing/opening trends (e.g., $+1.2\,\text{s}\nearrow$, $-2.3\,\text{s}\searrow$). \\
+ & Tire Age & Number of laps completed on the current set of tires. \\
+ & Tire Compound & Current tire type (\textit{Soft, Medium, Hard, Intermediate, Wet}). \\
+ & Race Position & Current standing in the race ($1\text{st}, 2\text{nd}, \dots, 20\text{th}$). \\
+ & Lap Number & Current lap of the race. \\
+ & Track Event & Current track status (\textit{Green, Yellow Flag, VSC, Safety Car, Red Flag}). \\
+ & Weather Conditions & Live weather parameters (air/track temperature, rainfall, humidity, wind). \\
+ & Mandatory Compound Flag ($D$) & Boolean indicator of whether the driver has already fulfilled the rule to use at least two different dry compounds (waived under wet conditions). \\
+ & Lap Time & Previous/current lap time in seconds (to capture tire degradation and pace). \\
+\midrule
+\textbf{Static}
+ & Circuit & Grand Prix / track identifier (determines layout, degradation profile, and total laps). \\
+ & Starting Position & Grid position at the start of the race. \\
+ & Team Pit Stop Time & Expected pit lane + tire change time loss for the driver's team. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{System Outputs (Decision Modes)}
+
+The decision support system provides two complementary strategy outputs:
+
+\begin{enumerate}
+    \item \textbf{Immediate / Next Pit Stop Timing:} Answers \emph{``When do I change my tires?''} by mapping the current race state to either an immediate pit recommendation (\textit{box now}) or a recommended target lap:
+    \[
+        \text{State } s_t \longrightarrow \text{Next Pit Lap } (\text{lap } n \text{ or \textit{now}})
+    \]
+    \item \textbf{Full Strategy Roadmap with Dynamic Replanning:} Answers \emph{``How many pit stops should I make and on which laps?''} by generating a complete multi-stop plan from the current state (Maybe not useful, due to long predictions):
+    \[
+        \text{State } s_t \longrightarrow \text{Roadmap } (\text{e.g., lap } 7,\; \text{lap } 37,\; \text{lap } 67)
+    \]
+    Whenever an unexpected race event occurs (e.g., a car accident or Safety Car on lap 8), the updated state triggers dynamic replanning of the remaining roadmap:
+    \[
+        \text{Updated State } s_8 \text{ (e.g., car accident)} \longrightarrow \text{Revised Roadmap } (\text{e.g., lap } 33,\; \dots)
+    \]
+\end{enumerate}
+
+\subsubsection{Optimization Goal (Reward Structure)}
+
+The strategic objective combines race position improvement, gap management, and regulatory compliance:
+
+\begin{itemize}
+    \item \textbf{Position Gain:} Maximize final race position relative to the starting grid position ($\text{StartingPosition} - \text{FinalPosition}$).
+    \item \textbf{Gap Management:} Minimize the time gap to the car ahead ($\text{Gap}_{\text{ahead}} \to -\infty$, i.e., closing in / overtaking) while maximizing the time gap to the car behind ($\text{Gap}_{\text{behind}} \to +\infty$, i.e., building a buffer against undercuts).
+    \item \textbf{Regulatory Constraint ($D$):} Failing to switch to a second dry tire compound in a dry race results in disqualification and therefore receives a severe penalty:
+     \[
+        D = \text{false (in dry race)} \implies R = -\infty
+    \]
+    \item \textbf{Final Race Status (Finished vs. DNF):} If the driver retired due to a crash or mechanical failure.
+   
+\end{itemize}
+
 \section{Description of the testing use cases}
 \section{Evaluation of the global IDSS and conclusions}
 \section{Future work and improvements}
