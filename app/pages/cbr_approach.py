@@ -13,6 +13,24 @@ def get_data(csv_path: str, version: int = 7):
 
 df, stint_timelines, bounds = get_data("data/f1_race_states_combined_2021_2026.csv")
 
+SORT_OPTIONS = {
+    "similarity": "Similarity score (highest first)",
+    "best_gain": "Best strategy outcome (most places gained)",
+    "worst_loss": "Worst strategy outcome (most places lost)",
+}
+
+default_weights = {
+        "GrandPrix": 1.0,
+        "RaceProgress": 2.5,
+        "Compound": 2.0,
+        "TyreLife": 2.0,
+        "IncidentStatus": 3.0,
+        "Rainfall": 3.0,
+        "Position": 0.5,
+        "GapToCarAhead": 1.0,
+        "TrackTemp": 1.5,
+}
+
 gp_options = [
     "Abu Dhabi Grand Prix",
     "Austrian Grand Prix",
@@ -47,6 +65,12 @@ gp_options = [
     "Spanish Grand Prix (Madrid)",
 ]
 
+def _reset_advanced_settings():
+    st.session_state["sort_by_select"] = "similarity"
+    for feat, default_w in default_weights.items():
+        st.session_state[f"w_{feat}"] = float(default_w)
+    st.session_state["_force_refresh"] = True
+
 with st.form("cbr_query_form", border=True):
     st.subheader("1. Input Live Race State")
 
@@ -55,7 +79,7 @@ with st.form("cbr_query_form", border=True):
     with col1:
         selected_gp = st.selectbox("Circuit", gp_options)
         current_lap = st.slider("Current lap", 1, 80, 20)
-        compound = st.selectbox("Current tire", ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"])
+        compound = st.selectbox("Current tire", ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"], index=1)
         tyre_life = st.number_input("Tire age (laps)", 0, 60, 12)
 
     with col2:
@@ -70,16 +94,52 @@ with st.form("cbr_query_form", border=True):
         rainfall = st.radio("Weather", ["Dry", "Rain"], horizontal=True)
         track_temp = st.slider("Track temp (°C)", 10.0, 60.0, 34.0, 0.5)
 
-    k_cases = st.slider("Number of similar cases to retrieve (k)", 1, 10, 3)
+    k_cases = st.slider("Number of similar cases to retrieve (k)", 1, 20, 5)
 
-    only_matching_incident = st.checkbox(
-        "Only show cases where this exact track status occurred at the matched lap",
-        value=False,
-    )
 
-    submitted = st.form_submit_button("Find Similar Cases", type="primary")
+    submitted = st.form_submit_button("Find similar cases", type="primary")
 
-if "cbr_results" not in st.session_state or submitted:
+    with st.expander("Advanced Settings", expanded=False):
+        sort_by = st.selectbox(
+            "Order retrieved cases by",
+            options=list(SORT_OPTIONS.keys()),
+            format_func=lambda key: SORT_OPTIONS[key],
+            index=0,
+        )
+
+        st.caption("Customize similarity feature weights (set to 0.0 to ignore a feature)")
+        custom_weights = {}
+        col_a, col_b = st.columns(2)
+        for idx, (feat, default_w) in enumerate(default_weights.items()):
+            target_col = col_a if idx % 2 == 0 else col_b
+            with target_col:
+                custom_weights[feat] = st.slider(
+                    label=feat,
+                    min_value=0.0,
+                    max_value=10.0,
+                    value=float(default_w),
+                    step=0.5,
+                    key=f"w_{feat}",
+                )
+        btn_col1, btn_col2 = st.columns(2)
+        with btn_col1:
+            reset_defaults = st.form_submit_button(
+                "Reset to Defaults",
+                on_click=_reset_advanced_settings,
+            )
+        with btn_col2:
+            applied = st.form_submit_button("Apply settings", type="secondary")
+
+force_refresh = st.session_state.pop("_force_refresh", False)
+
+
+if "cbr_results" not in st.session_state or submitted or applied or reset_defaults or force_refresh:
+    active_weights = {
+        feat: float(st.session_state.get(f"w_{feat}", default_w))
+        for feat, default_w in default_weights.items()
+    }
+    active_sort = st.session_state.get("sort_by_select", "similarity")
+    
     gp_laps_series = df.loc[df["GrandPrix"] == selected_gp, "TotalLaps"]
     gp_total_laps = int(gp_laps_series.median()) if not gp_laps_series.empty else 70
 
@@ -95,26 +155,30 @@ if "cbr_results" not in st.session_state or submitted:
         "TrackTemp": track_temp,
     }
 
-    weights = {
-        "GrandPrix": 1.0,
-        "RaceProgress": 2.5,
-        "Compound": 2.0,
-        "TyreLife": 2.0,
-        "IncidentStatus": 3.0,
-        "Rainfall": 3.0,
-        "Position": 0.5,
-        "GapToCarAhead": 1.0,
-        "TrackTemp": 1.5,
-    }
+    st.session_state["cbr_results"] = retrieve_similar_cases(
+        df, query, active_weights, bounds, k=k_cases)
 
-    st.session_state["cbr_results"] = retrieve_similar_cases(df, query, weights, bounds, k=k_cases)
-    st.session_state["cbr_active_query"] = (
-        f"{selected_gp} · Lap {current_lap} · P{position} "
-        f"(+{gap_ahead}s / -{gap_behind}s) · {compound} ({tyre_life} laps) · "
-        f"{incident} · {rainfall} ({track_temp}°C)"
-    )
+top_cases = st.session_state["cbr_results"].copy()
 
-top_cases = st.session_state["cbr_results"]
+if not top_cases.empty:
+    def _row_delta(r):
+        tl = stint_timelines.get((int(r["Year"]), r["GrandPrix"], r["Driver"])) or {}
+        fin = tl.get("final_position")
+        m_pos = pd.to_numeric(r["Position"], errors="coerce")
+        if fin is not None and pd.notna(m_pos):
+            return int(m_pos) - int(fin)
+        return tl.get("pos_delta_race")
+
+    top_cases["_pos_delta"] = top_cases.apply(_row_delta, axis=1)
+
+    if sort_by == "best_gain":
+        top_cases = top_cases.sort_values(
+            ["_pos_delta", "Similarity"], ascending=[False, False], na_position="last"
+        )
+    elif sort_by == "worst_loss":
+        top_cases = top_cases.sort_values(["_pos_delta", "Similarity"], ascending=[True, False], na_position="last")
+    else:
+        top_cases = top_cases.sort_values("Similarity", ascending=False)
 
 
 def _format_delta(delta_val: int | None) -> str | None:
@@ -126,6 +190,8 @@ def _format_delta(delta_val: int | None) -> str | None:
         return f"{delta_val} places"
     return "0 places"
 
+if top_cases.empty: 
+    st.info("No historical cases matched those exact filters.")
 
 for rank, (_, row) in enumerate(top_cases.iterrows(), start=1):
     yr = int(row["Year"])

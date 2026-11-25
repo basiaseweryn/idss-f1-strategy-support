@@ -285,9 +285,16 @@ def render_strategy_bar(case: dict):
         x1 = span["end_lap"] + 0.5
         raw_mid_x = (x0 + x1) / 2.0
 
-        safe_min_x = total_laps * 0.05
-        safe_max_x = total_laps * 0.88
-        anchor_x = float(np.clip(raw_mid_x, safe_min_x, safe_max_x))
+        # Keep arrow tip pinned to raw_mid_x; shift only the label box near edges
+        if raw_mid_x > total_laps * 0.88:
+            ax_offset = -24
+            xanchor = "right"
+        elif raw_mid_x < total_laps * 0.08:
+            ax_offset = 24
+            xanchor = "left"
+        else:
+            ax_offset = 0
+            xanchor = "center"
 
         lap_str = (
             f"L{span['start_lap']}"
@@ -295,11 +302,11 @@ def render_strategy_bar(case: dict):
             else f"L{span['start_lap']}-{span['end_lap']}"
         )
 
-        if abs(anchor_x - prev_mid_x) < (total_laps * 0.16):
+        if abs(raw_mid_x - prev_mid_x) < (total_laps * 0.16):
             stagger_level = (stagger_level + 1) % 2
         else:
             stagger_level = 0
-        prev_mid_x = anchor_x
+        prev_mid_x = raw_mid_x
 
         ay_offset = 24 if stagger_level == 0 else 46
         badge_bg = span.get("badge_bg", "#E5E7EB")
@@ -313,7 +320,7 @@ def render_strategy_bar(case: dict):
             line_color=span["color"],
         )
         fig.add_annotation(
-            x=anchor_x,
+            x=raw_mid_x,
             y=-0.12,
             yref="paper",
             text=f"<b>{span['short']} ({lap_str})</b>",
@@ -322,8 +329,9 @@ def render_strategy_bar(case: dict):
             arrowsize=0.8,
             arrowwidth=1.4,
             arrowcolor=span["color"],
-            ax=0,
+            ax=ax_offset,
             ay=ay_offset,
+            xanchor=xanchor,
             bgcolor=badge_bg,
             bordercolor=span["color"],
             borderwidth=1,
@@ -345,7 +353,7 @@ def render_strategy_bar(case: dict):
     fig.update_layout(
         barmode="stack",
         height=165,
-        margin=dict(l=10, r=10, t=30, b=62),
+        margin=dict(l=10, r=18, t=30, b=62),
         xaxis=dict(range=[0, case["total_laps"]], showgrid=False, zeroline=False),
         yaxis=dict(showticklabels=False, showgrid=False),
         paper_bgcolor="rgba(0,0,0,0)",
