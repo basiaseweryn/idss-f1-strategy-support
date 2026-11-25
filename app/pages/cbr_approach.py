@@ -11,7 +11,7 @@ def get_data(csv_path: str, version: int = 7):
     return load_and_prepare_data(csv_path)
 
 
-df, stint_timelines, bounds = get_data("notebooks/f1_race_states_combined_2021_2026.csv")
+df, stint_timelines, bounds = get_data("data/f1_race_states_combined_2021_2026.csv")
 
 gp_options = [
     "Abu Dhabi Grand Prix",
