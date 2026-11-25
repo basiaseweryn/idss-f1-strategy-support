@@ -1,0 +1,304 @@
+\documentclass[titlepage]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[backend=biber, style=ieee]{biblatex}
+\addbibresource{references.bib}
+\usepackage[
+    top=3cm,
+    bottom=3cm,
+    left=2.5cm,
+    right=2.5cm
+]{geometry}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{subcaption}
+\usepackage{array}
+\usepackage{ragged2e}
+
+
+\title{
+\Huge IDSS PW3 \\
+\vspace{0.5em}
+\Large Formula 1 pit stop strategy decision support system}
+
+\author{
+    Barbara Seweryn, Florian Franz Hackenberg, Pepijn Tennebroek, Victor Chen\\
+}
+
+\date{October 2026}
+
+\begin{document}
+\maketitle
+
+\tableofcontents
+
+\newpage
+
+
+\section{Description of the domain of application}
+
+Formula 1 is the most popular motorsport championship worldwide. The keys to
+a good performance in a Formula 1 race are a reliable and fast car, an excellent
+driver and a well-planned race strategy. One of the most important aspects of a race 
+strategy is the pit stop strategy, which involves deciding when to pit (change tires) and what type of tires to use. 
+The pit stop strategy can significantly impact the outcome of a race, as it can affect the car's performance, 
+tire wear, and overall race time.
+
+First, the team has to choose on which tires the car should start the race. The
+choice to be made is between different compounds of tires:
+\begin{itemize}
+    \item slick tires - used in dry conditions, can be either soft, medium or hard.
+The softer the tire the quicker it is, however it degrades faster. Slick tires
+are extremely unreliable and slippery when used in wet conditions.
+    \item intermediate tires - used when the conditions are not fully dry or wet.
+    \item wet tires - used in wet conditions.
+    
+\end{itemize}
+All teams have acces to the same set of tires, manufactured by the same supplier, and they are provided with a limited number of tires of each type for each race.
+
+Then, the team has to make the choice of the lap during which the tires should should be changed and to what compound.
+The timing of the pit stop is crucial, as it affects the car's performance and overall race time, however it an extremely difficult decision to make, as it depends on many factors. 
+The weather conditions, the track layout, the tire wear, the car's performance, and the strategies of other teams, the appearance of a safety car or other race disruptions, all influence the decision.
+
+To change the tires the car needs to get off the track, go to the pit
+using the pit lane, where the team mechanics change the tires, and go back to
+the track. This procedure usually lasts anywhere between 20 and 40 seconds,
+depending on the track and how well the mechanics execute the tire change. That procedure is called a pit stop and the decision
+when to deploy it is extremely significant. In every race each car must make at
+least one pit stop.
+
+A pit stop can be done with a significantly smaller loss of time, when it is
+done under a safety car. A safety car (or in some cases the virtual safety car)
+is deployed during a race when an incident occurs on the track and the race
+stewards need to clean up the track, so the drivers can race in safe conditions
+(for example after a crash, the debris or broken cars need to be removed from
+the track). In such case the cars need to slow down significantly and cannot
+overtake each other. During that time, since all the cars on track are moving
+much slower, the pit stop is much less ”expensive” to make when it comes to the
+time lost by the driver. This is why many teams often wait for an appearance of a safety car to do their pit stops then, even when the tire degradation is so
+strong that the tires should be changed as soon as possible.
+
+Another crucial factor influencing tactical decisions is the undercut threat
+from rival teams. An undercut is a strategic maneuver where a driver pits
+earlier than their competitor to set fast lap times on fresh tires. This forces
+the opponent to react immediately on the following lap to defend their position
+upon exiting the pit lane. Monitoring actions of rivals and potential undercut
+threats is a crucial variable to consider when timing the pit stop.
+
+The choice of the tire compound for the starting tires and tires after the pit stop is also crucial. 
+The choice mostly depends on the weather conditions (mostly temperature and precipitation), track layout, and tire wear. 
+The softer the tire, the quicker it is, but it degrades faster. The harder the tire, the slower it is, but it lasts longer. 
+The team has to find a balance between speed and durability when choosing the tire compound.
+
+All the above components make the decision process behind designing a
+race strategy very complex. Much domain knowledge is required to make the right decisions, and even then, 
+the outcome of a race is never guaranteed. For that reason a decision support system is needed to help the team make the best possible decisions
+regarding the pit stop strategy. Such system can also be used to simulate different scenarios and evaluate the potential outcomes of different strategies.
+It can also be used by fans, who wanna analyze different potential stategies during watching a race, and by journalists, who wanna analyze the strategies of different teams and drivers. 
+
+\section{Main identified decisions}
+In the described decision process the following decisions need to be made:
+\begin{enumerate}
+    \item starting tire compound - on which tire should the car start the race,
+    \item pit stop timing - on which lap should the car do the pit stop,
+    \item pit stop under SC/VSC - if a safety car is deployed should the car go
+    into the pit lane and do its pit stop when it is less costly then usual,
+    \item new tire compound - to what compound should the tires be changed
+    during the pit stop.
+\end{enumerate}
+In scenarios where more then one pit stop is needed, the decisions 2-4 are made multiple times, once for each pit stop. 
+Nowadays, most races are done with one or two pit stops.
+
+In Figure~\ref{fig:diagram} the influence diagram visualizing the decision process behind a one pit stop strategy. 
+The following uncertain nodes are included in the diagram:
+\begin{itemize}
+    \item \textbf{weather forecast} - crucial for assessing the behavior of different tire compounds,
+    \item \textbf{appearance of safety car (SC) or virtual safety car (VSC)} - crucial for pit stop timing, depends on many factors. During difficult weather conditions the probability of deploying a safety car is much higher,
+    \item \textbf{rival strategy/ undercut threat} - the pit stop strategy used by opponents, crucial to decide on the pit stop timing,
+    \item \textbf{tire degradation rate} - depends on the tire compound and weather conditions. The higher the tire degradation the quicker the starting tires need to be changed.
+\end{itemize}
+
+The diagram also includes the objective node, which in case of racing is the \textbf{final race position} achieved by the car. 
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{plots/f1_influence_diagram.png}
+    \caption{Influence diagram of the decision making process during designing a Formula 1 one pit stop strategy.}
+    \label{fig:diagram}
+\end{figure}
+
+As it can be noticed on the diagram, the most important random variable in the process is the weather forecast. 
+It directly influences the tire degradation rate; for example, tires degrade faster on hotter surfaces. 
+The appearance of a safety car is also dependent on the weather conditions, as incidents, such as crashes, are more likely to happen in more difficult conditions. The weather forecast is also an important informative component, when the team decides which tire compounds to use. Of course, the final decision here is made by the team; therefore, the relationship between the weather forecast and the compound choice is not a of dependency; it is only informative.
+The tire degradation is dependent on the weather forecast and the chosen tire compound. The softer the tire, the quicker it degrades, and at the same time the temperature of the track surface also directly dictates the tire degradation rate.
+The appearance of a safety car (SC) is an informative arc for the pit stop under SC decision. If the SC does not appear then that decision is no longer relevant and the pit stop timing decision becomes the relevant one, hence the informative arc arrows between the SC appearance random factor and both pit stop timing decisions. 
+The rival strategy is of course an important informational arc for the pit stop timing decision.
+The objective arc is dependent on the pit stop timing, starting and new tire compound and the tire degradation rate. Of course in a real race much more factors influence the final race position achieved by the car, however these components are the main ones controlled by the pit stop strategy decision making process.
+
+To contain all the above described components in the proposed IDSS, we will base our models on data containing information about the weather conditions, safety car appearances, rival strategies etc.
+We will aggregate the data by lap, car and race which form a "race state" case and we will use that data to create our models. 
+
+\section{Functional architecture of the IDSS prototype}
+\section{Data pre-processing summary}
+The objective of the data pre-processing was to gather detailed race data from seasons 2021-2026 and aggregate it to race states: rows containing information about each lap, each car, during each race.
+The data needed to contain information about the weather conditions, tire compounds used, tire degradation, safety car appearances, and rival strategies.
+
+The data was gathered from 2 sources:
+\begin{itemize}
+    \item\textbf{FastF1 API} - a Python library that allows to gather detailed race data from seasons 2018-2026, with data until the end of the 2022 season, available free of charge. The data is gathered from the official Formula 1 website (https://docs.fastf1.dev/).
+    \item \textbf{OpenF1 API} - an open source API that allows to gather similar data after 2022 season, free of charge (https://openf1.org/).
+\end{itemize}
+
+The above 2 sources were used to avoid the need for paid subscriptions (gathering full data from FastF1 API needed a paid subscription to F1TV).
+
+The data for each session was fetched from the above mentioned APIs, relevant features were selected and data was aggregated to race states. Features representing track state (green flag, yellow flag etc.) that originally contained a number for each state were mapped into descriptive words for better interpretability.
+The data from each source was saved into a separate CSV file and then merged into one dataset, with normalized Grand Prix names (originally FastF1 contained Grand Prix names and OpenF1 contained circuit names). 
+Sanity checks, such as checking for missing values and outliers, checking if variable ranges were appropriate, checking if any values were left unmapped, were performed to ensure that the data was consistent and accurate.
+The final dataset was saved into a CSV file to be used for further analysis and model building.
+
+\section{Flowchart of the data-driven IDSS model/s gathering}
+\section{Data post-processing and validation}
+
+\subsection{Cross-Source Audit and Cleaning}
+Inspection of the merged 2021--2026 dataset ($148{,}211$ rows, $134$ races) revealed six systematic inconsistencies between FastF1 (2021--2022) and OpenF1 (2023--2026) that would invalidate Reinforcement Learning (RL) transitions if left uncorrected. A standalone script (\texttt{rl/build\_rl\_dataset.py}) reads the original file read-only and produces a clean dataset (\texttt{rl/data/f1\_race\_states\_rl\_2021\_2026.csv}, $147{,}792$ rows $\times$ $89$ columns, $133$ races):
+
+\begin{itemize}
+    \item \textbf{Pit-lap alignment:} FastF1 marked \texttt{PittedThisLap} on the \emph{In-Lap} (median \texttt{TyreLife} $= 18.0$), whereas OpenF1 marked the \emph{Out-Lap} (median \texttt{TyreLife} $= 0.0$). All pit decisions were aligned to the In-Lap ($t$) via \texttt{ActionPit}, \texttt{NextCompound}, and \texttt{ActionCode} $\in \{0,\dots,5\}$. Free tire swaps under Red Flags ($59$ instances) were separated from $5{,}439$ regular pit stops.
+    \item \textbf{Tire age indexing:} OpenF1 started new sets at $0$ ($3{,}998$ zeros) versus $1$ in FastF1; all seasons were unified to $1$-based \texttt{TyreLife} $\ge 1$.
+    \item \textbf{Track status repair:} Labels were standardized to \texttt{Green}, \texttt{Yellow Flag}, \texttt{VSC}, \texttt{Safety Car}, and \texttt{Red Flag}. Repairing sector-level flag parsing in OpenF1 recovered $3{,}490$ Yellow Flag rows (previously $0$ in 2023--2026) and reduced stuck post-restart Red Flags from $1{,}913$ to $352$ ($0.35\%$, matching $0.36\%$ in 2021--2022).
+    \item \textbf{Positions and gaps:} $271$ duplicate lap positions in OpenF1 were resolved via cumulative session timestamps. Lapped string entries (e.g., \texttt{+1 LAP}) were converted to numeric gaps with an \texttt{IsLapped} flag; boundary sentinels were unified (\texttt{GapToCarAhead} $= 0.0$ for P1, \texttt{GapToCarBehind} $= 99.0$ for last).
+    \item \textbf{Pit-lane starts and anomalies:} $1{,}092$ pit-lane starts coded as \texttt{StartingPosition} $= 0$ were reassigned to \texttt{FieldSize} ($20$ or $22$) with a \texttt{PitLaneStart} flag so $\text{StartingPosition} - \text{FinalPosition}$ remains valid. The $3$-lap 2021 Belgian GP, $9$ incomplete trajectories, and $48$ \texttt{TrackTemp} $= 0.0^\circ\text{C}$ sensor dropouts were removed or interpolated.
+\end{itemize}
+
+\subsection{RL Feature Augmentation and Regulation Shifts}
+Missing pace, pit-loss, and outcome variables (\texttt{LapTime}, sector times, \texttt{SpeedST}, \texttt{Team}, \texttt{ActualPitLaneDuration}, \texttt{FinishStatus}, and \texttt{IsDNF}: $363$ DNFs out of $2{,}655$ driver-races) were fetched from FastF1, Jolpica-F1, and OpenF1. Empirical pit-loss estimates were computed relative to non-pitting cars on the same lap (yielding $\approx 19$--$24\,\text{s}$ under Green versus $\approx 14$--$18\,\text{s}$ under VSC/SC).
+
+Analysis across $11$ circuits raced in all seasons confirmed substantial regulation-driven pace shifts: median clean green lap times shifted from $81.73\,\text{s}$ (2021) to $84.75\,\text{s}$ (2022, $+3.02\,\text{s}$), decreased to $81.57\,\text{s}$ (2025), and reset to $83.74\,\text{s}$ in 2026 ($+2.17\,\text{s}$, $22$-car grid, mean $2.49$ stops/finisher vs.\ $1.97$ in 2024). To prevent era overfitting, absolute lap times and raw ranks were replaced by relative deltas (\texttt{CleanGreenPaceDelta}, \texttt{LapTimeTrendStint}, leak-free $5$-race \texttt{TeamRollingPaceDelta}) and \texttt{NormalizedPosition}.
+
+\subsection{Validation Split and Boruta Feature Selection}
+To avoid data leakage while accounting for within-season regulation adaptation, races were partitioned chronologically within each season (\texttt{rl/data/race\_splits.csv}): the last $3$ races per season form the test set ($18$ races, $21{,}200$ rows), the preceding $2$ form validation ($12$ races, $13{,}025$ rows), and earlier races form training ($103$ races, $113{,}567$ rows). All selection steps ran exclusively on the training split.
+
+Spearman collinearity screening ($|r| \ge 0.80$, $22$ redundant pairs) reduced $68$ candidate features to $44$. Dual-objective Boruta ($25$ iterations) was then applied to (1) pit-stop initiation (\texttt{ActionPit} on finishers, \texttt{IsDNF} $= 0$) and (2) clean green-lap pace (\texttt{CleanGreenPaceDelta}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.98\linewidth]{../rl/artifacts/boruta_feature_importance.png}
+    \caption{Dual-objective Boruta feature selection on the chronological training split.}
+    \label{fig:boruta_selection}
+\end{figure}
+
+Three findings govern the final RL state representation (Table~\ref{tab:selected_rl_features}):
+\begin{enumerate}
+    \item \textbf{Confirmed drivers vs.\ noise:} Boruta confirmed tire and horizon variables (\texttt{TyreLife}, \texttt{RaceProgress}, \texttt{LapsRemaining}, \texttt{CompoundHardnessC}), track events (\texttt{IncidentStatus\_Code}), the mandatory compound rule (\texttt{MandatoryCompoundSatisfied}), undercut pressure (\texttt{BehindPittedPrevLap}), and \texttt{CircuitOvertakeDifficulty}, while rejecting weather/auxiliary noise (\texttt{WindDirection}, \texttt{WindSpeed}, \texttt{Humidity}, \texttt{DRS\_Available}, \texttt{IsLapped}).
+    \item \textbf{Domain protection for rare states:} \texttt{Rainfall} was rejected by Boruta ($1/25$ hits) because $\approx 96.5\%$ of laps are dry, yet it is retained as a mandatory state variable to enable wet-tire transitions.
+    \item \textbf{In-Lap pace leakage:} \texttt{LapTimeTrendStint} and \texttt{CleanGreenPaceDelta} dominated Boruta~\#1 ($25/25$ hits) partly because pit-entry deceleration slows the In-Lap itself. Supervised/offline baselines must therefore use $1$-lap lagged pace (\texttt{shift(1)}); in the online RL simulator, the agent decides prior to pit entry.
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\caption{Final compact 18-feature RL state representation.}
+\label{tab:selected_rl_features}
+\begin{tabular}{@{}l p{0.72\textwidth}@{}}
+\toprule
+\textbf{Group} & \textbf{Selected Features} \\
+\midrule
+Horizon \& Position (3) & \texttt{LapsRemaining}, \texttt{RaceProgress}, \texttt{NormalizedPosition} \\
+Tire \& Rule $D$ (4) & \texttt{CompoundHardnessC}, \texttt{TyreLife}, \texttt{Stint}, \texttt{MandatoryCompoundSatisfied} \\
+Pace \& Car Strength (3) & \texttt{CleanGreenPaceDelta} (lagged in offline ML), \texttt{LapTimeTrendStint}, \texttt{TeamRollingPaceDelta} \\
+Gaps \& Undercut (3) & \texttt{GapToCarAhead}, \texttt{GapToCarBehind}, \texttt{BehindPittedPrevLap} \\
+Pit Cost \& Traffic (2) & \texttt{ExpectedPitTimeLoss}, \texttt{EstimatedRejoinPosition} \\
+Events \& Weather (3) & \texttt{IncidentStatus\_Code}, \texttt{Rainfall}, \texttt{TrackTemp} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Description of model-driven IDSS techniques used}
+
+\subsection{System Specification: Inputs, Outputs, and Optimization Goal}
+
+To formalize the pit stop strategy decision support problem for Reinforcement Learning (RL), the system interface is structured into \textbf{static} and \textbf{live} state inputs, two \textbf{decision output modes}, and an explicit \textbf{optimization objective}.
+
+\subsubsection{System Inputs (State Representation)}
+
+\begin{table}[H]
+\centering
+\caption{Overview of live (dynamic) and static input features for the strategy decision model.}
+\label{tab:rl_inputs}
+\begin{tabular}{@{}l l p{0.48\textwidth}@{}}
+\toprule
+\textbf{Category} & \textbf{Feature} & \textbf{Description / Example} \\
+\midrule
+\textbf{Live}
+ & Gap to Adjacent Cars & Time distance to the car ahead and behind (in seconds). \\
+ & Previous Gap / Gap Trend & Previous time gap to the car ahead and behind, capturing closing/opening trends (e.g., $+1.2\,\text{s}\nearrow$, $-2.3\,\text{s}\searrow$). \\
+ & Tire Age & Number of laps completed on the current set of tires. \\
+ & Tire Compound & Current tire type (\textit{Soft, Medium, Hard, Intermediate, Wet}). \\
+ & Race Position & Current standing in the race ($1\text{st}, 2\text{nd}, \dots, 20\text{th}$). \\
+ & Lap Number & Current lap of the race. \\
+ & Track Event & Current track status (\textit{Green, Yellow Flag, VSC, Safety Car, Red Flag}). \\
+ & Weather Conditions & Live weather parameters (air/track temperature, rainfall, humidity, wind). \\
+ & Mandatory Compound Flag ($D$) & Boolean indicator of whether the driver has already fulfilled the rule to use at least two different dry compounds (waived under wet conditions). \\
+ & Lap Time & Previous/current lap time in seconds (to capture tire degradation and pace). \\
+\midrule
+\textbf{Static}
+ & Circuit & Grand Prix / track identifier (determines layout, degradation profile, and total laps). \\
+ & Starting Position & Grid position at the start of the race. \\
+ & Team Pit Stop Time & Expected pit lane + tire change time loss for the driver's team. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{System Outputs (Decision Modes)}
+
+The decision support system provides two complementary strategy outputs:
+
+\begin{enumerate}
+    \item \textbf{Immediate / Next Pit Stop Timing:} Answers \emph{``When do I change my tires?''} by mapping the current race state to either an immediate pit recommendation (\textit{box now}) or a recommended target lap:
+    \[
+        \text{State } s_t \longrightarrow \text{Next Pit Lap } (\text{lap } n \text{ or \textit{now}})
+    \]
+    \item \textbf{Full Strategy Roadmap with Dynamic Replanning:} Answers \emph{``How many pit stops should I make and on which laps?''} by generating a complete multi-stop plan from the current state (Maybe not useful, due to long predictions):
+    \[
+        \text{State } s_t \longrightarrow \text{Roadmap } (\text{e.g., lap } 7,\; \text{lap } 37,\; \text{lap } 67)
+    \]
+    Whenever an unexpected race event occurs (e.g., a car accident or Safety Car on lap 8), the updated state triggers dynamic replanning of the remaining roadmap:
+    \[
+        \text{Updated State } s_8 \text{ (e.g., car accident)} \longrightarrow \text{Revised Roadmap } (\text{e.g., lap } 33,\; \dots)
+    \]
+\end{enumerate}
+
+\subsubsection{Optimization Goal (Reward Structure)}
+
+The strategic objective combines race position improvement, gap management, and regulatory compliance:
+
+\begin{itemize}
+    \item \textbf{Position Gain:} Maximize final race position relative to the starting grid position ($\text{StartingPosition} - \text{FinalPosition}$).
+    \item \textbf{Gap Management:} Minimize the time gap to the car ahead ($\text{Gap}_{\text{ahead}} \to -\infty$, i.e., closing in / overtaking) while maximizing the time gap to the car behind ($\text{Gap}_{\text{behind}} \to +\infty$, i.e., building a buffer against undercuts).
+    \item \textbf{Regulatory Constraint ($D$):} Failing to switch to a second dry tire compound in a dry race results in disqualification and therefore receives a severe penalty:
+     \[
+        D = \text{false (in dry race)} \implies R = -\infty
+    \]
+    \item \textbf{Final Race Status (Finished vs. DNF):} If the driver retired due to a crash or mechanical failure.
+   
+\end{itemize}
+
+\section{Description of the testing use cases}
+\section{Evaluation of the global IDSS and conclusions}
+\section{Future work and improvements}
+\section{Gantt diagram with tasks planning}
+\section{Tasks assignment and responsibilities}
+\section{Time sheet}
+
+
+\newpage
+% ----------------------------  LIST OF FIGURES --------------------------------
+\listoffigures
+\thispagestyle{empty}
+
+% -----------------------------  LIST OF TABLES --------------------------------
+\renewcommand{\listtablename}{List of tables}
+\listoftables
+\thispagestyle{empty}
+
+\end{document}
