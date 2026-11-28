@@ -1,0 +1,479 @@
+\documentclass[titlepage]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[backend=biber, style=ieee]{biblatex}
+\addbibresource{references.bib}
+\usepackage[
+    top=3cm,
+    bottom=3cm,
+    left=2.5cm,
+    right=2.5cm
+]{geometry}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{subcaption}
+\usepackage{array}
+\usepackage{ragged2e}
+
+
+\title{
+\Huge IDSS PW3 \\
+\vspace{0.5em}
+\Large Formula 1 pit stop strategy decision support system}
+
+\author{
+    Barbara Seweryn, Florian Franz Hackenberg, Pepijn Tennebroek, Victor Chen\\
+}
+
+\date{October 2026}
+
+\begin{document}
+\maketitle
+
+\tableofcontents
+
+\newpage
+
+
+\section{Description of the domain of application}
+
+Formula 1 is the most popular motorsport championship worldwide. The keys to
+a good performance in a Formula 1 race are a reliable and fast car, an excellent
+driver and a well-planned race strategy. One of the most important aspects of a race 
+strategy is the pit stop strategy, which involves deciding when to pit (change tires) and what type of tires to use. 
+The pit stop strategy can significantly impact the outcome of a race, as it can affect the car's performance, 
+tire wear, and overall race time.
+
+First, the team has to choose on which tires the car should start the race. The
+choice to be made is between different compounds of tires:
+\begin{itemize}
+    \item slick tires - used in dry conditions, can be either soft, medium or hard.
+The softer the tire the quicker it is, however it degrades faster. Slick tires
+are extremely unreliable and slippery when used in wet conditions.
+    \item intermediate tires - used when the conditions are not fully dry or wet.
+    \item wet tires - used in wet conditions.
+    
+\end{itemize}
+All teams have acces to the same set of tires, manufactured by the same supplier, and they are provided with a limited number of tires of each type for each race.
+
+Then, the team has to make the choice of the lap during which the tires should should be changed and to what compound.
+The timing of the pit stop is crucial, as it affects the car's performance and overall race time, however it an extremely difficult decision to make, as it depends on many factors. 
+The weather conditions, the track layout, the tire wear, the car's performance, and the strategies of other teams, the appearance of a safety car or other race disruptions, all influence the decision.
+
+To change the tires the car needs to get off the track, go to the pit
+using the pit lane, where the team mechanics change the tires, and go back to
+the track. This procedure usually lasts anywhere between 20 and 40 seconds,
+depending on the track and how well the mechanics execute the tire change. That procedure is called a pit stop and the decision
+when to deploy it is extremely significant. In every race each car must make at
+least one pit stop.
+
+A pit stop can be done with a significantly smaller loss of time, when it is
+done under a safety car. A safety car (or in some cases the virtual safety car)
+is deployed during a race when an incident occurs on the track and the race
+stewards need to clean up the track, so the drivers can race in safe conditions
+(for example after a crash, the debris or broken cars need to be removed from
+the track). In such case the cars need to slow down significantly and cannot
+overtake each other. During that time, since all the cars on track are moving
+much slower, the pit stop is much less ”expensive” to make when it comes to the
+time lost by the driver. This is why many teams often wait for an appearance of a safety car to do their pit stops then, even when the tire degradation is so
+strong that the tires should be changed as soon as possible.
+
+Another crucial factor influencing tactical decisions is the undercut threat
+from rival teams. An undercut is a strategic maneuver where a driver pits
+earlier than their competitor to set fast lap times on fresh tires. This forces
+the opponent to react immediately on the following lap to defend their position
+upon exiting the pit lane. Monitoring actions of rivals and potential undercut
+threats is a crucial variable to consider when timing the pit stop.
+
+The choice of the tire compound for the starting tires and tires after the pit stop is also crucial. 
+The choice mostly depends on the weather conditions (mostly temperature and precipitation), track layout, and tire wear. 
+The softer the tire, the quicker it is, but it degrades faster. The harder the tire, the slower it is, but it lasts longer. 
+The team has to find a balance between speed and durability when choosing the tire compound.
+
+All the above components make the decision process behind designing a
+race strategy very complex. Much domain knowledge is required to make the right decisions, and even then, 
+the outcome of a race is never guaranteed. For that reason a decision support system is needed to help the team make the best possible decisions
+regarding the pit stop strategy. Such system can also be used to simulate different scenarios and evaluate the potential outcomes of different strategies.
+It can also be used by fans, who wanna analyze different potential stategies during watching a race, and by journalists, who wanna analyze the strategies of different teams and drivers. 
+
+\section{Main identified decisions}
+In the described decision process the following decisions need to be made:
+\begin{enumerate}
+    \item starting tire compound - on which tire should the car start the race,
+    \item pit stop timing - on which lap should the car do the pit stop,
+    \item pit stop under SC/VSC - if a safety car is deployed should the car go
+    into the pit lane and do its pit stop when it is less costly then usual,
+    \item new tire compound - to what compound should the tires be changed
+    during the pit stop.
+\end{enumerate}
+In scenarios where more then one pit stop is needed, the decisions 2-4 are made multiple times, once for each pit stop. 
+Nowadays, most races are done with one or two pit stops.
+
+In Figure~\ref{fig:diagram} the influence diagram visualizing the decision process behind a one pit stop strategy. 
+The following uncertain nodes are included in the diagram:
+\begin{itemize}
+    \item \textbf{weather forecast} - crucial for assessing the behavior of different tire compounds,
+    \item \textbf{appearance of safety car (SC) or virtual safety car (VSC)} - crucial for pit stop timing, depends on many factors. During difficult weather conditions the probability of deploying a safety car is much higher,
+    \item \textbf{rival strategy/ undercut threat} - the pit stop strategy used by opponents, crucial to decide on the pit stop timing,
+    \item \textbf{tire degradation rate} - depends on the tire compound and weather conditions. The higher the tire degradation the quicker the starting tires need to be changed.
+\end{itemize}
+
+The diagram also includes the objective node, which in case of racing is the \textbf{final race position} achieved by the car. 
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{plots/f1_influence_diagram.png}
+    \caption{Influence diagram of the decision making process during designing a Formula 1 one pit stop strategy.}
+    \label{fig:diagram}
+\end{figure}
+
+As it can be noticed on the diagram, the most important random variable in the process is the weather forecast. 
+It directly influences the tire degradation rate; for example, tires degrade faster on hotter surfaces. 
+The appearance of a safety car is also dependent on the weather conditions, as incidents, such as crashes, are more likely to happen in more difficult conditions. The weather forecast is also an important informative component, when the team decides which tire compounds to use. Of course, the final decision here is made by the team; therefore, the relationship between the weather forecast and the compound choice is not a of dependency; it is only informative.
+The tire degradation is dependent on the weather forecast and the chosen tire compound. The softer the tire, the quicker it degrades, and at the same time the temperature of the track surface also directly dictates the tire degradation rate.
+The appearance of a safety car (SC) is an informative arc for the pit stop under SC decision. If the SC does not appear then that decision is no longer relevant and the pit stop timing decision becomes the relevant one, hence the informative arc arrows between the SC appearance random factor and both pit stop timing decisions. 
+The rival strategy is of course an important informational arc for the pit stop timing decision.
+The objective arc is dependent on the pit stop timing, starting and new tire compound and the tire degradation rate. Of course in a real race much more factors influence the final race position achieved by the car, however these components are the main ones controlled by the pit stop strategy decision making process.
+
+To contain all the above described components in the proposed IDSS, we will base our models on data containing information about the weather conditions, safety car appearances, rival strategies etc.
+We will aggregate the data by lap, car and race which form a "race state" case and we will use that data to create our models. 
+
+\section{Functional architecture of the IDSS prototype}
+\section{Data pre-processing summary}
+The objective of the data pre-processing was to gather detailed race data from seasons 2021-2026 and aggregate it to race states: rows containing information about each lap, each car, during each race.
+The data needed to contain information about the weather conditions, tire compounds used, tire degradation, safety car appearances, and rival strategies.
+
+The data was gathered from 2 sources:
+\begin{itemize}
+    \item\textbf{FastF1 API} - a Python library that allows to gather detailed race data from seasons 2018-2026, with data until the end of the 2022 season, available free of charge. The data is gathered from the official Formula 1 website (https://docs.fastf1.dev/).
+    \item \textbf{OpenF1 API} - an open source API that allows to gather similar data after 2022 season, free of charge (https://openf1.org/).
+\end{itemize}
+
+The above 2 sources were used to avoid the need for paid subscriptions (gathering full data from FastF1 API needed a paid subscription to F1TV).
+
+The data for each session was fetched from the above mentioned APIs, relevant features were selected and data was aggregated to race states. Features representing track state (green flag, yellow flag etc.) that originally contained a number for each state were mapped into descriptive words for better interpretability.
+The data from each source was saved into a separate CSV file and then merged into one dataset, with normalized Grand Prix names (originally FastF1 contained Grand Prix names and OpenF1 contained circuit names). 
+Sanity checks, such as checking for missing values and outliers, checking if variable ranges were appropriate, checking if any values were left unmapped, were performed to ensure that the data was consistent and accurate.
+The final dataset was saved into a CSV file to be used for further analysis and model building.
+
+\section{Flowchart of the data-driven IDSS model/s gathering}
+\section{Data post-processing and validation}
+
+\subsection{Cross-Source Audit and Cleaning}
+Inspection of the merged 2021--2026 dataset ($148{,}211$ rows, $134$ races) revealed six systematic inconsistencies between FastF1 (2021--2022) and OpenF1 (2023--2026) that would invalidate Reinforcement Learning (RL) transitions if left uncorrected. A standalone script (\texttt{rl/build\_rl\_dataset.py}) reads the original file read-only and produces a clean dataset (\texttt{rl/data/f1\_race\_states\_rl\_2021\_2026.csv}, $147{,}792$ rows $\times$ $89$ columns, $133$ races):
+
+\begin{itemize}
+    \item \textbf{Pit-lap alignment:} FastF1 marked \texttt{PittedThisLap} on the \emph{In-Lap} (median \texttt{TyreLife} $= 18.0$), whereas OpenF1 marked the \emph{Out-Lap} (median \texttt{TyreLife} $= 0.0$). All pit decisions were aligned to the In-Lap ($t$) via \texttt{ActionPit}, \texttt{NextCompound}, and \texttt{ActionCode} $\in \{0,\dots,5\}$. Free tire swaps under Red Flags ($59$ instances) were separated from $5{,}439$ regular pit stops.
+    \item \textbf{Tire age indexing:} OpenF1 started new sets at $0$ ($3{,}998$ zeros) versus $1$ in FastF1; all seasons were unified to $1$-based \texttt{TyreLife} $\ge 1$.
+    \item \textbf{Track status repair:} Labels were standardized to \texttt{Green}, \texttt{Yellow Flag}, \texttt{VSC}, \texttt{Safety Car}, and \texttt{Red Flag}. Repairing sector-level flag parsing in OpenF1 recovered $3{,}490$ Yellow Flag rows (previously $0$ in 2023--2026) and reduced stuck post-restart Red Flags from $1{,}913$ to $352$ ($0.35\%$, matching $0.36\%$ in 2021--2022).
+    \item \textbf{Positions and gaps:} $271$ duplicate lap positions in OpenF1 were resolved via cumulative session timestamps. Lapped string entries (e.g., \texttt{+1 LAP}) were converted to numeric gaps with an \texttt{IsLapped} flag; boundary sentinels were unified (\texttt{GapToCarAhead} $= 0.0$ for P1, \texttt{GapToCarBehind} $= 99.0$ for last).
+    \item \textbf{Pit-lane starts and anomalies:} $1{,}092$ pit-lane starts coded as \texttt{StartingPosition} $= 0$ were reassigned to \texttt{FieldSize} ($20$ or $22$) with a \texttt{PitLaneStart} flag so $\text{StartingPosition} - \text{FinalPosition}$ remains valid. The $3$-lap 2021 Belgian GP, $9$ incomplete trajectories, and $48$ \texttt{TrackTemp} $= 0.0^\circ\text{C}$ sensor dropouts were removed or interpolated.
+\end{itemize}
+
+\subsection{RL Feature Augmentation and Regulation Shifts}
+Missing pace, pit-loss, and outcome variables (\texttt{LapTime}, sector times, \texttt{SpeedST}, \texttt{Team}, \texttt{ActualPitLaneDuration}, \texttt{FinishStatus}, and \texttt{IsDNF}: $363$ DNFs out of $2{,}655$ driver-races) were fetched from FastF1, Jolpica-F1, and OpenF1. To eliminate cross-split data leakage, all simulator and strategy parameters---including circuit-specific Green pit-loss medians ($\approx 18.9$--$30.6\,\text{s}$), empirical neutralized pit-loss ratios estimated from leader-gap jumps when the leader stays out ($\text{VSC} = 0.614 \times \text{Green}$, $\text{SC} = 0.440 \times \text{Green}$), overtaking difficulty indices, team pit-stop deltas, feature standardization statistics, and Markov transition matrices---are fitted exclusively on the training split.
+
+Analysis across $11$ circuits raced in all seasons confirmed substantial regulation-driven pace shifts: median clean green lap times shifted from $81.73\,\text{s}$ (2021) to $84.75\,\text{s}$ (2022, $+3.02\,\text{s}$), decreased to $81.57\,\text{s}$ (2025), and reset to $83.74\,\text{s}$ in 2026 ($+2.17\,\text{s}$, $22$-car grid, mean $2.49$ stops/finisher vs.\ $1.97$ in 2024). To prevent era overfitting, absolute lap times and raw ranks were replaced by relative deltas (\texttt{CleanGreenPaceDelta}, \texttt{LapTimeTrendStint}, leak-free $5$-race \texttt{TeamRollingPaceDelta}) and \texttt{NormalizedPosition}.
+
+\subsection{Validation Split and Boruta Feature Selection}
+To avoid data leakage while accounting for within-season regulation adaptation, races were partitioned chronologically within each season (\texttt{rl/data/race\_splits.csv}): the last $3$ races per season form the test set ($18$ races, $21{,}200$ rows), the preceding $2$ form validation ($12$ races, $13{,}025$ rows), and earlier races form training ($103$ races, $113{,}567$ rows). All selection steps ran exclusively on the training split.
+
+Spearman collinearity screening ($|r| \ge 0.80$, $22$ redundant pairs) reduced $68$ candidate features to $44$. Dual-objective Boruta ($25$ iterations) was then applied to (1) pit-stop initiation (\texttt{ActionPit} on finishers, \texttt{IsDNF} $= 0$) and (2) clean green-lap pace (\texttt{CleanGreenPaceDelta}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.98\linewidth]{../rl/artifacts/boruta_feature_importance.png}
+    \caption{Dual-objective Boruta feature selection on the chronological training split.}
+    \label{fig:boruta_selection}
+\end{figure}
+
+Three findings govern the final RL state representation (Table~\ref{tab:selected_rl_features}):
+\begin{enumerate}
+    \item \textbf{Confirmed drivers vs.\ noise:} Boruta confirmed tire and horizon variables (\texttt{TyreLife}, \texttt{RaceProgress}, \texttt{LapsRemaining}, \texttt{Compound\-HardnessC}), track events (\texttt{IncidentStatus\_Code}), the mandatory compound rule (\texttt{Mandatory\-Compound\-Satisfied}), undercut pressure (\texttt{BehindPitted\-PrevLap}), and circuit overtaking difficulty (\texttt{Circuit\-Overtake\-Difficulty}), while rejecting weather/auxiliary noise (\texttt{WindDirection}, \texttt{WindSpeed}, \texttt{Humidity}, \texttt{DRS\_Available}, \texttt{IsLapped}).
+    \item \textbf{Domain protection for rare states:} \texttt{Rainfall} was rejected by Boruta ($1/25$ hits) because $\approx 96.5\%$ of laps are dry, yet it is retained as a mandatory state variable to enable wet-tire transitions.
+    \item \textbf{In-Lap pace leakage:} \texttt{LapTimeTrendStint} and \texttt{CleanGreenPaceDelta} dominated Boruta~\#1 ($25/25$ hits) partly because pit-entry deceleration slows the In-Lap itself. Supervised/offline baselines must therefore use $1$-lap lagged pace (\texttt{shift(1)}); in the online RL simulator, the agent decides prior to pit entry.
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\caption{Final compact 18-feature RL state representation.}
+\label{tab:selected_rl_features}
+\begin{tabular}{@{}l p{0.72\textwidth}@{}}
+\toprule
+\textbf{Group} & \textbf{Selected Features} \\
+\midrule
+Horizon \& Position (3) & \texttt{LapsRemaining}, \texttt{RaceProgress}, \texttt{NormalizedPosition} \\
+Tire \& Rule $D$ (4) & \texttt{CompoundHardnessC}, \texttt{TyreLife}, \texttt{Stint}, \texttt{MandatoryCompoundSatisfied} \\
+Pace \& Car Strength (3) & \texttt{CleanGreenPaceDelta} (lagged in offline ML), \texttt{LapTimeTrendStint}, \texttt{TeamRollingPaceDelta} \\
+Gaps \& Undercut (3) & \texttt{GapToCarAhead}, \texttt{GapToCarBehind}, \texttt{BehindPittedPrevLap} \\
+Pit Cost \& Traffic (2) & \texttt{ExpectedPitTimeLoss}, \texttt{EstimatedRejoinPosition} \\
+Events \& Weather (3) & \texttt{IncidentStatus\_Code}, \texttt{Rainfall}, \texttt{TrackTemp} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Description of model-driven IDSS techniques used}
+
+\subsection{System Specification: Interface and Decision Modes}
+
+To formulate pit-stop strategy selection as a sequential decision problem for Reinforcement Learning (RL), raw static priors and live lap-by-lap telemetry are mapped onto the compact $18$-dimensional normalized state vector selected in Table~\ref{tab:selected_rl_features}. Table~\ref{tab:rl_inputs} summarizes this interface boundary between race-wall inputs and engineered RL state groups.
+
+\begin{table}[H]
+\centering
+\caption{Interface mapping from race-wall telemetry and static priors to the $18$-feature RL state vector.}
+\label{tab:rl_inputs}
+\begin{tabular}{@{}l p{0.34\textwidth} p{0.44\textwidth}@{}}
+\toprule
+\textbf{Source} & \textbf{Race-Wall Input} & \textbf{Mapped RL State Features (Table~\ref{tab:selected_rl_features})} \\
+\midrule
+Live Telemetry
+ & Timing loop, gaps, and lap times & \texttt{LapsRemaining}, \texttt{RaceProgress}, \texttt{NormalizedPosition}, \texttt{GapToCarAhead}, \texttt{GapToCarBehind}, \texttt{BehindPittedPrevLap}, \texttt{CleanGreenPaceDelta}, \texttt{LapTimeTrendStint} \\
+Live Car \& Track
+ & Tire sensor, FIA flags, weather & \texttt{CompoundHardnessC}, \texttt{TyreLife}, \texttt{Stint}, \texttt{MandatoryCompoundSatisfied}, \texttt{IncidentStatus\_Code}, \texttt{Rainfall}, \texttt{TrackTemp} \\
+Static Priors
+ & Circuit profile \& team form & \texttt{TeamRollingPaceDelta}, condition-specific \texttt{ExpectedPitTimeLoss}, traffic-projected \texttt{EstimatedRejoinPosition} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The RL module supports two operational decision modes:
+\begin{enumerate}
+    \item \textbf{Immediate Tactical Recommendation:} At the end of lap $t$, the policy evaluates the current state $s_t$ and outputs either \texttt{STAY\_OUT} or an immediate pit call with a specific target compound, together with action values ($Q$-values or calibrated action probabilities) and local feature attributions.
+    \item \textbf{Multi-Stop Strategy Rollout and Replanning:} Rolling the trained policy forward inside the empirical race simulator from $s_t$ to the chequered flag generates a projected stop sequence (laps and compounds). Whenever an external shock occurs (e.g., a Safety Car or rain onset on lap $t$), updating $s_t$ immediately triggers replanning of the remaining stints.
+\end{enumerate}
+
+\subsection{Markov Decision Process and Hard Action Masking}
+
+Each race for an ego car is modeled as a finite-horizon Markov Decision Process $(\mathcal{S}, \mathcal{A}, P, R, \gamma)$ with discrete lap steps $t \in \{1, \dots, T\}$, implemented as a Gymnasium-compatible environment (\texttt{rl/env.py}):
+\begin{itemize}
+    \item \textbf{State Space $\mathcal{S} \subset \mathbb{R}^{18}$:} The $18$ features in Table~\ref{tab:selected_rl_features}, standardized using training-split means and standard deviations (with $1$-lap lagged pace statistics to match live pre-pit inference).
+    \item \textbf{Action Space $\mathcal{A} = \{0, 1, 2, 3, 4, 5\}$:} \texttt{0 = STAY\_OUT}, \texttt{1 = PIT\_SOFT}, \texttt{2 = PIT\_MEDIUM}, \texttt{3 = PIT\_HARD}, \texttt{4 = PIT\_INTERMEDIATE}, and \texttt{5 = PIT\_WET}.
+    \item \textbf{Invalid Action Masking $M(s_t) \in \{0,1\}^6$:} Hard regulatory and physical constraints are enforced directly on logits and $Q$-values prior to action selection: (i) pitting is disallowed on the final lap ($T - t = 0$); (ii) on dry laps (\texttt{Rainfall} $= 0$), only slick compounds ($\{1,2,3\}$) are valid pit targets, whereas wet laps permit only $\{4,5\}$; (iii) consecutive pitting on $1$-lap-old tires is masked unless tire and weather state mismatch; and (iv) on the penultimate lap ($T - t = 1$) of a dry race, if FIA Rule~$D$ (\texttt{MandatoryCompoundSatisfied} $= 0$) remains unfulfilled, \texttt{STAY\_OUT} and already-used dry compounds are masked out. This guarantees $100\%$ regulatory compliance without distorting value estimates through unrecoverable exploration penalties.
+    \item \textbf{Reward Function $r_t$:} Dense lap-level shaping is combined with a terminal race-outcome reward:
+    \begin{equation}
+        r_t = 0.35\,(p_{t-1} - p_t) + 0.025\,\tanh\!\left(\frac{\min(g^{\text{beh}}_t, 15) - \min(g^{\text{ah}}_t, 15)}{6}\right) + c_{\text{pit}}(a_t, k_t) + r_{\text{term}}(t),
+        \label{eq:rl_reward}
+    \end{equation}
+    where $p_t$ is the ego car's rank on lap $t$, $g^{\text{ah}}_t$ and $g^{\text{beh}}_t$ are gaps to adjacent cars, and $c_{\text{pit}} = -0.35 - 0.20\max(0, k_t - 2)$ applies a mild execution-risk friction on pit stops ($k_t$ cumulative stops) and $0$ when staying out. At $t = T$, compliant finishers receive $r_{\text{term}} = 1.5\,(p_{\text{start}} - p_T) + 0.25\,\text{Points}(p_T)$ under the standard FIA top-10 points scale; any dry-race Rule~$D$ violation incurs $r_{\text{term}} = -30.0$ and relegation to last place.
+\end{itemize}
+
+\subsection{Empirical Race Simulator and Train-Only Calibration}
+
+Because online trial-and-error cannot be performed on live Formula~1 races, agents interact with a data-driven simulator (\texttt{rl/simulator.py}, \texttt{rl/env.py}) calibrated strictly on the $103$ training races:
+\begin{enumerate}
+    \item \textbf{Relative Tire Degradation Model:} For Pirelli compound hardness $c \in \{1,\dots,5\}$, tire age $\ell \ge 1$, and track temperature $\tau$, the dry relative lap-time delta is modeled as a piecewise linear-quadratic curve with a compound-specific performance cliff $\ell_{\text{cliff}}(c)$ (ranging from $13$ laps for $C5$ to $31$ laps for $C1$),
+    \begin{equation}
+        \Delta t_{\text{tire}}(c, \ell, \tau) = \bigl(\beta_0(c) - \mu_{\text{field}}\bigr) + \beta_1(c)\,(\ell - 1) + \beta_2(c)\max(0, \ell - \ell_{\text{cliff}}(c))^2 + \beta_\tau(c)\,(\tau - 35^\circ\text{C}) + w(c,\ell),
+        \label{eq:tire_curve}
+    \end{equation}
+    where $\mu_{\text{field}} = 0.78\,\text{s}$ centers the pace delta on field-average mid-stint tire wear so fresh tires earn real undercut pace while worn tires lose time relative to the field median, and $w(c,\ell) = 0.25\max(0, 4 - c)\,\mathbf{1}[\ell \le 1]$ models lap-1 warm-up on harder compounds. Compound-weather mismatches (slicks in rain or wets on a dry track) incur empirically scaled lap penalties ($+7.5\,\text{s}$ and $+4.2\,\text{s}$ base penalties plus wear). Across unseen validation laps, the calibrated residual pace model achieves a mean absolute error (MAE) of $1.004\,\text{s/lap}$.
+    \item \textbf{Pit-Stop Loss and Dirty-Air Traffic:} Pit-stop time loss equals $\max(8.0,\; L_{\text{cond}}(\text{circuit}) + \delta_{\text{team}})$, where $L_{\text{Green}}$ is the train-only circuit median, $L_{\text{VSC}} = 0.614\,L_{\text{Green}}$, $L_{\text{SC}} = 0.440\,L_{\text{Green}}$, and Red Flag tire swaps are free ($0\,\text{s}$). On green/yellow laps, passing a rival requires a free-air pace advantage exceeding $\theta_{\text{pass}} = 0.15 + 0.85 \cdot \text{OvertakeDifficulty}$ (seconds/lap); otherwise, the ego car is held in dirty air $0.48\,\text{s}$ behind the blocking car. Under VSC, SC, and Red Flag conditions, on-track overtaking is disabled.
+    \item \textbf{Dual Simulation Modes (Mixed Training):} During RL training, $65\%$ of episodes replay historical training races (where $19$--$21$ rivals follow their true cumulative lap-time trajectories and each finisher's hidden \texttt{IntrinsicPaceDelta} is calibrated so replaying their true pit schedule matches their actual finish time without systematic drift), while $35\%$ are stochastic synthetic races driven by train-estimated Markov transition matrices for dry/wet incidents ($5 \times 5$) and rainfall ($2 \times 2$), randomized grid sizes ($20$ or $22$ cars), and heuristic rivals. This domain randomization exposes agents to rare SC/rain sequences without overfitting to fixed historical event timings.
+\end{enumerate}
+
+\subsection{Policy Models, Multi-Model Consensus, and Explainability}
+
+Four model-driven decision components were implemented in PyTorch (\texttt{rl/models.py}, \texttt{rl/train.py}) under deterministic seeding (PyTorch deterministic algorithms enabled):
+
+\begin{itemize}
+    \item \textbf{Historical Behavioral Cloning (BC):} A $2$-layer MLP ($128$ hidden units, \texttt{LayerNorm}, \texttt{SiLU}, dropout $0.10$) trained via class-weighted cross-entropy for $22$ epochs on $73{,}631$ leak-free training transitions ($2{,}869$ pit events, $3.90\%$) from competitive executions (seasons $\ge 2022$, non-negative position gain or top-$10$ finish) with $1$-lap lagged pace features. BC serves as both an empirical imitation baseline and a human-prior anchor in the ensemble.
+    \item \textbf{Masked Dueling Double-DQN (DDQN):} A value-based network decomposing $Q(s,a) = V(s) + \bigl(A(s,a) - |\mathcal{A}_{\text{valid}}|^{-1}\sum_{a' \in \mathcal{A}_{\text{valid}}} A(s,a')\bigr)$ over valid actions ($128$-unit trunk, \texttt{LayerNorm}, \texttt{SiLU}), trained for $2{,}200$ mixed episodes ($\gamma = 0.992$, Huber loss, Polyak target smoothing $\tau = 0.008$, batch size $256$). Two domain adaptations enabled stable convergence: (i) warm-starting the $95{,}000$-transition replay buffer with $420$ historical \texttt{RealPitMap} trajectories, and (ii) horizon-aware $\epsilon$-exploration that selects \texttt{STAY\_OUT} with probability $0.93$ and a valid pit action with probability $0.07$ (preventing uniform random exploration from triggering $\approx 40$ stops per race).
+    \item \textbf{Maskable PPO (Actor-Critic):} Separate actor and critic MLPs ($128$ hidden units, \texttt{LayerNorm}, \texttt{Tanh}) with masked categorical softmax and masked entropy bonus ($0.008$). Initialized with a $+2.5$ logit bias on \texttt{STAY\_OUT} and $4$ short BC warm-start steps, then trained for $130$ on-policy updates ($1{,}024$ steps/update, $4$ epochs, minibatch $256$, clip ratio $0.20$, $\gamma = 0.994$, GAE $\lambda = 0.95$).
+    \item \textbf{IDSS Multi-Model Consensus:} Combines the three heterogeneous policies into a single masked probability distribution,
+    \begin{equation}
+        P_{\text{IDSS}}(a \mid s) \propto M(s)_a \cdot \Bigl(w_{\text{PPO}}\,P_{\text{PPO}}(a \mid s) + w_{\text{DQN}}\,\text{softmax}_{M}(Q_{\text{DQN}}(s))_a + w_{\text{BC}}\,P_{\text{BC}}(a \mid s)\Bigr),
+        \label{eq:consensus}
+    \end{equation}
+    with weights $(w_{\text{PPO}}, w_{\text{DQN}}, w_{\text{BC}}) = (0.60, 0.30, 0.10)$ chosen strictly on the validation split and frozen prior to test evaluation.
+    \item \textbf{Exact-Efficiency Shapley Explainability:} Because strategic recommendations must be auditable by race engineers, a batched antithetic-permutation Shapley explainer (\texttt{BatchedShapleyExplainer}) computes feature attributions $\phi_j(s)$ relative to a $160$-state training background, satisfying exact efficiency $\sum_{j=1}^{18} \phi_j(s) = f(s) - \mathbb{E}[f(s_{\text{bg}})]$ in $\approx 10\,\text{ms/state}$ on CPU. Attributions are computed for both the PPO maximum pit-logit advantage $\Delta z_{\text{PPO}}(s) = \max_{a \in \{1..5\}} z_{\text{PPO}}(s,a) - z_{\text{PPO}}(s,0)$ and the DDQN pit advantage $\Delta Q(s) = \max_{a \in \{1..5\}} Q(s,a) - Q(s,0)$ across all five pit compounds.
+\end{itemize}
+
+\section{Description of the testing use cases}
+
+To evaluate strategic quality, out-of-distribution generalization, and engineering reliability without data leakage, the RL module is tested under a four-part protocol (\texttt{rl/train.py}, \texttt{rl/evaluate\_test.py}):
+
+\begin{enumerate}
+    \item \textbf{Validation Benchmark (Model \& Ensemble Selection):} All $203$ classified finisher trajectories across the $12$ chronological validation races ($2$ races per season, 2021--2026) are replayed deterministically. Validation checkpoints and ensemble weights are locked exclusively on this split.
+    \item \textbf{Untouched Holdout Test Benchmark:} All $322$ classified finisher trajectories across the $18$ completely held-out end-of-season test races ($3$ races per season, 2021--2026) are evaluated once after all training and hyperparameter decisions are frozen. Six policies are compared head-to-head on identical initial states and rival trajectories: (i) \emph{Real F1 Team Strategy (Replay)}, (ii) \emph{Fixed 1-Stop Heuristic} (pitting at $44\%$ race progress onto Hard/Medium, plus weather switches), (iii) \emph{Historical BC}, (iv) \emph{Masked Dueling Double-DQN}, (v) \emph{Maskable PPO}, and (vi) \emph{IDSS Multi-Model Consensus}. Uncertainty is quantified via $2{,}000$-resample $95\%$ bootstrap confidence intervals, and pairwise differences are tested using two-sided paired sign-flip permutation tests ($10{,}000$ permutations).
+    \item \textbf{Scenario and Regulation-Era Stress Slices:} Holdout test trajectories are stratified into four operational regimes: (a) \emph{SC/VSC Races} ($N = 207$) versus \emph{Clean Green Races} ($N = 115$), testing opportunistic neutralization pitting versus pure pace/degradation optimization; and (b) \emph{Era 2021--2025} ($20$-car regulations, $N = 265$) versus \emph{Era 2026} ($22$-car active-aero regulation reset across Madrid, S\~ao Paulo, and Austin, $N = 57$), testing resilience to unseen regulation and calendar shifts (including circuits absent from the training split).
+    \item \textbf{Regulatory Compliance and Bit-Exact Reproducibility:} Every trajectory is verified for FIA Rule~$D$ compliance ($100\%$ target). Furthermore, the full test evaluation is executed twice sequentially to verify zero stochastic drift ($\max |\Delta t_{\text{cum}}| = 0.000000\,\text{s}$ across all $322$ trajectories).
+\end{enumerate}
+
+\section{Evaluation of the global IDSS and conclusions}
+
+\subsection{Training Dynamics and Validation Results}
+
+Figure~\ref{fig:rl_training_curves} displays episodic training returns on the mixed training environment. Both Masked Dueling Double-DQN and Maskable PPO improve steadily above their initial baselines and stabilize without divergence.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.98\linewidth]{../rl/artifacts/rl_training_curves.png}
+    \caption{Episodic training return curves (50-episode moving average) for Masked Dueling Double-DQN ($2{,}200$ episodes) and Maskable PPO ($130$ updates) on the chronological training split.}
+    \label{fig:rl_training_curves}
+\end{figure}
+
+Table~\ref{tab:val_benchmark} reports performance across the $12$ unseen validation races ($N = 203$). Every strategy satisfied FIA Rule~$D$ in $100.0\%$ of trajectories. On validation, Maskable PPO ($8.808$ mean finishing position, $6.547$ points, $-15.90\,\text{s}$ vs.\ historical replay) and the IDSS Consensus ($8.803$, $6.552$ points, $-16.43\,\text{s}$) achieved the strongest results by combining $37$--$42\%$ SC/VSC pit utilization with lower average degradation, outperforming both the real historical replay ($9.897$, $4.798$ points) and the rigid $1$-stop heuristic ($9.335$, $5.512$ points, $0.9\%$ SC/VSC pits). Based strictly on these validation metrics, the ensemble weights $(0.60, 0.30, 0.10)$ were locked for final testing.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Validation split benchmark across $12$ unseen races ($N = 203$ finisher trajectories; IDSS Consensus weights locked on this split). Lower finishing position and more negative net time delta indicate better performance.}
+\label{tab:val_benchmark}
+\begin{tabular}{@{}l r r r r r r@{}}
+\toprule
+\textbf{Strategy / Model} & \textbf{Mean Pos} & \textbf{Pos Gain} & \textbf{Points} & \textbf{Net Time} & \textbf{Stops} & \textbf{SC/VSC \%} \\
+\midrule
+Real F1 Team Strategy (Replay)   & $9.897$ & $+0.212$ & $4.798$ & $0.00\,\text{s}$   & $1.33$ & $19.6\%$ \\
+Fixed 1-Stop Heuristic (44\%)    & $9.335$ & $+0.773$ & $5.512$ & $-8.61\,\text{s}$  & $1.15$ & $0.9\%$  \\
+Historical Behavioral Cloning    & $9.527$ & $+0.581$ & $6.118$ & $-7.75\,\text{s}$  & $2.10$ & $58.8\%$ \\
+Masked Dueling Double-DQN        & $9.148$ & $+0.961$ & $6.108$ & $-10.34\,\text{s}$ & $1.70$ & $7.0\%$  \\
+Maskable PPO                     & $8.808$ & $+1.300$ & $6.547$ & $-15.90\,\text{s}$ & $2.14$ & $41.8\%$ \\
+\textbf{IDSS Consensus}          & $\mathbf{8.803}$ & $\mathbf{+1.305}$ & $\mathbf{6.552}$ & $\mathbf{-16.43\,\text{s}}$ & $\mathbf{1.99}$ & $\mathbf{37.4\%}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Untouched Holdout Test Results and Generalization Analysis}
+
+Executing the frozen policies once on the $18$ untouched holdout test races ($N = 322$, $100.0\%$ Rule~$D$ compliance, bit-exact repeatability $\max|\Delta t| = 0.000000\,\text{s}$) yields a key scientific finding that demonstrates the necessity of a strict chronological test holdout (Table~\ref{tab:test_benchmark} and Figure~\ref{fig:test_comparison}).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Untouched holdout test benchmark across $18$ races ($N = 322$ finisher trajectories, 2021--2026) with $95\%$ bootstrap CIs and paired two-sided permutation $p$-values on finishing position versus Real F1 Replay.}
+\label{tab:test_benchmark}
+\begin{tabular}{@{}l c c c r r r@{}}
+\toprule
+\textbf{Strategy / Model} & \textbf{Mean Pos [95\% CI]} & \textbf{Pts [95\% CI]} & \textbf{Net Time [95\% CI]} & \textbf{Stops} & \textbf{SC\%} & \textbf{$p$ vs.\ Real} \\
+\midrule
+Real F1 Replay          & $9.83\,[9.13, 10.54]$ & $6.60\,[5.62, 7.57]$ & $0.0\,\text{s}\,[0.0, 0.0]$       & $1.93$ & $12.3\%$ & $1.0000$ \\
+Fixed 1-Stop Heuristic  & $9.24\,[8.54, 9.94]$  & $7.44\,[6.46, 8.49]$ & $-27.6\,\text{s}\,[-43.1, -12.8]$ & $1.39$ & $3.8\%$  & $0.0750$ \\
+Historical BC           & $9.93\,[9.25, 10.60]$ & $7.39\,[6.31, 8.48]$ & $-12.3\,\text{s}\,[-30.3, +5.0]$  & $2.20$ & $39.9\%$ & $0.7859$ \\
+\textbf{Masked Dueling DDQN} & $\mathbf{8.28\,[7.67, 8.88]}$ & $\mathbf{8.50\,[7.42, 9.56]}$ & $\mathbf{-47.1\,\text{s}\,[-62.6, -32.8]}$ & $\mathbf{1.66}$ & $\mathbf{5.4\%}$ & $\mathbf{0.0001}$ \\
+Maskable PPO            & $9.12\,[8.41, 9.82]$  & $7.91\,[6.88, 8.98]$ & $-15.0\,\text{s}\,[-33.9, +3.5]$  & $2.44$ & $16.7\%$ & $0.0188$ \\
+IDSS Consensus          & $9.02\,[8.31, 9.71]$  & $8.00\,[6.99, 9.05]$ & $-15.6\,\text{s}\,[-34.6, +2.8]$  & $2.28$ & $15.1\%$ & $0.0062$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.98\linewidth]{../rl/artifacts/test_benchmark_comparison.png}
+    \caption{Holdout test performance across $18$ unseen races ($N = 322$): overall finishing position and points, SC/VSC versus Clean Green slices, and 2021--2025 versus 2026 era transfer.}
+    \label{fig:test_comparison}
+\end{figure}
+
+While all three RL-based policies significantly outperformed the historical replay on finishing position ($p \le 0.0188$), \textbf{Masked Dueling Double-DQN generalized substantially better than both Maskable PPO and the validation-weighted consensus}: DDQN reached a mean finishing position of $8.28$ ($+2.17$ positions gained, $8.50$ points, $-47.1\,\text{s}$), outperforming Real F1 Replay ($p = 0.0001$), the Fixed 1-Stop Heuristic ($p = 0.0003$ on position, $p = 0.0033$ on points), Maskable PPO ($p = 0.0001$ on position, $p = 0.0132$ on points), and the IDSS Consensus ($p = 0.0001$ on position, $p = 0.0405$ on points). Notably, the Fixed 1-Stop Heuristic did \emph{not} achieve statistical significance over Real F1 Replay on finishing position ($p = 0.0750$).
+
+The stratified slice breakdown across all six policies (Table~\ref{tab:test_slices}) explains this validation-to-test shift precisely:
+\begin{table}[H]
+\centering
+\caption{Holdout test stratification across all six strategies by incident regime (SC/VSC vs.\ Clean Green) and regulation era (2021--2025 vs.\ 2026 reset).}
+\label{tab:test_slices}
+\begin{tabular}{@{}l l r r r r r@{}}
+\toprule
+\textbf{Test Slice} & \textbf{Strategy / Model} & \textbf{$N$} & \textbf{Mean Pos} & \textbf{Points} & \textbf{Net Time} & \textbf{Stops} \\
+\midrule
+SC/VSC Races       & Real F1 Replay         & $207$ & $8.93$  & $7.47$ & $0.0\,\text{s}$    & $2.00$ \\
+                   & Fixed 1-Stop Heuristic & $207$ & $9.22$  & $7.43$ & $-2.7\,\text{s}$   & $1.58$ \\
+                   & Historical BC          & $207$ & $10.44$ & $6.55$ & $+28.9\,\text{s}$  & $2.33$ \\
+                   & Masked Dueling DDQN    & $207$ & $\mathbf{8.60}$ & $7.86$ & $\mathbf{-11.3\,\text{s}}$ & $1.56$ \\
+                   & Maskable PPO           & $207$ & $8.80$  & $7.88$ & $-8.4\,\text{s}$   & $2.43$ \\
+                   & IDSS Consensus         & $207$ & $8.64$  & $\mathbf{7.89}$ & $-9.8\,\text{s}$   & $2.24$ \\
+\midrule
+Clean Green Races  & Real F1 Replay         & $115$ & $11.45$ & $5.03$ & $0.0\,\text{s}$    & $1.80$ \\
+                   & Fixed 1-Stop Heuristic & $115$ & $9.29$  & $7.46$ & $-72.5\,\text{s}$  & $1.03$ \\
+                   & Historical BC          & $115$ & $8.99$  & $8.90$ & $-86.5\,\text{s}$  & $1.97$ \\
+                   & Masked Dueling DDQN    & $115$ & $\mathbf{7.70}$ & $\mathbf{9.64}$ & $\mathbf{-111.4\,\text{s}}$ & $1.85$ \\
+                   & Maskable PPO           & $115$ & $9.70$  & $7.97$ & $-26.7\,\text{s}$  & $2.45$ \\
+                   & IDSS Consensus         & $115$ & $9.69$  & $8.20$ & $-26.0\,\text{s}$  & $2.36$ \\
+\midrule
+Era 2021--2025     & Real F1 Replay         & $265$ & $9.89$  & $6.70$ & $0.0\,\text{s}$    & $2.01$ \\
+(20 Cars)          & Fixed 1-Stop Heuristic & $265$ & $8.51$  & $\mathbf{8.41}$ & $-43.6\,\text{s}$ & $1.39$ \\
+                   & Historical BC          & $265$ & $10.12$ & $7.31$ & $-14.0\,\text{s}$  & $2.18$ \\
+                   & Masked Dueling DDQN    & $265$ & $\mathbf{8.46}$ & $8.23$ & $\mathbf{-48.5\,\text{s}}$ & $1.67$ \\
+                   & Maskable PPO           & $265$ & $8.90$  & $8.06$ & $-37.3\,\text{s}$  & $2.49$ \\
+                   & IDSS Consensus         & $265$ & $8.77$  & $8.19$ & $-38.3\,\text{s}$  & $2.35$ \\
+\midrule
+Era 2026 Reset     & Real F1 Replay         & $57$  & $9.54$  & $6.12$ & $0.0\,\text{s}$    & $1.53$ \\
+(22 Cars)          & Fixed 1-Stop Heuristic & $57$  & $12.63$ & $2.93$ & $+46.9\,\text{s}$  & $1.35$ \\
+                   & Historical BC          & $57$  & $9.04$  & $7.79$ & $-4.6\,\text{s}$   & $2.28$ \\
+                   & Masked Dueling DDQN    & $57$  & $\mathbf{7.40}$ & $\mathbf{9.72}$ & $\mathbf{-40.2\,\text{s}}$ & $1.65$ \\
+                   & Maskable PPO           & $57$  & $10.18$ & $7.23$ & $+88.9\,\text{s}$  & $2.19$ \\
+                   & IDSS Consensus         & $57$  & $10.14$ & $7.12$ & $+90.1\,\text{s}$  & $1.95$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three structural mechanisms explain these results:
+\begin{enumerate}
+    \item \textbf{Over-pitting vs.\ degradation discipline:} Maskable PPO specialized on the validation set toward frequent opportunistic pitting ($2.14$ stops on validation, rising to $2.44$ stops on test, including $3.00$ stops on the 2026 United States GP vs.\ $1.47$ real and $1.05$ for DDQN). Because the validation-locked consensus assigned $60\%$ weight to PPO, it inherited this over-pitting bias on clean-green test races. In accordance with strict scientific evaluation, ensemble weights were \emph{not} re-tuned on the test set; this finding instead motivates multi-seed calibration and higher DDQN weighting in future iterations.
+    \item \textbf{Failure of rigid heuristics under the 2026 regulation reset:} On the 2026 S\~ao Paulo GP ($71$ dry laps on the softest $C3/C4/C5$ Pirelli allocation, zero SC laps), the Fixed 1-Stop Heuristic forced $35+$-lap stints well beyond the $C3$ performance cliff, collapsing to mean position $17.55$ ($0.00$ points, $+130.5\,\text{s}$). By contrast, Masked Dueling DDQN dynamically shifted to a $2.50$-stop schedule, while also outperforming Real Replay and PPO on both the unseen 2026 Madrid circuit ($8.83$ vs.\ $9.61$ Real, $9.11$ PPO, $9.78$ Heuristic) and the 2026 United States GP ($10.16$ vs.\ $10.53$ Real, $11.42$ PPO).
+    \item \textbf{Single-agent replay magnitude caveat:} Absolute time gains on clean-green soft-allocation races (such as $-105.7\,\text{s}$ on 2026 S\~ao Paulo) are partially amplified by non-reactive historical rivals and by the quadratic cliff approximation on end-of-season circuits absent from the training split (such as S\~ao Paulo and Madrid, which inherit global training circuit priors). Consequently, finishing-position comparisons across mixed SC/VSC races (where DDQN still leads at $8.60$ and $-11.3\,\text{s}$) provide the most conservative estimate of operational advantage.
+\end{enumerate}
+
+\subsection{Explainability Analysis (Global and Local Shapley Values)}
+
+Figure~\ref{fig:shap_global} presents global mean absolute and directional Shapley attributions across $220$ stratified validation states ($60$ SC/VSC, $70$ pit, and $100$ random states, deduplicated) for Maskable PPO, alongside the corresponding DDQN $\Delta Q$ attributions stored in \texttt{shap\_global\_importance.csv}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.98\linewidth]{../rl/artifacts/shap_global_summary.png}
+    \caption{Global exact-efficiency Shapley feature importance and directional summary for Maskable PPO maximum pit-logit advantage across $220$ stratified validation states.}
+    \label{fig:shap_global}
+\end{figure}
+
+Both policies rely on physically coherent F1 strategy signals, yet their attribution profiles reveal \emph{why} DDQN generalized better across unseen regimes:
+\begin{itemize}
+    \item \textbf{Maskable PPO} places primary weight on \texttt{TyreLife} ($1.345$), \texttt{ExpectedPitTimeLoss} ($0.665$), \texttt{Stint} ($0.489$), \texttt{MandatoryCompoundSatisfied} ($0.483$), and \texttt{NormalizedPosition} ($0.439$), making it highly reactive to pit-cost discounts (\texttt{IncidentStatus\_Code}: $0.302$) but relatively insensitive to live pace decay (\texttt{LapTimeTrendStint}: $0.111$, rank \#15).
+    \item \textbf{Masked Dueling DDQN} ranks \texttt{TyreLife} \#1 ($0.407$), \textbf{\texttt{LapTimeTrendStint} \#2 ($0.352$)}, and \textbf{\texttt{Estimated\-Rejoin\-Position} \#3 ($0.186$)}, followed by \texttt{Normalized\-Position} ($0.162$), \texttt{LapsRemaining} ($0.121$), and \texttt{CleanGreen\-PaceDelta} ($0.111$). Relying directly on live stint degradation and projected post-pit traffic rather than fixed stint counts allowed DDQN to adapt immediately to the 2026 tire and field-size reset.
+\end{itemize}
+
+Local waterfall explanations (Figure~\ref{fig:shap_local}) verify that individual recommendations remain transparent to a human strategist: under Safety Car conditions with worn tires, positive Shapley contributions from \texttt{TyreLife}, \texttt{ExpectedPitTimeLoss}, and \texttt{IncidentStatus\_Code} clearly dominate; conversely, on fresh tires or heavy rejoin traffic, negative contributions from \texttt{TyreLife} and \texttt{EstimatedRejoinPosition} suppress premature pitting.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.98\linewidth]{../rl/artifacts/shap_local_examples.png}
+    \caption{Local exact-efficiency Shapley explanations for representative validation race states (opportunistic SC/VSC window vs.\ green-flag undercut defense).}
+    \label{fig:shap_local}
+\end{figure}
+
+\subsection{Conclusions for the RL Decision Support Component}
+
+The RL investigation establishes three concrete outcomes for model-driven F1 strategy support:
+\begin{enumerate}
+    \item \textbf{Data hygiene and leakage control are prerequisites for valid RL:} Correcting cross-source pit-lap shifts, tire-age indexing, and stuck flags, alongside strictly train-only calibration of pit-loss ratios and scalers, eliminated artificial simulator bias and produced bit-exact reproducible benchmarks.
+    \item \textbf{Hard action masking decouples rules from optimization:} Enforcing FIA Rule~$D$ and weather validity inside the action mask achieved $100.0\%$ regulatory compliance across all $525$ validation and test trajectories without sacrificing exploration efficiency.
+    \item \textbf{Value-based RL with live degradation features transfers across regulation eras:} On the untouched $18$-race holdout test set ($N = 322$), Masked Dueling Double-DQN outperformed real historical F1 executions ($p = 0.0001$), a standard $1$-stop heuristic ($p = 0.0003$), and on-policy PPO ($p = 0.0001$), maintaining strong performance through the 2026 $22$-car regulation reset while delivering millisecond-level Shapley explanations for human-in-the-loop race engineering.
+\end{enumerate}
+
+\section{Future work and improvements}
+
+Five methodological limitations of the current RL module define direct priorities for subsequent engineering iterations:
+
+\begin{enumerate}
+    \item \textbf{Game-Theoretic Multi-Agent Rivals:} In historical replay, the $19$--$21$ rival cars follow fixed historical pit schedules and do not react to an undercut by the ego car. Extending the simulator to a multi-agent setting---where nearby rivals run learned or best-response policies---is required to evaluate reactive undercut/overcut warfare realistically.
+    \item \textbf{Sub-Lap Safety Car Geometry:} The current simulator uses lap-resolution status flags and a single train-calibrated SC pit-loss ratio ($0.440 \times L_{\text{Green}}$). In reality, SC pit savings depend on the car's exact track position relative to the pit entry when the Safety Car is deployed and whether the pack has already bunched; incorporating high-frequency telemetry (distance along lap) would sharpen SC pit-window accuracy.
+    \item \textbf{Stochastic Weather Forecasts and Tire Failure Risk:} Rainfall is currently observed as a binary lap indicator without forecast uncertainty, and extreme tire age incurs deterministic lap-time decay rather than a non-zero puncture or blowout hazard. Adding probabilistic rain lead times (e.g., $5$-lap rain probability) and a survival-model puncture risk past the cliff would prevent overly greedy late-stint extensions.
+    \item \textbf{Multi-Seed Ensemble Calibration and Uncertainty Estimation:} Because PPO over-pitted on clean-green test races relative to DDQN, future training should evaluate multiple random seeds ($5+$ seeds per algorithm), apply temperature scaling on validation $Q$-values/logits before ensembling, and expose inter-model disagreement directly to the race engineer as a decision-confidence indicator.
+    \item \textbf{Circuit-Specific Transfer Priors for Unseen Tracks:} Circuits absent from the training split (such as end-of-season fixtures like S\~ao Paulo or newly introduced venues like Madrid 2026) currently fall back to global training medians. Predicting circuit pit-loss and overtaking priors from physical track attributes (pit-lane length, speed limit, straight length, corner count) would improve zero-shot generalization to calendar additions.
+\end{enumerate}
+\section{Gantt diagram with tasks planning}
+\section{Tasks assignment and responsibilities}
+\section{Time sheet}
+
+
+\newpage
+% ----------------------------  LIST OF FIGURES --------------------------------
+\listoffigures
+\thispagestyle{empty}
+
+% -----------------------------  LIST OF TABLES --------------------------------
+\renewcommand{\listtablename}{List of tables}
+\listoftables
+\thispagestyle{empty}
+
+\end{document}

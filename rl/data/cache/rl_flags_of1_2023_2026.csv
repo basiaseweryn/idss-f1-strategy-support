@@ -1,0 +1,5453 @@
+Year,GrandPrix,LapNumber,RepairedIncidentStatus
+2023,Bahrain Grand Prix,1,Yellow Flag
+2023,Bahrain Grand Prix,2,Yellow Flag
+2023,Bahrain Grand Prix,3,Green
+2023,Bahrain Grand Prix,4,Green
+2023,Bahrain Grand Prix,5,Green
+2023,Bahrain Grand Prix,6,Green
+2023,Bahrain Grand Prix,7,Green
+2023,Bahrain Grand Prix,8,Green
+2023,Bahrain Grand Prix,9,Green
+2023,Bahrain Grand Prix,10,Green
+2023,Bahrain Grand Prix,11,Green
+2023,Bahrain Grand Prix,12,Green
+2023,Bahrain Grand Prix,13,Green
+2023,Bahrain Grand Prix,14,Green
+2023,Bahrain Grand Prix,15,Green
+2023,Bahrain Grand Prix,16,Green
+2023,Bahrain Grand Prix,17,Green
+2023,Bahrain Grand Prix,18,Green
+2023,Bahrain Grand Prix,19,Green
+2023,Bahrain Grand Prix,20,Green
+2023,Bahrain Grand Prix,21,Green
+2023,Bahrain Grand Prix,22,Green
+2023,Bahrain Grand Prix,23,Green
+2023,Bahrain Grand Prix,24,Green
+2023,Bahrain Grand Prix,25,Green
+2023,Bahrain Grand Prix,26,Green
+2023,Bahrain Grand Prix,27,Green
+2023,Bahrain Grand Prix,28,Green
+2023,Bahrain Grand Prix,29,Green
+2023,Bahrain Grand Prix,30,Green
+2023,Bahrain Grand Prix,31,Green
+2023,Bahrain Grand Prix,32,Green
+2023,Bahrain Grand Prix,33,Green
+2023,Bahrain Grand Prix,34,Green
+2023,Bahrain Grand Prix,35,Green
+2023,Bahrain Grand Prix,36,Green
+2023,Bahrain Grand Prix,37,Green
+2023,Bahrain Grand Prix,38,Green
+2023,Bahrain Grand Prix,39,Green
+2023,Bahrain Grand Prix,40,Green
+2023,Bahrain Grand Prix,41,Safety Car
+2023,Bahrain Grand Prix,42,Safety Car
+2023,Bahrain Grand Prix,43,Green
+2023,Bahrain Grand Prix,44,Green
+2023,Bahrain Grand Prix,45,Green
+2023,Bahrain Grand Prix,46,Green
+2023,Bahrain Grand Prix,47,Green
+2023,Bahrain Grand Prix,48,Green
+2023,Bahrain Grand Prix,49,Green
+2023,Bahrain Grand Prix,50,Green
+2023,Bahrain Grand Prix,51,Green
+2023,Bahrain Grand Prix,52,Green
+2023,Bahrain Grand Prix,53,Green
+2023,Bahrain Grand Prix,54,Green
+2023,Bahrain Grand Prix,55,Green
+2023,Bahrain Grand Prix,56,Green
+2023,Bahrain Grand Prix,57,Green
+2023,Saudi Arabian Grand Prix,1,Green
+2023,Saudi Arabian Grand Prix,2,Green
+2023,Saudi Arabian Grand Prix,3,Green
+2023,Saudi Arabian Grand Prix,4,Green
+2023,Saudi Arabian Grand Prix,5,Green
+2023,Saudi Arabian Grand Prix,6,Green
+2023,Saudi Arabian Grand Prix,7,Green
+2023,Saudi Arabian Grand Prix,8,Green
+2023,Saudi Arabian Grand Prix,9,Green
+2023,Saudi Arabian Grand Prix,10,Green
+2023,Saudi Arabian Grand Prix,11,Green
+2023,Saudi Arabian Grand Prix,12,Green
+2023,Saudi Arabian Grand Prix,13,Green
+2023,Saudi Arabian Grand Prix,14,Green
+2023,Saudi Arabian Grand Prix,15,Green
+2023,Saudi Arabian Grand Prix,16,Green
+2023,Saudi Arabian Grand Prix,17,Yellow Flag
+2023,Saudi Arabian Grand Prix,18,Safety Car
+2023,Saudi Arabian Grand Prix,19,Safety Car
+2023,Saudi Arabian Grand Prix,20,Safety Car
+2023,Saudi Arabian Grand Prix,21,Green
+2023,Saudi Arabian Grand Prix,22,Green
+2023,Saudi Arabian Grand Prix,23,Green
+2023,Saudi Arabian Grand Prix,24,Green
+2023,Saudi Arabian Grand Prix,25,Green
+2023,Saudi Arabian Grand Prix,26,Green
+2023,Saudi Arabian Grand Prix,27,Green
+2023,Saudi Arabian Grand Prix,28,Green
+2023,Saudi Arabian Grand Prix,29,Green
+2023,Saudi Arabian Grand Prix,30,Green
+2023,Saudi Arabian Grand Prix,31,Green
+2023,Saudi Arabian Grand Prix,32,Green
+2023,Saudi Arabian Grand Prix,33,Green
+2023,Saudi Arabian Grand Prix,34,Green
+2023,Saudi Arabian Grand Prix,35,Green
+2023,Saudi Arabian Grand Prix,36,Green
+2023,Saudi Arabian Grand Prix,37,Green
+2023,Saudi Arabian Grand Prix,38,Green
+2023,Saudi Arabian Grand Prix,39,Green
+2023,Saudi Arabian Grand Prix,40,Green
+2023,Saudi Arabian Grand Prix,41,Green
+2023,Saudi Arabian Grand Prix,42,Green
+2023,Saudi Arabian Grand Prix,43,Green
+2023,Saudi Arabian Grand Prix,44,Green
+2023,Saudi Arabian Grand Prix,45,Green
+2023,Saudi Arabian Grand Prix,46,Green
+2023,Saudi Arabian Grand Prix,47,Green
+2023,Saudi Arabian Grand Prix,48,Green
+2023,Saudi Arabian Grand Prix,49,Green
+2023,Saudi Arabian Grand Prix,50,Green
+2023,Saudi Arabian Grand Prix,51,Green
+2023,Australian Grand Prix,1,Safety Car
+2023,Australian Grand Prix,2,Safety Car
+2023,Australian Grand Prix,3,Safety Car
+2023,Australian Grand Prix,4,Green
+2023,Australian Grand Prix,5,Green
+2023,Australian Grand Prix,6,Green
+2023,Australian Grand Prix,7,Safety Car
+2023,Australian Grand Prix,8,Red Flag
+2023,Australian Grand Prix,9,Red Flag
+2023,Australian Grand Prix,10,Green
+2023,Australian Grand Prix,11,Green
+2023,Australian Grand Prix,12,Green
+2023,Australian Grand Prix,13,Green
+2023,Australian Grand Prix,14,Green
+2023,Australian Grand Prix,15,Green
+2023,Australian Grand Prix,16,Green
+2023,Australian Grand Prix,17,Green
+2023,Australian Grand Prix,18,Safety Car
+2023,Australian Grand Prix,19,Safety Car
+2023,Australian Grand Prix,20,Green
+2023,Australian Grand Prix,21,Green
+2023,Australian Grand Prix,22,Green
+2023,Australian Grand Prix,23,Green
+2023,Australian Grand Prix,24,Green
+2023,Australian Grand Prix,25,Green
+2023,Australian Grand Prix,26,Green
+2023,Australian Grand Prix,27,Green
+2023,Australian Grand Prix,28,Green
+2023,Australian Grand Prix,29,Green
+2023,Australian Grand Prix,30,Green
+2023,Australian Grand Prix,31,Green
+2023,Australian Grand Prix,32,Green
+2023,Australian Grand Prix,33,Green
+2023,Australian Grand Prix,34,Green
+2023,Australian Grand Prix,35,Green
+2023,Australian Grand Prix,36,Green
+2023,Australian Grand Prix,37,Green
+2023,Australian Grand Prix,38,Green
+2023,Australian Grand Prix,39,Green
+2023,Australian Grand Prix,40,Green
+2023,Australian Grand Prix,41,Green
+2023,Australian Grand Prix,42,Green
+2023,Australian Grand Prix,43,Green
+2023,Australian Grand Prix,44,Green
+2023,Australian Grand Prix,45,Green
+2023,Australian Grand Prix,46,Green
+2023,Australian Grand Prix,47,Green
+2023,Australian Grand Prix,48,Green
+2023,Australian Grand Prix,49,Green
+2023,Australian Grand Prix,50,Green
+2023,Australian Grand Prix,51,Green
+2023,Australian Grand Prix,52,Green
+2023,Australian Grand Prix,53,Yellow Flag
+2023,Australian Grand Prix,54,Safety Car
+2023,Australian Grand Prix,55,Red Flag
+2023,Australian Grand Prix,56,Red Flag
+2023,Australian Grand Prix,57,Red Flag
+2023,Australian Grand Prix,58,Red Flag
+2023,Australian Grand Prix,59,Green
+2023,Azerbaijan Grand Prix,1,Yellow Flag
+2023,Azerbaijan Grand Prix,2,Yellow Flag
+2023,Azerbaijan Grand Prix,3,Yellow Flag
+2023,Azerbaijan Grand Prix,4,Yellow Flag
+2023,Azerbaijan Grand Prix,5,Yellow Flag
+2023,Azerbaijan Grand Prix,6,Yellow Flag
+2023,Azerbaijan Grand Prix,7,Yellow Flag
+2023,Azerbaijan Grand Prix,8,Yellow Flag
+2023,Azerbaijan Grand Prix,9,Yellow Flag
+2023,Azerbaijan Grand Prix,10,Yellow Flag
+2023,Azerbaijan Grand Prix,11,Safety Car
+2023,Azerbaijan Grand Prix,12,Safety Car
+2023,Azerbaijan Grand Prix,13,Safety Car
+2023,Azerbaijan Grand Prix,14,Green
+2023,Azerbaijan Grand Prix,15,Green
+2023,Azerbaijan Grand Prix,16,Green
+2023,Azerbaijan Grand Prix,17,Yellow Flag
+2023,Azerbaijan Grand Prix,18,Green
+2023,Azerbaijan Grand Prix,19,Green
+2023,Azerbaijan Grand Prix,20,Green
+2023,Azerbaijan Grand Prix,21,Green
+2023,Azerbaijan Grand Prix,22,Green
+2023,Azerbaijan Grand Prix,23,Green
+2023,Azerbaijan Grand Prix,24,Green
+2023,Azerbaijan Grand Prix,25,Green
+2023,Azerbaijan Grand Prix,26,Green
+2023,Azerbaijan Grand Prix,27,Green
+2023,Azerbaijan Grand Prix,28,Green
+2023,Azerbaijan Grand Prix,29,Green
+2023,Azerbaijan Grand Prix,30,Green
+2023,Azerbaijan Grand Prix,31,Green
+2023,Azerbaijan Grand Prix,32,Green
+2023,Azerbaijan Grand Prix,33,Green
+2023,Azerbaijan Grand Prix,34,Green
+2023,Azerbaijan Grand Prix,35,Green
+2023,Azerbaijan Grand Prix,36,Green
+2023,Azerbaijan Grand Prix,37,Green
+2023,Azerbaijan Grand Prix,38,Green
+2023,Azerbaijan Grand Prix,39,Green
+2023,Azerbaijan Grand Prix,40,Green
+2023,Azerbaijan Grand Prix,41,Green
+2023,Azerbaijan Grand Prix,42,Green
+2023,Azerbaijan Grand Prix,43,Green
+2023,Azerbaijan Grand Prix,44,Green
+2023,Azerbaijan Grand Prix,45,Green
+2023,Azerbaijan Grand Prix,46,Green
+2023,Azerbaijan Grand Prix,47,Green
+2023,Azerbaijan Grand Prix,48,Green
+2023,Azerbaijan Grand Prix,49,Yellow Flag
+2023,Azerbaijan Grand Prix,50,Green
+2023,Azerbaijan Grand Prix,51,Green
+2023,Miami Grand Prix,1,Yellow Flag
+2023,Miami Grand Prix,2,Green
+2023,Miami Grand Prix,3,Green
+2023,Miami Grand Prix,4,Green
+2023,Miami Grand Prix,5,Green
+2023,Miami Grand Prix,6,Green
+2023,Miami Grand Prix,7,Green
+2023,Miami Grand Prix,8,Green
+2023,Miami Grand Prix,9,Green
+2023,Miami Grand Prix,10,Green
+2023,Miami Grand Prix,11,Green
+2023,Miami Grand Prix,12,Green
+2023,Miami Grand Prix,13,Green
+2023,Miami Grand Prix,14,Green
+2023,Miami Grand Prix,15,Green
+2023,Miami Grand Prix,16,Green
+2023,Miami Grand Prix,17,Green
+2023,Miami Grand Prix,18,Green
+2023,Miami Grand Prix,19,Green
+2023,Miami Grand Prix,20,Green
+2023,Miami Grand Prix,21,Green
+2023,Miami Grand Prix,22,Green
+2023,Miami Grand Prix,23,Green
+2023,Miami Grand Prix,24,Green
+2023,Miami Grand Prix,25,Green
+2023,Miami Grand Prix,26,Green
+2023,Miami Grand Prix,27,Green
+2023,Miami Grand Prix,28,Green
+2023,Miami Grand Prix,29,Green
+2023,Miami Grand Prix,30,Green
+2023,Miami Grand Prix,31,Green
+2023,Miami Grand Prix,32,Green
+2023,Miami Grand Prix,33,Green
+2023,Miami Grand Prix,34,Green
+2023,Miami Grand Prix,35,Green
+2023,Miami Grand Prix,36,Green
+2023,Miami Grand Prix,37,Green
+2023,Miami Grand Prix,38,Green
+2023,Miami Grand Prix,39,Green
+2023,Miami Grand Prix,40,Green
+2023,Miami Grand Prix,41,Green
+2023,Miami Grand Prix,42,Green
+2023,Miami Grand Prix,43,Green
+2023,Miami Grand Prix,44,Green
+2023,Miami Grand Prix,45,Green
+2023,Miami Grand Prix,46,Green
+2023,Miami Grand Prix,47,Green
+2023,Miami Grand Prix,48,Green
+2023,Miami Grand Prix,49,Green
+2023,Miami Grand Prix,50,Green
+2023,Miami Grand Prix,51,Green
+2023,Miami Grand Prix,52,Green
+2023,Miami Grand Prix,53,Green
+2023,Miami Grand Prix,54,Green
+2023,Miami Grand Prix,55,Green
+2023,Miami Grand Prix,56,Green
+2023,Miami Grand Prix,57,Green
+2023,Miami Grand Prix,58,Green
+2023,Monaco Grand Prix,1,Yellow Flag
+2023,Monaco Grand Prix,2,Green
+2023,Monaco Grand Prix,3,Green
+2023,Monaco Grand Prix,4,Green
+2023,Monaco Grand Prix,5,Green
+2023,Monaco Grand Prix,6,Green
+2023,Monaco Grand Prix,7,Green
+2023,Monaco Grand Prix,8,Green
+2023,Monaco Grand Prix,9,Green
+2023,Monaco Grand Prix,10,Green
+2023,Monaco Grand Prix,11,Green
+2023,Monaco Grand Prix,12,Yellow Flag
+2023,Monaco Grand Prix,13,Yellow Flag
+2023,Monaco Grand Prix,14,Yellow Flag
+2023,Monaco Grand Prix,15,Yellow Flag
+2023,Monaco Grand Prix,16,Green
+2023,Monaco Grand Prix,17,Green
+2023,Monaco Grand Prix,18,Green
+2023,Monaco Grand Prix,19,Green
+2023,Monaco Grand Prix,20,Green
+2023,Monaco Grand Prix,21,Green
+2023,Monaco Grand Prix,22,Green
+2023,Monaco Grand Prix,23,Green
+2023,Monaco Grand Prix,24,Green
+2023,Monaco Grand Prix,25,Green
+2023,Monaco Grand Prix,26,Green
+2023,Monaco Grand Prix,27,Green
+2023,Monaco Grand Prix,28,Green
+2023,Monaco Grand Prix,29,Green
+2023,Monaco Grand Prix,30,Green
+2023,Monaco Grand Prix,31,Green
+2023,Monaco Grand Prix,32,Green
+2023,Monaco Grand Prix,33,Green
+2023,Monaco Grand Prix,34,Green
+2023,Monaco Grand Prix,35,Green
+2023,Monaco Grand Prix,36,Green
+2023,Monaco Grand Prix,37,Green
+2023,Monaco Grand Prix,38,Green
+2023,Monaco Grand Prix,39,Green
+2023,Monaco Grand Prix,40,Green
+2023,Monaco Grand Prix,41,Green
+2023,Monaco Grand Prix,42,Green
+2023,Monaco Grand Prix,43,Green
+2023,Monaco Grand Prix,44,Green
+2023,Monaco Grand Prix,45,Green
+2023,Monaco Grand Prix,46,Green
+2023,Monaco Grand Prix,47,Green
+2023,Monaco Grand Prix,48,Green
+2023,Monaco Grand Prix,49,Green
+2023,Monaco Grand Prix,50,Green
+2023,Monaco Grand Prix,51,Green
+2023,Monaco Grand Prix,52,Green
+2023,Monaco Grand Prix,53,Green
+2023,Monaco Grand Prix,54,Green
+2023,Monaco Grand Prix,55,Yellow Flag
+2023,Monaco Grand Prix,56,Yellow Flag
+2023,Monaco Grand Prix,57,Green
+2023,Monaco Grand Prix,58,Yellow Flag
+2023,Monaco Grand Prix,59,Yellow Flag
+2023,Monaco Grand Prix,60,Yellow Flag
+2023,Monaco Grand Prix,61,Yellow Flag
+2023,Monaco Grand Prix,62,Green
+2023,Monaco Grand Prix,63,Green
+2023,Monaco Grand Prix,64,Green
+2023,Monaco Grand Prix,65,Green
+2023,Monaco Grand Prix,66,Green
+2023,Monaco Grand Prix,67,Green
+2023,Monaco Grand Prix,68,Green
+2023,Monaco Grand Prix,69,Yellow Flag
+2023,Monaco Grand Prix,70,Green
+2023,Monaco Grand Prix,71,Green
+2023,Monaco Grand Prix,72,Green
+2023,Monaco Grand Prix,73,Green
+2023,Monaco Grand Prix,74,Green
+2023,Monaco Grand Prix,75,Green
+2023,Monaco Grand Prix,76,Green
+2023,Monaco Grand Prix,77,Green
+2023,Monaco Grand Prix,78,Green
+2023,Monaco Grand Prix,79,Green
+2023,Spanish Grand Prix,1,Green
+2023,Spanish Grand Prix,2,Green
+2023,Spanish Grand Prix,3,Green
+2023,Spanish Grand Prix,4,Green
+2023,Spanish Grand Prix,5,Green
+2023,Spanish Grand Prix,6,Green
+2023,Spanish Grand Prix,7,Green
+2023,Spanish Grand Prix,8,Green
+2023,Spanish Grand Prix,9,Green
+2023,Spanish Grand Prix,10,Green
+2023,Spanish Grand Prix,11,Green
+2023,Spanish Grand Prix,12,Green
+2023,Spanish Grand Prix,13,Green
+2023,Spanish Grand Prix,14,Green
+2023,Spanish Grand Prix,15,Green
+2023,Spanish Grand Prix,16,Green
+2023,Spanish Grand Prix,17,Green
+2023,Spanish Grand Prix,18,Green
+2023,Spanish Grand Prix,19,Green
+2023,Spanish Grand Prix,20,Green
+2023,Spanish Grand Prix,21,Green
+2023,Spanish Grand Prix,22,Green
+2023,Spanish Grand Prix,23,Green
+2023,Spanish Grand Prix,24,Green
+2023,Spanish Grand Prix,25,Green
+2023,Spanish Grand Prix,26,Green
+2023,Spanish Grand Prix,27,Green
+2023,Spanish Grand Prix,28,Green
+2023,Spanish Grand Prix,29,Green
+2023,Spanish Grand Prix,30,Green
+2023,Spanish Grand Prix,31,Green
+2023,Spanish Grand Prix,32,Green
+2023,Spanish Grand Prix,33,Green
+2023,Spanish Grand Prix,34,Green
+2023,Spanish Grand Prix,35,Green
+2023,Spanish Grand Prix,36,Green
+2023,Spanish Grand Prix,37,Green
+2023,Spanish Grand Prix,38,Green
+2023,Spanish Grand Prix,39,Green
+2023,Spanish Grand Prix,40,Green
+2023,Spanish Grand Prix,41,Green
+2023,Spanish Grand Prix,42,Green
+2023,Spanish Grand Prix,43,Green
+2023,Spanish Grand Prix,44,Green
+2023,Spanish Grand Prix,45,Green
+2023,Spanish Grand Prix,46,Green
+2023,Spanish Grand Prix,47,Green
+2023,Spanish Grand Prix,48,Green
+2023,Spanish Grand Prix,49,Green
+2023,Spanish Grand Prix,50,Green
+2023,Spanish Grand Prix,51,Green
+2023,Spanish Grand Prix,52,Green
+2023,Spanish Grand Prix,53,Green
+2023,Spanish Grand Prix,54,Green
+2023,Spanish Grand Prix,55,Green
+2023,Spanish Grand Prix,56,Green
+2023,Spanish Grand Prix,57,Green
+2023,Spanish Grand Prix,58,Green
+2023,Spanish Grand Prix,59,Green
+2023,Spanish Grand Prix,60,Green
+2023,Spanish Grand Prix,61,Green
+2023,Spanish Grand Prix,62,Green
+2023,Spanish Grand Prix,63,Green
+2023,Spanish Grand Prix,64,Green
+2023,Spanish Grand Prix,65,Green
+2023,Spanish Grand Prix,66,Green
+2023,Canadian Grand Prix,1,Yellow Flag
+2023,Canadian Grand Prix,2,Green
+2023,Canadian Grand Prix,3,Green
+2023,Canadian Grand Prix,4,Green
+2023,Canadian Grand Prix,5,Green
+2023,Canadian Grand Prix,6,Green
+2023,Canadian Grand Prix,7,Yellow Flag
+2023,Canadian Grand Prix,8,Safety Car
+2023,Canadian Grand Prix,9,Green
+2023,Canadian Grand Prix,10,Green
+2023,Canadian Grand Prix,11,Green
+2023,Canadian Grand Prix,12,Safety Car
+2023,Canadian Grand Prix,13,Safety Car
+2023,Canadian Grand Prix,14,Safety Car
+2023,Canadian Grand Prix,15,Safety Car
+2023,Canadian Grand Prix,16,Safety Car
+2023,Canadian Grand Prix,17,Green
+2023,Canadian Grand Prix,18,Green
+2023,Canadian Grand Prix,19,Green
+2023,Canadian Grand Prix,20,Green
+2023,Canadian Grand Prix,21,Green
+2023,Canadian Grand Prix,22,Green
+2023,Canadian Grand Prix,23,Green
+2023,Canadian Grand Prix,24,Green
+2023,Canadian Grand Prix,25,Green
+2023,Canadian Grand Prix,26,Green
+2023,Canadian Grand Prix,27,Green
+2023,Canadian Grand Prix,28,Green
+2023,Canadian Grand Prix,29,Yellow Flag
+2023,Canadian Grand Prix,30,Green
+2023,Canadian Grand Prix,31,Green
+2023,Canadian Grand Prix,32,Green
+2023,Canadian Grand Prix,33,Green
+2023,Canadian Grand Prix,34,Green
+2023,Canadian Grand Prix,35,Yellow Flag
+2023,Canadian Grand Prix,36,Yellow Flag
+2023,Canadian Grand Prix,37,Green
+2023,Canadian Grand Prix,38,Green
+2023,Canadian Grand Prix,39,Green
+2023,Canadian Grand Prix,40,Green
+2023,Canadian Grand Prix,41,Green
+2023,Canadian Grand Prix,42,Green
+2023,Canadian Grand Prix,43,Green
+2023,Canadian Grand Prix,44,Green
+2023,Canadian Grand Prix,45,Green
+2023,Canadian Grand Prix,46,Green
+2023,Canadian Grand Prix,47,Green
+2023,Canadian Grand Prix,48,Green
+2023,Canadian Grand Prix,49,Green
+2023,Canadian Grand Prix,50,Green
+2023,Canadian Grand Prix,51,Green
+2023,Canadian Grand Prix,52,Green
+2023,Canadian Grand Prix,53,Green
+2023,Canadian Grand Prix,54,Green
+2023,Canadian Grand Prix,55,Green
+2023,Canadian Grand Prix,56,Green
+2023,Canadian Grand Prix,57,Green
+2023,Canadian Grand Prix,58,Green
+2023,Canadian Grand Prix,59,Green
+2023,Canadian Grand Prix,60,Green
+2023,Canadian Grand Prix,61,Green
+2023,Canadian Grand Prix,62,Green
+2023,Canadian Grand Prix,63,Green
+2023,Canadian Grand Prix,64,Green
+2023,Canadian Grand Prix,65,Green
+2023,Canadian Grand Prix,66,Green
+2023,Canadian Grand Prix,67,Green
+2023,Canadian Grand Prix,68,Green
+2023,Canadian Grand Prix,69,Green
+2023,Canadian Grand Prix,70,Green
+2023,Canadian Grand Prix,71,Green
+2023,Austrian Grand Prix,1,Safety Car
+2023,Austrian Grand Prix,2,Safety Car
+2023,Austrian Grand Prix,3,Safety Car
+2023,Austrian Grand Prix,4,Green
+2023,Austrian Grand Prix,5,Green
+2023,Austrian Grand Prix,6,Green
+2023,Austrian Grand Prix,7,Green
+2023,Austrian Grand Prix,8,Green
+2023,Austrian Grand Prix,9,Green
+2023,Austrian Grand Prix,10,Green
+2023,Austrian Grand Prix,11,Green
+2023,Austrian Grand Prix,12,Green
+2023,Austrian Grand Prix,13,Yellow Flag
+2023,Austrian Grand Prix,14,Safety Car
+2023,Austrian Grand Prix,15,Safety Car
+2023,Austrian Grand Prix,16,Safety Car
+2023,Austrian Grand Prix,17,Green
+2023,Austrian Grand Prix,18,Green
+2023,Austrian Grand Prix,19,Green
+2023,Austrian Grand Prix,20,Green
+2023,Austrian Grand Prix,21,Green
+2023,Austrian Grand Prix,22,Green
+2023,Austrian Grand Prix,23,Green
+2023,Austrian Grand Prix,24,Green
+2023,Austrian Grand Prix,25,Green
+2023,Austrian Grand Prix,26,Green
+2023,Austrian Grand Prix,27,Green
+2023,Austrian Grand Prix,28,Green
+2023,Austrian Grand Prix,29,Green
+2023,Austrian Grand Prix,30,Green
+2023,Austrian Grand Prix,31,Green
+2023,Austrian Grand Prix,32,Green
+2023,Austrian Grand Prix,33,Green
+2023,Austrian Grand Prix,34,Green
+2023,Austrian Grand Prix,35,Green
+2023,Austrian Grand Prix,36,Green
+2023,Austrian Grand Prix,37,Green
+2023,Austrian Grand Prix,38,Green
+2023,Austrian Grand Prix,39,Green
+2023,Austrian Grand Prix,40,Green
+2023,Austrian Grand Prix,41,Green
+2023,Austrian Grand Prix,42,Green
+2023,Austrian Grand Prix,43,Green
+2023,Austrian Grand Prix,44,Green
+2023,Austrian Grand Prix,45,Green
+2023,Austrian Grand Prix,46,Green
+2023,Austrian Grand Prix,47,Green
+2023,Austrian Grand Prix,48,Green
+2023,Austrian Grand Prix,49,Green
+2023,Austrian Grand Prix,50,Green
+2023,Austrian Grand Prix,51,Green
+2023,Austrian Grand Prix,52,Green
+2023,Austrian Grand Prix,53,Green
+2023,Austrian Grand Prix,54,Green
+2023,Austrian Grand Prix,55,Green
+2023,Austrian Grand Prix,56,Green
+2023,Austrian Grand Prix,57,Green
+2023,Austrian Grand Prix,58,Green
+2023,Austrian Grand Prix,59,Green
+2023,Austrian Grand Prix,60,Green
+2023,Austrian Grand Prix,61,Green
+2023,Austrian Grand Prix,62,Green
+2023,Austrian Grand Prix,63,Green
+2023,Austrian Grand Prix,64,Green
+2023,Austrian Grand Prix,65,Green
+2023,Austrian Grand Prix,66,Green
+2023,Austrian Grand Prix,67,Green
+2023,Austrian Grand Prix,68,Green
+2023,Austrian Grand Prix,69,Green
+2023,Austrian Grand Prix,70,Green
+2023,Austrian Grand Prix,71,Green
+2023,Austrian Grand Prix,72,Green
+2023,British Grand Prix,1,Green
+2023,British Grand Prix,2,Green
+2023,British Grand Prix,3,Green
+2023,British Grand Prix,4,Green
+2023,British Grand Prix,5,Green
+2023,British Grand Prix,6,Green
+2023,British Grand Prix,7,Green
+2023,British Grand Prix,8,Green
+2023,British Grand Prix,9,Green
+2023,British Grand Prix,10,Green
+2023,British Grand Prix,11,Green
+2023,British Grand Prix,12,Green
+2023,British Grand Prix,13,Green
+2023,British Grand Prix,14,Green
+2023,British Grand Prix,15,Green
+2023,British Grand Prix,16,Green
+2023,British Grand Prix,17,Green
+2023,British Grand Prix,18,Green
+2023,British Grand Prix,19,Green
+2023,British Grand Prix,20,Green
+2023,British Grand Prix,21,Green
+2023,British Grand Prix,22,Green
+2023,British Grand Prix,23,Green
+2023,British Grand Prix,24,Green
+2023,British Grand Prix,25,Green
+2023,British Grand Prix,26,Green
+2023,British Grand Prix,27,Green
+2023,British Grand Prix,28,Green
+2023,British Grand Prix,29,Green
+2023,British Grand Prix,30,Green
+2023,British Grand Prix,31,Green
+2023,British Grand Prix,32,Green
+2023,British Grand Prix,33,Safety Car
+2023,British Grand Prix,34,Safety Car
+2023,British Grand Prix,35,Safety Car
+2023,British Grand Prix,36,Safety Car
+2023,British Grand Prix,37,Safety Car
+2023,British Grand Prix,38,Safety Car
+2023,British Grand Prix,39,Green
+2023,British Grand Prix,40,Green
+2023,British Grand Prix,41,Green
+2023,British Grand Prix,42,Green
+2023,British Grand Prix,43,Green
+2023,British Grand Prix,44,Green
+2023,British Grand Prix,45,Green
+2023,British Grand Prix,46,Green
+2023,British Grand Prix,47,Green
+2023,British Grand Prix,48,Green
+2023,British Grand Prix,49,Green
+2023,British Grand Prix,50,Green
+2023,British Grand Prix,51,Green
+2023,British Grand Prix,52,Green
+2023,British Grand Prix,53,Green
+2023,Hungarian Grand Prix,1,Yellow Flag
+2023,Hungarian Grand Prix,2,Green
+2023,Hungarian Grand Prix,3,Green
+2023,Hungarian Grand Prix,4,Green
+2023,Hungarian Grand Prix,5,Green
+2023,Hungarian Grand Prix,6,Green
+2023,Hungarian Grand Prix,7,Green
+2023,Hungarian Grand Prix,8,Green
+2023,Hungarian Grand Prix,9,Green
+2023,Hungarian Grand Prix,10,Green
+2023,Hungarian Grand Prix,11,Green
+2023,Hungarian Grand Prix,12,Green
+2023,Hungarian Grand Prix,13,Green
+2023,Hungarian Grand Prix,14,Green
+2023,Hungarian Grand Prix,15,Green
+2023,Hungarian Grand Prix,16,Green
+2023,Hungarian Grand Prix,17,Green
+2023,Hungarian Grand Prix,18,Green
+2023,Hungarian Grand Prix,19,Green
+2023,Hungarian Grand Prix,20,Green
+2023,Hungarian Grand Prix,21,Green
+2023,Hungarian Grand Prix,22,Green
+2023,Hungarian Grand Prix,23,Green
+2023,Hungarian Grand Prix,24,Green
+2023,Hungarian Grand Prix,25,Green
+2023,Hungarian Grand Prix,26,Green
+2023,Hungarian Grand Prix,27,Green
+2023,Hungarian Grand Prix,28,Green
+2023,Hungarian Grand Prix,29,Green
+2023,Hungarian Grand Prix,30,Green
+2023,Hungarian Grand Prix,31,Green
+2023,Hungarian Grand Prix,32,Green
+2023,Hungarian Grand Prix,33,Green
+2023,Hungarian Grand Prix,34,Green
+2023,Hungarian Grand Prix,35,Green
+2023,Hungarian Grand Prix,36,Green
+2023,Hungarian Grand Prix,37,Green
+2023,Hungarian Grand Prix,38,Green
+2023,Hungarian Grand Prix,39,Green
+2023,Hungarian Grand Prix,40,Green
+2023,Hungarian Grand Prix,41,Green
+2023,Hungarian Grand Prix,42,Green
+2023,Hungarian Grand Prix,43,Green
+2023,Hungarian Grand Prix,44,Green
+2023,Hungarian Grand Prix,45,Green
+2023,Hungarian Grand Prix,46,Green
+2023,Hungarian Grand Prix,47,Green
+2023,Hungarian Grand Prix,48,Green
+2023,Hungarian Grand Prix,49,Green
+2023,Hungarian Grand Prix,50,Green
+2023,Hungarian Grand Prix,51,Green
+2023,Hungarian Grand Prix,52,Green
+2023,Hungarian Grand Prix,53,Green
+2023,Hungarian Grand Prix,54,Green
+2023,Hungarian Grand Prix,55,Green
+2023,Hungarian Grand Prix,56,Green
+2023,Hungarian Grand Prix,57,Green
+2023,Hungarian Grand Prix,58,Green
+2023,Hungarian Grand Prix,59,Green
+2023,Hungarian Grand Prix,60,Green
+2023,Hungarian Grand Prix,61,Green
+2023,Hungarian Grand Prix,62,Green
+2023,Hungarian Grand Prix,63,Green
+2023,Hungarian Grand Prix,64,Green
+2023,Hungarian Grand Prix,65,Green
+2023,Hungarian Grand Prix,66,Green
+2023,Hungarian Grand Prix,67,Green
+2023,Hungarian Grand Prix,68,Green
+2023,Hungarian Grand Prix,69,Yellow Flag
+2023,Hungarian Grand Prix,70,Yellow Flag
+2023,Belgian Grand Prix,1,Yellow Flag
+2023,Belgian Grand Prix,2,Yellow Flag
+2023,Belgian Grand Prix,3,Yellow Flag
+2023,Belgian Grand Prix,4,Green
+2023,Belgian Grand Prix,5,Green
+2023,Belgian Grand Prix,6,Green
+2023,Belgian Grand Prix,7,Green
+2023,Belgian Grand Prix,8,Green
+2023,Belgian Grand Prix,9,Green
+2023,Belgian Grand Prix,10,Green
+2023,Belgian Grand Prix,11,Green
+2023,Belgian Grand Prix,12,Green
+2023,Belgian Grand Prix,13,Green
+2023,Belgian Grand Prix,14,Green
+2023,Belgian Grand Prix,15,Green
+2023,Belgian Grand Prix,16,Green
+2023,Belgian Grand Prix,17,Green
+2023,Belgian Grand Prix,18,Green
+2023,Belgian Grand Prix,19,Green
+2023,Belgian Grand Prix,20,Green
+2023,Belgian Grand Prix,21,Green
+2023,Belgian Grand Prix,22,Green
+2023,Belgian Grand Prix,23,Green
+2023,Belgian Grand Prix,24,Green
+2023,Belgian Grand Prix,25,Green
+2023,Belgian Grand Prix,26,Green
+2023,Belgian Grand Prix,27,Green
+2023,Belgian Grand Prix,28,Green
+2023,Belgian Grand Prix,29,Green
+2023,Belgian Grand Prix,30,Green
+2023,Belgian Grand Prix,31,Green
+2023,Belgian Grand Prix,32,Green
+2023,Belgian Grand Prix,33,Green
+2023,Belgian Grand Prix,34,Green
+2023,Belgian Grand Prix,35,Green
+2023,Belgian Grand Prix,36,Green
+2023,Belgian Grand Prix,37,Green
+2023,Belgian Grand Prix,38,Green
+2023,Belgian Grand Prix,39,Green
+2023,Belgian Grand Prix,40,Green
+2023,Belgian Grand Prix,41,Green
+2023,Belgian Grand Prix,42,Green
+2023,Belgian Grand Prix,43,Green
+2023,Belgian Grand Prix,44,Green
+2023,Dutch Grand Prix,1,Yellow Flag
+2023,Dutch Grand Prix,2,Green
+2023,Dutch Grand Prix,3,Green
+2023,Dutch Grand Prix,4,Green
+2023,Dutch Grand Prix,5,Green
+2023,Dutch Grand Prix,6,Green
+2023,Dutch Grand Prix,7,Green
+2023,Dutch Grand Prix,8,Green
+2023,Dutch Grand Prix,9,Green
+2023,Dutch Grand Prix,10,Green
+2023,Dutch Grand Prix,11,Green
+2023,Dutch Grand Prix,12,Green
+2023,Dutch Grand Prix,13,Green
+2023,Dutch Grand Prix,14,Green
+2023,Dutch Grand Prix,15,Green
+2023,Dutch Grand Prix,16,Safety Car
+2023,Dutch Grand Prix,17,Safety Car
+2023,Dutch Grand Prix,18,Safety Car
+2023,Dutch Grand Prix,19,Safety Car
+2023,Dutch Grand Prix,20,Safety Car
+2023,Dutch Grand Prix,21,Safety Car
+2023,Dutch Grand Prix,22,Green
+2023,Dutch Grand Prix,23,Green
+2023,Dutch Grand Prix,24,Green
+2023,Dutch Grand Prix,25,Green
+2023,Dutch Grand Prix,26,Green
+2023,Dutch Grand Prix,27,Green
+2023,Dutch Grand Prix,28,Green
+2023,Dutch Grand Prix,29,Green
+2023,Dutch Grand Prix,30,Green
+2023,Dutch Grand Prix,31,Green
+2023,Dutch Grand Prix,32,Green
+2023,Dutch Grand Prix,33,Green
+2023,Dutch Grand Prix,34,Green
+2023,Dutch Grand Prix,35,Green
+2023,Dutch Grand Prix,36,Green
+2023,Dutch Grand Prix,37,Green
+2023,Dutch Grand Prix,38,Green
+2023,Dutch Grand Prix,39,Green
+2023,Dutch Grand Prix,40,Green
+2023,Dutch Grand Prix,41,Green
+2023,Dutch Grand Prix,42,Green
+2023,Dutch Grand Prix,43,Green
+2023,Dutch Grand Prix,44,Green
+2023,Dutch Grand Prix,45,Green
+2023,Dutch Grand Prix,46,Green
+2023,Dutch Grand Prix,47,Green
+2023,Dutch Grand Prix,48,Green
+2023,Dutch Grand Prix,49,Green
+2023,Dutch Grand Prix,50,Green
+2023,Dutch Grand Prix,51,Green
+2023,Dutch Grand Prix,52,Green
+2023,Dutch Grand Prix,53,Green
+2023,Dutch Grand Prix,54,Green
+2023,Dutch Grand Prix,55,Green
+2023,Dutch Grand Prix,56,Green
+2023,Dutch Grand Prix,57,Green
+2023,Dutch Grand Prix,58,Green
+2023,Dutch Grand Prix,59,Green
+2023,Dutch Grand Prix,60,Green
+2023,Dutch Grand Prix,61,Green
+2023,Dutch Grand Prix,62,Green
+2023,Dutch Grand Prix,63,Yellow Flag
+2023,Dutch Grand Prix,64,Red Flag
+2023,Dutch Grand Prix,65,Red Flag
+2023,Dutch Grand Prix,66,Green
+2023,Dutch Grand Prix,67,Green
+2023,Dutch Grand Prix,68,Green
+2023,Dutch Grand Prix,69,Green
+2023,Dutch Grand Prix,70,Green
+2023,Dutch Grand Prix,71,Green
+2023,Dutch Grand Prix,72,Green
+2023,Italian Grand Prix,1,Yellow Flag
+2023,Italian Grand Prix,2,Green
+2023,Italian Grand Prix,3,Green
+2023,Italian Grand Prix,4,Green
+2023,Italian Grand Prix,5,Green
+2023,Italian Grand Prix,6,Green
+2023,Italian Grand Prix,7,Green
+2023,Italian Grand Prix,8,Green
+2023,Italian Grand Prix,9,Green
+2023,Italian Grand Prix,10,Green
+2023,Italian Grand Prix,11,Green
+2023,Italian Grand Prix,12,Green
+2023,Italian Grand Prix,13,Green
+2023,Italian Grand Prix,14,Green
+2023,Italian Grand Prix,15,Green
+2023,Italian Grand Prix,16,Green
+2023,Italian Grand Prix,17,Green
+2023,Italian Grand Prix,18,Green
+2023,Italian Grand Prix,19,Green
+2023,Italian Grand Prix,20,Green
+2023,Italian Grand Prix,21,Green
+2023,Italian Grand Prix,22,Green
+2023,Italian Grand Prix,23,Green
+2023,Italian Grand Prix,24,Green
+2023,Italian Grand Prix,25,Green
+2023,Italian Grand Prix,26,Green
+2023,Italian Grand Prix,27,Green
+2023,Italian Grand Prix,28,Green
+2023,Italian Grand Prix,29,Green
+2023,Italian Grand Prix,30,Green
+2023,Italian Grand Prix,31,Green
+2023,Italian Grand Prix,32,Green
+2023,Italian Grand Prix,33,Green
+2023,Italian Grand Prix,34,Green
+2023,Italian Grand Prix,35,Green
+2023,Italian Grand Prix,36,Green
+2023,Italian Grand Prix,37,Green
+2023,Italian Grand Prix,38,Green
+2023,Italian Grand Prix,39,Green
+2023,Italian Grand Prix,40,Green
+2023,Italian Grand Prix,41,Green
+2023,Italian Grand Prix,42,Green
+2023,Italian Grand Prix,43,Green
+2023,Italian Grand Prix,44,Green
+2023,Italian Grand Prix,45,Green
+2023,Italian Grand Prix,46,Green
+2023,Italian Grand Prix,47,Green
+2023,Italian Grand Prix,48,Green
+2023,Italian Grand Prix,49,Green
+2023,Italian Grand Prix,50,Green
+2023,Italian Grand Prix,51,Green
+2023,Italian Grand Prix,52,Green
+2023,Singapore Grand Prix,1,Green
+2023,Singapore Grand Prix,2,Green
+2023,Singapore Grand Prix,3,Green
+2023,Singapore Grand Prix,4,Green
+2023,Singapore Grand Prix,5,Green
+2023,Singapore Grand Prix,6,Green
+2023,Singapore Grand Prix,7,Green
+2023,Singapore Grand Prix,8,Green
+2023,Singapore Grand Prix,9,Green
+2023,Singapore Grand Prix,10,Green
+2023,Singapore Grand Prix,11,Green
+2023,Singapore Grand Prix,12,Green
+2023,Singapore Grand Prix,13,Green
+2023,Singapore Grand Prix,14,Green
+2023,Singapore Grand Prix,15,Green
+2023,Singapore Grand Prix,16,Green
+2023,Singapore Grand Prix,17,Green
+2023,Singapore Grand Prix,18,Green
+2023,Singapore Grand Prix,19,Green
+2023,Singapore Grand Prix,20,Green
+2023,Singapore Grand Prix,21,Green
+2023,Singapore Grand Prix,22,Green
+2023,Singapore Grand Prix,23,Green
+2023,Singapore Grand Prix,24,Green
+2023,Singapore Grand Prix,25,Green
+2023,Singapore Grand Prix,26,Green
+2023,Singapore Grand Prix,27,Green
+2023,Singapore Grand Prix,28,Green
+2023,Singapore Grand Prix,29,Green
+2023,Singapore Grand Prix,30,Green
+2023,Singapore Grand Prix,31,Green
+2023,Singapore Grand Prix,32,Green
+2023,Singapore Grand Prix,33,Green
+2023,Singapore Grand Prix,34,Green
+2023,Singapore Grand Prix,35,Green
+2023,Singapore Grand Prix,36,Green
+2023,Singapore Grand Prix,37,Green
+2023,Singapore Grand Prix,38,Green
+2023,Singapore Grand Prix,39,Green
+2023,Singapore Grand Prix,40,Green
+2023,Singapore Grand Prix,41,Green
+2023,Singapore Grand Prix,42,Green
+2023,Singapore Grand Prix,43,Green
+2023,Singapore Grand Prix,44,Green
+2023,Singapore Grand Prix,45,Green
+2023,Singapore Grand Prix,46,Green
+2023,Singapore Grand Prix,47,Green
+2023,Singapore Grand Prix,48,Green
+2023,Singapore Grand Prix,49,Green
+2023,Singapore Grand Prix,50,Green
+2023,Singapore Grand Prix,51,Green
+2023,Singapore Grand Prix,52,Green
+2023,Singapore Grand Prix,53,Green
+2023,Singapore Grand Prix,54,Green
+2023,Singapore Grand Prix,55,Green
+2023,Singapore Grand Prix,56,Green
+2023,Singapore Grand Prix,57,Green
+2023,Singapore Grand Prix,58,Green
+2023,Singapore Grand Prix,59,Green
+2023,Singapore Grand Prix,60,Green
+2023,Singapore Grand Prix,61,Green
+2023,Singapore Grand Prix,62,Green
+2023,Singapore Grand Prix,63,Green
+2023,Japanese Grand Prix,1,Safety Car
+2023,Japanese Grand Prix,2,Safety Car
+2023,Japanese Grand Prix,3,Safety Car
+2023,Japanese Grand Prix,4,Safety Car
+2023,Japanese Grand Prix,5,Green
+2023,Japanese Grand Prix,6,Green
+2023,Japanese Grand Prix,7,Green
+2023,Japanese Grand Prix,8,Safety Car
+2023,Japanese Grand Prix,9,Safety Car
+2023,Japanese Grand Prix,10,Safety Car
+2023,Japanese Grand Prix,11,Safety Car
+2023,Japanese Grand Prix,12,Safety Car
+2023,Japanese Grand Prix,13,Safety Car
+2023,Japanese Grand Prix,14,Safety Car
+2023,Japanese Grand Prix,15,Green
+2023,Japanese Grand Prix,16,Green
+2023,Japanese Grand Prix,17,Green
+2023,Japanese Grand Prix,18,Green
+2023,Japanese Grand Prix,19,Green
+2023,Japanese Grand Prix,20,Green
+2023,Japanese Grand Prix,21,Green
+2023,Japanese Grand Prix,22,Green
+2023,Japanese Grand Prix,23,Green
+2023,Japanese Grand Prix,24,Green
+2023,Japanese Grand Prix,25,Green
+2023,Japanese Grand Prix,26,Green
+2023,Japanese Grand Prix,27,Green
+2023,Japanese Grand Prix,28,Green
+2023,Japanese Grand Prix,29,Green
+2023,Japanese Grand Prix,30,Green
+2023,Japanese Grand Prix,31,Green
+2023,Japanese Grand Prix,32,Green
+2023,Japanese Grand Prix,33,Green
+2023,Japanese Grand Prix,34,Green
+2023,Japanese Grand Prix,35,Green
+2023,Japanese Grand Prix,36,Green
+2023,Japanese Grand Prix,37,Green
+2023,Japanese Grand Prix,38,Green
+2023,Japanese Grand Prix,39,Green
+2023,Japanese Grand Prix,40,Green
+2023,Japanese Grand Prix,41,Green
+2023,Japanese Grand Prix,42,Green
+2023,Japanese Grand Prix,43,Green
+2023,Japanese Grand Prix,44,Green
+2023,Japanese Grand Prix,45,Green
+2023,Japanese Grand Prix,46,Green
+2023,Japanese Grand Prix,47,Green
+2023,Japanese Grand Prix,48,Green
+2023,Japanese Grand Prix,49,Green
+2023,Japanese Grand Prix,50,Green
+2023,Japanese Grand Prix,51,Green
+2023,Japanese Grand Prix,52,Green
+2023,Japanese Grand Prix,53,Green
+2023,Japanese Grand Prix,54,Green
+2023,Qatar Grand Prix,1,Safety Car
+2023,Qatar Grand Prix,2,Safety Car
+2023,Qatar Grand Prix,3,Safety Car
+2023,Qatar Grand Prix,4,Safety Car
+2023,Qatar Grand Prix,5,Green
+2023,Qatar Grand Prix,6,Green
+2023,Qatar Grand Prix,7,Green
+2023,Qatar Grand Prix,8,Green
+2023,Qatar Grand Prix,9,Green
+2023,Qatar Grand Prix,10,Green
+2023,Qatar Grand Prix,11,Green
+2023,Qatar Grand Prix,12,Green
+2023,Qatar Grand Prix,13,Green
+2023,Qatar Grand Prix,14,Green
+2023,Qatar Grand Prix,15,Green
+2023,Qatar Grand Prix,16,Green
+2023,Qatar Grand Prix,17,Green
+2023,Qatar Grand Prix,18,Green
+2023,Qatar Grand Prix,19,Green
+2023,Qatar Grand Prix,20,Green
+2023,Qatar Grand Prix,21,Green
+2023,Qatar Grand Prix,22,Green
+2023,Qatar Grand Prix,23,Green
+2023,Qatar Grand Prix,24,Green
+2023,Qatar Grand Prix,25,Green
+2023,Qatar Grand Prix,26,Green
+2023,Qatar Grand Prix,27,Green
+2023,Qatar Grand Prix,28,Green
+2023,Qatar Grand Prix,29,Green
+2023,Qatar Grand Prix,30,Green
+2023,Qatar Grand Prix,31,Green
+2023,Qatar Grand Prix,32,Green
+2023,Qatar Grand Prix,33,Yellow Flag
+2023,Qatar Grand Prix,34,Green
+2023,Qatar Grand Prix,35,Green
+2023,Qatar Grand Prix,36,Green
+2023,Qatar Grand Prix,37,Green
+2023,Qatar Grand Prix,38,Green
+2023,Qatar Grand Prix,39,Green
+2023,Qatar Grand Prix,40,Green
+2023,Qatar Grand Prix,41,Yellow Flag
+2023,Qatar Grand Prix,42,Green
+2023,Qatar Grand Prix,43,Green
+2023,Qatar Grand Prix,44,Green
+2023,Qatar Grand Prix,45,Green
+2023,Qatar Grand Prix,46,Green
+2023,Qatar Grand Prix,47,Green
+2023,Qatar Grand Prix,48,Green
+2023,Qatar Grand Prix,49,Green
+2023,Qatar Grand Prix,50,Green
+2023,Qatar Grand Prix,51,Green
+2023,Qatar Grand Prix,52,Green
+2023,Qatar Grand Prix,53,Green
+2023,Qatar Grand Prix,54,Green
+2023,Qatar Grand Prix,55,Green
+2023,Qatar Grand Prix,56,Green
+2023,Qatar Grand Prix,57,Green
+2023,Qatar Grand Prix,58,Green
+2023,United States Grand Prix,1,Yellow Flag
+2023,United States Grand Prix,2,Green
+2023,United States Grand Prix,3,Green
+2023,United States Grand Prix,4,Green
+2023,United States Grand Prix,5,Green
+2023,United States Grand Prix,6,Green
+2023,United States Grand Prix,7,Green
+2023,United States Grand Prix,8,Green
+2023,United States Grand Prix,9,Green
+2023,United States Grand Prix,10,Green
+2023,United States Grand Prix,11,Green
+2023,United States Grand Prix,12,Green
+2023,United States Grand Prix,13,Green
+2023,United States Grand Prix,14,Green
+2023,United States Grand Prix,15,Green
+2023,United States Grand Prix,16,Green
+2023,United States Grand Prix,17,Green
+2023,United States Grand Prix,18,Green
+2023,United States Grand Prix,19,Green
+2023,United States Grand Prix,20,Green
+2023,United States Grand Prix,21,Green
+2023,United States Grand Prix,22,Green
+2023,United States Grand Prix,23,Green
+2023,United States Grand Prix,24,Green
+2023,United States Grand Prix,25,Green
+2023,United States Grand Prix,26,Green
+2023,United States Grand Prix,27,Green
+2023,United States Grand Prix,28,Green
+2023,United States Grand Prix,29,Green
+2023,United States Grand Prix,30,Green
+2023,United States Grand Prix,31,Green
+2023,United States Grand Prix,32,Green
+2023,United States Grand Prix,33,Green
+2023,United States Grand Prix,34,Green
+2023,United States Grand Prix,35,Green
+2023,United States Grand Prix,36,Green
+2023,United States Grand Prix,37,Green
+2023,United States Grand Prix,38,Green
+2023,United States Grand Prix,39,Green
+2023,United States Grand Prix,40,Green
+2023,United States Grand Prix,41,Green
+2023,United States Grand Prix,42,Green
+2023,United States Grand Prix,43,Green
+2023,United States Grand Prix,44,Green
+2023,United States Grand Prix,45,Green
+2023,United States Grand Prix,46,Green
+2023,United States Grand Prix,47,Green
+2023,United States Grand Prix,48,Green
+2023,United States Grand Prix,49,Green
+2023,United States Grand Prix,50,Green
+2023,United States Grand Prix,51,Green
+2023,United States Grand Prix,52,Green
+2023,United States Grand Prix,53,Green
+2023,United States Grand Prix,54,Green
+2023,United States Grand Prix,55,Green
+2023,United States Grand Prix,56,Green
+2023,Mexico City Grand Prix,1,Yellow Flag
+2023,Mexico City Grand Prix,2,Green
+2023,Mexico City Grand Prix,3,Green
+2023,Mexico City Grand Prix,4,Green
+2023,Mexico City Grand Prix,5,Safety Car
+2023,Mexico City Grand Prix,6,Green
+2023,Mexico City Grand Prix,7,Green
+2023,Mexico City Grand Prix,8,Yellow Flag
+2023,Mexico City Grand Prix,9,Green
+2023,Mexico City Grand Prix,10,Green
+2023,Mexico City Grand Prix,11,Green
+2023,Mexico City Grand Prix,12,Green
+2023,Mexico City Grand Prix,13,Green
+2023,Mexico City Grand Prix,14,Green
+2023,Mexico City Grand Prix,15,Green
+2023,Mexico City Grand Prix,16,Green
+2023,Mexico City Grand Prix,17,Green
+2023,Mexico City Grand Prix,18,Green
+2023,Mexico City Grand Prix,19,Green
+2023,Mexico City Grand Prix,20,Green
+2023,Mexico City Grand Prix,21,Green
+2023,Mexico City Grand Prix,22,Green
+2023,Mexico City Grand Prix,23,Green
+2023,Mexico City Grand Prix,24,Green
+2023,Mexico City Grand Prix,25,Green
+2023,Mexico City Grand Prix,26,Green
+2023,Mexico City Grand Prix,27,Green
+2023,Mexico City Grand Prix,28,Green
+2023,Mexico City Grand Prix,29,Green
+2023,Mexico City Grand Prix,30,Green
+2023,Mexico City Grand Prix,31,Green
+2023,Mexico City Grand Prix,32,Green
+2023,Mexico City Grand Prix,33,Safety Car
+2023,Mexico City Grand Prix,34,Red Flag
+2023,Mexico City Grand Prix,35,Red Flag
+2023,Mexico City Grand Prix,36,Green
+2023,Mexico City Grand Prix,37,Green
+2023,Mexico City Grand Prix,38,Green
+2023,Mexico City Grand Prix,39,Green
+2023,Mexico City Grand Prix,40,Green
+2023,Mexico City Grand Prix,41,Green
+2023,Mexico City Grand Prix,42,Green
+2023,Mexico City Grand Prix,43,Green
+2023,Mexico City Grand Prix,44,Green
+2023,Mexico City Grand Prix,45,Green
+2023,Mexico City Grand Prix,46,Green
+2023,Mexico City Grand Prix,47,Green
+2023,Mexico City Grand Prix,48,Green
+2023,Mexico City Grand Prix,49,Yellow Flag
+2023,Mexico City Grand Prix,50,Green
+2023,Mexico City Grand Prix,51,Green
+2023,Mexico City Grand Prix,52,Green
+2023,Mexico City Grand Prix,53,Green
+2023,Mexico City Grand Prix,54,Green
+2023,Mexico City Grand Prix,55,Green
+2023,Mexico City Grand Prix,56,Green
+2023,Mexico City Grand Prix,57,Green
+2023,Mexico City Grand Prix,58,Green
+2023,Mexico City Grand Prix,59,Green
+2023,Mexico City Grand Prix,60,Green
+2023,Mexico City Grand Prix,61,Green
+2023,Mexico City Grand Prix,62,Green
+2023,Mexico City Grand Prix,63,Green
+2023,Mexico City Grand Prix,64,Green
+2023,Mexico City Grand Prix,65,Green
+2023,Mexico City Grand Prix,66,Green
+2023,Mexico City Grand Prix,67,Yellow Flag
+2023,Mexico City Grand Prix,68,Green
+2023,Mexico City Grand Prix,69,Green
+2023,Mexico City Grand Prix,70,Green
+2023,Mexico City Grand Prix,71,Green
+2023,Mexico City Grand Prix,72,Green
+2023,São Paulo Grand Prix,1,Safety Car
+2023,São Paulo Grand Prix,2,Red Flag
+2023,São Paulo Grand Prix,3,Red Flag
+2023,São Paulo Grand Prix,4,Safety Car
+2023,São Paulo Grand Prix,5,Safety Car
+2023,São Paulo Grand Prix,6,Safety Car
+2023,São Paulo Grand Prix,7,Safety Car
+2023,São Paulo Grand Prix,8,Safety Car
+2023,São Paulo Grand Prix,9,Safety Car
+2023,São Paulo Grand Prix,10,Safety Car
+2023,São Paulo Grand Prix,11,Safety Car
+2023,São Paulo Grand Prix,12,Safety Car
+2023,São Paulo Grand Prix,13,Safety Car
+2023,São Paulo Grand Prix,14,Safety Car
+2023,São Paulo Grand Prix,15,Safety Car
+2023,São Paulo Grand Prix,16,Safety Car
+2023,São Paulo Grand Prix,17,Safety Car
+2023,São Paulo Grand Prix,18,Safety Car
+2023,São Paulo Grand Prix,19,Safety Car
+2023,São Paulo Grand Prix,20,Safety Car
+2023,São Paulo Grand Prix,21,Safety Car
+2023,São Paulo Grand Prix,22,Safety Car
+2023,São Paulo Grand Prix,23,Safety Car
+2023,São Paulo Grand Prix,24,Safety Car
+2023,São Paulo Grand Prix,25,Safety Car
+2023,São Paulo Grand Prix,26,Safety Car
+2023,São Paulo Grand Prix,27,Safety Car
+2023,São Paulo Grand Prix,28,Safety Car
+2023,São Paulo Grand Prix,29,Safety Car
+2023,São Paulo Grand Prix,30,Safety Car
+2023,São Paulo Grand Prix,31,Safety Car
+2023,São Paulo Grand Prix,32,Safety Car
+2023,São Paulo Grand Prix,33,Safety Car
+2023,São Paulo Grand Prix,34,Safety Car
+2023,São Paulo Grand Prix,35,Safety Car
+2023,São Paulo Grand Prix,36,Safety Car
+2023,São Paulo Grand Prix,37,Safety Car
+2023,São Paulo Grand Prix,38,Safety Car
+2023,São Paulo Grand Prix,39,Safety Car
+2023,São Paulo Grand Prix,40,Safety Car
+2023,São Paulo Grand Prix,41,Safety Car
+2023,São Paulo Grand Prix,42,Safety Car
+2023,São Paulo Grand Prix,43,Safety Car
+2023,São Paulo Grand Prix,44,Safety Car
+2023,São Paulo Grand Prix,45,Safety Car
+2023,São Paulo Grand Prix,46,Safety Car
+2023,São Paulo Grand Prix,47,Safety Car
+2023,São Paulo Grand Prix,48,Safety Car
+2023,São Paulo Grand Prix,49,Safety Car
+2023,São Paulo Grand Prix,50,Safety Car
+2023,São Paulo Grand Prix,51,Safety Car
+2023,São Paulo Grand Prix,52,Safety Car
+2023,São Paulo Grand Prix,53,Safety Car
+2023,São Paulo Grand Prix,54,Safety Car
+2023,São Paulo Grand Prix,55,Safety Car
+2023,São Paulo Grand Prix,56,Safety Car
+2023,São Paulo Grand Prix,57,Safety Car
+2023,São Paulo Grand Prix,58,Safety Car
+2023,São Paulo Grand Prix,59,Safety Car
+2023,São Paulo Grand Prix,60,Safety Car
+2023,São Paulo Grand Prix,61,Safety Car
+2023,São Paulo Grand Prix,62,Safety Car
+2023,São Paulo Grand Prix,63,Safety Car
+2023,São Paulo Grand Prix,64,Safety Car
+2023,São Paulo Grand Prix,65,Safety Car
+2023,São Paulo Grand Prix,66,Safety Car
+2023,São Paulo Grand Prix,67,Safety Car
+2023,São Paulo Grand Prix,68,Safety Car
+2023,São Paulo Grand Prix,69,Safety Car
+2023,São Paulo Grand Prix,70,Safety Car
+2023,São Paulo Grand Prix,71,Safety Car
+2023,Las Vegas Grand Prix,1,Safety Car
+2023,Las Vegas Grand Prix,2,Safety Car
+2023,Las Vegas Grand Prix,3,Safety Car
+2023,Las Vegas Grand Prix,4,Safety Car
+2023,Las Vegas Grand Prix,5,Safety Car
+2023,Las Vegas Grand Prix,6,Safety Car
+2023,Las Vegas Grand Prix,7,Green
+2023,Las Vegas Grand Prix,8,Green
+2023,Las Vegas Grand Prix,9,Green
+2023,Las Vegas Grand Prix,10,Green
+2023,Las Vegas Grand Prix,11,Green
+2023,Las Vegas Grand Prix,12,Green
+2023,Las Vegas Grand Prix,13,Green
+2023,Las Vegas Grand Prix,14,Yellow Flag
+2023,Las Vegas Grand Prix,15,Green
+2023,Las Vegas Grand Prix,16,Green
+2023,Las Vegas Grand Prix,17,Green
+2023,Las Vegas Grand Prix,18,Green
+2023,Las Vegas Grand Prix,19,Green
+2023,Las Vegas Grand Prix,20,Yellow Flag
+2023,Las Vegas Grand Prix,21,Green
+2023,Las Vegas Grand Prix,22,Green
+2023,Las Vegas Grand Prix,23,Green
+2023,Las Vegas Grand Prix,24,Green
+2023,Las Vegas Grand Prix,25,Green
+2023,Las Vegas Grand Prix,26,Safety Car
+2023,Las Vegas Grand Prix,27,Safety Car
+2023,Las Vegas Grand Prix,28,Safety Car
+2023,Las Vegas Grand Prix,29,Green
+2023,Las Vegas Grand Prix,30,Green
+2023,Las Vegas Grand Prix,31,Green
+2023,Las Vegas Grand Prix,32,Green
+2023,Las Vegas Grand Prix,33,Green
+2023,Las Vegas Grand Prix,34,Green
+2023,Las Vegas Grand Prix,35,Green
+2023,Las Vegas Grand Prix,36,Green
+2023,Las Vegas Grand Prix,37,Green
+2023,Las Vegas Grand Prix,38,Green
+2023,Las Vegas Grand Prix,39,Green
+2023,Las Vegas Grand Prix,40,Yellow Flag
+2023,Las Vegas Grand Prix,41,Green
+2023,Las Vegas Grand Prix,42,Green
+2023,Las Vegas Grand Prix,43,Green
+2023,Las Vegas Grand Prix,44,Green
+2023,Las Vegas Grand Prix,45,Green
+2023,Las Vegas Grand Prix,46,Green
+2023,Las Vegas Grand Prix,47,Yellow Flag
+2023,Las Vegas Grand Prix,48,Yellow Flag
+2023,Las Vegas Grand Prix,49,Green
+2023,Las Vegas Grand Prix,50,Green
+2023,Las Vegas Grand Prix,51,Green
+2023,Abu Dhabi Grand Prix,1,Yellow Flag
+2023,Abu Dhabi Grand Prix,2,Green
+2023,Abu Dhabi Grand Prix,3,Green
+2023,Abu Dhabi Grand Prix,4,Green
+2023,Abu Dhabi Grand Prix,5,Green
+2023,Abu Dhabi Grand Prix,6,Green
+2023,Abu Dhabi Grand Prix,7,Green
+2023,Abu Dhabi Grand Prix,8,Green
+2023,Abu Dhabi Grand Prix,9,Green
+2023,Abu Dhabi Grand Prix,10,Green
+2023,Abu Dhabi Grand Prix,11,Green
+2023,Abu Dhabi Grand Prix,12,Green
+2023,Abu Dhabi Grand Prix,13,Green
+2023,Abu Dhabi Grand Prix,14,Green
+2023,Abu Dhabi Grand Prix,15,Green
+2023,Abu Dhabi Grand Prix,16,Green
+2023,Abu Dhabi Grand Prix,17,Green
+2023,Abu Dhabi Grand Prix,18,Green
+2023,Abu Dhabi Grand Prix,19,Green
+2023,Abu Dhabi Grand Prix,20,Green
+2023,Abu Dhabi Grand Prix,21,Green
+2023,Abu Dhabi Grand Prix,22,Green
+2023,Abu Dhabi Grand Prix,23,Green
+2023,Abu Dhabi Grand Prix,24,Green
+2023,Abu Dhabi Grand Prix,25,Green
+2023,Abu Dhabi Grand Prix,26,Green
+2023,Abu Dhabi Grand Prix,27,Green
+2023,Abu Dhabi Grand Prix,28,Green
+2023,Abu Dhabi Grand Prix,29,Green
+2023,Abu Dhabi Grand Prix,30,Green
+2023,Abu Dhabi Grand Prix,31,Green
+2023,Abu Dhabi Grand Prix,32,Green
+2023,Abu Dhabi Grand Prix,33,Green
+2023,Abu Dhabi Grand Prix,34,Green
+2023,Abu Dhabi Grand Prix,35,Green
+2023,Abu Dhabi Grand Prix,36,Green
+2023,Abu Dhabi Grand Prix,37,Green
+2023,Abu Dhabi Grand Prix,38,Green
+2023,Abu Dhabi Grand Prix,39,Green
+2023,Abu Dhabi Grand Prix,40,Green
+2023,Abu Dhabi Grand Prix,41,Green
+2023,Abu Dhabi Grand Prix,42,Green
+2023,Abu Dhabi Grand Prix,43,Green
+2023,Abu Dhabi Grand Prix,44,Green
+2023,Abu Dhabi Grand Prix,45,Green
+2023,Abu Dhabi Grand Prix,46,Green
+2023,Abu Dhabi Grand Prix,47,Green
+2023,Abu Dhabi Grand Prix,48,Green
+2023,Abu Dhabi Grand Prix,49,Green
+2023,Abu Dhabi Grand Prix,50,Green
+2023,Abu Dhabi Grand Prix,51,Green
+2023,Abu Dhabi Grand Prix,52,Green
+2023,Abu Dhabi Grand Prix,53,Green
+2023,Abu Dhabi Grand Prix,54,Green
+2023,Abu Dhabi Grand Prix,55,Green
+2023,Abu Dhabi Grand Prix,56,Green
+2023,Abu Dhabi Grand Prix,57,Green
+2023,Abu Dhabi Grand Prix,58,Green
+2023,Abu Dhabi Grand Prix,59,Green
+2024,Bahrain Grand Prix,1,Yellow Flag
+2024,Bahrain Grand Prix,2,Green
+2024,Bahrain Grand Prix,3,Green
+2024,Bahrain Grand Prix,4,Green
+2024,Bahrain Grand Prix,5,Green
+2024,Bahrain Grand Prix,6,Green
+2024,Bahrain Grand Prix,7,Green
+2024,Bahrain Grand Prix,8,Green
+2024,Bahrain Grand Prix,9,Green
+2024,Bahrain Grand Prix,10,Yellow Flag
+2024,Bahrain Grand Prix,11,Yellow Flag
+2024,Bahrain Grand Prix,12,Green
+2024,Bahrain Grand Prix,13,Green
+2024,Bahrain Grand Prix,14,Green
+2024,Bahrain Grand Prix,15,Green
+2024,Bahrain Grand Prix,16,Green
+2024,Bahrain Grand Prix,17,Green
+2024,Bahrain Grand Prix,18,Green
+2024,Bahrain Grand Prix,19,Green
+2024,Bahrain Grand Prix,20,Green
+2024,Bahrain Grand Prix,21,Green
+2024,Bahrain Grand Prix,22,Green
+2024,Bahrain Grand Prix,23,Green
+2024,Bahrain Grand Prix,24,Green
+2024,Bahrain Grand Prix,25,Green
+2024,Bahrain Grand Prix,26,Green
+2024,Bahrain Grand Prix,27,Green
+2024,Bahrain Grand Prix,28,Green
+2024,Bahrain Grand Prix,29,Green
+2024,Bahrain Grand Prix,30,Green
+2024,Bahrain Grand Prix,31,Green
+2024,Bahrain Grand Prix,32,Green
+2024,Bahrain Grand Prix,33,Green
+2024,Bahrain Grand Prix,34,Green
+2024,Bahrain Grand Prix,35,Green
+2024,Bahrain Grand Prix,36,Green
+2024,Bahrain Grand Prix,37,Green
+2024,Bahrain Grand Prix,38,Green
+2024,Bahrain Grand Prix,39,Green
+2024,Bahrain Grand Prix,40,Green
+2024,Bahrain Grand Prix,41,Green
+2024,Bahrain Grand Prix,42,Green
+2024,Bahrain Grand Prix,43,Green
+2024,Bahrain Grand Prix,44,Green
+2024,Bahrain Grand Prix,45,Green
+2024,Bahrain Grand Prix,46,Green
+2024,Bahrain Grand Prix,47,Green
+2024,Bahrain Grand Prix,48,Green
+2024,Bahrain Grand Prix,49,Green
+2024,Bahrain Grand Prix,50,Green
+2024,Bahrain Grand Prix,51,Green
+2024,Bahrain Grand Prix,52,Green
+2024,Bahrain Grand Prix,53,Green
+2024,Bahrain Grand Prix,54,Green
+2024,Bahrain Grand Prix,55,Green
+2024,Bahrain Grand Prix,56,Green
+2024,Bahrain Grand Prix,57,Green
+2024,Saudi Arabian Grand Prix,1,Green
+2024,Saudi Arabian Grand Prix,2,Green
+2024,Saudi Arabian Grand Prix,3,Green
+2024,Saudi Arabian Grand Prix,4,Green
+2024,Saudi Arabian Grand Prix,5,Green
+2024,Saudi Arabian Grand Prix,6,Green
+2024,Saudi Arabian Grand Prix,7,Safety Car
+2024,Saudi Arabian Grand Prix,8,Safety Car
+2024,Saudi Arabian Grand Prix,9,Safety Car
+2024,Saudi Arabian Grand Prix,10,Green
+2024,Saudi Arabian Grand Prix,11,Green
+2024,Saudi Arabian Grand Prix,12,Green
+2024,Saudi Arabian Grand Prix,13,Green
+2024,Saudi Arabian Grand Prix,14,Green
+2024,Saudi Arabian Grand Prix,15,Green
+2024,Saudi Arabian Grand Prix,16,Green
+2024,Saudi Arabian Grand Prix,17,Green
+2024,Saudi Arabian Grand Prix,18,Green
+2024,Saudi Arabian Grand Prix,19,Green
+2024,Saudi Arabian Grand Prix,20,Green
+2024,Saudi Arabian Grand Prix,21,Green
+2024,Saudi Arabian Grand Prix,22,Green
+2024,Saudi Arabian Grand Prix,23,Green
+2024,Saudi Arabian Grand Prix,24,Green
+2024,Saudi Arabian Grand Prix,25,Green
+2024,Saudi Arabian Grand Prix,26,Green
+2024,Saudi Arabian Grand Prix,27,Green
+2024,Saudi Arabian Grand Prix,28,Green
+2024,Saudi Arabian Grand Prix,29,Green
+2024,Saudi Arabian Grand Prix,30,Green
+2024,Saudi Arabian Grand Prix,31,Green
+2024,Saudi Arabian Grand Prix,32,Green
+2024,Saudi Arabian Grand Prix,33,Green
+2024,Saudi Arabian Grand Prix,34,Green
+2024,Saudi Arabian Grand Prix,35,Green
+2024,Saudi Arabian Grand Prix,36,Green
+2024,Saudi Arabian Grand Prix,37,Green
+2024,Saudi Arabian Grand Prix,38,Green
+2024,Saudi Arabian Grand Prix,39,Green
+2024,Saudi Arabian Grand Prix,40,Green
+2024,Saudi Arabian Grand Prix,41,Green
+2024,Saudi Arabian Grand Prix,42,Green
+2024,Saudi Arabian Grand Prix,43,Green
+2024,Saudi Arabian Grand Prix,44,Green
+2024,Saudi Arabian Grand Prix,45,Green
+2024,Saudi Arabian Grand Prix,46,Green
+2024,Saudi Arabian Grand Prix,47,Green
+2024,Saudi Arabian Grand Prix,48,Green
+2024,Saudi Arabian Grand Prix,49,Green
+2024,Saudi Arabian Grand Prix,50,Green
+2024,Australian Grand Prix,1,Green
+2024,Australian Grand Prix,2,Green
+2024,Australian Grand Prix,3,Green
+2024,Australian Grand Prix,4,Green
+2024,Australian Grand Prix,5,Green
+2024,Australian Grand Prix,6,Green
+2024,Australian Grand Prix,7,Green
+2024,Australian Grand Prix,8,Green
+2024,Australian Grand Prix,9,Green
+2024,Australian Grand Prix,10,Green
+2024,Australian Grand Prix,11,Green
+2024,Australian Grand Prix,12,Green
+2024,Australian Grand Prix,13,Green
+2024,Australian Grand Prix,14,Green
+2024,Australian Grand Prix,15,Green
+2024,Australian Grand Prix,16,Green
+2024,Australian Grand Prix,17,Safety Car
+2024,Australian Grand Prix,18,Safety Car
+2024,Australian Grand Prix,19,Green
+2024,Australian Grand Prix,20,Green
+2024,Australian Grand Prix,21,Green
+2024,Australian Grand Prix,22,Green
+2024,Australian Grand Prix,23,Green
+2024,Australian Grand Prix,24,Green
+2024,Australian Grand Prix,25,Green
+2024,Australian Grand Prix,26,Green
+2024,Australian Grand Prix,27,Green
+2024,Australian Grand Prix,28,Green
+2024,Australian Grand Prix,29,Green
+2024,Australian Grand Prix,30,Green
+2024,Australian Grand Prix,31,Green
+2024,Australian Grand Prix,32,Green
+2024,Australian Grand Prix,33,Green
+2024,Australian Grand Prix,34,Green
+2024,Australian Grand Prix,35,Green
+2024,Australian Grand Prix,36,Green
+2024,Australian Grand Prix,37,Green
+2024,Australian Grand Prix,38,Green
+2024,Australian Grand Prix,39,Green
+2024,Australian Grand Prix,40,Green
+2024,Australian Grand Prix,41,Green
+2024,Australian Grand Prix,42,Green
+2024,Australian Grand Prix,43,Green
+2024,Australian Grand Prix,44,Green
+2024,Australian Grand Prix,45,Green
+2024,Australian Grand Prix,46,Green
+2024,Australian Grand Prix,47,Green
+2024,Australian Grand Prix,48,Green
+2024,Australian Grand Prix,49,Green
+2024,Australian Grand Prix,50,Green
+2024,Australian Grand Prix,51,Green
+2024,Australian Grand Prix,52,Green
+2024,Australian Grand Prix,53,Green
+2024,Australian Grand Prix,54,Green
+2024,Australian Grand Prix,55,Green
+2024,Australian Grand Prix,56,Green
+2024,Australian Grand Prix,57,Green
+2024,Australian Grand Prix,58,Safety Car
+2024,Japanese Grand Prix,1,Red Flag
+2024,Japanese Grand Prix,2,Red Flag
+2024,Japanese Grand Prix,3,Green
+2024,Japanese Grand Prix,4,Green
+2024,Japanese Grand Prix,5,Green
+2024,Japanese Grand Prix,6,Green
+2024,Japanese Grand Prix,7,Green
+2024,Japanese Grand Prix,8,Green
+2024,Japanese Grand Prix,9,Green
+2024,Japanese Grand Prix,10,Green
+2024,Japanese Grand Prix,11,Green
+2024,Japanese Grand Prix,12,Green
+2024,Japanese Grand Prix,13,Green
+2024,Japanese Grand Prix,14,Green
+2024,Japanese Grand Prix,15,Green
+2024,Japanese Grand Prix,16,Green
+2024,Japanese Grand Prix,17,Green
+2024,Japanese Grand Prix,18,Green
+2024,Japanese Grand Prix,19,Green
+2024,Japanese Grand Prix,20,Green
+2024,Japanese Grand Prix,21,Green
+2024,Japanese Grand Prix,22,Green
+2024,Japanese Grand Prix,23,Green
+2024,Japanese Grand Prix,24,Green
+2024,Japanese Grand Prix,25,Green
+2024,Japanese Grand Prix,26,Green
+2024,Japanese Grand Prix,27,Green
+2024,Japanese Grand Prix,28,Green
+2024,Japanese Grand Prix,29,Green
+2024,Japanese Grand Prix,30,Green
+2024,Japanese Grand Prix,31,Green
+2024,Japanese Grand Prix,32,Green
+2024,Japanese Grand Prix,33,Green
+2024,Japanese Grand Prix,34,Green
+2024,Japanese Grand Prix,35,Green
+2024,Japanese Grand Prix,36,Green
+2024,Japanese Grand Prix,37,Green
+2024,Japanese Grand Prix,38,Green
+2024,Japanese Grand Prix,39,Green
+2024,Japanese Grand Prix,40,Green
+2024,Japanese Grand Prix,41,Green
+2024,Japanese Grand Prix,42,Yellow Flag
+2024,Japanese Grand Prix,43,Green
+2024,Japanese Grand Prix,44,Green
+2024,Japanese Grand Prix,45,Green
+2024,Japanese Grand Prix,46,Green
+2024,Japanese Grand Prix,47,Green
+2024,Japanese Grand Prix,48,Green
+2024,Japanese Grand Prix,49,Green
+2024,Japanese Grand Prix,50,Green
+2024,Japanese Grand Prix,51,Green
+2024,Japanese Grand Prix,52,Green
+2024,Japanese Grand Prix,53,Green
+2024,Chinese Grand Prix,1,Green
+2024,Chinese Grand Prix,2,Green
+2024,Chinese Grand Prix,3,Green
+2024,Chinese Grand Prix,4,Green
+2024,Chinese Grand Prix,5,Green
+2024,Chinese Grand Prix,6,Green
+2024,Chinese Grand Prix,7,Green
+2024,Chinese Grand Prix,8,Green
+2024,Chinese Grand Prix,9,Green
+2024,Chinese Grand Prix,10,Green
+2024,Chinese Grand Prix,11,Green
+2024,Chinese Grand Prix,12,Green
+2024,Chinese Grand Prix,13,Green
+2024,Chinese Grand Prix,14,Green
+2024,Chinese Grand Prix,15,Green
+2024,Chinese Grand Prix,16,Green
+2024,Chinese Grand Prix,17,Green
+2024,Chinese Grand Prix,18,Green
+2024,Chinese Grand Prix,19,Green
+2024,Chinese Grand Prix,20,Green
+2024,Chinese Grand Prix,21,Yellow Flag
+2024,Chinese Grand Prix,22,Safety Car
+2024,Chinese Grand Prix,23,Safety Car
+2024,Chinese Grand Prix,24,Safety Car
+2024,Chinese Grand Prix,25,Safety Car
+2024,Chinese Grand Prix,26,Safety Car
+2024,Chinese Grand Prix,27,Safety Car
+2024,Chinese Grand Prix,28,Safety Car
+2024,Chinese Grand Prix,29,Safety Car
+2024,Chinese Grand Prix,30,Safety Car
+2024,Chinese Grand Prix,31,Safety Car
+2024,Chinese Grand Prix,32,Safety Car
+2024,Chinese Grand Prix,33,Safety Car
+2024,Chinese Grand Prix,34,Safety Car
+2024,Chinese Grand Prix,35,Safety Car
+2024,Chinese Grand Prix,36,Safety Car
+2024,Chinese Grand Prix,37,Safety Car
+2024,Chinese Grand Prix,38,Safety Car
+2024,Chinese Grand Prix,39,Safety Car
+2024,Chinese Grand Prix,40,Safety Car
+2024,Chinese Grand Prix,41,Safety Car
+2024,Chinese Grand Prix,42,Safety Car
+2024,Chinese Grand Prix,43,Safety Car
+2024,Chinese Grand Prix,44,Safety Car
+2024,Chinese Grand Prix,45,Safety Car
+2024,Chinese Grand Prix,46,Safety Car
+2024,Chinese Grand Prix,47,Safety Car
+2024,Chinese Grand Prix,48,Safety Car
+2024,Chinese Grand Prix,49,Safety Car
+2024,Chinese Grand Prix,50,Safety Car
+2024,Chinese Grand Prix,51,Safety Car
+2024,Chinese Grand Prix,52,Safety Car
+2024,Chinese Grand Prix,53,Safety Car
+2024,Chinese Grand Prix,54,Safety Car
+2024,Chinese Grand Prix,55,Safety Car
+2024,Chinese Grand Prix,56,Safety Car
+2024,Miami Grand Prix,1,Green
+2024,Miami Grand Prix,2,Green
+2024,Miami Grand Prix,3,Green
+2024,Miami Grand Prix,4,Green
+2024,Miami Grand Prix,5,Green
+2024,Miami Grand Prix,6,Green
+2024,Miami Grand Prix,7,Green
+2024,Miami Grand Prix,8,Green
+2024,Miami Grand Prix,9,Green
+2024,Miami Grand Prix,10,Green
+2024,Miami Grand Prix,11,Green
+2024,Miami Grand Prix,12,Green
+2024,Miami Grand Prix,13,Green
+2024,Miami Grand Prix,14,Green
+2024,Miami Grand Prix,15,Green
+2024,Miami Grand Prix,16,Green
+2024,Miami Grand Prix,17,Green
+2024,Miami Grand Prix,18,Green
+2024,Miami Grand Prix,19,Green
+2024,Miami Grand Prix,20,Green
+2024,Miami Grand Prix,21,Green
+2024,Miami Grand Prix,22,Green
+2024,Miami Grand Prix,23,Safety Car
+2024,Miami Grand Prix,24,Green
+2024,Miami Grand Prix,25,Green
+2024,Miami Grand Prix,26,Green
+2024,Miami Grand Prix,27,Green
+2024,Miami Grand Prix,28,Safety Car
+2024,Miami Grand Prix,29,Safety Car
+2024,Miami Grand Prix,30,Safety Car
+2024,Miami Grand Prix,31,Safety Car
+2024,Miami Grand Prix,32,Safety Car
+2024,Miami Grand Prix,33,Green
+2024,Miami Grand Prix,34,Green
+2024,Miami Grand Prix,35,Green
+2024,Miami Grand Prix,36,Green
+2024,Miami Grand Prix,37,Green
+2024,Miami Grand Prix,38,Green
+2024,Miami Grand Prix,39,Green
+2024,Miami Grand Prix,40,Green
+2024,Miami Grand Prix,41,Green
+2024,Miami Grand Prix,42,Green
+2024,Miami Grand Prix,43,Green
+2024,Miami Grand Prix,44,Green
+2024,Miami Grand Prix,45,Safety Car
+2024,Miami Grand Prix,46,Safety Car
+2024,Miami Grand Prix,47,Safety Car
+2024,Miami Grand Prix,48,Safety Car
+2024,Miami Grand Prix,49,Safety Car
+2024,Miami Grand Prix,50,Safety Car
+2024,Miami Grand Prix,51,Safety Car
+2024,Miami Grand Prix,52,Safety Car
+2024,Miami Grand Prix,53,Safety Car
+2024,Miami Grand Prix,54,Safety Car
+2024,Miami Grand Prix,55,Safety Car
+2024,Miami Grand Prix,56,Safety Car
+2024,Miami Grand Prix,57,Safety Car
+2024,Miami Grand Prix,58,Safety Car
+2024,Emilia Romagna Grand Prix,1,Yellow Flag
+2024,Emilia Romagna Grand Prix,2,Green
+2024,Emilia Romagna Grand Prix,3,Green
+2024,Emilia Romagna Grand Prix,4,Green
+2024,Emilia Romagna Grand Prix,5,Green
+2024,Emilia Romagna Grand Prix,6,Green
+2024,Emilia Romagna Grand Prix,7,Green
+2024,Emilia Romagna Grand Prix,8,Green
+2024,Emilia Romagna Grand Prix,9,Green
+2024,Emilia Romagna Grand Prix,10,Green
+2024,Emilia Romagna Grand Prix,11,Green
+2024,Emilia Romagna Grand Prix,12,Green
+2024,Emilia Romagna Grand Prix,13,Green
+2024,Emilia Romagna Grand Prix,14,Green
+2024,Emilia Romagna Grand Prix,15,Green
+2024,Emilia Romagna Grand Prix,16,Green
+2024,Emilia Romagna Grand Prix,17,Green
+2024,Emilia Romagna Grand Prix,18,Green
+2024,Emilia Romagna Grand Prix,19,Green
+2024,Emilia Romagna Grand Prix,20,Green
+2024,Emilia Romagna Grand Prix,21,Green
+2024,Emilia Romagna Grand Prix,22,Green
+2024,Emilia Romagna Grand Prix,23,Green
+2024,Emilia Romagna Grand Prix,24,Green
+2024,Emilia Romagna Grand Prix,25,Green
+2024,Emilia Romagna Grand Prix,26,Green
+2024,Emilia Romagna Grand Prix,27,Green
+2024,Emilia Romagna Grand Prix,28,Green
+2024,Emilia Romagna Grand Prix,29,Green
+2024,Emilia Romagna Grand Prix,30,Green
+2024,Emilia Romagna Grand Prix,31,Green
+2024,Emilia Romagna Grand Prix,32,Green
+2024,Emilia Romagna Grand Prix,33,Green
+2024,Emilia Romagna Grand Prix,34,Green
+2024,Emilia Romagna Grand Prix,35,Green
+2024,Emilia Romagna Grand Prix,36,Green
+2024,Emilia Romagna Grand Prix,37,Green
+2024,Emilia Romagna Grand Prix,38,Green
+2024,Emilia Romagna Grand Prix,39,Green
+2024,Emilia Romagna Grand Prix,40,Green
+2024,Emilia Romagna Grand Prix,41,Green
+2024,Emilia Romagna Grand Prix,42,Green
+2024,Emilia Romagna Grand Prix,43,Green
+2024,Emilia Romagna Grand Prix,44,Green
+2024,Emilia Romagna Grand Prix,45,Green
+2024,Emilia Romagna Grand Prix,46,Green
+2024,Emilia Romagna Grand Prix,47,Green
+2024,Emilia Romagna Grand Prix,48,Green
+2024,Emilia Romagna Grand Prix,49,Green
+2024,Emilia Romagna Grand Prix,50,Green
+2024,Emilia Romagna Grand Prix,51,Green
+2024,Emilia Romagna Grand Prix,52,Green
+2024,Emilia Romagna Grand Prix,53,Green
+2024,Emilia Romagna Grand Prix,54,Green
+2024,Emilia Romagna Grand Prix,55,Green
+2024,Emilia Romagna Grand Prix,56,Green
+2024,Emilia Romagna Grand Prix,57,Green
+2024,Emilia Romagna Grand Prix,58,Green
+2024,Emilia Romagna Grand Prix,59,Green
+2024,Emilia Romagna Grand Prix,60,Green
+2024,Emilia Romagna Grand Prix,61,Green
+2024,Emilia Romagna Grand Prix,62,Green
+2024,Emilia Romagna Grand Prix,63,Green
+2024,Monaco Grand Prix,1,Red Flag
+2024,Monaco Grand Prix,2,Safety Car
+2024,Monaco Grand Prix,3,Safety Car
+2024,Monaco Grand Prix,4,Safety Car
+2024,Monaco Grand Prix,5,Safety Car
+2024,Monaco Grand Prix,6,Safety Car
+2024,Monaco Grand Prix,7,Safety Car
+2024,Monaco Grand Prix,8,Safety Car
+2024,Monaco Grand Prix,9,Safety Car
+2024,Monaco Grand Prix,10,Safety Car
+2024,Monaco Grand Prix,11,Safety Car
+2024,Monaco Grand Prix,12,Safety Car
+2024,Monaco Grand Prix,13,Safety Car
+2024,Monaco Grand Prix,14,Safety Car
+2024,Monaco Grand Prix,15,Safety Car
+2024,Monaco Grand Prix,16,Safety Car
+2024,Monaco Grand Prix,17,Safety Car
+2024,Monaco Grand Prix,18,Safety Car
+2024,Monaco Grand Prix,19,Safety Car
+2024,Monaco Grand Prix,20,Safety Car
+2024,Monaco Grand Prix,21,Safety Car
+2024,Monaco Grand Prix,22,Safety Car
+2024,Monaco Grand Prix,23,Safety Car
+2024,Monaco Grand Prix,24,Safety Car
+2024,Monaco Grand Prix,25,Safety Car
+2024,Monaco Grand Prix,26,Safety Car
+2024,Monaco Grand Prix,27,Safety Car
+2024,Monaco Grand Prix,28,Safety Car
+2024,Monaco Grand Prix,29,Safety Car
+2024,Monaco Grand Prix,30,Safety Car
+2024,Monaco Grand Prix,31,Safety Car
+2024,Monaco Grand Prix,32,Safety Car
+2024,Monaco Grand Prix,33,Safety Car
+2024,Monaco Grand Prix,34,Safety Car
+2024,Monaco Grand Prix,35,Safety Car
+2024,Monaco Grand Prix,36,Safety Car
+2024,Monaco Grand Prix,37,Safety Car
+2024,Monaco Grand Prix,38,Safety Car
+2024,Monaco Grand Prix,39,Safety Car
+2024,Monaco Grand Prix,40,Safety Car
+2024,Monaco Grand Prix,41,Safety Car
+2024,Monaco Grand Prix,42,Safety Car
+2024,Monaco Grand Prix,43,Safety Car
+2024,Monaco Grand Prix,44,Safety Car
+2024,Monaco Grand Prix,45,Safety Car
+2024,Monaco Grand Prix,46,Safety Car
+2024,Monaco Grand Prix,47,Safety Car
+2024,Monaco Grand Prix,48,Safety Car
+2024,Monaco Grand Prix,49,Safety Car
+2024,Monaco Grand Prix,50,Safety Car
+2024,Monaco Grand Prix,51,Safety Car
+2024,Monaco Grand Prix,52,Safety Car
+2024,Monaco Grand Prix,53,Safety Car
+2024,Monaco Grand Prix,54,Safety Car
+2024,Monaco Grand Prix,55,Safety Car
+2024,Monaco Grand Prix,56,Safety Car
+2024,Monaco Grand Prix,57,Safety Car
+2024,Monaco Grand Prix,58,Safety Car
+2024,Monaco Grand Prix,59,Safety Car
+2024,Monaco Grand Prix,60,Safety Car
+2024,Monaco Grand Prix,61,Safety Car
+2024,Monaco Grand Prix,62,Safety Car
+2024,Monaco Grand Prix,63,Safety Car
+2024,Monaco Grand Prix,64,Safety Car
+2024,Monaco Grand Prix,65,Safety Car
+2024,Monaco Grand Prix,66,Safety Car
+2024,Monaco Grand Prix,67,Safety Car
+2024,Monaco Grand Prix,68,Safety Car
+2024,Monaco Grand Prix,69,Safety Car
+2024,Monaco Grand Prix,70,Safety Car
+2024,Monaco Grand Prix,71,Safety Car
+2024,Monaco Grand Prix,72,Safety Car
+2024,Monaco Grand Prix,73,Safety Car
+2024,Monaco Grand Prix,74,Safety Car
+2024,Monaco Grand Prix,75,Safety Car
+2024,Monaco Grand Prix,76,Safety Car
+2024,Monaco Grand Prix,77,Safety Car
+2024,Monaco Grand Prix,78,Safety Car
+2024,Canadian Grand Prix,1,Yellow Flag
+2024,Canadian Grand Prix,2,Green
+2024,Canadian Grand Prix,3,Green
+2024,Canadian Grand Prix,4,Green
+2024,Canadian Grand Prix,5,Green
+2024,Canadian Grand Prix,6,Yellow Flag
+2024,Canadian Grand Prix,7,Green
+2024,Canadian Grand Prix,8,Green
+2024,Canadian Grand Prix,9,Green
+2024,Canadian Grand Prix,10,Green
+2024,Canadian Grand Prix,11,Green
+2024,Canadian Grand Prix,12,Green
+2024,Canadian Grand Prix,13,Green
+2024,Canadian Grand Prix,14,Green
+2024,Canadian Grand Prix,15,Green
+2024,Canadian Grand Prix,16,Green
+2024,Canadian Grand Prix,17,Green
+2024,Canadian Grand Prix,18,Green
+2024,Canadian Grand Prix,19,Green
+2024,Canadian Grand Prix,20,Green
+2024,Canadian Grand Prix,21,Green
+2024,Canadian Grand Prix,22,Green
+2024,Canadian Grand Prix,23,Green
+2024,Canadian Grand Prix,24,Green
+2024,Canadian Grand Prix,25,Safety Car
+2024,Canadian Grand Prix,26,Safety Car
+2024,Canadian Grand Prix,27,Safety Car
+2024,Canadian Grand Prix,28,Safety Car
+2024,Canadian Grand Prix,29,Safety Car
+2024,Canadian Grand Prix,30,Green
+2024,Canadian Grand Prix,31,Green
+2024,Canadian Grand Prix,32,Green
+2024,Canadian Grand Prix,33,Green
+2024,Canadian Grand Prix,34,Green
+2024,Canadian Grand Prix,35,Green
+2024,Canadian Grand Prix,36,Green
+2024,Canadian Grand Prix,37,Green
+2024,Canadian Grand Prix,38,Green
+2024,Canadian Grand Prix,39,Green
+2024,Canadian Grand Prix,40,Green
+2024,Canadian Grand Prix,41,Yellow Flag
+2024,Canadian Grand Prix,42,Green
+2024,Canadian Grand Prix,43,Green
+2024,Canadian Grand Prix,44,Green
+2024,Canadian Grand Prix,45,Green
+2024,Canadian Grand Prix,46,Green
+2024,Canadian Grand Prix,47,Green
+2024,Canadian Grand Prix,48,Green
+2024,Canadian Grand Prix,49,Yellow Flag
+2024,Canadian Grand Prix,50,Green
+2024,Canadian Grand Prix,51,Green
+2024,Canadian Grand Prix,52,Yellow Flag
+2024,Canadian Grand Prix,53,Yellow Flag
+2024,Canadian Grand Prix,54,Safety Car
+2024,Canadian Grand Prix,55,Safety Car
+2024,Canadian Grand Prix,56,Safety Car
+2024,Canadian Grand Prix,57,Safety Car
+2024,Canadian Grand Prix,58,Safety Car
+2024,Canadian Grand Prix,59,Green
+2024,Canadian Grand Prix,60,Green
+2024,Canadian Grand Prix,61,Green
+2024,Canadian Grand Prix,62,Green
+2024,Canadian Grand Prix,63,Green
+2024,Canadian Grand Prix,64,Green
+2024,Canadian Grand Prix,65,Green
+2024,Canadian Grand Prix,66,Yellow Flag
+2024,Canadian Grand Prix,67,Yellow Flag
+2024,Canadian Grand Prix,68,Green
+2024,Canadian Grand Prix,69,Green
+2024,Canadian Grand Prix,70,Green
+2024,Spanish Grand Prix,1,Green
+2024,Spanish Grand Prix,2,Green
+2024,Spanish Grand Prix,3,Green
+2024,Spanish Grand Prix,4,Green
+2024,Spanish Grand Prix,5,Green
+2024,Spanish Grand Prix,6,Green
+2024,Spanish Grand Prix,7,Green
+2024,Spanish Grand Prix,8,Green
+2024,Spanish Grand Prix,9,Green
+2024,Spanish Grand Prix,10,Green
+2024,Spanish Grand Prix,11,Green
+2024,Spanish Grand Prix,12,Green
+2024,Spanish Grand Prix,13,Green
+2024,Spanish Grand Prix,14,Green
+2024,Spanish Grand Prix,15,Green
+2024,Spanish Grand Prix,16,Green
+2024,Spanish Grand Prix,17,Green
+2024,Spanish Grand Prix,18,Green
+2024,Spanish Grand Prix,19,Green
+2024,Spanish Grand Prix,20,Green
+2024,Spanish Grand Prix,21,Green
+2024,Spanish Grand Prix,22,Green
+2024,Spanish Grand Prix,23,Green
+2024,Spanish Grand Prix,24,Green
+2024,Spanish Grand Prix,25,Green
+2024,Spanish Grand Prix,26,Green
+2024,Spanish Grand Prix,27,Green
+2024,Spanish Grand Prix,28,Green
+2024,Spanish Grand Prix,29,Green
+2024,Spanish Grand Prix,30,Green
+2024,Spanish Grand Prix,31,Green
+2024,Spanish Grand Prix,32,Green
+2024,Spanish Grand Prix,33,Green
+2024,Spanish Grand Prix,34,Green
+2024,Spanish Grand Prix,35,Green
+2024,Spanish Grand Prix,36,Green
+2024,Spanish Grand Prix,37,Green
+2024,Spanish Grand Prix,38,Green
+2024,Spanish Grand Prix,39,Green
+2024,Spanish Grand Prix,40,Green
+2024,Spanish Grand Prix,41,Green
+2024,Spanish Grand Prix,42,Green
+2024,Spanish Grand Prix,43,Green
+2024,Spanish Grand Prix,44,Green
+2024,Spanish Grand Prix,45,Green
+2024,Spanish Grand Prix,46,Green
+2024,Spanish Grand Prix,47,Green
+2024,Spanish Grand Prix,48,Green
+2024,Spanish Grand Prix,49,Green
+2024,Spanish Grand Prix,50,Green
+2024,Spanish Grand Prix,51,Green
+2024,Spanish Grand Prix,52,Green
+2024,Spanish Grand Prix,53,Green
+2024,Spanish Grand Prix,54,Green
+2024,Spanish Grand Prix,55,Green
+2024,Spanish Grand Prix,56,Green
+2024,Spanish Grand Prix,57,Green
+2024,Spanish Grand Prix,58,Green
+2024,Spanish Grand Prix,59,Green
+2024,Spanish Grand Prix,60,Green
+2024,Spanish Grand Prix,61,Green
+2024,Spanish Grand Prix,62,Green
+2024,Spanish Grand Prix,63,Green
+2024,Spanish Grand Prix,64,Green
+2024,Spanish Grand Prix,65,Green
+2024,Spanish Grand Prix,66,Green
+2024,Austrian Grand Prix,1,Green
+2024,Austrian Grand Prix,2,Green
+2024,Austrian Grand Prix,3,Green
+2024,Austrian Grand Prix,4,Green
+2024,Austrian Grand Prix,5,Green
+2024,Austrian Grand Prix,6,Green
+2024,Austrian Grand Prix,7,Green
+2024,Austrian Grand Prix,8,Green
+2024,Austrian Grand Prix,9,Green
+2024,Austrian Grand Prix,10,Green
+2024,Austrian Grand Prix,11,Green
+2024,Austrian Grand Prix,12,Green
+2024,Austrian Grand Prix,13,Green
+2024,Austrian Grand Prix,14,Green
+2024,Austrian Grand Prix,15,Green
+2024,Austrian Grand Prix,16,Green
+2024,Austrian Grand Prix,17,Green
+2024,Austrian Grand Prix,18,Green
+2024,Austrian Grand Prix,19,Green
+2024,Austrian Grand Prix,20,Green
+2024,Austrian Grand Prix,21,Green
+2024,Austrian Grand Prix,22,Green
+2024,Austrian Grand Prix,23,Green
+2024,Austrian Grand Prix,24,Green
+2024,Austrian Grand Prix,25,Green
+2024,Austrian Grand Prix,26,Green
+2024,Austrian Grand Prix,27,Green
+2024,Austrian Grand Prix,28,Green
+2024,Austrian Grand Prix,29,Green
+2024,Austrian Grand Prix,30,Green
+2024,Austrian Grand Prix,31,Green
+2024,Austrian Grand Prix,32,Green
+2024,Austrian Grand Prix,33,Green
+2024,Austrian Grand Prix,34,Green
+2024,Austrian Grand Prix,35,Green
+2024,Austrian Grand Prix,36,Green
+2024,Austrian Grand Prix,37,Green
+2024,Austrian Grand Prix,38,Green
+2024,Austrian Grand Prix,39,Green
+2024,Austrian Grand Prix,40,Green
+2024,Austrian Grand Prix,41,Green
+2024,Austrian Grand Prix,42,Green
+2024,Austrian Grand Prix,43,Green
+2024,Austrian Grand Prix,44,Green
+2024,Austrian Grand Prix,45,Green
+2024,Austrian Grand Prix,46,Green
+2024,Austrian Grand Prix,47,Green
+2024,Austrian Grand Prix,48,Green
+2024,Austrian Grand Prix,49,Green
+2024,Austrian Grand Prix,50,Green
+2024,Austrian Grand Prix,51,Green
+2024,Austrian Grand Prix,52,Green
+2024,Austrian Grand Prix,53,Green
+2024,Austrian Grand Prix,54,Green
+2024,Austrian Grand Prix,55,Green
+2024,Austrian Grand Prix,56,Green
+2024,Austrian Grand Prix,57,Green
+2024,Austrian Grand Prix,58,Green
+2024,Austrian Grand Prix,59,Green
+2024,Austrian Grand Prix,60,Green
+2024,Austrian Grand Prix,61,Green
+2024,Austrian Grand Prix,62,Green
+2024,Austrian Grand Prix,63,Green
+2024,Austrian Grand Prix,64,Yellow Flag
+2024,Austrian Grand Prix,65,Green
+2024,Austrian Grand Prix,66,Safety Car
+2024,Austrian Grand Prix,67,Green
+2024,Austrian Grand Prix,68,Green
+2024,Austrian Grand Prix,69,Green
+2024,Austrian Grand Prix,70,Green
+2024,Austrian Grand Prix,71,Green
+2024,Austrian Grand Prix,72,Green
+2024,British Grand Prix,1,Green
+2024,British Grand Prix,2,Green
+2024,British Grand Prix,3,Green
+2024,British Grand Prix,4,Green
+2024,British Grand Prix,5,Green
+2024,British Grand Prix,6,Green
+2024,British Grand Prix,7,Green
+2024,British Grand Prix,8,Green
+2024,British Grand Prix,9,Green
+2024,British Grand Prix,10,Green
+2024,British Grand Prix,11,Green
+2024,British Grand Prix,12,Green
+2024,British Grand Prix,13,Green
+2024,British Grand Prix,14,Green
+2024,British Grand Prix,15,Green
+2024,British Grand Prix,16,Green
+2024,British Grand Prix,17,Green
+2024,British Grand Prix,18,Green
+2024,British Grand Prix,19,Green
+2024,British Grand Prix,20,Green
+2024,British Grand Prix,21,Green
+2024,British Grand Prix,22,Green
+2024,British Grand Prix,23,Green
+2024,British Grand Prix,24,Green
+2024,British Grand Prix,25,Green
+2024,British Grand Prix,26,Green
+2024,British Grand Prix,27,Green
+2024,British Grand Prix,28,Green
+2024,British Grand Prix,29,Green
+2024,British Grand Prix,30,Green
+2024,British Grand Prix,31,Green
+2024,British Grand Prix,32,Green
+2024,British Grand Prix,33,Green
+2024,British Grand Prix,34,Green
+2024,British Grand Prix,35,Green
+2024,British Grand Prix,36,Green
+2024,British Grand Prix,37,Green
+2024,British Grand Prix,38,Green
+2024,British Grand Prix,39,Green
+2024,British Grand Prix,40,Green
+2024,British Grand Prix,41,Green
+2024,British Grand Prix,42,Green
+2024,British Grand Prix,43,Green
+2024,British Grand Prix,44,Green
+2024,British Grand Prix,45,Green
+2024,British Grand Prix,46,Green
+2024,British Grand Prix,47,Green
+2024,British Grand Prix,48,Green
+2024,British Grand Prix,49,Green
+2024,British Grand Prix,50,Green
+2024,British Grand Prix,51,Green
+2024,British Grand Prix,52,Green
+2024,Hungarian Grand Prix,1,Green
+2024,Hungarian Grand Prix,2,Green
+2024,Hungarian Grand Prix,3,Green
+2024,Hungarian Grand Prix,4,Green
+2024,Hungarian Grand Prix,5,Green
+2024,Hungarian Grand Prix,6,Green
+2024,Hungarian Grand Prix,7,Green
+2024,Hungarian Grand Prix,8,Green
+2024,Hungarian Grand Prix,9,Green
+2024,Hungarian Grand Prix,10,Green
+2024,Hungarian Grand Prix,11,Green
+2024,Hungarian Grand Prix,12,Green
+2024,Hungarian Grand Prix,13,Green
+2024,Hungarian Grand Prix,14,Green
+2024,Hungarian Grand Prix,15,Green
+2024,Hungarian Grand Prix,16,Green
+2024,Hungarian Grand Prix,17,Green
+2024,Hungarian Grand Prix,18,Green
+2024,Hungarian Grand Prix,19,Green
+2024,Hungarian Grand Prix,20,Green
+2024,Hungarian Grand Prix,21,Green
+2024,Hungarian Grand Prix,22,Green
+2024,Hungarian Grand Prix,23,Green
+2024,Hungarian Grand Prix,24,Green
+2024,Hungarian Grand Prix,25,Green
+2024,Hungarian Grand Prix,26,Green
+2024,Hungarian Grand Prix,27,Green
+2024,Hungarian Grand Prix,28,Green
+2024,Hungarian Grand Prix,29,Green
+2024,Hungarian Grand Prix,30,Green
+2024,Hungarian Grand Prix,31,Green
+2024,Hungarian Grand Prix,32,Green
+2024,Hungarian Grand Prix,33,Green
+2024,Hungarian Grand Prix,34,Green
+2024,Hungarian Grand Prix,35,Green
+2024,Hungarian Grand Prix,36,Green
+2024,Hungarian Grand Prix,37,Green
+2024,Hungarian Grand Prix,38,Green
+2024,Hungarian Grand Prix,39,Green
+2024,Hungarian Grand Prix,40,Green
+2024,Hungarian Grand Prix,41,Green
+2024,Hungarian Grand Prix,42,Green
+2024,Hungarian Grand Prix,43,Green
+2024,Hungarian Grand Prix,44,Green
+2024,Hungarian Grand Prix,45,Green
+2024,Hungarian Grand Prix,46,Green
+2024,Hungarian Grand Prix,47,Green
+2024,Hungarian Grand Prix,48,Green
+2024,Hungarian Grand Prix,49,Green
+2024,Hungarian Grand Prix,50,Green
+2024,Hungarian Grand Prix,51,Green
+2024,Hungarian Grand Prix,52,Green
+2024,Hungarian Grand Prix,53,Green
+2024,Hungarian Grand Prix,54,Green
+2024,Hungarian Grand Prix,55,Green
+2024,Hungarian Grand Prix,56,Green
+2024,Hungarian Grand Prix,57,Green
+2024,Hungarian Grand Prix,58,Green
+2024,Hungarian Grand Prix,59,Green
+2024,Hungarian Grand Prix,60,Green
+2024,Hungarian Grand Prix,61,Green
+2024,Hungarian Grand Prix,62,Green
+2024,Hungarian Grand Prix,63,Yellow Flag
+2024,Hungarian Grand Prix,64,Green
+2024,Hungarian Grand Prix,65,Green
+2024,Hungarian Grand Prix,66,Green
+2024,Hungarian Grand Prix,67,Green
+2024,Hungarian Grand Prix,68,Green
+2024,Hungarian Grand Prix,69,Green
+2024,Hungarian Grand Prix,70,Green
+2024,Belgian Grand Prix,1,Green
+2024,Belgian Grand Prix,2,Green
+2024,Belgian Grand Prix,3,Green
+2024,Belgian Grand Prix,4,Green
+2024,Belgian Grand Prix,5,Green
+2024,Belgian Grand Prix,6,Green
+2024,Belgian Grand Prix,7,Green
+2024,Belgian Grand Prix,8,Green
+2024,Belgian Grand Prix,9,Green
+2024,Belgian Grand Prix,10,Green
+2024,Belgian Grand Prix,11,Green
+2024,Belgian Grand Prix,12,Green
+2024,Belgian Grand Prix,13,Green
+2024,Belgian Grand Prix,14,Green
+2024,Belgian Grand Prix,15,Yellow Flag
+2024,Belgian Grand Prix,16,Green
+2024,Belgian Grand Prix,17,Green
+2024,Belgian Grand Prix,18,Green
+2024,Belgian Grand Prix,19,Green
+2024,Belgian Grand Prix,20,Green
+2024,Belgian Grand Prix,21,Green
+2024,Belgian Grand Prix,22,Green
+2024,Belgian Grand Prix,23,Green
+2024,Belgian Grand Prix,24,Green
+2024,Belgian Grand Prix,25,Green
+2024,Belgian Grand Prix,26,Green
+2024,Belgian Grand Prix,27,Green
+2024,Belgian Grand Prix,28,Green
+2024,Belgian Grand Prix,29,Green
+2024,Belgian Grand Prix,30,Green
+2024,Belgian Grand Prix,31,Green
+2024,Belgian Grand Prix,32,Green
+2024,Belgian Grand Prix,33,Green
+2024,Belgian Grand Prix,34,Green
+2024,Belgian Grand Prix,35,Green
+2024,Belgian Grand Prix,36,Green
+2024,Belgian Grand Prix,37,Green
+2024,Belgian Grand Prix,38,Green
+2024,Belgian Grand Prix,39,Green
+2024,Belgian Grand Prix,40,Green
+2024,Belgian Grand Prix,41,Green
+2024,Belgian Grand Prix,42,Green
+2024,Belgian Grand Prix,43,Green
+2024,Belgian Grand Prix,44,Green
+2024,Dutch Grand Prix,1,Yellow Flag
+2024,Dutch Grand Prix,2,Green
+2024,Dutch Grand Prix,3,Green
+2024,Dutch Grand Prix,4,Green
+2024,Dutch Grand Prix,5,Green
+2024,Dutch Grand Prix,6,Green
+2024,Dutch Grand Prix,7,Green
+2024,Dutch Grand Prix,8,Green
+2024,Dutch Grand Prix,9,Green
+2024,Dutch Grand Prix,10,Green
+2024,Dutch Grand Prix,11,Green
+2024,Dutch Grand Prix,12,Green
+2024,Dutch Grand Prix,13,Green
+2024,Dutch Grand Prix,14,Green
+2024,Dutch Grand Prix,15,Green
+2024,Dutch Grand Prix,16,Green
+2024,Dutch Grand Prix,17,Green
+2024,Dutch Grand Prix,18,Green
+2024,Dutch Grand Prix,19,Green
+2024,Dutch Grand Prix,20,Green
+2024,Dutch Grand Prix,21,Green
+2024,Dutch Grand Prix,22,Green
+2024,Dutch Grand Prix,23,Green
+2024,Dutch Grand Prix,24,Green
+2024,Dutch Grand Prix,25,Green
+2024,Dutch Grand Prix,26,Green
+2024,Dutch Grand Prix,27,Green
+2024,Dutch Grand Prix,28,Green
+2024,Dutch Grand Prix,29,Green
+2024,Dutch Grand Prix,30,Green
+2024,Dutch Grand Prix,31,Green
+2024,Dutch Grand Prix,32,Green
+2024,Dutch Grand Prix,33,Green
+2024,Dutch Grand Prix,34,Green
+2024,Dutch Grand Prix,35,Green
+2024,Dutch Grand Prix,36,Green
+2024,Dutch Grand Prix,37,Green
+2024,Dutch Grand Prix,38,Green
+2024,Dutch Grand Prix,39,Green
+2024,Dutch Grand Prix,40,Green
+2024,Dutch Grand Prix,41,Green
+2024,Dutch Grand Prix,42,Green
+2024,Dutch Grand Prix,43,Green
+2024,Dutch Grand Prix,44,Green
+2024,Dutch Grand Prix,45,Green
+2024,Dutch Grand Prix,46,Green
+2024,Dutch Grand Prix,47,Green
+2024,Dutch Grand Prix,48,Green
+2024,Dutch Grand Prix,49,Green
+2024,Dutch Grand Prix,50,Green
+2024,Dutch Grand Prix,51,Green
+2024,Dutch Grand Prix,52,Green
+2024,Dutch Grand Prix,53,Green
+2024,Dutch Grand Prix,54,Green
+2024,Dutch Grand Prix,55,Green
+2024,Dutch Grand Prix,56,Green
+2024,Dutch Grand Prix,57,Green
+2024,Dutch Grand Prix,58,Green
+2024,Dutch Grand Prix,59,Green
+2024,Dutch Grand Prix,60,Green
+2024,Dutch Grand Prix,61,Green
+2024,Dutch Grand Prix,62,Green
+2024,Dutch Grand Prix,63,Green
+2024,Dutch Grand Prix,64,Green
+2024,Dutch Grand Prix,65,Green
+2024,Dutch Grand Prix,66,Green
+2024,Dutch Grand Prix,67,Green
+2024,Dutch Grand Prix,68,Green
+2024,Dutch Grand Prix,69,Green
+2024,Dutch Grand Prix,70,Green
+2024,Dutch Grand Prix,71,Green
+2024,Dutch Grand Prix,72,Green
+2024,Italian Grand Prix,1,Green
+2024,Italian Grand Prix,2,Green
+2024,Italian Grand Prix,3,Green
+2024,Italian Grand Prix,4,Green
+2024,Italian Grand Prix,5,Green
+2024,Italian Grand Prix,6,Green
+2024,Italian Grand Prix,7,Green
+2024,Italian Grand Prix,8,Green
+2024,Italian Grand Prix,9,Green
+2024,Italian Grand Prix,10,Green
+2024,Italian Grand Prix,11,Green
+2024,Italian Grand Prix,12,Green
+2024,Italian Grand Prix,13,Green
+2024,Italian Grand Prix,14,Green
+2024,Italian Grand Prix,15,Green
+2024,Italian Grand Prix,16,Green
+2024,Italian Grand Prix,17,Green
+2024,Italian Grand Prix,18,Green
+2024,Italian Grand Prix,19,Green
+2024,Italian Grand Prix,20,Green
+2024,Italian Grand Prix,21,Green
+2024,Italian Grand Prix,22,Green
+2024,Italian Grand Prix,23,Green
+2024,Italian Grand Prix,24,Green
+2024,Italian Grand Prix,25,Green
+2024,Italian Grand Prix,26,Green
+2024,Italian Grand Prix,27,Green
+2024,Italian Grand Prix,28,Green
+2024,Italian Grand Prix,29,Green
+2024,Italian Grand Prix,30,Green
+2024,Italian Grand Prix,31,Green
+2024,Italian Grand Prix,32,Green
+2024,Italian Grand Prix,33,Green
+2024,Italian Grand Prix,34,Green
+2024,Italian Grand Prix,35,Green
+2024,Italian Grand Prix,36,Green
+2024,Italian Grand Prix,37,Green
+2024,Italian Grand Prix,38,Green
+2024,Italian Grand Prix,39,Green
+2024,Italian Grand Prix,40,Green
+2024,Italian Grand Prix,41,Green
+2024,Italian Grand Prix,42,Green
+2024,Italian Grand Prix,43,Green
+2024,Italian Grand Prix,44,Green
+2024,Italian Grand Prix,45,Green
+2024,Italian Grand Prix,46,Green
+2024,Italian Grand Prix,47,Green
+2024,Italian Grand Prix,48,Green
+2024,Italian Grand Prix,49,Green
+2024,Italian Grand Prix,50,Green
+2024,Italian Grand Prix,51,Green
+2024,Italian Grand Prix,52,Green
+2024,Italian Grand Prix,53,Green
+2024,Azerbaijan Grand Prix,1,Yellow Flag
+2024,Azerbaijan Grand Prix,2,Green
+2024,Azerbaijan Grand Prix,3,Green
+2024,Azerbaijan Grand Prix,4,Green
+2024,Azerbaijan Grand Prix,5,Green
+2024,Azerbaijan Grand Prix,6,Green
+2024,Azerbaijan Grand Prix,7,Green
+2024,Azerbaijan Grand Prix,8,Green
+2024,Azerbaijan Grand Prix,9,Green
+2024,Azerbaijan Grand Prix,10,Green
+2024,Azerbaijan Grand Prix,11,Green
+2024,Azerbaijan Grand Prix,12,Green
+2024,Azerbaijan Grand Prix,13,Green
+2024,Azerbaijan Grand Prix,14,Green
+2024,Azerbaijan Grand Prix,15,Green
+2024,Azerbaijan Grand Prix,16,Green
+2024,Azerbaijan Grand Prix,17,Green
+2024,Azerbaijan Grand Prix,18,Green
+2024,Azerbaijan Grand Prix,19,Green
+2024,Azerbaijan Grand Prix,20,Green
+2024,Azerbaijan Grand Prix,21,Green
+2024,Azerbaijan Grand Prix,22,Green
+2024,Azerbaijan Grand Prix,23,Green
+2024,Azerbaijan Grand Prix,24,Green
+2024,Azerbaijan Grand Prix,25,Green
+2024,Azerbaijan Grand Prix,26,Green
+2024,Azerbaijan Grand Prix,27,Green
+2024,Azerbaijan Grand Prix,28,Green
+2024,Azerbaijan Grand Prix,29,Green
+2024,Azerbaijan Grand Prix,30,Green
+2024,Azerbaijan Grand Prix,31,Green
+2024,Azerbaijan Grand Prix,32,Green
+2024,Azerbaijan Grand Prix,33,Green
+2024,Azerbaijan Grand Prix,34,Green
+2024,Azerbaijan Grand Prix,35,Green
+2024,Azerbaijan Grand Prix,36,Yellow Flag
+2024,Azerbaijan Grand Prix,37,Green
+2024,Azerbaijan Grand Prix,38,Green
+2024,Azerbaijan Grand Prix,39,Green
+2024,Azerbaijan Grand Prix,40,Green
+2024,Azerbaijan Grand Prix,41,Green
+2024,Azerbaijan Grand Prix,42,Green
+2024,Azerbaijan Grand Prix,43,Green
+2024,Azerbaijan Grand Prix,44,Green
+2024,Azerbaijan Grand Prix,45,Green
+2024,Azerbaijan Grand Prix,46,Green
+2024,Azerbaijan Grand Prix,47,Green
+2024,Azerbaijan Grand Prix,48,Green
+2024,Azerbaijan Grand Prix,49,Green
+2024,Azerbaijan Grand Prix,50,Yellow Flag
+2024,Azerbaijan Grand Prix,51,Safety Car
+2024,Singapore Grand Prix,1,Green
+2024,Singapore Grand Prix,2,Green
+2024,Singapore Grand Prix,3,Green
+2024,Singapore Grand Prix,4,Green
+2024,Singapore Grand Prix,5,Green
+2024,Singapore Grand Prix,6,Green
+2024,Singapore Grand Prix,7,Green
+2024,Singapore Grand Prix,8,Green
+2024,Singapore Grand Prix,9,Green
+2024,Singapore Grand Prix,10,Green
+2024,Singapore Grand Prix,11,Green
+2024,Singapore Grand Prix,12,Green
+2024,Singapore Grand Prix,13,Green
+2024,Singapore Grand Prix,14,Green
+2024,Singapore Grand Prix,15,Green
+2024,Singapore Grand Prix,16,Green
+2024,Singapore Grand Prix,17,Green
+2024,Singapore Grand Prix,18,Green
+2024,Singapore Grand Prix,19,Green
+2024,Singapore Grand Prix,20,Green
+2024,Singapore Grand Prix,21,Green
+2024,Singapore Grand Prix,22,Green
+2024,Singapore Grand Prix,23,Green
+2024,Singapore Grand Prix,24,Green
+2024,Singapore Grand Prix,25,Green
+2024,Singapore Grand Prix,26,Green
+2024,Singapore Grand Prix,27,Green
+2024,Singapore Grand Prix,28,Green
+2024,Singapore Grand Prix,29,Green
+2024,Singapore Grand Prix,30,Green
+2024,Singapore Grand Prix,31,Green
+2024,Singapore Grand Prix,32,Green
+2024,Singapore Grand Prix,33,Green
+2024,Singapore Grand Prix,34,Green
+2024,Singapore Grand Prix,35,Green
+2024,Singapore Grand Prix,36,Green
+2024,Singapore Grand Prix,37,Green
+2024,Singapore Grand Prix,38,Green
+2024,Singapore Grand Prix,39,Green
+2024,Singapore Grand Prix,40,Green
+2024,Singapore Grand Prix,41,Green
+2024,Singapore Grand Prix,42,Green
+2024,Singapore Grand Prix,43,Green
+2024,Singapore Grand Prix,44,Green
+2024,Singapore Grand Prix,45,Green
+2024,Singapore Grand Prix,46,Green
+2024,Singapore Grand Prix,47,Green
+2024,Singapore Grand Prix,48,Green
+2024,Singapore Grand Prix,49,Green
+2024,Singapore Grand Prix,50,Green
+2024,Singapore Grand Prix,51,Green
+2024,Singapore Grand Prix,52,Green
+2024,Singapore Grand Prix,53,Green
+2024,Singapore Grand Prix,54,Green
+2024,Singapore Grand Prix,55,Green
+2024,Singapore Grand Prix,56,Green
+2024,Singapore Grand Prix,57,Green
+2024,Singapore Grand Prix,58,Green
+2024,Singapore Grand Prix,59,Green
+2024,Singapore Grand Prix,60,Green
+2024,Singapore Grand Prix,61,Green
+2024,Singapore Grand Prix,62,Green
+2024,United States Grand Prix,1,Yellow Flag
+2024,United States Grand Prix,2,Green
+2024,United States Grand Prix,3,Safety Car
+2024,United States Grand Prix,4,Safety Car
+2024,United States Grand Prix,5,Safety Car
+2024,United States Grand Prix,6,Green
+2024,United States Grand Prix,7,Green
+2024,United States Grand Prix,8,Green
+2024,United States Grand Prix,9,Green
+2024,United States Grand Prix,10,Yellow Flag
+2024,United States Grand Prix,11,Green
+2024,United States Grand Prix,12,Green
+2024,United States Grand Prix,13,Green
+2024,United States Grand Prix,14,Green
+2024,United States Grand Prix,15,Green
+2024,United States Grand Prix,16,Green
+2024,United States Grand Prix,17,Green
+2024,United States Grand Prix,18,Green
+2024,United States Grand Prix,19,Green
+2024,United States Grand Prix,20,Green
+2024,United States Grand Prix,21,Green
+2024,United States Grand Prix,22,Green
+2024,United States Grand Prix,23,Green
+2024,United States Grand Prix,24,Green
+2024,United States Grand Prix,25,Green
+2024,United States Grand Prix,26,Green
+2024,United States Grand Prix,27,Green
+2024,United States Grand Prix,28,Green
+2024,United States Grand Prix,29,Green
+2024,United States Grand Prix,30,Green
+2024,United States Grand Prix,31,Green
+2024,United States Grand Prix,32,Green
+2024,United States Grand Prix,33,Green
+2024,United States Grand Prix,34,Green
+2024,United States Grand Prix,35,Green
+2024,United States Grand Prix,36,Green
+2024,United States Grand Prix,37,Green
+2024,United States Grand Prix,38,Green
+2024,United States Grand Prix,39,Green
+2024,United States Grand Prix,40,Green
+2024,United States Grand Prix,41,Yellow Flag
+2024,United States Grand Prix,42,Green
+2024,United States Grand Prix,43,Green
+2024,United States Grand Prix,44,Green
+2024,United States Grand Prix,45,Green
+2024,United States Grand Prix,46,Green
+2024,United States Grand Prix,47,Green
+2024,United States Grand Prix,48,Green
+2024,United States Grand Prix,49,Green
+2024,United States Grand Prix,50,Green
+2024,United States Grand Prix,51,Green
+2024,United States Grand Prix,52,Green
+2024,United States Grand Prix,53,Green
+2024,United States Grand Prix,54,Green
+2024,United States Grand Prix,55,Green
+2024,United States Grand Prix,56,Green
+2024,Mexico City Grand Prix,1,Safety Car
+2024,Mexico City Grand Prix,2,Safety Car
+2024,Mexico City Grand Prix,3,Safety Car
+2024,Mexico City Grand Prix,4,Safety Car
+2024,Mexico City Grand Prix,5,Safety Car
+2024,Mexico City Grand Prix,6,Safety Car
+2024,Mexico City Grand Prix,7,Green
+2024,Mexico City Grand Prix,8,Green
+2024,Mexico City Grand Prix,9,Green
+2024,Mexico City Grand Prix,10,Green
+2024,Mexico City Grand Prix,11,Green
+2024,Mexico City Grand Prix,12,Green
+2024,Mexico City Grand Prix,13,Green
+2024,Mexico City Grand Prix,14,Green
+2024,Mexico City Grand Prix,15,Green
+2024,Mexico City Grand Prix,16,Green
+2024,Mexico City Grand Prix,17,Green
+2024,Mexico City Grand Prix,18,Green
+2024,Mexico City Grand Prix,19,Green
+2024,Mexico City Grand Prix,20,Green
+2024,Mexico City Grand Prix,21,Green
+2024,Mexico City Grand Prix,22,Green
+2024,Mexico City Grand Prix,23,Green
+2024,Mexico City Grand Prix,24,Green
+2024,Mexico City Grand Prix,25,Green
+2024,Mexico City Grand Prix,26,Green
+2024,Mexico City Grand Prix,27,Green
+2024,Mexico City Grand Prix,28,Green
+2024,Mexico City Grand Prix,29,Green
+2024,Mexico City Grand Prix,30,Green
+2024,Mexico City Grand Prix,31,Green
+2024,Mexico City Grand Prix,32,Green
+2024,Mexico City Grand Prix,33,Green
+2024,Mexico City Grand Prix,34,Green
+2024,Mexico City Grand Prix,35,Green
+2024,Mexico City Grand Prix,36,Green
+2024,Mexico City Grand Prix,37,Green
+2024,Mexico City Grand Prix,38,Green
+2024,Mexico City Grand Prix,39,Green
+2024,Mexico City Grand Prix,40,Green
+2024,Mexico City Grand Prix,41,Green
+2024,Mexico City Grand Prix,42,Green
+2024,Mexico City Grand Prix,43,Green
+2024,Mexico City Grand Prix,44,Green
+2024,Mexico City Grand Prix,45,Green
+2024,Mexico City Grand Prix,46,Green
+2024,Mexico City Grand Prix,47,Green
+2024,Mexico City Grand Prix,48,Green
+2024,Mexico City Grand Prix,49,Green
+2024,Mexico City Grand Prix,50,Green
+2024,Mexico City Grand Prix,51,Green
+2024,Mexico City Grand Prix,52,Green
+2024,Mexico City Grand Prix,53,Green
+2024,Mexico City Grand Prix,54,Green
+2024,Mexico City Grand Prix,55,Green
+2024,Mexico City Grand Prix,56,Green
+2024,Mexico City Grand Prix,57,Green
+2024,Mexico City Grand Prix,58,Green
+2024,Mexico City Grand Prix,59,Green
+2024,Mexico City Grand Prix,60,Green
+2024,Mexico City Grand Prix,61,Green
+2024,Mexico City Grand Prix,62,Green
+2024,Mexico City Grand Prix,63,Green
+2024,Mexico City Grand Prix,64,Green
+2024,Mexico City Grand Prix,65,Green
+2024,Mexico City Grand Prix,66,Green
+2024,Mexico City Grand Prix,67,Green
+2024,Mexico City Grand Prix,68,Green
+2024,Mexico City Grand Prix,69,Green
+2024,Mexico City Grand Prix,70,Green
+2024,Mexico City Grand Prix,71,Green
+2024,São Paulo Grand Prix,1,Yellow Flag
+2024,São Paulo Grand Prix,2,Green
+2024,São Paulo Grand Prix,3,Green
+2024,São Paulo Grand Prix,4,Yellow Flag
+2024,São Paulo Grand Prix,5,Green
+2024,São Paulo Grand Prix,6,Green
+2024,São Paulo Grand Prix,7,Green
+2024,São Paulo Grand Prix,8,Green
+2024,São Paulo Grand Prix,9,Green
+2024,São Paulo Grand Prix,10,Green
+2024,São Paulo Grand Prix,11,Green
+2024,São Paulo Grand Prix,12,Yellow Flag
+2024,São Paulo Grand Prix,13,Green
+2024,São Paulo Grand Prix,14,Green
+2024,São Paulo Grand Prix,15,Green
+2024,São Paulo Grand Prix,16,Green
+2024,São Paulo Grand Prix,17,Green
+2024,São Paulo Grand Prix,18,Green
+2024,São Paulo Grand Prix,19,Green
+2024,São Paulo Grand Prix,20,Green
+2024,São Paulo Grand Prix,21,Green
+2024,São Paulo Grand Prix,22,Green
+2024,São Paulo Grand Prix,23,Green
+2024,São Paulo Grand Prix,24,Green
+2024,São Paulo Grand Prix,25,Green
+2024,São Paulo Grand Prix,26,Yellow Flag
+2024,São Paulo Grand Prix,27,Yellow Flag
+2024,São Paulo Grand Prix,28,Safety Car
+2024,São Paulo Grand Prix,29,Green
+2024,São Paulo Grand Prix,30,Safety Car
+2024,São Paulo Grand Prix,31,Safety Car
+2024,São Paulo Grand Prix,32,Red Flag
+2024,São Paulo Grand Prix,33,Red Flag
+2024,São Paulo Grand Prix,34,Yellow Flag
+2024,São Paulo Grand Prix,35,Green
+2024,São Paulo Grand Prix,36,Yellow Flag
+2024,São Paulo Grand Prix,37,Green
+2024,São Paulo Grand Prix,38,Yellow Flag
+2024,São Paulo Grand Prix,39,Safety Car
+2024,São Paulo Grand Prix,40,Safety Car
+2024,São Paulo Grand Prix,41,Safety Car
+2024,São Paulo Grand Prix,42,Safety Car
+2024,São Paulo Grand Prix,43,Yellow Flag
+2024,São Paulo Grand Prix,44,Yellow Flag
+2024,São Paulo Grand Prix,45,Green
+2024,São Paulo Grand Prix,46,Green
+2024,São Paulo Grand Prix,47,Green
+2024,São Paulo Grand Prix,48,Green
+2024,São Paulo Grand Prix,49,Green
+2024,São Paulo Grand Prix,50,Green
+2024,São Paulo Grand Prix,51,Green
+2024,São Paulo Grand Prix,52,Yellow Flag
+2024,São Paulo Grand Prix,53,Green
+2024,São Paulo Grand Prix,54,Green
+2024,São Paulo Grand Prix,55,Green
+2024,São Paulo Grand Prix,56,Green
+2024,São Paulo Grand Prix,57,Green
+2024,São Paulo Grand Prix,58,Green
+2024,São Paulo Grand Prix,59,Green
+2024,São Paulo Grand Prix,60,Green
+2024,São Paulo Grand Prix,61,Green
+2024,São Paulo Grand Prix,62,Green
+2024,São Paulo Grand Prix,63,Green
+2024,São Paulo Grand Prix,64,Green
+2024,São Paulo Grand Prix,65,Green
+2024,São Paulo Grand Prix,66,Green
+2024,São Paulo Grand Prix,67,Green
+2024,São Paulo Grand Prix,68,Green
+2024,São Paulo Grand Prix,69,Green
+2024,Las Vegas Grand Prix,1,Green
+2024,Las Vegas Grand Prix,2,Green
+2024,Las Vegas Grand Prix,3,Green
+2024,Las Vegas Grand Prix,4,Green
+2024,Las Vegas Grand Prix,5,Green
+2024,Las Vegas Grand Prix,6,Green
+2024,Las Vegas Grand Prix,7,Green
+2024,Las Vegas Grand Prix,8,Green
+2024,Las Vegas Grand Prix,9,Green
+2024,Las Vegas Grand Prix,10,Green
+2024,Las Vegas Grand Prix,11,Green
+2024,Las Vegas Grand Prix,12,Green
+2024,Las Vegas Grand Prix,13,Green
+2024,Las Vegas Grand Prix,14,Green
+2024,Las Vegas Grand Prix,15,Green
+2024,Las Vegas Grand Prix,16,Green
+2024,Las Vegas Grand Prix,17,Green
+2024,Las Vegas Grand Prix,18,Green
+2024,Las Vegas Grand Prix,19,Green
+2024,Las Vegas Grand Prix,20,Green
+2024,Las Vegas Grand Prix,21,Green
+2024,Las Vegas Grand Prix,22,Green
+2024,Las Vegas Grand Prix,23,Green
+2024,Las Vegas Grand Prix,24,Green
+2024,Las Vegas Grand Prix,25,Green
+2024,Las Vegas Grand Prix,26,Green
+2024,Las Vegas Grand Prix,27,Green
+2024,Las Vegas Grand Prix,28,Green
+2024,Las Vegas Grand Prix,29,Green
+2024,Las Vegas Grand Prix,30,Green
+2024,Las Vegas Grand Prix,31,Green
+2024,Las Vegas Grand Prix,32,Green
+2024,Las Vegas Grand Prix,33,Green
+2024,Las Vegas Grand Prix,34,Green
+2024,Las Vegas Grand Prix,35,Green
+2024,Las Vegas Grand Prix,36,Green
+2024,Las Vegas Grand Prix,37,Green
+2024,Las Vegas Grand Prix,38,Green
+2024,Las Vegas Grand Prix,39,Green
+2024,Las Vegas Grand Prix,40,Green
+2024,Las Vegas Grand Prix,41,Green
+2024,Las Vegas Grand Prix,42,Green
+2024,Las Vegas Grand Prix,43,Green
+2024,Las Vegas Grand Prix,44,Green
+2024,Las Vegas Grand Prix,45,Green
+2024,Las Vegas Grand Prix,46,Green
+2024,Las Vegas Grand Prix,47,Green
+2024,Las Vegas Grand Prix,48,Green
+2024,Las Vegas Grand Prix,49,Green
+2024,Las Vegas Grand Prix,50,Green
+2024,Qatar Grand Prix,1,Safety Car
+2024,Qatar Grand Prix,2,Safety Car
+2024,Qatar Grand Prix,3,Safety Car
+2024,Qatar Grand Prix,4,Safety Car
+2024,Qatar Grand Prix,5,Yellow Flag
+2024,Qatar Grand Prix,6,Green
+2024,Qatar Grand Prix,7,Green
+2024,Qatar Grand Prix,8,Green
+2024,Qatar Grand Prix,9,Green
+2024,Qatar Grand Prix,10,Green
+2024,Qatar Grand Prix,11,Green
+2024,Qatar Grand Prix,12,Green
+2024,Qatar Grand Prix,13,Green
+2024,Qatar Grand Prix,14,Green
+2024,Qatar Grand Prix,15,Green
+2024,Qatar Grand Prix,16,Green
+2024,Qatar Grand Prix,17,Green
+2024,Qatar Grand Prix,18,Green
+2024,Qatar Grand Prix,19,Green
+2024,Qatar Grand Prix,20,Green
+2024,Qatar Grand Prix,21,Green
+2024,Qatar Grand Prix,22,Green
+2024,Qatar Grand Prix,23,Green
+2024,Qatar Grand Prix,24,Green
+2024,Qatar Grand Prix,25,Green
+2024,Qatar Grand Prix,26,Green
+2024,Qatar Grand Prix,27,Green
+2024,Qatar Grand Prix,28,Green
+2024,Qatar Grand Prix,29,Green
+2024,Qatar Grand Prix,30,Yellow Flag
+2024,Qatar Grand Prix,31,Yellow Flag
+2024,Qatar Grand Prix,32,Green
+2024,Qatar Grand Prix,33,Green
+2024,Qatar Grand Prix,34,Green
+2024,Qatar Grand Prix,35,Safety Car
+2024,Qatar Grand Prix,36,Safety Car
+2024,Qatar Grand Prix,37,Safety Car
+2024,Qatar Grand Prix,38,Safety Car
+2024,Qatar Grand Prix,39,Safety Car
+2024,Qatar Grand Prix,40,Safety Car
+2024,Qatar Grand Prix,41,Safety Car
+2024,Qatar Grand Prix,42,Safety Car
+2024,Qatar Grand Prix,43,Green
+2024,Qatar Grand Prix,44,Green
+2024,Qatar Grand Prix,45,Green
+2024,Qatar Grand Prix,46,Green
+2024,Qatar Grand Prix,47,Green
+2024,Qatar Grand Prix,48,Green
+2024,Qatar Grand Prix,49,Green
+2024,Qatar Grand Prix,50,Green
+2024,Qatar Grand Prix,51,Green
+2024,Qatar Grand Prix,52,Green
+2024,Qatar Grand Prix,53,Green
+2024,Qatar Grand Prix,54,Green
+2024,Qatar Grand Prix,55,Green
+2024,Qatar Grand Prix,56,Safety Car
+2024,Qatar Grand Prix,57,Safety Car
+2024,Abu Dhabi Grand Prix,1,Yellow Flag
+2024,Abu Dhabi Grand Prix,2,Safety Car
+2024,Abu Dhabi Grand Prix,3,Safety Car
+2024,Abu Dhabi Grand Prix,4,Green
+2024,Abu Dhabi Grand Prix,5,Green
+2024,Abu Dhabi Grand Prix,6,Green
+2024,Abu Dhabi Grand Prix,7,Green
+2024,Abu Dhabi Grand Prix,8,Green
+2024,Abu Dhabi Grand Prix,9,Green
+2024,Abu Dhabi Grand Prix,10,Green
+2024,Abu Dhabi Grand Prix,11,Green
+2024,Abu Dhabi Grand Prix,12,Green
+2024,Abu Dhabi Grand Prix,13,Green
+2024,Abu Dhabi Grand Prix,14,Green
+2024,Abu Dhabi Grand Prix,15,Green
+2024,Abu Dhabi Grand Prix,16,Green
+2024,Abu Dhabi Grand Prix,17,Green
+2024,Abu Dhabi Grand Prix,18,Green
+2024,Abu Dhabi Grand Prix,19,Green
+2024,Abu Dhabi Grand Prix,20,Green
+2024,Abu Dhabi Grand Prix,21,Green
+2024,Abu Dhabi Grand Prix,22,Green
+2024,Abu Dhabi Grand Prix,23,Green
+2024,Abu Dhabi Grand Prix,24,Green
+2024,Abu Dhabi Grand Prix,25,Green
+2024,Abu Dhabi Grand Prix,26,Green
+2024,Abu Dhabi Grand Prix,27,Green
+2024,Abu Dhabi Grand Prix,28,Green
+2024,Abu Dhabi Grand Prix,29,Green
+2024,Abu Dhabi Grand Prix,30,Green
+2024,Abu Dhabi Grand Prix,31,Yellow Flag
+2024,Abu Dhabi Grand Prix,32,Green
+2024,Abu Dhabi Grand Prix,33,Green
+2024,Abu Dhabi Grand Prix,34,Green
+2024,Abu Dhabi Grand Prix,35,Green
+2024,Abu Dhabi Grand Prix,36,Green
+2024,Abu Dhabi Grand Prix,37,Green
+2024,Abu Dhabi Grand Prix,38,Green
+2024,Abu Dhabi Grand Prix,39,Green
+2024,Abu Dhabi Grand Prix,40,Green
+2024,Abu Dhabi Grand Prix,41,Green
+2024,Abu Dhabi Grand Prix,42,Green
+2024,Abu Dhabi Grand Prix,43,Green
+2024,Abu Dhabi Grand Prix,44,Green
+2024,Abu Dhabi Grand Prix,45,Green
+2024,Abu Dhabi Grand Prix,46,Green
+2024,Abu Dhabi Grand Prix,47,Green
+2024,Abu Dhabi Grand Prix,48,Green
+2024,Abu Dhabi Grand Prix,49,Green
+2024,Abu Dhabi Grand Prix,50,Green
+2024,Abu Dhabi Grand Prix,51,Green
+2024,Abu Dhabi Grand Prix,52,Green
+2024,Abu Dhabi Grand Prix,53,Green
+2024,Abu Dhabi Grand Prix,54,Green
+2024,Abu Dhabi Grand Prix,55,Green
+2024,Abu Dhabi Grand Prix,56,Green
+2024,Abu Dhabi Grand Prix,57,Green
+2024,Abu Dhabi Grand Prix,58,Yellow Flag
+2025,Australian Grand Prix,1,Safety Car
+2025,Australian Grand Prix,2,Safety Car
+2025,Australian Grand Prix,3,Safety Car
+2025,Australian Grand Prix,4,Safety Car
+2025,Australian Grand Prix,5,Safety Car
+2025,Australian Grand Prix,6,Safety Car
+2025,Australian Grand Prix,7,Safety Car
+2025,Australian Grand Prix,8,Safety Car
+2025,Australian Grand Prix,9,Safety Car
+2025,Australian Grand Prix,10,Safety Car
+2025,Australian Grand Prix,11,Safety Car
+2025,Australian Grand Prix,12,Safety Car
+2025,Australian Grand Prix,13,Safety Car
+2025,Australian Grand Prix,14,Safety Car
+2025,Australian Grand Prix,15,Safety Car
+2025,Australian Grand Prix,16,Safety Car
+2025,Australian Grand Prix,17,Safety Car
+2025,Australian Grand Prix,18,Safety Car
+2025,Australian Grand Prix,19,Safety Car
+2025,Australian Grand Prix,20,Safety Car
+2025,Australian Grand Prix,21,Safety Car
+2025,Australian Grand Prix,22,Safety Car
+2025,Australian Grand Prix,23,Safety Car
+2025,Australian Grand Prix,24,Safety Car
+2025,Australian Grand Prix,25,Safety Car
+2025,Australian Grand Prix,26,Safety Car
+2025,Australian Grand Prix,27,Safety Car
+2025,Australian Grand Prix,28,Safety Car
+2025,Australian Grand Prix,29,Safety Car
+2025,Australian Grand Prix,30,Safety Car
+2025,Australian Grand Prix,31,Safety Car
+2025,Australian Grand Prix,32,Safety Car
+2025,Australian Grand Prix,33,Safety Car
+2025,Australian Grand Prix,34,Safety Car
+2025,Australian Grand Prix,35,Safety Car
+2025,Australian Grand Prix,36,Safety Car
+2025,Australian Grand Prix,37,Safety Car
+2025,Australian Grand Prix,38,Safety Car
+2025,Australian Grand Prix,39,Safety Car
+2025,Australian Grand Prix,40,Safety Car
+2025,Australian Grand Prix,41,Safety Car
+2025,Australian Grand Prix,42,Green
+2025,Australian Grand Prix,43,Green
+2025,Australian Grand Prix,44,Yellow Flag
+2025,Australian Grand Prix,45,Yellow Flag
+2025,Australian Grand Prix,46,Green
+2025,Australian Grand Prix,47,Safety Car
+2025,Australian Grand Prix,48,Safety Car
+2025,Australian Grand Prix,49,Safety Car
+2025,Australian Grand Prix,50,Safety Car
+2025,Australian Grand Prix,51,Safety Car
+2025,Australian Grand Prix,52,Green
+2025,Australian Grand Prix,53,Green
+2025,Australian Grand Prix,54,Green
+2025,Australian Grand Prix,55,Green
+2025,Australian Grand Prix,56,Green
+2025,Australian Grand Prix,57,Green
+2025,Australian Grand Prix,58,Green
+2025,Chinese Grand Prix,1,Yellow Flag
+2025,Chinese Grand Prix,2,Green
+2025,Chinese Grand Prix,3,Yellow Flag
+2025,Chinese Grand Prix,4,Green
+2025,Chinese Grand Prix,5,Green
+2025,Chinese Grand Prix,6,Yellow Flag
+2025,Chinese Grand Prix,7,Green
+2025,Chinese Grand Prix,8,Green
+2025,Chinese Grand Prix,9,Green
+2025,Chinese Grand Prix,10,Green
+2025,Chinese Grand Prix,11,Green
+2025,Chinese Grand Prix,12,Green
+2025,Chinese Grand Prix,13,Green
+2025,Chinese Grand Prix,14,Green
+2025,Chinese Grand Prix,15,Green
+2025,Chinese Grand Prix,16,Green
+2025,Chinese Grand Prix,17,Green
+2025,Chinese Grand Prix,18,Green
+2025,Chinese Grand Prix,19,Green
+2025,Chinese Grand Prix,20,Green
+2025,Chinese Grand Prix,21,Green
+2025,Chinese Grand Prix,22,Green
+2025,Chinese Grand Prix,23,Green
+2025,Chinese Grand Prix,24,Green
+2025,Chinese Grand Prix,25,Green
+2025,Chinese Grand Prix,26,Green
+2025,Chinese Grand Prix,27,Green
+2025,Chinese Grand Prix,28,Green
+2025,Chinese Grand Prix,29,Green
+2025,Chinese Grand Prix,30,Green
+2025,Chinese Grand Prix,31,Green
+2025,Chinese Grand Prix,32,Green
+2025,Chinese Grand Prix,33,Green
+2025,Chinese Grand Prix,34,Green
+2025,Chinese Grand Prix,35,Green
+2025,Chinese Grand Prix,36,Green
+2025,Chinese Grand Prix,37,Green
+2025,Chinese Grand Prix,38,Green
+2025,Chinese Grand Prix,39,Green
+2025,Chinese Grand Prix,40,Green
+2025,Chinese Grand Prix,41,Green
+2025,Chinese Grand Prix,42,Green
+2025,Chinese Grand Prix,43,Green
+2025,Chinese Grand Prix,44,Green
+2025,Chinese Grand Prix,45,Green
+2025,Chinese Grand Prix,46,Green
+2025,Chinese Grand Prix,47,Green
+2025,Chinese Grand Prix,48,Green
+2025,Chinese Grand Prix,49,Green
+2025,Chinese Grand Prix,50,Green
+2025,Chinese Grand Prix,51,Green
+2025,Chinese Grand Prix,52,Green
+2025,Chinese Grand Prix,53,Green
+2025,Chinese Grand Prix,54,Green
+2025,Chinese Grand Prix,55,Green
+2025,Chinese Grand Prix,56,Green
+2025,Japanese Grand Prix,1,Green
+2025,Japanese Grand Prix,2,Green
+2025,Japanese Grand Prix,3,Green
+2025,Japanese Grand Prix,4,Green
+2025,Japanese Grand Prix,5,Green
+2025,Japanese Grand Prix,6,Green
+2025,Japanese Grand Prix,7,Green
+2025,Japanese Grand Prix,8,Green
+2025,Japanese Grand Prix,9,Green
+2025,Japanese Grand Prix,10,Green
+2025,Japanese Grand Prix,11,Green
+2025,Japanese Grand Prix,12,Green
+2025,Japanese Grand Prix,13,Green
+2025,Japanese Grand Prix,14,Green
+2025,Japanese Grand Prix,15,Green
+2025,Japanese Grand Prix,16,Green
+2025,Japanese Grand Prix,17,Green
+2025,Japanese Grand Prix,18,Green
+2025,Japanese Grand Prix,19,Green
+2025,Japanese Grand Prix,20,Green
+2025,Japanese Grand Prix,21,Green
+2025,Japanese Grand Prix,22,Green
+2025,Japanese Grand Prix,23,Green
+2025,Japanese Grand Prix,24,Green
+2025,Japanese Grand Prix,25,Green
+2025,Japanese Grand Prix,26,Green
+2025,Japanese Grand Prix,27,Green
+2025,Japanese Grand Prix,28,Green
+2025,Japanese Grand Prix,29,Green
+2025,Japanese Grand Prix,30,Green
+2025,Japanese Grand Prix,31,Green
+2025,Japanese Grand Prix,32,Green
+2025,Japanese Grand Prix,33,Green
+2025,Japanese Grand Prix,34,Green
+2025,Japanese Grand Prix,35,Green
+2025,Japanese Grand Prix,36,Green
+2025,Japanese Grand Prix,37,Green
+2025,Japanese Grand Prix,38,Green
+2025,Japanese Grand Prix,39,Green
+2025,Japanese Grand Prix,40,Green
+2025,Japanese Grand Prix,41,Green
+2025,Japanese Grand Prix,42,Green
+2025,Japanese Grand Prix,43,Green
+2025,Japanese Grand Prix,44,Green
+2025,Japanese Grand Prix,45,Green
+2025,Japanese Grand Prix,46,Green
+2025,Japanese Grand Prix,47,Green
+2025,Japanese Grand Prix,48,Green
+2025,Japanese Grand Prix,49,Green
+2025,Japanese Grand Prix,50,Green
+2025,Japanese Grand Prix,51,Green
+2025,Japanese Grand Prix,52,Green
+2025,Japanese Grand Prix,53,Green
+2025,Bahrain Grand Prix,1,Green
+2025,Bahrain Grand Prix,2,Green
+2025,Bahrain Grand Prix,3,Green
+2025,Bahrain Grand Prix,4,Green
+2025,Bahrain Grand Prix,5,Green
+2025,Bahrain Grand Prix,6,Green
+2025,Bahrain Grand Prix,7,Green
+2025,Bahrain Grand Prix,8,Green
+2025,Bahrain Grand Prix,9,Green
+2025,Bahrain Grand Prix,10,Green
+2025,Bahrain Grand Prix,11,Green
+2025,Bahrain Grand Prix,12,Green
+2025,Bahrain Grand Prix,13,Green
+2025,Bahrain Grand Prix,14,Green
+2025,Bahrain Grand Prix,15,Green
+2025,Bahrain Grand Prix,16,Green
+2025,Bahrain Grand Prix,17,Green
+2025,Bahrain Grand Prix,18,Green
+2025,Bahrain Grand Prix,19,Green
+2025,Bahrain Grand Prix,20,Green
+2025,Bahrain Grand Prix,21,Green
+2025,Bahrain Grand Prix,22,Green
+2025,Bahrain Grand Prix,23,Green
+2025,Bahrain Grand Prix,24,Green
+2025,Bahrain Grand Prix,25,Green
+2025,Bahrain Grand Prix,26,Green
+2025,Bahrain Grand Prix,27,Green
+2025,Bahrain Grand Prix,28,Green
+2025,Bahrain Grand Prix,29,Green
+2025,Bahrain Grand Prix,30,Green
+2025,Bahrain Grand Prix,31,Green
+2025,Bahrain Grand Prix,32,Safety Car
+2025,Bahrain Grand Prix,33,Safety Car
+2025,Bahrain Grand Prix,34,Safety Car
+2025,Bahrain Grand Prix,35,Safety Car
+2025,Bahrain Grand Prix,36,Green
+2025,Bahrain Grand Prix,37,Green
+2025,Bahrain Grand Prix,38,Green
+2025,Bahrain Grand Prix,39,Green
+2025,Bahrain Grand Prix,40,Green
+2025,Bahrain Grand Prix,41,Safety Car
+2025,Bahrain Grand Prix,42,Safety Car
+2025,Bahrain Grand Prix,43,Safety Car
+2025,Bahrain Grand Prix,44,Safety Car
+2025,Bahrain Grand Prix,45,Safety Car
+2025,Bahrain Grand Prix,46,Safety Car
+2025,Bahrain Grand Prix,47,Safety Car
+2025,Bahrain Grand Prix,48,Safety Car
+2025,Bahrain Grand Prix,49,Safety Car
+2025,Bahrain Grand Prix,50,Safety Car
+2025,Bahrain Grand Prix,51,Safety Car
+2025,Bahrain Grand Prix,52,Safety Car
+2025,Bahrain Grand Prix,53,Safety Car
+2025,Bahrain Grand Prix,54,Safety Car
+2025,Bahrain Grand Prix,55,Safety Car
+2025,Bahrain Grand Prix,56,Safety Car
+2025,Bahrain Grand Prix,57,Safety Car
+2025,Saudi Arabian Grand Prix,1,Safety Car
+2025,Saudi Arabian Grand Prix,2,Safety Car
+2025,Saudi Arabian Grand Prix,3,Safety Car
+2025,Saudi Arabian Grand Prix,4,Green
+2025,Saudi Arabian Grand Prix,5,Green
+2025,Saudi Arabian Grand Prix,6,Green
+2025,Saudi Arabian Grand Prix,7,Green
+2025,Saudi Arabian Grand Prix,8,Green
+2025,Saudi Arabian Grand Prix,9,Green
+2025,Saudi Arabian Grand Prix,10,Green
+2025,Saudi Arabian Grand Prix,11,Green
+2025,Saudi Arabian Grand Prix,12,Green
+2025,Saudi Arabian Grand Prix,13,Green
+2025,Saudi Arabian Grand Prix,14,Green
+2025,Saudi Arabian Grand Prix,15,Green
+2025,Saudi Arabian Grand Prix,16,Green
+2025,Saudi Arabian Grand Prix,17,Green
+2025,Saudi Arabian Grand Prix,18,Green
+2025,Saudi Arabian Grand Prix,19,Green
+2025,Saudi Arabian Grand Prix,20,Green
+2025,Saudi Arabian Grand Prix,21,Green
+2025,Saudi Arabian Grand Prix,22,Green
+2025,Saudi Arabian Grand Prix,23,Green
+2025,Saudi Arabian Grand Prix,24,Green
+2025,Saudi Arabian Grand Prix,25,Green
+2025,Saudi Arabian Grand Prix,26,Green
+2025,Saudi Arabian Grand Prix,27,Green
+2025,Saudi Arabian Grand Prix,28,Green
+2025,Saudi Arabian Grand Prix,29,Green
+2025,Saudi Arabian Grand Prix,30,Green
+2025,Saudi Arabian Grand Prix,31,Green
+2025,Saudi Arabian Grand Prix,32,Green
+2025,Saudi Arabian Grand Prix,33,Green
+2025,Saudi Arabian Grand Prix,34,Green
+2025,Saudi Arabian Grand Prix,35,Green
+2025,Saudi Arabian Grand Prix,36,Green
+2025,Saudi Arabian Grand Prix,37,Green
+2025,Saudi Arabian Grand Prix,38,Green
+2025,Saudi Arabian Grand Prix,39,Green
+2025,Saudi Arabian Grand Prix,40,Green
+2025,Saudi Arabian Grand Prix,41,Green
+2025,Saudi Arabian Grand Prix,42,Green
+2025,Saudi Arabian Grand Prix,43,Green
+2025,Saudi Arabian Grand Prix,44,Green
+2025,Saudi Arabian Grand Prix,45,Green
+2025,Saudi Arabian Grand Prix,46,Green
+2025,Saudi Arabian Grand Prix,47,Green
+2025,Saudi Arabian Grand Prix,48,Green
+2025,Saudi Arabian Grand Prix,49,Green
+2025,Saudi Arabian Grand Prix,50,Green
+2025,Miami Grand Prix,1,Yellow Flag
+2025,Miami Grand Prix,2,Safety Car
+2025,Miami Grand Prix,3,Safety Car
+2025,Miami Grand Prix,4,Green
+2025,Miami Grand Prix,5,Green
+2025,Miami Grand Prix,6,Green
+2025,Miami Grand Prix,7,Green
+2025,Miami Grand Prix,8,Green
+2025,Miami Grand Prix,9,Green
+2025,Miami Grand Prix,10,Green
+2025,Miami Grand Prix,11,Green
+2025,Miami Grand Prix,12,Green
+2025,Miami Grand Prix,13,Green
+2025,Miami Grand Prix,14,Green
+2025,Miami Grand Prix,15,Green
+2025,Miami Grand Prix,16,Green
+2025,Miami Grand Prix,17,Green
+2025,Miami Grand Prix,18,Green
+2025,Miami Grand Prix,19,Green
+2025,Miami Grand Prix,20,Green
+2025,Miami Grand Prix,21,Green
+2025,Miami Grand Prix,22,Green
+2025,Miami Grand Prix,23,Green
+2025,Miami Grand Prix,24,Green
+2025,Miami Grand Prix,25,Green
+2025,Miami Grand Prix,26,Green
+2025,Miami Grand Prix,27,Green
+2025,Miami Grand Prix,28,Green
+2025,Miami Grand Prix,29,Safety Car
+2025,Miami Grand Prix,30,Safety Car
+2025,Miami Grand Prix,31,Green
+2025,Miami Grand Prix,32,Green
+2025,Miami Grand Prix,33,Safety Car
+2025,Miami Grand Prix,34,Safety Car
+2025,Miami Grand Prix,35,Green
+2025,Miami Grand Prix,36,Green
+2025,Miami Grand Prix,37,Green
+2025,Miami Grand Prix,38,Green
+2025,Miami Grand Prix,39,Green
+2025,Miami Grand Prix,40,Green
+2025,Miami Grand Prix,41,Green
+2025,Miami Grand Prix,42,Green
+2025,Miami Grand Prix,43,Green
+2025,Miami Grand Prix,44,Green
+2025,Miami Grand Prix,45,Green
+2025,Miami Grand Prix,46,Green
+2025,Miami Grand Prix,47,Green
+2025,Miami Grand Prix,48,Green
+2025,Miami Grand Prix,49,Green
+2025,Miami Grand Prix,50,Green
+2025,Miami Grand Prix,51,Green
+2025,Miami Grand Prix,52,Green
+2025,Miami Grand Prix,53,Green
+2025,Miami Grand Prix,54,Green
+2025,Miami Grand Prix,55,Green
+2025,Miami Grand Prix,56,Green
+2025,Miami Grand Prix,57,Green
+2025,Emilia Romagna Grand Prix,1,Green
+2025,Emilia Romagna Grand Prix,2,Green
+2025,Emilia Romagna Grand Prix,3,Green
+2025,Emilia Romagna Grand Prix,4,Green
+2025,Emilia Romagna Grand Prix,5,Green
+2025,Emilia Romagna Grand Prix,6,Green
+2025,Emilia Romagna Grand Prix,7,Green
+2025,Emilia Romagna Grand Prix,8,Green
+2025,Emilia Romagna Grand Prix,9,Green
+2025,Emilia Romagna Grand Prix,10,Green
+2025,Emilia Romagna Grand Prix,11,Green
+2025,Emilia Romagna Grand Prix,12,Green
+2025,Emilia Romagna Grand Prix,13,Green
+2025,Emilia Romagna Grand Prix,14,Green
+2025,Emilia Romagna Grand Prix,15,Green
+2025,Emilia Romagna Grand Prix,16,Green
+2025,Emilia Romagna Grand Prix,17,Green
+2025,Emilia Romagna Grand Prix,18,Green
+2025,Emilia Romagna Grand Prix,19,Green
+2025,Emilia Romagna Grand Prix,20,Green
+2025,Emilia Romagna Grand Prix,21,Green
+2025,Emilia Romagna Grand Prix,22,Green
+2025,Emilia Romagna Grand Prix,23,Green
+2025,Emilia Romagna Grand Prix,24,Green
+2025,Emilia Romagna Grand Prix,25,Green
+2025,Emilia Romagna Grand Prix,26,Green
+2025,Emilia Romagna Grand Prix,27,Green
+2025,Emilia Romagna Grand Prix,28,Green
+2025,Emilia Romagna Grand Prix,29,Safety Car
+2025,Emilia Romagna Grand Prix,30,Safety Car
+2025,Emilia Romagna Grand Prix,31,Safety Car
+2025,Emilia Romagna Grand Prix,32,Green
+2025,Emilia Romagna Grand Prix,33,Green
+2025,Emilia Romagna Grand Prix,34,Green
+2025,Emilia Romagna Grand Prix,35,Green
+2025,Emilia Romagna Grand Prix,36,Green
+2025,Emilia Romagna Grand Prix,37,Green
+2025,Emilia Romagna Grand Prix,38,Green
+2025,Emilia Romagna Grand Prix,39,Green
+2025,Emilia Romagna Grand Prix,40,Green
+2025,Emilia Romagna Grand Prix,41,Green
+2025,Emilia Romagna Grand Prix,42,Green
+2025,Emilia Romagna Grand Prix,43,Green
+2025,Emilia Romagna Grand Prix,44,Green
+2025,Emilia Romagna Grand Prix,45,Green
+2025,Emilia Romagna Grand Prix,46,Safety Car
+2025,Emilia Romagna Grand Prix,47,Safety Car
+2025,Emilia Romagna Grand Prix,48,Safety Car
+2025,Emilia Romagna Grand Prix,49,Safety Car
+2025,Emilia Romagna Grand Prix,50,Safety Car
+2025,Emilia Romagna Grand Prix,51,Safety Car
+2025,Emilia Romagna Grand Prix,52,Safety Car
+2025,Emilia Romagna Grand Prix,53,Safety Car
+2025,Emilia Romagna Grand Prix,54,Green
+2025,Emilia Romagna Grand Prix,55,Safety Car
+2025,Emilia Romagna Grand Prix,56,Safety Car
+2025,Emilia Romagna Grand Prix,57,Safety Car
+2025,Emilia Romagna Grand Prix,58,Safety Car
+2025,Emilia Romagna Grand Prix,59,Safety Car
+2025,Emilia Romagna Grand Prix,60,Safety Car
+2025,Emilia Romagna Grand Prix,61,Safety Car
+2025,Emilia Romagna Grand Prix,62,Safety Car
+2025,Emilia Romagna Grand Prix,63,Safety Car
+2025,Monaco Grand Prix,1,Yellow Flag
+2025,Monaco Grand Prix,2,Safety Car
+2025,Monaco Grand Prix,3,Safety Car
+2025,Monaco Grand Prix,4,Safety Car
+2025,Monaco Grand Prix,5,Green
+2025,Monaco Grand Prix,6,Green
+2025,Monaco Grand Prix,7,Green
+2025,Monaco Grand Prix,8,Yellow Flag
+2025,Monaco Grand Prix,9,Yellow Flag
+2025,Monaco Grand Prix,10,Yellow Flag
+2025,Monaco Grand Prix,11,Yellow Flag
+2025,Monaco Grand Prix,12,Green
+2025,Monaco Grand Prix,13,Green
+2025,Monaco Grand Prix,14,Green
+2025,Monaco Grand Prix,15,Green
+2025,Monaco Grand Prix,16,Green
+2025,Monaco Grand Prix,17,Green
+2025,Monaco Grand Prix,18,Green
+2025,Monaco Grand Prix,19,Green
+2025,Monaco Grand Prix,20,Green
+2025,Monaco Grand Prix,21,Green
+2025,Monaco Grand Prix,22,Green
+2025,Monaco Grand Prix,23,Green
+2025,Monaco Grand Prix,24,Green
+2025,Monaco Grand Prix,25,Green
+2025,Monaco Grand Prix,26,Green
+2025,Monaco Grand Prix,27,Green
+2025,Monaco Grand Prix,28,Green
+2025,Monaco Grand Prix,29,Green
+2025,Monaco Grand Prix,30,Green
+2025,Monaco Grand Prix,31,Green
+2025,Monaco Grand Prix,32,Green
+2025,Monaco Grand Prix,33,Green
+2025,Monaco Grand Prix,34,Green
+2025,Monaco Grand Prix,35,Green
+2025,Monaco Grand Prix,36,Green
+2025,Monaco Grand Prix,37,Green
+2025,Monaco Grand Prix,38,Yellow Flag
+2025,Monaco Grand Prix,39,Green
+2025,Monaco Grand Prix,40,Green
+2025,Monaco Grand Prix,41,Green
+2025,Monaco Grand Prix,42,Green
+2025,Monaco Grand Prix,43,Green
+2025,Monaco Grand Prix,44,Green
+2025,Monaco Grand Prix,45,Green
+2025,Monaco Grand Prix,46,Green
+2025,Monaco Grand Prix,47,Green
+2025,Monaco Grand Prix,48,Green
+2025,Monaco Grand Prix,49,Green
+2025,Monaco Grand Prix,50,Green
+2025,Monaco Grand Prix,51,Green
+2025,Monaco Grand Prix,52,Green
+2025,Monaco Grand Prix,53,Green
+2025,Monaco Grand Prix,54,Green
+2025,Monaco Grand Prix,55,Green
+2025,Monaco Grand Prix,56,Green
+2025,Monaco Grand Prix,57,Green
+2025,Monaco Grand Prix,58,Green
+2025,Monaco Grand Prix,59,Green
+2025,Monaco Grand Prix,60,Green
+2025,Monaco Grand Prix,61,Green
+2025,Monaco Grand Prix,62,Green
+2025,Monaco Grand Prix,63,Green
+2025,Monaco Grand Prix,64,Green
+2025,Monaco Grand Prix,65,Green
+2025,Monaco Grand Prix,66,Green
+2025,Monaco Grand Prix,67,Green
+2025,Monaco Grand Prix,68,Green
+2025,Monaco Grand Prix,69,Green
+2025,Monaco Grand Prix,70,Green
+2025,Monaco Grand Prix,71,Green
+2025,Monaco Grand Prix,72,Green
+2025,Monaco Grand Prix,73,Green
+2025,Monaco Grand Prix,74,Green
+2025,Monaco Grand Prix,75,Green
+2025,Monaco Grand Prix,76,Green
+2025,Monaco Grand Prix,77,Green
+2025,Monaco Grand Prix,78,Green
+2025,Spanish Grand Prix,1,Green
+2025,Spanish Grand Prix,2,Green
+2025,Spanish Grand Prix,3,Green
+2025,Spanish Grand Prix,4,Green
+2025,Spanish Grand Prix,5,Green
+2025,Spanish Grand Prix,6,Green
+2025,Spanish Grand Prix,7,Green
+2025,Spanish Grand Prix,8,Green
+2025,Spanish Grand Prix,9,Green
+2025,Spanish Grand Prix,10,Green
+2025,Spanish Grand Prix,11,Green
+2025,Spanish Grand Prix,12,Green
+2025,Spanish Grand Prix,13,Green
+2025,Spanish Grand Prix,14,Green
+2025,Spanish Grand Prix,15,Green
+2025,Spanish Grand Prix,16,Green
+2025,Spanish Grand Prix,17,Green
+2025,Spanish Grand Prix,18,Green
+2025,Spanish Grand Prix,19,Green
+2025,Spanish Grand Prix,20,Green
+2025,Spanish Grand Prix,21,Green
+2025,Spanish Grand Prix,22,Green
+2025,Spanish Grand Prix,23,Green
+2025,Spanish Grand Prix,24,Green
+2025,Spanish Grand Prix,25,Green
+2025,Spanish Grand Prix,26,Green
+2025,Spanish Grand Prix,27,Green
+2025,Spanish Grand Prix,28,Green
+2025,Spanish Grand Prix,29,Green
+2025,Spanish Grand Prix,30,Green
+2025,Spanish Grand Prix,31,Green
+2025,Spanish Grand Prix,32,Green
+2025,Spanish Grand Prix,33,Green
+2025,Spanish Grand Prix,34,Green
+2025,Spanish Grand Prix,35,Green
+2025,Spanish Grand Prix,36,Green
+2025,Spanish Grand Prix,37,Green
+2025,Spanish Grand Prix,38,Green
+2025,Spanish Grand Prix,39,Green
+2025,Spanish Grand Prix,40,Green
+2025,Spanish Grand Prix,41,Green
+2025,Spanish Grand Prix,42,Green
+2025,Spanish Grand Prix,43,Green
+2025,Spanish Grand Prix,44,Green
+2025,Spanish Grand Prix,45,Green
+2025,Spanish Grand Prix,46,Green
+2025,Spanish Grand Prix,47,Green
+2025,Spanish Grand Prix,48,Green
+2025,Spanish Grand Prix,49,Green
+2025,Spanish Grand Prix,50,Green
+2025,Spanish Grand Prix,51,Green
+2025,Spanish Grand Prix,52,Green
+2025,Spanish Grand Prix,53,Green
+2025,Spanish Grand Prix,54,Green
+2025,Spanish Grand Prix,55,Safety Car
+2025,Spanish Grand Prix,56,Safety Car
+2025,Spanish Grand Prix,57,Safety Car
+2025,Spanish Grand Prix,58,Safety Car
+2025,Spanish Grand Prix,59,Safety Car
+2025,Spanish Grand Prix,60,Safety Car
+2025,Spanish Grand Prix,61,Green
+2025,Spanish Grand Prix,62,Green
+2025,Spanish Grand Prix,63,Green
+2025,Spanish Grand Prix,64,Green
+2025,Spanish Grand Prix,65,Green
+2025,Spanish Grand Prix,66,Green
+2025,Canadian Grand Prix,1,Green
+2025,Canadian Grand Prix,2,Green
+2025,Canadian Grand Prix,3,Green
+2025,Canadian Grand Prix,4,Green
+2025,Canadian Grand Prix,5,Green
+2025,Canadian Grand Prix,6,Green
+2025,Canadian Grand Prix,7,Green
+2025,Canadian Grand Prix,8,Green
+2025,Canadian Grand Prix,9,Green
+2025,Canadian Grand Prix,10,Green
+2025,Canadian Grand Prix,11,Green
+2025,Canadian Grand Prix,12,Green
+2025,Canadian Grand Prix,13,Green
+2025,Canadian Grand Prix,14,Green
+2025,Canadian Grand Prix,15,Green
+2025,Canadian Grand Prix,16,Green
+2025,Canadian Grand Prix,17,Green
+2025,Canadian Grand Prix,18,Green
+2025,Canadian Grand Prix,19,Green
+2025,Canadian Grand Prix,20,Green
+2025,Canadian Grand Prix,21,Green
+2025,Canadian Grand Prix,22,Green
+2025,Canadian Grand Prix,23,Green
+2025,Canadian Grand Prix,24,Green
+2025,Canadian Grand Prix,25,Green
+2025,Canadian Grand Prix,26,Green
+2025,Canadian Grand Prix,27,Green
+2025,Canadian Grand Prix,28,Green
+2025,Canadian Grand Prix,29,Green
+2025,Canadian Grand Prix,30,Green
+2025,Canadian Grand Prix,31,Green
+2025,Canadian Grand Prix,32,Green
+2025,Canadian Grand Prix,33,Green
+2025,Canadian Grand Prix,34,Green
+2025,Canadian Grand Prix,35,Green
+2025,Canadian Grand Prix,36,Green
+2025,Canadian Grand Prix,37,Green
+2025,Canadian Grand Prix,38,Green
+2025,Canadian Grand Prix,39,Green
+2025,Canadian Grand Prix,40,Green
+2025,Canadian Grand Prix,41,Green
+2025,Canadian Grand Prix,42,Green
+2025,Canadian Grand Prix,43,Green
+2025,Canadian Grand Prix,44,Green
+2025,Canadian Grand Prix,45,Green
+2025,Canadian Grand Prix,46,Green
+2025,Canadian Grand Prix,47,Green
+2025,Canadian Grand Prix,48,Yellow Flag
+2025,Canadian Grand Prix,49,Yellow Flag
+2025,Canadian Grand Prix,50,Green
+2025,Canadian Grand Prix,51,Green
+2025,Canadian Grand Prix,52,Green
+2025,Canadian Grand Prix,53,Green
+2025,Canadian Grand Prix,54,Green
+2025,Canadian Grand Prix,55,Green
+2025,Canadian Grand Prix,56,Green
+2025,Canadian Grand Prix,57,Green
+2025,Canadian Grand Prix,58,Green
+2025,Canadian Grand Prix,59,Green
+2025,Canadian Grand Prix,60,Green
+2025,Canadian Grand Prix,61,Green
+2025,Canadian Grand Prix,62,Green
+2025,Canadian Grand Prix,63,Green
+2025,Canadian Grand Prix,64,Green
+2025,Canadian Grand Prix,65,Green
+2025,Canadian Grand Prix,66,Green
+2025,Canadian Grand Prix,67,Safety Car
+2025,Canadian Grand Prix,68,Safety Car
+2025,Canadian Grand Prix,69,Safety Car
+2025,Canadian Grand Prix,70,Safety Car
+2025,Austrian Grand Prix,1,Safety Car
+2025,Austrian Grand Prix,2,Safety Car
+2025,Austrian Grand Prix,3,Safety Car
+2025,Austrian Grand Prix,4,Green
+2025,Austrian Grand Prix,5,Green
+2025,Austrian Grand Prix,6,Green
+2025,Austrian Grand Prix,7,Green
+2025,Austrian Grand Prix,8,Green
+2025,Austrian Grand Prix,9,Green
+2025,Austrian Grand Prix,10,Green
+2025,Austrian Grand Prix,11,Green
+2025,Austrian Grand Prix,12,Green
+2025,Austrian Grand Prix,13,Green
+2025,Austrian Grand Prix,14,Green
+2025,Austrian Grand Prix,15,Green
+2025,Austrian Grand Prix,16,Green
+2025,Austrian Grand Prix,17,Green
+2025,Austrian Grand Prix,18,Green
+2025,Austrian Grand Prix,19,Green
+2025,Austrian Grand Prix,20,Green
+2025,Austrian Grand Prix,21,Green
+2025,Austrian Grand Prix,22,Green
+2025,Austrian Grand Prix,23,Green
+2025,Austrian Grand Prix,24,Green
+2025,Austrian Grand Prix,25,Green
+2025,Austrian Grand Prix,26,Green
+2025,Austrian Grand Prix,27,Green
+2025,Austrian Grand Prix,28,Green
+2025,Austrian Grand Prix,29,Green
+2025,Austrian Grand Prix,30,Green
+2025,Austrian Grand Prix,31,Yellow Flag
+2025,Austrian Grand Prix,32,Green
+2025,Austrian Grand Prix,33,Green
+2025,Austrian Grand Prix,34,Green
+2025,Austrian Grand Prix,35,Green
+2025,Austrian Grand Prix,36,Green
+2025,Austrian Grand Prix,37,Green
+2025,Austrian Grand Prix,38,Green
+2025,Austrian Grand Prix,39,Green
+2025,Austrian Grand Prix,40,Green
+2025,Austrian Grand Prix,41,Green
+2025,Austrian Grand Prix,42,Green
+2025,Austrian Grand Prix,43,Green
+2025,Austrian Grand Prix,44,Green
+2025,Austrian Grand Prix,45,Green
+2025,Austrian Grand Prix,46,Green
+2025,Austrian Grand Prix,47,Green
+2025,Austrian Grand Prix,48,Green
+2025,Austrian Grand Prix,49,Green
+2025,Austrian Grand Prix,50,Green
+2025,Austrian Grand Prix,51,Green
+2025,Austrian Grand Prix,52,Green
+2025,Austrian Grand Prix,53,Green
+2025,Austrian Grand Prix,54,Green
+2025,Austrian Grand Prix,55,Green
+2025,Austrian Grand Prix,56,Green
+2025,Austrian Grand Prix,57,Green
+2025,Austrian Grand Prix,58,Green
+2025,Austrian Grand Prix,59,Green
+2025,Austrian Grand Prix,60,Green
+2025,Austrian Grand Prix,61,Green
+2025,Austrian Grand Prix,62,Green
+2025,Austrian Grand Prix,63,Green
+2025,Austrian Grand Prix,64,Green
+2025,Austrian Grand Prix,65,Green
+2025,Austrian Grand Prix,66,Green
+2025,Austrian Grand Prix,67,Green
+2025,Austrian Grand Prix,68,Green
+2025,Austrian Grand Prix,69,Green
+2025,Austrian Grand Prix,70,Green
+2025,British Grand Prix,1,Safety Car
+2025,British Grand Prix,2,Safety Car
+2025,British Grand Prix,3,Safety Car
+2025,British Grand Prix,4,Safety Car
+2025,British Grand Prix,5,Safety Car
+2025,British Grand Prix,6,Safety Car
+2025,British Grand Prix,7,Safety Car
+2025,British Grand Prix,8,Green
+2025,British Grand Prix,9,Green
+2025,British Grand Prix,10,Green
+2025,British Grand Prix,11,Green
+2025,British Grand Prix,12,Green
+2025,British Grand Prix,13,Green
+2025,British Grand Prix,14,Safety Car
+2025,British Grand Prix,15,Safety Car
+2025,British Grand Prix,16,Safety Car
+2025,British Grand Prix,17,Safety Car
+2025,British Grand Prix,18,Safety Car
+2025,British Grand Prix,19,Safety Car
+2025,British Grand Prix,20,Safety Car
+2025,British Grand Prix,21,Safety Car
+2025,British Grand Prix,22,Safety Car
+2025,British Grand Prix,23,Safety Car
+2025,British Grand Prix,24,Safety Car
+2025,British Grand Prix,25,Safety Car
+2025,British Grand Prix,26,Safety Car
+2025,British Grand Prix,27,Safety Car
+2025,British Grand Prix,28,Safety Car
+2025,British Grand Prix,29,Safety Car
+2025,British Grand Prix,30,Safety Car
+2025,British Grand Prix,31,Safety Car
+2025,British Grand Prix,32,Safety Car
+2025,British Grand Prix,33,Safety Car
+2025,British Grand Prix,34,Safety Car
+2025,British Grand Prix,35,Safety Car
+2025,British Grand Prix,36,Safety Car
+2025,British Grand Prix,37,Safety Car
+2025,British Grand Prix,38,Safety Car
+2025,British Grand Prix,39,Safety Car
+2025,British Grand Prix,40,Safety Car
+2025,British Grand Prix,41,Safety Car
+2025,British Grand Prix,42,Safety Car
+2025,British Grand Prix,43,Safety Car
+2025,British Grand Prix,44,Safety Car
+2025,British Grand Prix,45,Safety Car
+2025,British Grand Prix,46,Safety Car
+2025,British Grand Prix,47,Safety Car
+2025,British Grand Prix,48,Safety Car
+2025,British Grand Prix,49,Safety Car
+2025,British Grand Prix,50,Safety Car
+2025,British Grand Prix,51,Safety Car
+2025,British Grand Prix,52,Safety Car
+2025,Belgian Grand Prix,1,Red Flag
+2025,Belgian Grand Prix,2,Green
+2025,Belgian Grand Prix,3,Green
+2025,Belgian Grand Prix,4,Green
+2025,Belgian Grand Prix,5,Green
+2025,Belgian Grand Prix,6,Green
+2025,Belgian Grand Prix,7,Green
+2025,Belgian Grand Prix,8,Green
+2025,Belgian Grand Prix,9,Green
+2025,Belgian Grand Prix,10,Green
+2025,Belgian Grand Prix,11,Green
+2025,Belgian Grand Prix,12,Green
+2025,Belgian Grand Prix,13,Green
+2025,Belgian Grand Prix,14,Green
+2025,Belgian Grand Prix,15,Green
+2025,Belgian Grand Prix,16,Green
+2025,Belgian Grand Prix,17,Green
+2025,Belgian Grand Prix,18,Green
+2025,Belgian Grand Prix,19,Green
+2025,Belgian Grand Prix,20,Green
+2025,Belgian Grand Prix,21,Green
+2025,Belgian Grand Prix,22,Green
+2025,Belgian Grand Prix,23,Green
+2025,Belgian Grand Prix,24,Green
+2025,Belgian Grand Prix,25,Green
+2025,Belgian Grand Prix,26,Green
+2025,Belgian Grand Prix,27,Green
+2025,Belgian Grand Prix,28,Green
+2025,Belgian Grand Prix,29,Green
+2025,Belgian Grand Prix,30,Green
+2025,Belgian Grand Prix,31,Green
+2025,Belgian Grand Prix,32,Green
+2025,Belgian Grand Prix,33,Green
+2025,Belgian Grand Prix,34,Green
+2025,Belgian Grand Prix,35,Green
+2025,Belgian Grand Prix,36,Green
+2025,Belgian Grand Prix,37,Green
+2025,Belgian Grand Prix,38,Green
+2025,Belgian Grand Prix,39,Green
+2025,Belgian Grand Prix,40,Green
+2025,Belgian Grand Prix,41,Green
+2025,Belgian Grand Prix,42,Green
+2025,Belgian Grand Prix,43,Green
+2025,Belgian Grand Prix,44,Green
+2025,Hungarian Grand Prix,1,Yellow Flag
+2025,Hungarian Grand Prix,2,Green
+2025,Hungarian Grand Prix,3,Green
+2025,Hungarian Grand Prix,4,Green
+2025,Hungarian Grand Prix,5,Green
+2025,Hungarian Grand Prix,6,Green
+2025,Hungarian Grand Prix,7,Green
+2025,Hungarian Grand Prix,8,Green
+2025,Hungarian Grand Prix,9,Green
+2025,Hungarian Grand Prix,10,Green
+2025,Hungarian Grand Prix,11,Green
+2025,Hungarian Grand Prix,12,Green
+2025,Hungarian Grand Prix,13,Green
+2025,Hungarian Grand Prix,14,Green
+2025,Hungarian Grand Prix,15,Green
+2025,Hungarian Grand Prix,16,Green
+2025,Hungarian Grand Prix,17,Green
+2025,Hungarian Grand Prix,18,Green
+2025,Hungarian Grand Prix,19,Green
+2025,Hungarian Grand Prix,20,Green
+2025,Hungarian Grand Prix,21,Green
+2025,Hungarian Grand Prix,22,Green
+2025,Hungarian Grand Prix,23,Green
+2025,Hungarian Grand Prix,24,Green
+2025,Hungarian Grand Prix,25,Green
+2025,Hungarian Grand Prix,26,Green
+2025,Hungarian Grand Prix,27,Green
+2025,Hungarian Grand Prix,28,Green
+2025,Hungarian Grand Prix,29,Green
+2025,Hungarian Grand Prix,30,Green
+2025,Hungarian Grand Prix,31,Green
+2025,Hungarian Grand Prix,32,Green
+2025,Hungarian Grand Prix,33,Green
+2025,Hungarian Grand Prix,34,Green
+2025,Hungarian Grand Prix,35,Green
+2025,Hungarian Grand Prix,36,Green
+2025,Hungarian Grand Prix,37,Green
+2025,Hungarian Grand Prix,38,Green
+2025,Hungarian Grand Prix,39,Green
+2025,Hungarian Grand Prix,40,Green
+2025,Hungarian Grand Prix,41,Green
+2025,Hungarian Grand Prix,42,Green
+2025,Hungarian Grand Prix,43,Green
+2025,Hungarian Grand Prix,44,Green
+2025,Hungarian Grand Prix,45,Green
+2025,Hungarian Grand Prix,46,Green
+2025,Hungarian Grand Prix,47,Green
+2025,Hungarian Grand Prix,48,Green
+2025,Hungarian Grand Prix,49,Green
+2025,Hungarian Grand Prix,50,Green
+2025,Hungarian Grand Prix,51,Green
+2025,Hungarian Grand Prix,52,Green
+2025,Hungarian Grand Prix,53,Green
+2025,Hungarian Grand Prix,54,Green
+2025,Hungarian Grand Prix,55,Green
+2025,Hungarian Grand Prix,56,Green
+2025,Hungarian Grand Prix,57,Green
+2025,Hungarian Grand Prix,58,Green
+2025,Hungarian Grand Prix,59,Green
+2025,Hungarian Grand Prix,60,Green
+2025,Hungarian Grand Prix,61,Green
+2025,Hungarian Grand Prix,62,Green
+2025,Hungarian Grand Prix,63,Green
+2025,Hungarian Grand Prix,64,Green
+2025,Hungarian Grand Prix,65,Green
+2025,Hungarian Grand Prix,66,Green
+2025,Hungarian Grand Prix,67,Green
+2025,Hungarian Grand Prix,68,Green
+2025,Hungarian Grand Prix,69,Green
+2025,Hungarian Grand Prix,70,Green
+2025,Dutch Grand Prix,1,Yellow Flag
+2025,Dutch Grand Prix,2,Green
+2025,Dutch Grand Prix,3,Green
+2025,Dutch Grand Prix,4,Green
+2025,Dutch Grand Prix,5,Green
+2025,Dutch Grand Prix,6,Green
+2025,Dutch Grand Prix,7,Green
+2025,Dutch Grand Prix,8,Green
+2025,Dutch Grand Prix,9,Green
+2025,Dutch Grand Prix,10,Green
+2025,Dutch Grand Prix,11,Green
+2025,Dutch Grand Prix,12,Green
+2025,Dutch Grand Prix,13,Green
+2025,Dutch Grand Prix,14,Green
+2025,Dutch Grand Prix,15,Green
+2025,Dutch Grand Prix,16,Green
+2025,Dutch Grand Prix,17,Green
+2025,Dutch Grand Prix,18,Green
+2025,Dutch Grand Prix,19,Green
+2025,Dutch Grand Prix,20,Green
+2025,Dutch Grand Prix,21,Green
+2025,Dutch Grand Prix,22,Green
+2025,Dutch Grand Prix,23,Safety Car
+2025,Dutch Grand Prix,24,Safety Car
+2025,Dutch Grand Prix,25,Safety Car
+2025,Dutch Grand Prix,26,Safety Car
+2025,Dutch Grand Prix,27,Green
+2025,Dutch Grand Prix,28,Green
+2025,Dutch Grand Prix,29,Green
+2025,Dutch Grand Prix,30,Green
+2025,Dutch Grand Prix,31,Safety Car
+2025,Dutch Grand Prix,32,Safety Car
+2025,Dutch Grand Prix,33,Green
+2025,Dutch Grand Prix,34,Green
+2025,Dutch Grand Prix,35,Yellow Flag
+2025,Dutch Grand Prix,36,Green
+2025,Dutch Grand Prix,37,Green
+2025,Dutch Grand Prix,38,Green
+2025,Dutch Grand Prix,39,Green
+2025,Dutch Grand Prix,40,Green
+2025,Dutch Grand Prix,41,Green
+2025,Dutch Grand Prix,42,Green
+2025,Dutch Grand Prix,43,Green
+2025,Dutch Grand Prix,44,Green
+2025,Dutch Grand Prix,45,Green
+2025,Dutch Grand Prix,46,Green
+2025,Dutch Grand Prix,47,Green
+2025,Dutch Grand Prix,48,Green
+2025,Dutch Grand Prix,49,Green
+2025,Dutch Grand Prix,50,Green
+2025,Dutch Grand Prix,51,Green
+2025,Dutch Grand Prix,52,Green
+2025,Dutch Grand Prix,53,Safety Car
+2025,Dutch Grand Prix,54,Safety Car
+2025,Dutch Grand Prix,55,Safety Car
+2025,Dutch Grand Prix,56,Safety Car
+2025,Dutch Grand Prix,57,Safety Car
+2025,Dutch Grand Prix,58,Green
+2025,Dutch Grand Prix,59,Green
+2025,Dutch Grand Prix,60,Green
+2025,Dutch Grand Prix,61,Green
+2025,Dutch Grand Prix,62,Green
+2025,Dutch Grand Prix,63,Green
+2025,Dutch Grand Prix,64,Green
+2025,Dutch Grand Prix,65,Safety Car
+2025,Dutch Grand Prix,66,Safety Car
+2025,Dutch Grand Prix,67,Safety Car
+2025,Dutch Grand Prix,68,Safety Car
+2025,Dutch Grand Prix,69,Green
+2025,Dutch Grand Prix,70,Green
+2025,Dutch Grand Prix,71,Green
+2025,Dutch Grand Prix,72,Green
+2025,Italian Grand Prix,1,Yellow Flag
+2025,Italian Grand Prix,2,Green
+2025,Italian Grand Prix,3,Green
+2025,Italian Grand Prix,4,Green
+2025,Italian Grand Prix,5,Green
+2025,Italian Grand Prix,6,Green
+2025,Italian Grand Prix,7,Green
+2025,Italian Grand Prix,8,Green
+2025,Italian Grand Prix,9,Green
+2025,Italian Grand Prix,10,Green
+2025,Italian Grand Prix,11,Green
+2025,Italian Grand Prix,12,Green
+2025,Italian Grand Prix,13,Green
+2025,Italian Grand Prix,14,Green
+2025,Italian Grand Prix,15,Green
+2025,Italian Grand Prix,16,Green
+2025,Italian Grand Prix,17,Green
+2025,Italian Grand Prix,18,Green
+2025,Italian Grand Prix,19,Green
+2025,Italian Grand Prix,20,Green
+2025,Italian Grand Prix,21,Green
+2025,Italian Grand Prix,22,Green
+2025,Italian Grand Prix,23,Green
+2025,Italian Grand Prix,24,Green
+2025,Italian Grand Prix,25,Green
+2025,Italian Grand Prix,26,Green
+2025,Italian Grand Prix,27,Green
+2025,Italian Grand Prix,28,Green
+2025,Italian Grand Prix,29,Green
+2025,Italian Grand Prix,30,Green
+2025,Italian Grand Prix,31,Green
+2025,Italian Grand Prix,32,Green
+2025,Italian Grand Prix,33,Green
+2025,Italian Grand Prix,34,Green
+2025,Italian Grand Prix,35,Green
+2025,Italian Grand Prix,36,Green
+2025,Italian Grand Prix,37,Green
+2025,Italian Grand Prix,38,Green
+2025,Italian Grand Prix,39,Green
+2025,Italian Grand Prix,40,Green
+2025,Italian Grand Prix,41,Yellow Flag
+2025,Italian Grand Prix,42,Green
+2025,Italian Grand Prix,43,Green
+2025,Italian Grand Prix,44,Green
+2025,Italian Grand Prix,45,Green
+2025,Italian Grand Prix,46,Green
+2025,Italian Grand Prix,47,Green
+2025,Italian Grand Prix,48,Green
+2025,Italian Grand Prix,49,Green
+2025,Italian Grand Prix,50,Green
+2025,Italian Grand Prix,51,Green
+2025,Italian Grand Prix,52,Green
+2025,Italian Grand Prix,53,Green
+2025,Azerbaijan Grand Prix,1,Safety Car
+2025,Azerbaijan Grand Prix,2,Safety Car
+2025,Azerbaijan Grand Prix,3,Safety Car
+2025,Azerbaijan Grand Prix,4,Safety Car
+2025,Azerbaijan Grand Prix,5,Green
+2025,Azerbaijan Grand Prix,6,Green
+2025,Azerbaijan Grand Prix,7,Yellow Flag
+2025,Azerbaijan Grand Prix,8,Green
+2025,Azerbaijan Grand Prix,9,Green
+2025,Azerbaijan Grand Prix,10,Green
+2025,Azerbaijan Grand Prix,11,Green
+2025,Azerbaijan Grand Prix,12,Green
+2025,Azerbaijan Grand Prix,13,Green
+2025,Azerbaijan Grand Prix,14,Green
+2025,Azerbaijan Grand Prix,15,Green
+2025,Azerbaijan Grand Prix,16,Green
+2025,Azerbaijan Grand Prix,17,Yellow Flag
+2025,Azerbaijan Grand Prix,18,Yellow Flag
+2025,Azerbaijan Grand Prix,19,Yellow Flag
+2025,Azerbaijan Grand Prix,20,Green
+2025,Azerbaijan Grand Prix,21,Green
+2025,Azerbaijan Grand Prix,22,Green
+2025,Azerbaijan Grand Prix,23,Green
+2025,Azerbaijan Grand Prix,24,Green
+2025,Azerbaijan Grand Prix,25,Green
+2025,Azerbaijan Grand Prix,26,Green
+2025,Azerbaijan Grand Prix,27,Green
+2025,Azerbaijan Grand Prix,28,Green
+2025,Azerbaijan Grand Prix,29,Green
+2025,Azerbaijan Grand Prix,30,Green
+2025,Azerbaijan Grand Prix,31,Green
+2025,Azerbaijan Grand Prix,32,Green
+2025,Azerbaijan Grand Prix,33,Green
+2025,Azerbaijan Grand Prix,34,Green
+2025,Azerbaijan Grand Prix,35,Green
+2025,Azerbaijan Grand Prix,36,Green
+2025,Azerbaijan Grand Prix,37,Green
+2025,Azerbaijan Grand Prix,38,Green
+2025,Azerbaijan Grand Prix,39,Green
+2025,Azerbaijan Grand Prix,40,Green
+2025,Azerbaijan Grand Prix,41,Green
+2025,Azerbaijan Grand Prix,42,Green
+2025,Azerbaijan Grand Prix,43,Green
+2025,Azerbaijan Grand Prix,44,Green
+2025,Azerbaijan Grand Prix,45,Green
+2025,Azerbaijan Grand Prix,46,Green
+2025,Azerbaijan Grand Prix,47,Green
+2025,Azerbaijan Grand Prix,48,Green
+2025,Azerbaijan Grand Prix,49,Green
+2025,Azerbaijan Grand Prix,50,Green
+2025,Azerbaijan Grand Prix,51,Green
+2025,Singapore Grand Prix,1,Yellow Flag
+2025,Singapore Grand Prix,2,Green
+2025,Singapore Grand Prix,3,Green
+2025,Singapore Grand Prix,4,Green
+2025,Singapore Grand Prix,5,Green
+2025,Singapore Grand Prix,6,Green
+2025,Singapore Grand Prix,7,Yellow Flag
+2025,Singapore Grand Prix,8,Green
+2025,Singapore Grand Prix,9,Green
+2025,Singapore Grand Prix,10,Green
+2025,Singapore Grand Prix,11,Green
+2025,Singapore Grand Prix,12,Green
+2025,Singapore Grand Prix,13,Green
+2025,Singapore Grand Prix,14,Green
+2025,Singapore Grand Prix,15,Green
+2025,Singapore Grand Prix,16,Green
+2025,Singapore Grand Prix,17,Green
+2025,Singapore Grand Prix,18,Green
+2025,Singapore Grand Prix,19,Green
+2025,Singapore Grand Prix,20,Green
+2025,Singapore Grand Prix,21,Green
+2025,Singapore Grand Prix,22,Green
+2025,Singapore Grand Prix,23,Green
+2025,Singapore Grand Prix,24,Green
+2025,Singapore Grand Prix,25,Green
+2025,Singapore Grand Prix,26,Green
+2025,Singapore Grand Prix,27,Green
+2025,Singapore Grand Prix,28,Green
+2025,Singapore Grand Prix,29,Green
+2025,Singapore Grand Prix,30,Green
+2025,Singapore Grand Prix,31,Green
+2025,Singapore Grand Prix,32,Green
+2025,Singapore Grand Prix,33,Green
+2025,Singapore Grand Prix,34,Green
+2025,Singapore Grand Prix,35,Green
+2025,Singapore Grand Prix,36,Green
+2025,Singapore Grand Prix,37,Green
+2025,Singapore Grand Prix,38,Green
+2025,Singapore Grand Prix,39,Green
+2025,Singapore Grand Prix,40,Green
+2025,Singapore Grand Prix,41,Green
+2025,Singapore Grand Prix,42,Green
+2025,Singapore Grand Prix,43,Green
+2025,Singapore Grand Prix,44,Green
+2025,Singapore Grand Prix,45,Yellow Flag
+2025,Singapore Grand Prix,46,Green
+2025,Singapore Grand Prix,47,Green
+2025,Singapore Grand Prix,48,Green
+2025,Singapore Grand Prix,49,Green
+2025,Singapore Grand Prix,50,Green
+2025,Singapore Grand Prix,51,Green
+2025,Singapore Grand Prix,52,Green
+2025,Singapore Grand Prix,53,Green
+2025,Singapore Grand Prix,54,Green
+2025,Singapore Grand Prix,55,Green
+2025,Singapore Grand Prix,56,Green
+2025,Singapore Grand Prix,57,Green
+2025,Singapore Grand Prix,58,Green
+2025,Singapore Grand Prix,59,Green
+2025,Singapore Grand Prix,60,Green
+2025,Singapore Grand Prix,61,Green
+2025,Singapore Grand Prix,62,Green
+2025,United States Grand Prix,1,Yellow Flag
+2025,United States Grand Prix,2,Green
+2025,United States Grand Prix,3,Green
+2025,United States Grand Prix,4,Green
+2025,United States Grand Prix,5,Green
+2025,United States Grand Prix,6,Yellow Flag
+2025,United States Grand Prix,7,Safety Car
+2025,United States Grand Prix,8,Safety Car
+2025,United States Grand Prix,9,Green
+2025,United States Grand Prix,10,Green
+2025,United States Grand Prix,11,Green
+2025,United States Grand Prix,12,Green
+2025,United States Grand Prix,13,Green
+2025,United States Grand Prix,14,Green
+2025,United States Grand Prix,15,Green
+2025,United States Grand Prix,16,Green
+2025,United States Grand Prix,17,Green
+2025,United States Grand Prix,18,Green
+2025,United States Grand Prix,19,Green
+2025,United States Grand Prix,20,Green
+2025,United States Grand Prix,21,Green
+2025,United States Grand Prix,22,Green
+2025,United States Grand Prix,23,Green
+2025,United States Grand Prix,24,Green
+2025,United States Grand Prix,25,Green
+2025,United States Grand Prix,26,Green
+2025,United States Grand Prix,27,Green
+2025,United States Grand Prix,28,Green
+2025,United States Grand Prix,29,Green
+2025,United States Grand Prix,30,Green
+2025,United States Grand Prix,31,Green
+2025,United States Grand Prix,32,Green
+2025,United States Grand Prix,33,Green
+2025,United States Grand Prix,34,Green
+2025,United States Grand Prix,35,Yellow Flag
+2025,United States Grand Prix,36,Green
+2025,United States Grand Prix,37,Green
+2025,United States Grand Prix,38,Green
+2025,United States Grand Prix,39,Green
+2025,United States Grand Prix,40,Green
+2025,United States Grand Prix,41,Green
+2025,United States Grand Prix,42,Green
+2025,United States Grand Prix,43,Green
+2025,United States Grand Prix,44,Green
+2025,United States Grand Prix,45,Green
+2025,United States Grand Prix,46,Green
+2025,United States Grand Prix,47,Green
+2025,United States Grand Prix,48,Green
+2025,United States Grand Prix,49,Green
+2025,United States Grand Prix,50,Green
+2025,United States Grand Prix,51,Green
+2025,United States Grand Prix,52,Green
+2025,United States Grand Prix,53,Green
+2025,United States Grand Prix,54,Green
+2025,United States Grand Prix,55,Green
+2025,United States Grand Prix,56,Green
+2025,Mexico City Grand Prix,1,Green
+2025,Mexico City Grand Prix,2,Green
+2025,Mexico City Grand Prix,3,Yellow Flag
+2025,Mexico City Grand Prix,4,Yellow Flag
+2025,Mexico City Grand Prix,5,Yellow Flag
+2025,Mexico City Grand Prix,6,Yellow Flag
+2025,Mexico City Grand Prix,7,Green
+2025,Mexico City Grand Prix,8,Green
+2025,Mexico City Grand Prix,9,Green
+2025,Mexico City Grand Prix,10,Green
+2025,Mexico City Grand Prix,11,Green
+2025,Mexico City Grand Prix,12,Green
+2025,Mexico City Grand Prix,13,Green
+2025,Mexico City Grand Prix,14,Green
+2025,Mexico City Grand Prix,15,Green
+2025,Mexico City Grand Prix,16,Green
+2025,Mexico City Grand Prix,17,Green
+2025,Mexico City Grand Prix,18,Green
+2025,Mexico City Grand Prix,19,Green
+2025,Mexico City Grand Prix,20,Green
+2025,Mexico City Grand Prix,21,Green
+2025,Mexico City Grand Prix,22,Green
+2025,Mexico City Grand Prix,23,Green
+2025,Mexico City Grand Prix,24,Green
+2025,Mexico City Grand Prix,25,Green
+2025,Mexico City Grand Prix,26,Green
+2025,Mexico City Grand Prix,27,Green
+2025,Mexico City Grand Prix,28,Green
+2025,Mexico City Grand Prix,29,Green
+2025,Mexico City Grand Prix,30,Green
+2025,Mexico City Grand Prix,31,Green
+2025,Mexico City Grand Prix,32,Green
+2025,Mexico City Grand Prix,33,Green
+2025,Mexico City Grand Prix,34,Green
+2025,Mexico City Grand Prix,35,Green
+2025,Mexico City Grand Prix,36,Green
+2025,Mexico City Grand Prix,37,Green
+2025,Mexico City Grand Prix,38,Green
+2025,Mexico City Grand Prix,39,Green
+2025,Mexico City Grand Prix,40,Green
+2025,Mexico City Grand Prix,41,Green
+2025,Mexico City Grand Prix,42,Green
+2025,Mexico City Grand Prix,43,Green
+2025,Mexico City Grand Prix,44,Green
+2025,Mexico City Grand Prix,45,Green
+2025,Mexico City Grand Prix,46,Green
+2025,Mexico City Grand Prix,47,Green
+2025,Mexico City Grand Prix,48,Green
+2025,Mexico City Grand Prix,49,Green
+2025,Mexico City Grand Prix,50,Green
+2025,Mexico City Grand Prix,51,Green
+2025,Mexico City Grand Prix,52,Green
+2025,Mexico City Grand Prix,53,Green
+2025,Mexico City Grand Prix,54,Green
+2025,Mexico City Grand Prix,55,Green
+2025,Mexico City Grand Prix,56,Green
+2025,Mexico City Grand Prix,57,Green
+2025,Mexico City Grand Prix,58,Green
+2025,Mexico City Grand Prix,59,Green
+2025,Mexico City Grand Prix,60,Green
+2025,Mexico City Grand Prix,61,Green
+2025,Mexico City Grand Prix,62,Green
+2025,Mexico City Grand Prix,63,Green
+2025,Mexico City Grand Prix,64,Green
+2025,Mexico City Grand Prix,65,Green
+2025,Mexico City Grand Prix,66,Green
+2025,Mexico City Grand Prix,67,Green
+2025,Mexico City Grand Prix,68,Green
+2025,Mexico City Grand Prix,69,Green
+2025,Mexico City Grand Prix,70,Safety Car
+2025,Mexico City Grand Prix,71,Safety Car
+2025,São Paulo Grand Prix,1,Yellow Flag
+2025,São Paulo Grand Prix,2,Safety Car
+2025,São Paulo Grand Prix,3,Safety Car
+2025,São Paulo Grand Prix,4,Safety Car
+2025,São Paulo Grand Prix,5,Safety Car
+2025,São Paulo Grand Prix,6,Yellow Flag
+2025,São Paulo Grand Prix,7,Safety Car
+2025,São Paulo Grand Prix,8,Safety Car
+2025,São Paulo Grand Prix,9,Green
+2025,São Paulo Grand Prix,10,Green
+2025,São Paulo Grand Prix,11,Green
+2025,São Paulo Grand Prix,12,Green
+2025,São Paulo Grand Prix,13,Green
+2025,São Paulo Grand Prix,14,Green
+2025,São Paulo Grand Prix,15,Green
+2025,São Paulo Grand Prix,16,Green
+2025,São Paulo Grand Prix,17,Green
+2025,São Paulo Grand Prix,18,Green
+2025,São Paulo Grand Prix,19,Green
+2025,São Paulo Grand Prix,20,Green
+2025,São Paulo Grand Prix,21,Green
+2025,São Paulo Grand Prix,22,Green
+2025,São Paulo Grand Prix,23,Green
+2025,São Paulo Grand Prix,24,Green
+2025,São Paulo Grand Prix,25,Green
+2025,São Paulo Grand Prix,26,Green
+2025,São Paulo Grand Prix,27,Green
+2025,São Paulo Grand Prix,28,Green
+2025,São Paulo Grand Prix,29,Green
+2025,São Paulo Grand Prix,30,Green
+2025,São Paulo Grand Prix,31,Green
+2025,São Paulo Grand Prix,32,Green
+2025,São Paulo Grand Prix,33,Green
+2025,São Paulo Grand Prix,34,Green
+2025,São Paulo Grand Prix,35,Green
+2025,São Paulo Grand Prix,36,Green
+2025,São Paulo Grand Prix,37,Green
+2025,São Paulo Grand Prix,38,Green
+2025,São Paulo Grand Prix,39,Green
+2025,São Paulo Grand Prix,40,Green
+2025,São Paulo Grand Prix,41,Green
+2025,São Paulo Grand Prix,42,Green
+2025,São Paulo Grand Prix,43,Green
+2025,São Paulo Grand Prix,44,Green
+2025,São Paulo Grand Prix,45,Green
+2025,São Paulo Grand Prix,46,Green
+2025,São Paulo Grand Prix,47,Green
+2025,São Paulo Grand Prix,48,Green
+2025,São Paulo Grand Prix,49,Green
+2025,São Paulo Grand Prix,50,Green
+2025,São Paulo Grand Prix,51,Green
+2025,São Paulo Grand Prix,52,Green
+2025,São Paulo Grand Prix,53,Green
+2025,São Paulo Grand Prix,54,Green
+2025,São Paulo Grand Prix,55,Green
+2025,São Paulo Grand Prix,56,Green
+2025,São Paulo Grand Prix,57,Green
+2025,São Paulo Grand Prix,58,Green
+2025,São Paulo Grand Prix,59,Green
+2025,São Paulo Grand Prix,60,Green
+2025,São Paulo Grand Prix,61,Green
+2025,São Paulo Grand Prix,62,Green
+2025,São Paulo Grand Prix,63,Green
+2025,São Paulo Grand Prix,64,Green
+2025,São Paulo Grand Prix,65,Green
+2025,São Paulo Grand Prix,66,Green
+2025,São Paulo Grand Prix,67,Green
+2025,São Paulo Grand Prix,68,Green
+2025,São Paulo Grand Prix,69,Green
+2025,São Paulo Grand Prix,70,Green
+2025,São Paulo Grand Prix,71,Green
+2025,Las Vegas Grand Prix,1,Yellow Flag
+2025,Las Vegas Grand Prix,2,Safety Car
+2025,Las Vegas Grand Prix,3,Safety Car
+2025,Las Vegas Grand Prix,4,Safety Car
+2025,Las Vegas Grand Prix,5,Green
+2025,Las Vegas Grand Prix,6,Green
+2025,Las Vegas Grand Prix,7,Green
+2025,Las Vegas Grand Prix,8,Green
+2025,Las Vegas Grand Prix,9,Green
+2025,Las Vegas Grand Prix,10,Green
+2025,Las Vegas Grand Prix,11,Green
+2025,Las Vegas Grand Prix,12,Green
+2025,Las Vegas Grand Prix,13,Green
+2025,Las Vegas Grand Prix,14,Green
+2025,Las Vegas Grand Prix,15,Green
+2025,Las Vegas Grand Prix,16,Safety Car
+2025,Las Vegas Grand Prix,17,Green
+2025,Las Vegas Grand Prix,18,Green
+2025,Las Vegas Grand Prix,19,Green
+2025,Las Vegas Grand Prix,20,Green
+2025,Las Vegas Grand Prix,21,Green
+2025,Las Vegas Grand Prix,22,Green
+2025,Las Vegas Grand Prix,23,Green
+2025,Las Vegas Grand Prix,24,Green
+2025,Las Vegas Grand Prix,25,Green
+2025,Las Vegas Grand Prix,26,Green
+2025,Las Vegas Grand Prix,27,Green
+2025,Las Vegas Grand Prix,28,Green
+2025,Las Vegas Grand Prix,29,Green
+2025,Las Vegas Grand Prix,30,Green
+2025,Las Vegas Grand Prix,31,Green
+2025,Las Vegas Grand Prix,32,Green
+2025,Las Vegas Grand Prix,33,Green
+2025,Las Vegas Grand Prix,34,Green
+2025,Las Vegas Grand Prix,35,Green
+2025,Las Vegas Grand Prix,36,Green
+2025,Las Vegas Grand Prix,37,Green
+2025,Las Vegas Grand Prix,38,Green
+2025,Las Vegas Grand Prix,39,Green
+2025,Las Vegas Grand Prix,40,Green
+2025,Las Vegas Grand Prix,41,Green
+2025,Las Vegas Grand Prix,42,Green
+2025,Las Vegas Grand Prix,43,Green
+2025,Las Vegas Grand Prix,44,Green
+2025,Las Vegas Grand Prix,45,Green
+2025,Las Vegas Grand Prix,46,Green
+2025,Las Vegas Grand Prix,47,Green
+2025,Las Vegas Grand Prix,48,Green
+2025,Las Vegas Grand Prix,49,Green
+2025,Las Vegas Grand Prix,50,Green
+2025,Qatar Grand Prix,1,Green
+2025,Qatar Grand Prix,2,Green
+2025,Qatar Grand Prix,3,Green
+2025,Qatar Grand Prix,4,Green
+2025,Qatar Grand Prix,5,Green
+2025,Qatar Grand Prix,6,Green
+2025,Qatar Grand Prix,7,Safety Car
+2025,Qatar Grand Prix,8,Safety Car
+2025,Qatar Grand Prix,9,Safety Car
+2025,Qatar Grand Prix,10,Safety Car
+2025,Qatar Grand Prix,11,Green
+2025,Qatar Grand Prix,12,Green
+2025,Qatar Grand Prix,13,Green
+2025,Qatar Grand Prix,14,Green
+2025,Qatar Grand Prix,15,Green
+2025,Qatar Grand Prix,16,Green
+2025,Qatar Grand Prix,17,Green
+2025,Qatar Grand Prix,18,Green
+2025,Qatar Grand Prix,19,Green
+2025,Qatar Grand Prix,20,Green
+2025,Qatar Grand Prix,21,Green
+2025,Qatar Grand Prix,22,Green
+2025,Qatar Grand Prix,23,Green
+2025,Qatar Grand Prix,24,Green
+2025,Qatar Grand Prix,25,Green
+2025,Qatar Grand Prix,26,Green
+2025,Qatar Grand Prix,27,Green
+2025,Qatar Grand Prix,28,Green
+2025,Qatar Grand Prix,29,Green
+2025,Qatar Grand Prix,30,Green
+2025,Qatar Grand Prix,31,Green
+2025,Qatar Grand Prix,32,Green
+2025,Qatar Grand Prix,33,Green
+2025,Qatar Grand Prix,34,Green
+2025,Qatar Grand Prix,35,Green
+2025,Qatar Grand Prix,36,Green
+2025,Qatar Grand Prix,37,Green
+2025,Qatar Grand Prix,38,Green
+2025,Qatar Grand Prix,39,Green
+2025,Qatar Grand Prix,40,Green
+2025,Qatar Grand Prix,41,Green
+2025,Qatar Grand Prix,42,Green
+2025,Qatar Grand Prix,43,Green
+2025,Qatar Grand Prix,44,Green
+2025,Qatar Grand Prix,45,Green
+2025,Qatar Grand Prix,46,Green
+2025,Qatar Grand Prix,47,Green
+2025,Qatar Grand Prix,48,Green
+2025,Qatar Grand Prix,49,Green
+2025,Qatar Grand Prix,50,Green
+2025,Qatar Grand Prix,51,Green
+2025,Qatar Grand Prix,52,Green
+2025,Qatar Grand Prix,53,Green
+2025,Qatar Grand Prix,54,Green
+2025,Qatar Grand Prix,55,Green
+2025,Qatar Grand Prix,56,Green
+2025,Qatar Grand Prix,57,Green
+2025,Abu Dhabi Grand Prix,1,Yellow Flag
+2025,Abu Dhabi Grand Prix,2,Green
+2025,Abu Dhabi Grand Prix,3,Green
+2025,Abu Dhabi Grand Prix,4,Green
+2025,Abu Dhabi Grand Prix,5,Green
+2025,Abu Dhabi Grand Prix,6,Green
+2025,Abu Dhabi Grand Prix,7,Green
+2025,Abu Dhabi Grand Prix,8,Green
+2025,Abu Dhabi Grand Prix,9,Green
+2025,Abu Dhabi Grand Prix,10,Green
+2025,Abu Dhabi Grand Prix,11,Green
+2025,Abu Dhabi Grand Prix,12,Green
+2025,Abu Dhabi Grand Prix,13,Green
+2025,Abu Dhabi Grand Prix,14,Green
+2025,Abu Dhabi Grand Prix,15,Green
+2025,Abu Dhabi Grand Prix,16,Green
+2025,Abu Dhabi Grand Prix,17,Green
+2025,Abu Dhabi Grand Prix,18,Green
+2025,Abu Dhabi Grand Prix,19,Green
+2025,Abu Dhabi Grand Prix,20,Green
+2025,Abu Dhabi Grand Prix,21,Green
+2025,Abu Dhabi Grand Prix,22,Green
+2025,Abu Dhabi Grand Prix,23,Green
+2025,Abu Dhabi Grand Prix,24,Green
+2025,Abu Dhabi Grand Prix,25,Green
+2025,Abu Dhabi Grand Prix,26,Green
+2025,Abu Dhabi Grand Prix,27,Green
+2025,Abu Dhabi Grand Prix,28,Green
+2025,Abu Dhabi Grand Prix,29,Green
+2025,Abu Dhabi Grand Prix,30,Green
+2025,Abu Dhabi Grand Prix,31,Green
+2025,Abu Dhabi Grand Prix,32,Green
+2025,Abu Dhabi Grand Prix,33,Green
+2025,Abu Dhabi Grand Prix,34,Green
+2025,Abu Dhabi Grand Prix,35,Green
+2025,Abu Dhabi Grand Prix,36,Green
+2025,Abu Dhabi Grand Prix,37,Green
+2025,Abu Dhabi Grand Prix,38,Green
+2025,Abu Dhabi Grand Prix,39,Green
+2025,Abu Dhabi Grand Prix,40,Green
+2025,Abu Dhabi Grand Prix,41,Green
+2025,Abu Dhabi Grand Prix,42,Green
+2025,Abu Dhabi Grand Prix,43,Green
+2025,Abu Dhabi Grand Prix,44,Green
+2025,Abu Dhabi Grand Prix,45,Green
+2025,Abu Dhabi Grand Prix,46,Green
+2025,Abu Dhabi Grand Prix,47,Green
+2025,Abu Dhabi Grand Prix,48,Green
+2025,Abu Dhabi Grand Prix,49,Green
+2025,Abu Dhabi Grand Prix,50,Green
+2025,Abu Dhabi Grand Prix,51,Green
+2025,Abu Dhabi Grand Prix,52,Green
+2025,Abu Dhabi Grand Prix,53,Green
+2025,Abu Dhabi Grand Prix,54,Green
+2025,Abu Dhabi Grand Prix,55,Green
+2025,Abu Dhabi Grand Prix,56,Green
+2025,Abu Dhabi Grand Prix,57,Green
+2025,Abu Dhabi Grand Prix,58,Green
+2026,Australian Grand Prix,1,Yellow Flag
+2026,Australian Grand Prix,2,Green
+2026,Australian Grand Prix,3,Green
+2026,Australian Grand Prix,4,Green
+2026,Australian Grand Prix,5,Green
+2026,Australian Grand Prix,6,Green
+2026,Australian Grand Prix,7,Green
+2026,Australian Grand Prix,8,Green
+2026,Australian Grand Prix,9,Green
+2026,Australian Grand Prix,10,Green
+2026,Australian Grand Prix,11,Green
+2026,Australian Grand Prix,12,VSC
+2026,Australian Grand Prix,13,VSC
+2026,Australian Grand Prix,14,VSC
+2026,Australian Grand Prix,15,Green
+2026,Australian Grand Prix,16,Green
+2026,Australian Grand Prix,17,Green
+2026,Australian Grand Prix,18,VSC
+2026,Australian Grand Prix,19,VSC
+2026,Australian Grand Prix,20,VSC
+2026,Australian Grand Prix,21,Green
+2026,Australian Grand Prix,22,Green
+2026,Australian Grand Prix,23,Green
+2026,Australian Grand Prix,24,Green
+2026,Australian Grand Prix,25,Green
+2026,Australian Grand Prix,26,Green
+2026,Australian Grand Prix,27,Green
+2026,Australian Grand Prix,28,Green
+2026,Australian Grand Prix,29,Green
+2026,Australian Grand Prix,30,Green
+2026,Australian Grand Prix,31,Green
+2026,Australian Grand Prix,32,Green
+2026,Australian Grand Prix,33,Green
+2026,Australian Grand Prix,34,VSC
+2026,Australian Grand Prix,35,Green
+2026,Australian Grand Prix,36,Green
+2026,Australian Grand Prix,37,Green
+2026,Australian Grand Prix,38,Green
+2026,Australian Grand Prix,39,Green
+2026,Australian Grand Prix,40,Green
+2026,Australian Grand Prix,41,Green
+2026,Australian Grand Prix,42,Green
+2026,Australian Grand Prix,43,Green
+2026,Australian Grand Prix,44,Green
+2026,Australian Grand Prix,45,Green
+2026,Australian Grand Prix,46,Green
+2026,Australian Grand Prix,47,Green
+2026,Australian Grand Prix,48,Green
+2026,Australian Grand Prix,49,Green
+2026,Australian Grand Prix,50,Green
+2026,Australian Grand Prix,51,Green
+2026,Australian Grand Prix,52,Green
+2026,Australian Grand Prix,53,Green
+2026,Australian Grand Prix,54,Green
+2026,Australian Grand Prix,55,Green
+2026,Australian Grand Prix,56,Green
+2026,Australian Grand Prix,57,Green
+2026,Australian Grand Prix,58,Green
+2026,Chinese Grand Prix,1,Yellow Flag
+2026,Chinese Grand Prix,2,Green
+2026,Chinese Grand Prix,3,Green
+2026,Chinese Grand Prix,4,Green
+2026,Chinese Grand Prix,5,Green
+2026,Chinese Grand Prix,6,Green
+2026,Chinese Grand Prix,7,Green
+2026,Chinese Grand Prix,8,Green
+2026,Chinese Grand Prix,9,Green
+2026,Chinese Grand Prix,10,Safety Car
+2026,Chinese Grand Prix,11,Safety Car
+2026,Chinese Grand Prix,12,Safety Car
+2026,Chinese Grand Prix,13,Safety Car
+2026,Chinese Grand Prix,14,Green
+2026,Chinese Grand Prix,15,Green
+2026,Chinese Grand Prix,16,Green
+2026,Chinese Grand Prix,17,Green
+2026,Chinese Grand Prix,18,Yellow Flag
+2026,Chinese Grand Prix,19,Green
+2026,Chinese Grand Prix,20,Green
+2026,Chinese Grand Prix,21,Green
+2026,Chinese Grand Prix,22,Green
+2026,Chinese Grand Prix,23,Green
+2026,Chinese Grand Prix,24,Green
+2026,Chinese Grand Prix,25,Green
+2026,Chinese Grand Prix,26,Green
+2026,Chinese Grand Prix,27,Green
+2026,Chinese Grand Prix,28,Yellow Flag
+2026,Chinese Grand Prix,29,Green
+2026,Chinese Grand Prix,30,Green
+2026,Chinese Grand Prix,31,Green
+2026,Chinese Grand Prix,32,Green
+2026,Chinese Grand Prix,33,Yellow Flag
+2026,Chinese Grand Prix,34,Green
+2026,Chinese Grand Prix,35,Green
+2026,Chinese Grand Prix,36,Green
+2026,Chinese Grand Prix,37,Green
+2026,Chinese Grand Prix,38,Green
+2026,Chinese Grand Prix,39,Green
+2026,Chinese Grand Prix,40,Green
+2026,Chinese Grand Prix,41,Green
+2026,Chinese Grand Prix,42,Green
+2026,Chinese Grand Prix,43,Green
+2026,Chinese Grand Prix,44,Green
+2026,Chinese Grand Prix,45,Green
+2026,Chinese Grand Prix,46,Green
+2026,Chinese Grand Prix,47,Green
+2026,Chinese Grand Prix,48,Green
+2026,Chinese Grand Prix,49,Green
+2026,Chinese Grand Prix,50,Green
+2026,Chinese Grand Prix,51,Green
+2026,Chinese Grand Prix,52,Green
+2026,Chinese Grand Prix,53,Yellow Flag
+2026,Chinese Grand Prix,54,Green
+2026,Chinese Grand Prix,55,Green
+2026,Chinese Grand Prix,56,Green
+2026,Japanese Grand Prix,1,Green
+2026,Japanese Grand Prix,2,Green
+2026,Japanese Grand Prix,3,Green
+2026,Japanese Grand Prix,4,Green
+2026,Japanese Grand Prix,5,Green
+2026,Japanese Grand Prix,6,Green
+2026,Japanese Grand Prix,7,Green
+2026,Japanese Grand Prix,8,Green
+2026,Japanese Grand Prix,9,Green
+2026,Japanese Grand Prix,10,Green
+2026,Japanese Grand Prix,11,Green
+2026,Japanese Grand Prix,12,Green
+2026,Japanese Grand Prix,13,Green
+2026,Japanese Grand Prix,14,Green
+2026,Japanese Grand Prix,15,Green
+2026,Japanese Grand Prix,16,Green
+2026,Japanese Grand Prix,17,Green
+2026,Japanese Grand Prix,18,Green
+2026,Japanese Grand Prix,19,Green
+2026,Japanese Grand Prix,20,Green
+2026,Japanese Grand Prix,21,Green
+2026,Japanese Grand Prix,22,Safety Car
+2026,Japanese Grand Prix,23,Safety Car
+2026,Japanese Grand Prix,24,Safety Car
+2026,Japanese Grand Prix,25,Safety Car
+2026,Japanese Grand Prix,26,Safety Car
+2026,Japanese Grand Prix,27,Safety Car
+2026,Japanese Grand Prix,28,Green
+2026,Japanese Grand Prix,29,Green
+2026,Japanese Grand Prix,30,Green
+2026,Japanese Grand Prix,31,Green
+2026,Japanese Grand Prix,32,Green
+2026,Japanese Grand Prix,33,Green
+2026,Japanese Grand Prix,34,Green
+2026,Japanese Grand Prix,35,Green
+2026,Japanese Grand Prix,36,Green
+2026,Japanese Grand Prix,37,Green
+2026,Japanese Grand Prix,38,Green
+2026,Japanese Grand Prix,39,Green
+2026,Japanese Grand Prix,40,Green
+2026,Japanese Grand Prix,41,Green
+2026,Japanese Grand Prix,42,Green
+2026,Japanese Grand Prix,43,Green
+2026,Japanese Grand Prix,44,Green
+2026,Japanese Grand Prix,45,Green
+2026,Japanese Grand Prix,46,Green
+2026,Japanese Grand Prix,47,Green
+2026,Japanese Grand Prix,48,Green
+2026,Japanese Grand Prix,49,Green
+2026,Japanese Grand Prix,50,Green
+2026,Japanese Grand Prix,51,Green
+2026,Japanese Grand Prix,52,Green
+2026,Japanese Grand Prix,53,Green
+2026,Miami Grand Prix,1,Yellow Flag
+2026,Miami Grand Prix,2,Green
+2026,Miami Grand Prix,3,Green
+2026,Miami Grand Prix,4,Green
+2026,Miami Grand Prix,5,Yellow Flag
+2026,Miami Grand Prix,6,Safety Car
+2026,Miami Grand Prix,7,Safety Car
+2026,Miami Grand Prix,8,Safety Car
+2026,Miami Grand Prix,9,Safety Car
+2026,Miami Grand Prix,10,Safety Car
+2026,Miami Grand Prix,11,Safety Car
+2026,Miami Grand Prix,12,Green
+2026,Miami Grand Prix,13,Green
+2026,Miami Grand Prix,14,Green
+2026,Miami Grand Prix,15,Green
+2026,Miami Grand Prix,16,Yellow Flag
+2026,Miami Grand Prix,17,Green
+2026,Miami Grand Prix,18,Green
+2026,Miami Grand Prix,19,Green
+2026,Miami Grand Prix,20,Green
+2026,Miami Grand Prix,21,Green
+2026,Miami Grand Prix,22,Green
+2026,Miami Grand Prix,23,Green
+2026,Miami Grand Prix,24,Green
+2026,Miami Grand Prix,25,Green
+2026,Miami Grand Prix,26,Green
+2026,Miami Grand Prix,27,Green
+2026,Miami Grand Prix,28,Green
+2026,Miami Grand Prix,29,Green
+2026,Miami Grand Prix,30,Green
+2026,Miami Grand Prix,31,Green
+2026,Miami Grand Prix,32,Green
+2026,Miami Grand Prix,33,Green
+2026,Miami Grand Prix,34,Green
+2026,Miami Grand Prix,35,Green
+2026,Miami Grand Prix,36,Green
+2026,Miami Grand Prix,37,Green
+2026,Miami Grand Prix,38,Green
+2026,Miami Grand Prix,39,Green
+2026,Miami Grand Prix,40,Green
+2026,Miami Grand Prix,41,Green
+2026,Miami Grand Prix,42,Green
+2026,Miami Grand Prix,43,Green
+2026,Miami Grand Prix,44,Green
+2026,Miami Grand Prix,45,Green
+2026,Miami Grand Prix,46,Green
+2026,Miami Grand Prix,47,Green
+2026,Miami Grand Prix,48,Yellow Flag
+2026,Miami Grand Prix,49,Green
+2026,Miami Grand Prix,50,Green
+2026,Miami Grand Prix,51,Green
+2026,Miami Grand Prix,52,Green
+2026,Miami Grand Prix,53,Green
+2026,Miami Grand Prix,54,Green
+2026,Miami Grand Prix,55,Green
+2026,Miami Grand Prix,56,Green
+2026,Miami Grand Prix,57,Yellow Flag
+2026,Canadian Grand Prix,1,Yellow Flag
+2026,Canadian Grand Prix,2,Green
+2026,Canadian Grand Prix,3,Safety Car
+2026,Canadian Grand Prix,4,Safety Car
+2026,Canadian Grand Prix,5,Safety Car
+2026,Canadian Grand Prix,6,Safety Car
+2026,Canadian Grand Prix,7,Safety Car
+2026,Canadian Grand Prix,8,Safety Car
+2026,Canadian Grand Prix,9,Safety Car
+2026,Canadian Grand Prix,10,Safety Car
+2026,Canadian Grand Prix,11,Safety Car
+2026,Canadian Grand Prix,12,Safety Car
+2026,Canadian Grand Prix,13,Safety Car
+2026,Canadian Grand Prix,14,Safety Car
+2026,Canadian Grand Prix,15,Safety Car
+2026,Canadian Grand Prix,16,Safety Car
+2026,Canadian Grand Prix,17,Safety Car
+2026,Canadian Grand Prix,18,Safety Car
+2026,Canadian Grand Prix,19,Safety Car
+2026,Canadian Grand Prix,20,Safety Car
+2026,Canadian Grand Prix,21,Safety Car
+2026,Canadian Grand Prix,22,Safety Car
+2026,Canadian Grand Prix,23,Safety Car
+2026,Canadian Grand Prix,24,Safety Car
+2026,Canadian Grand Prix,25,Safety Car
+2026,Canadian Grand Prix,26,Safety Car
+2026,Canadian Grand Prix,27,Safety Car
+2026,Canadian Grand Prix,28,Safety Car
+2026,Canadian Grand Prix,29,Safety Car
+2026,Canadian Grand Prix,30,Safety Car
+2026,Canadian Grand Prix,31,Safety Car
+2026,Canadian Grand Prix,32,VSC
+2026,Canadian Grand Prix,33,Green
+2026,Canadian Grand Prix,34,Green
+2026,Canadian Grand Prix,35,Green
+2026,Canadian Grand Prix,36,Green
+2026,Canadian Grand Prix,37,Green
+2026,Canadian Grand Prix,38,Green
+2026,Canadian Grand Prix,39,Green
+2026,Canadian Grand Prix,40,Yellow Flag
+2026,Canadian Grand Prix,41,Green
+2026,Canadian Grand Prix,42,Green
+2026,Canadian Grand Prix,43,Green
+2026,Canadian Grand Prix,44,Green
+2026,Canadian Grand Prix,45,Green
+2026,Canadian Grand Prix,46,VSC
+2026,Canadian Grand Prix,47,Green
+2026,Canadian Grand Prix,48,Green
+2026,Canadian Grand Prix,49,Green
+2026,Canadian Grand Prix,50,Green
+2026,Canadian Grand Prix,51,Green
+2026,Canadian Grand Prix,52,Green
+2026,Canadian Grand Prix,53,VSC
+2026,Canadian Grand Prix,54,VSC
+2026,Canadian Grand Prix,55,Green
+2026,Canadian Grand Prix,56,Green
+2026,Canadian Grand Prix,57,Green
+2026,Canadian Grand Prix,58,Green
+2026,Canadian Grand Prix,59,Green
+2026,Canadian Grand Prix,60,Green
+2026,Canadian Grand Prix,61,Yellow Flag
+2026,Canadian Grand Prix,62,Green
+2026,Canadian Grand Prix,63,Green
+2026,Canadian Grand Prix,64,Green
+2026,Canadian Grand Prix,65,Green
+2026,Canadian Grand Prix,66,Green
+2026,Canadian Grand Prix,67,Green
+2026,Canadian Grand Prix,68,Green
+2026,Monaco Grand Prix,1,Yellow Flag
+2026,Monaco Grand Prix,2,Green
+2026,Monaco Grand Prix,3,Green
+2026,Monaco Grand Prix,4,Green
+2026,Monaco Grand Prix,5,Green
+2026,Monaco Grand Prix,6,Green
+2026,Monaco Grand Prix,7,Green
+2026,Monaco Grand Prix,8,Green
+2026,Monaco Grand Prix,9,Green
+2026,Monaco Grand Prix,10,Green
+2026,Monaco Grand Prix,11,Green
+2026,Monaco Grand Prix,12,Green
+2026,Monaco Grand Prix,13,Green
+2026,Monaco Grand Prix,14,Green
+2026,Monaco Grand Prix,15,Green
+2026,Monaco Grand Prix,16,Green
+2026,Monaco Grand Prix,17,Green
+2026,Monaco Grand Prix,18,Green
+2026,Monaco Grand Prix,19,Green
+2026,Monaco Grand Prix,20,Green
+2026,Monaco Grand Prix,21,Green
+2026,Monaco Grand Prix,22,Green
+2026,Monaco Grand Prix,23,Green
+2026,Monaco Grand Prix,24,Green
+2026,Monaco Grand Prix,25,Green
+2026,Monaco Grand Prix,26,Green
+2026,Monaco Grand Prix,27,Green
+2026,Monaco Grand Prix,28,Green
+2026,Monaco Grand Prix,29,Green
+2026,Monaco Grand Prix,30,Green
+2026,Monaco Grand Prix,31,Green
+2026,Monaco Grand Prix,32,Green
+2026,Monaco Grand Prix,33,Green
+2026,Monaco Grand Prix,34,Green
+2026,Monaco Grand Prix,35,Green
+2026,Monaco Grand Prix,36,Green
+2026,Monaco Grand Prix,37,Green
+2026,Monaco Grand Prix,38,Green
+2026,Monaco Grand Prix,39,Green
+2026,Monaco Grand Prix,40,Green
+2026,Monaco Grand Prix,41,Green
+2026,Monaco Grand Prix,42,Green
+2026,Monaco Grand Prix,43,Green
+2026,Monaco Grand Prix,44,Green
+2026,Monaco Grand Prix,45,Green
+2026,Monaco Grand Prix,46,Green
+2026,Monaco Grand Prix,47,Green
+2026,Monaco Grand Prix,48,Green
+2026,Monaco Grand Prix,49,Green
+2026,Monaco Grand Prix,50,Green
+2026,Monaco Grand Prix,51,Green
+2026,Monaco Grand Prix,52,Green
+2026,Monaco Grand Prix,53,Green
+2026,Monaco Grand Prix,54,Green
+2026,Monaco Grand Prix,55,Green
+2026,Monaco Grand Prix,56,Green
+2026,Monaco Grand Prix,57,Green
+2026,Monaco Grand Prix,58,Green
+2026,Monaco Grand Prix,59,Green
+2026,Monaco Grand Prix,60,Safety Car
+2026,Monaco Grand Prix,61,Safety Car
+2026,Monaco Grand Prix,62,Safety Car
+2026,Monaco Grand Prix,63,Safety Car
+2026,Monaco Grand Prix,64,Safety Car
+2026,Monaco Grand Prix,65,Safety Car
+2026,Monaco Grand Prix,66,Safety Car
+2026,Monaco Grand Prix,67,Safety Car
+2026,Monaco Grand Prix,68,Red Flag
+2026,Monaco Grand Prix,69,Safety Car
+2026,Monaco Grand Prix,70,Safety Car
+2026,Monaco Grand Prix,71,Safety Car
+2026,Monaco Grand Prix,72,Safety Car
+2026,Monaco Grand Prix,73,Red Flag
+2026,Monaco Grand Prix,74,Red Flag
+2026,Monaco Grand Prix,75,Red Flag
+2026,Monaco Grand Prix,76,Red Flag
+2026,Monaco Grand Prix,77,Red Flag
+2026,Monaco Grand Prix,78,Red Flag
+2026,Spanish Grand Prix,1,Yellow Flag
+2026,Spanish Grand Prix,2,Green
+2026,Spanish Grand Prix,3,Green
+2026,Spanish Grand Prix,4,Green
+2026,Spanish Grand Prix,5,Green
+2026,Spanish Grand Prix,6,Green
+2026,Spanish Grand Prix,7,Green
+2026,Spanish Grand Prix,8,Green
+2026,Spanish Grand Prix,9,Green
+2026,Spanish Grand Prix,10,Green
+2026,Spanish Grand Prix,11,Green
+2026,Spanish Grand Prix,12,Green
+2026,Spanish Grand Prix,13,Green
+2026,Spanish Grand Prix,14,Green
+2026,Spanish Grand Prix,15,Green
+2026,Spanish Grand Prix,16,Green
+2026,Spanish Grand Prix,17,Green
+2026,Spanish Grand Prix,18,Green
+2026,Spanish Grand Prix,19,Green
+2026,Spanish Grand Prix,20,Green
+2026,Spanish Grand Prix,21,Green
+2026,Spanish Grand Prix,22,Green
+2026,Spanish Grand Prix,23,Green
+2026,Spanish Grand Prix,24,Green
+2026,Spanish Grand Prix,25,Green
+2026,Spanish Grand Prix,26,Green
+2026,Spanish Grand Prix,27,Green
+2026,Spanish Grand Prix,28,Green
+2026,Spanish Grand Prix,29,Green
+2026,Spanish Grand Prix,30,Green
+2026,Spanish Grand Prix,31,Green
+2026,Spanish Grand Prix,32,Green
+2026,Spanish Grand Prix,33,Green
+2026,Spanish Grand Prix,34,Green
+2026,Spanish Grand Prix,35,Green
+2026,Spanish Grand Prix,36,Green
+2026,Spanish Grand Prix,37,Green
+2026,Spanish Grand Prix,38,Green
+2026,Spanish Grand Prix,39,Green
+2026,Spanish Grand Prix,40,Yellow Flag
+2026,Spanish Grand Prix,41,VSC
+2026,Spanish Grand Prix,42,VSC
+2026,Spanish Grand Prix,43,Green
+2026,Spanish Grand Prix,44,Green
+2026,Spanish Grand Prix,45,Green
+2026,Spanish Grand Prix,46,Green
+2026,Spanish Grand Prix,47,Green
+2026,Spanish Grand Prix,48,Green
+2026,Spanish Grand Prix,49,Green
+2026,Spanish Grand Prix,50,Green
+2026,Spanish Grand Prix,51,Green
+2026,Spanish Grand Prix,52,Green
+2026,Spanish Grand Prix,53,Green
+2026,Spanish Grand Prix,54,Green
+2026,Spanish Grand Prix,55,Green
+2026,Spanish Grand Prix,56,Green
+2026,Spanish Grand Prix,57,Green
+2026,Spanish Grand Prix,58,Green
+2026,Spanish Grand Prix,59,Green
+2026,Spanish Grand Prix,60,Green
+2026,Spanish Grand Prix,61,Green
+2026,Spanish Grand Prix,62,Green
+2026,Spanish Grand Prix,63,VSC
+2026,Spanish Grand Prix,64,VSC
+2026,Spanish Grand Prix,65,VSC
+2026,Spanish Grand Prix,66,Green
+2026,Austrian Grand Prix,1,Yellow Flag
+2026,Austrian Grand Prix,2,Green
+2026,Austrian Grand Prix,3,Green
+2026,Austrian Grand Prix,4,Green
+2026,Austrian Grand Prix,5,Green
+2026,Austrian Grand Prix,6,Green
+2026,Austrian Grand Prix,7,Green
+2026,Austrian Grand Prix,8,Green
+2026,Austrian Grand Prix,9,Green
+2026,Austrian Grand Prix,10,Green
+2026,Austrian Grand Prix,11,Green
+2026,Austrian Grand Prix,12,Green
+2026,Austrian Grand Prix,13,Green
+2026,Austrian Grand Prix,14,Green
+2026,Austrian Grand Prix,15,Green
+2026,Austrian Grand Prix,16,Green
+2026,Austrian Grand Prix,17,Green
+2026,Austrian Grand Prix,18,Green
+2026,Austrian Grand Prix,19,Green
+2026,Austrian Grand Prix,20,Green
+2026,Austrian Grand Prix,21,Green
+2026,Austrian Grand Prix,22,Green
+2026,Austrian Grand Prix,23,Green
+2026,Austrian Grand Prix,24,Yellow Flag
+2026,Austrian Grand Prix,25,VSC
+2026,Austrian Grand Prix,26,VSC
+2026,Austrian Grand Prix,27,Green
+2026,Austrian Grand Prix,28,Green
+2026,Austrian Grand Prix,29,Green
+2026,Austrian Grand Prix,30,Green
+2026,Austrian Grand Prix,31,Green
+2026,Austrian Grand Prix,32,Green
+2026,Austrian Grand Prix,33,Green
+2026,Austrian Grand Prix,34,Green
+2026,Austrian Grand Prix,35,Green
+2026,Austrian Grand Prix,36,Green
+2026,Austrian Grand Prix,37,Green
+2026,Austrian Grand Prix,38,Green
+2026,Austrian Grand Prix,39,Green
+2026,Austrian Grand Prix,40,Green
+2026,Austrian Grand Prix,41,Green
+2026,Austrian Grand Prix,42,Green
+2026,Austrian Grand Prix,43,Green
+2026,Austrian Grand Prix,44,Green
+2026,Austrian Grand Prix,45,Green
+2026,Austrian Grand Prix,46,Green
+2026,Austrian Grand Prix,47,Green
+2026,Austrian Grand Prix,48,Green
+2026,Austrian Grand Prix,49,Green
+2026,Austrian Grand Prix,50,Green
+2026,Austrian Grand Prix,51,Green
+2026,Austrian Grand Prix,52,VSC
+2026,Austrian Grand Prix,53,VSC
+2026,Austrian Grand Prix,54,Green
+2026,Austrian Grand Prix,55,Green
+2026,Austrian Grand Prix,56,Green
+2026,Austrian Grand Prix,57,Green
+2026,Austrian Grand Prix,58,Green
+2026,Austrian Grand Prix,59,Green
+2026,Austrian Grand Prix,60,Green
+2026,Austrian Grand Prix,61,Green
+2026,Austrian Grand Prix,62,Green
+2026,Austrian Grand Prix,63,Green
+2026,Austrian Grand Prix,64,Green
+2026,Austrian Grand Prix,65,Green
+2026,Austrian Grand Prix,66,Green
+2026,Austrian Grand Prix,67,Green
+2026,Austrian Grand Prix,68,Green
+2026,Austrian Grand Prix,69,Green
+2026,Austrian Grand Prix,70,Green
+2026,Austrian Grand Prix,71,Green
+2026,British Grand Prix,1,Yellow Flag
+2026,British Grand Prix,2,Yellow Flag
+2026,British Grand Prix,3,Green
+2026,British Grand Prix,4,Green
+2026,British Grand Prix,5,Green
+2026,British Grand Prix,6,Green
+2026,British Grand Prix,7,Green
+2026,British Grand Prix,8,Green
+2026,British Grand Prix,9,Green
+2026,British Grand Prix,10,Green
+2026,British Grand Prix,11,Green
+2026,British Grand Prix,12,Green
+2026,British Grand Prix,13,Green
+2026,British Grand Prix,14,Green
+2026,British Grand Prix,15,Green
+2026,British Grand Prix,16,Green
+2026,British Grand Prix,17,Green
+2026,British Grand Prix,18,Green
+2026,British Grand Prix,19,Green
+2026,British Grand Prix,20,Green
+2026,British Grand Prix,21,Green
+2026,British Grand Prix,22,VSC
+2026,British Grand Prix,23,Green
+2026,British Grand Prix,24,Green
+2026,British Grand Prix,25,Green
+2026,British Grand Prix,26,Green
+2026,British Grand Prix,27,Green
+2026,British Grand Prix,28,Green
+2026,British Grand Prix,29,Green
+2026,British Grand Prix,30,Green
+2026,British Grand Prix,31,Green
+2026,British Grand Prix,32,Green
+2026,British Grand Prix,33,Green
+2026,British Grand Prix,34,Green
+2026,British Grand Prix,35,Green
+2026,British Grand Prix,36,Green
+2026,British Grand Prix,37,Green
+2026,British Grand Prix,38,Yellow Flag
+2026,British Grand Prix,39,VSC
+2026,British Grand Prix,40,Green
+2026,British Grand Prix,41,Green
+2026,British Grand Prix,42,Green
+2026,British Grand Prix,43,Green
+2026,British Grand Prix,44,Green
+2026,British Grand Prix,45,Green
+2026,British Grand Prix,46,Green
+2026,British Grand Prix,47,Green
+2026,British Grand Prix,48,Safety Car
+2026,British Grand Prix,49,Safety Car
+2026,British Grand Prix,50,Safety Car
+2026,British Grand Prix,51,Safety Car
+2026,British Grand Prix,52,Safety Car
+2026,Belgian Grand Prix,1,Safety Car
+2026,Belgian Grand Prix,2,Safety Car
+2026,Belgian Grand Prix,3,Safety Car
+2026,Belgian Grand Prix,4,Safety Car
+2026,Belgian Grand Prix,5,Green
+2026,Belgian Grand Prix,6,Green
+2026,Belgian Grand Prix,7,Green
+2026,Belgian Grand Prix,8,Yellow Flag
+2026,Belgian Grand Prix,9,Green
+2026,Belgian Grand Prix,10,Green
+2026,Belgian Grand Prix,11,Green
+2026,Belgian Grand Prix,12,Green
+2026,Belgian Grand Prix,13,Green
+2026,Belgian Grand Prix,14,Green
+2026,Belgian Grand Prix,15,Green
+2026,Belgian Grand Prix,16,Green
+2026,Belgian Grand Prix,17,Green
+2026,Belgian Grand Prix,18,VSC
+2026,Belgian Grand Prix,19,Green
+2026,Belgian Grand Prix,20,VSC
+2026,Belgian Grand Prix,21,VSC
+2026,Belgian Grand Prix,22,Green
+2026,Belgian Grand Prix,23,Green
+2026,Belgian Grand Prix,24,Green
+2026,Belgian Grand Prix,25,Green
+2026,Belgian Grand Prix,26,Green
+2026,Belgian Grand Prix,27,Green
+2026,Belgian Grand Prix,28,Green
+2026,Belgian Grand Prix,29,Green
+2026,Belgian Grand Prix,30,Green
+2026,Belgian Grand Prix,31,Green
+2026,Belgian Grand Prix,32,Green
+2026,Belgian Grand Prix,33,Green
+2026,Belgian Grand Prix,34,Green
+2026,Belgian Grand Prix,35,Green
+2026,Belgian Grand Prix,36,Green
+2026,Belgian Grand Prix,37,Green
+2026,Belgian Grand Prix,38,Green
+2026,Belgian Grand Prix,39,Green
+2026,Belgian Grand Prix,40,Green
+2026,Belgian Grand Prix,41,Green
+2026,Belgian Grand Prix,42,Green
+2026,Belgian Grand Prix,43,Green
+2026,Belgian Grand Prix,44,Green
+2026,Belgian Grand Prix,45,Green
+2026,Hungarian Grand Prix,1,Yellow Flag
+2026,Hungarian Grand Prix,2,Green
+2026,Hungarian Grand Prix,3,Green
+2026,Hungarian Grand Prix,4,Green
+2026,Hungarian Grand Prix,5,Green
+2026,Hungarian Grand Prix,6,Green
+2026,Hungarian Grand Prix,7,Green
+2026,Hungarian Grand Prix,8,Green
+2026,Hungarian Grand Prix,9,Green
+2026,Hungarian Grand Prix,10,Green
+2026,Hungarian Grand Prix,11,Green
+2026,Hungarian Grand Prix,12,Green
+2026,Hungarian Grand Prix,13,Green
+2026,Hungarian Grand Prix,14,Green
+2026,Hungarian Grand Prix,15,Green
+2026,Hungarian Grand Prix,16,Green
+2026,Hungarian Grand Prix,17,Green
+2026,Hungarian Grand Prix,18,Green
+2026,Hungarian Grand Prix,19,Green
+2026,Hungarian Grand Prix,20,Green
+2026,Hungarian Grand Prix,21,Green
+2026,Hungarian Grand Prix,22,Green
+2026,Hungarian Grand Prix,23,Green
+2026,Hungarian Grand Prix,24,Green
+2026,Hungarian Grand Prix,25,Green
+2026,Hungarian Grand Prix,26,Green
+2026,Hungarian Grand Prix,27,Green
+2026,Hungarian Grand Prix,28,Green
+2026,Hungarian Grand Prix,29,Green
+2026,Hungarian Grand Prix,30,Green
+2026,Hungarian Grand Prix,31,Green
+2026,Hungarian Grand Prix,32,Green
+2026,Hungarian Grand Prix,33,Green
+2026,Hungarian Grand Prix,34,Green
+2026,Hungarian Grand Prix,35,Green
+2026,Hungarian Grand Prix,36,Green
+2026,Hungarian Grand Prix,37,Green
+2026,Hungarian Grand Prix,38,Green
+2026,Hungarian Grand Prix,39,Yellow Flag
+2026,Hungarian Grand Prix,40,Green
+2026,Hungarian Grand Prix,41,Green
+2026,Hungarian Grand Prix,42,Green
+2026,Hungarian Grand Prix,43,Green
+2026,Hungarian Grand Prix,44,Green
+2026,Hungarian Grand Prix,45,Green
+2026,Hungarian Grand Prix,46,Green
+2026,Hungarian Grand Prix,47,Green
+2026,Hungarian Grand Prix,48,Green
+2026,Hungarian Grand Prix,49,Green
+2026,Hungarian Grand Prix,50,Yellow Flag
+2026,Hungarian Grand Prix,51,Green
+2026,Hungarian Grand Prix,52,Green
+2026,Hungarian Grand Prix,53,Green
+2026,Hungarian Grand Prix,54,Green
+2026,Hungarian Grand Prix,55,Green
+2026,Hungarian Grand Prix,56,VSC
+2026,Hungarian Grand Prix,57,VSC
+2026,Hungarian Grand Prix,58,Green
+2026,Hungarian Grand Prix,59,Green
+2026,Hungarian Grand Prix,60,Green
+2026,Hungarian Grand Prix,61,Green
+2026,Hungarian Grand Prix,62,Green
+2026,Hungarian Grand Prix,63,Green
+2026,Hungarian Grand Prix,64,Green
+2026,Hungarian Grand Prix,65,Green
+2026,Hungarian Grand Prix,66,Green
+2026,Hungarian Grand Prix,67,Green
+2026,Hungarian Grand Prix,68,Green
+2026,Hungarian Grand Prix,69,Green
+2026,Hungarian Grand Prix,70,Green
+2026,Dutch Grand Prix,1,Safety Car
+2026,Dutch Grand Prix,2,Red Flag
+2026,Dutch Grand Prix,3,Red Flag
+2026,Dutch Grand Prix,4,Safety Car
+2026,Dutch Grand Prix,5,Safety Car
+2026,Dutch Grand Prix,6,Safety Car
+2026,Dutch Grand Prix,7,Safety Car
+2026,Dutch Grand Prix,8,Safety Car
+2026,Dutch Grand Prix,9,Safety Car
+2026,Dutch Grand Prix,10,Safety Car
+2026,Dutch Grand Prix,11,Safety Car
+2026,Dutch Grand Prix,12,Safety Car
+2026,Dutch Grand Prix,13,Safety Car
+2026,Dutch Grand Prix,14,Safety Car
+2026,Dutch Grand Prix,15,Safety Car
+2026,Dutch Grand Prix,16,Safety Car
+2026,Dutch Grand Prix,17,Safety Car
+2026,Dutch Grand Prix,18,Safety Car
+2026,Dutch Grand Prix,19,Safety Car
+2026,Dutch Grand Prix,20,Safety Car
+2026,Dutch Grand Prix,21,Safety Car
+2026,Dutch Grand Prix,22,Safety Car
+2026,Dutch Grand Prix,23,Safety Car
+2026,Dutch Grand Prix,24,Safety Car
+2026,Dutch Grand Prix,25,Safety Car
+2026,Dutch Grand Prix,26,Safety Car
+2026,Dutch Grand Prix,27,Safety Car
+2026,Dutch Grand Prix,28,Safety Car
+2026,Dutch Grand Prix,29,Safety Car
+2026,Dutch Grand Prix,30,Safety Car
+2026,Dutch Grand Prix,31,Safety Car
+2026,Dutch Grand Prix,32,Safety Car
+2026,Dutch Grand Prix,33,Safety Car
+2026,Dutch Grand Prix,34,Safety Car
+2026,Dutch Grand Prix,35,Safety Car
+2026,Dutch Grand Prix,36,Safety Car
+2026,Dutch Grand Prix,37,Safety Car
+2026,Dutch Grand Prix,38,Safety Car
+2026,Dutch Grand Prix,39,Safety Car
+2026,Dutch Grand Prix,40,Safety Car
+2026,Dutch Grand Prix,41,Safety Car
+2026,Dutch Grand Prix,42,Safety Car
+2026,Dutch Grand Prix,43,Safety Car
+2026,Dutch Grand Prix,44,Safety Car
+2026,Dutch Grand Prix,45,Safety Car
+2026,Dutch Grand Prix,46,Safety Car
+2026,Dutch Grand Prix,47,Safety Car
+2026,Dutch Grand Prix,48,Safety Car
+2026,Dutch Grand Prix,49,Safety Car
+2026,Dutch Grand Prix,50,Safety Car
+2026,Dutch Grand Prix,51,Safety Car
+2026,Dutch Grand Prix,52,Safety Car
+2026,Dutch Grand Prix,53,Safety Car
+2026,Dutch Grand Prix,54,Safety Car
+2026,Dutch Grand Prix,55,Safety Car
+2026,Dutch Grand Prix,56,VSC
+2026,Dutch Grand Prix,57,VSC
+2026,Dutch Grand Prix,58,Green
+2026,Dutch Grand Prix,59,Green
+2026,Dutch Grand Prix,60,Green
+2026,Dutch Grand Prix,61,Green
+2026,Dutch Grand Prix,62,Green
+2026,Dutch Grand Prix,63,Green
+2026,Dutch Grand Prix,64,Green
+2026,Dutch Grand Prix,65,Green
+2026,Dutch Grand Prix,66,Green
+2026,Dutch Grand Prix,67,Green
+2026,Dutch Grand Prix,68,Green
+2026,Dutch Grand Prix,69,Green
+2026,Dutch Grand Prix,70,VSC
+2026,Dutch Grand Prix,71,Green
+2026,Dutch Grand Prix,72,Green
+2026,Italian Grand Prix,1,Yellow Flag
+2026,Italian Grand Prix,2,Green
+2026,Italian Grand Prix,3,Red Flag
+2026,Italian Grand Prix,4,Red Flag
+2026,Italian Grand Prix,5,Safety Car
+2026,Italian Grand Prix,6,Safety Car
+2026,Italian Grand Prix,7,Safety Car
+2026,Italian Grand Prix,8,Safety Car
+2026,Italian Grand Prix,9,Safety Car
+2026,Italian Grand Prix,10,Safety Car
+2026,Italian Grand Prix,11,Safety Car
+2026,Italian Grand Prix,12,Safety Car
+2026,Italian Grand Prix,13,Safety Car
+2026,Italian Grand Prix,14,Safety Car
+2026,Italian Grand Prix,15,Safety Car
+2026,Italian Grand Prix,16,Safety Car
+2026,Italian Grand Prix,17,Safety Car
+2026,Italian Grand Prix,18,Safety Car
+2026,Italian Grand Prix,19,Safety Car
+2026,Italian Grand Prix,20,Safety Car
+2026,Italian Grand Prix,21,Safety Car
+2026,Italian Grand Prix,22,Safety Car
+2026,Italian Grand Prix,23,Safety Car
+2026,Italian Grand Prix,24,Safety Car
+2026,Italian Grand Prix,25,Safety Car
+2026,Italian Grand Prix,26,Safety Car
+2026,Italian Grand Prix,27,Safety Car
+2026,Italian Grand Prix,28,Safety Car
+2026,Italian Grand Prix,29,VSC
+2026,Italian Grand Prix,30,Green
+2026,Italian Grand Prix,31,Green
+2026,Italian Grand Prix,32,Green
+2026,Italian Grand Prix,33,Green
+2026,Italian Grand Prix,34,Green
+2026,Italian Grand Prix,35,Green
+2026,Italian Grand Prix,36,Green
+2026,Italian Grand Prix,37,Green
+2026,Italian Grand Prix,38,Green
+2026,Italian Grand Prix,39,Green
+2026,Italian Grand Prix,40,Green
+2026,Italian Grand Prix,41,Green
+2026,Italian Grand Prix,42,Green
+2026,Italian Grand Prix,43,Green
+2026,Italian Grand Prix,44,Green
+2026,Italian Grand Prix,45,Green
+2026,Italian Grand Prix,46,Green
+2026,Italian Grand Prix,47,Green
+2026,Italian Grand Prix,48,Green
+2026,Italian Grand Prix,49,Green
+2026,Italian Grand Prix,50,Green
+2026,Italian Grand Prix,51,Green
+2026,Italian Grand Prix,52,Green
+2026,Italian Grand Prix,53,Green
+2026,Spanish Grand Prix (Madrid),1,Yellow Flag
+2026,Spanish Grand Prix (Madrid),2,Green
+2026,Spanish Grand Prix (Madrid),3,Green
+2026,Spanish Grand Prix (Madrid),4,Green
+2026,Spanish Grand Prix (Madrid),5,Yellow Flag
+2026,Spanish Grand Prix (Madrid),6,Yellow Flag
+2026,Spanish Grand Prix (Madrid),7,Green
+2026,Spanish Grand Prix (Madrid),8,Green
+2026,Spanish Grand Prix (Madrid),9,Green
+2026,Spanish Grand Prix (Madrid),10,Green
+2026,Spanish Grand Prix (Madrid),11,Green
+2026,Spanish Grand Prix (Madrid),12,Green
+2026,Spanish Grand Prix (Madrid),13,Green
+2026,Spanish Grand Prix (Madrid),14,VSC
+2026,Spanish Grand Prix (Madrid),15,VSC
+2026,Spanish Grand Prix (Madrid),16,Green
+2026,Spanish Grand Prix (Madrid),17,Green
+2026,Spanish Grand Prix (Madrid),18,Green
+2026,Spanish Grand Prix (Madrid),19,Green
+2026,Spanish Grand Prix (Madrid),20,Green
+2026,Spanish Grand Prix (Madrid),21,Green
+2026,Spanish Grand Prix (Madrid),22,Green
+2026,Spanish Grand Prix (Madrid),23,Green
+2026,Spanish Grand Prix (Madrid),24,Green
+2026,Spanish Grand Prix (Madrid),25,Green
+2026,Spanish Grand Prix (Madrid),26,Green
+2026,Spanish Grand Prix (Madrid),27,Green
+2026,Spanish Grand Prix (Madrid),28,Green
+2026,Spanish Grand Prix (Madrid),29,Green
+2026,Spanish Grand Prix (Madrid),30,Green
+2026,Spanish Grand Prix (Madrid),31,Green
+2026,Spanish Grand Prix (Madrid),32,Green
+2026,Spanish Grand Prix (Madrid),33,Green
+2026,Spanish Grand Prix (Madrid),34,Green
+2026,Spanish Grand Prix (Madrid),35,Green
+2026,Spanish Grand Prix (Madrid),36,Green
+2026,Spanish Grand Prix (Madrid),37,Green
+2026,Spanish Grand Prix (Madrid),38,Green
+2026,Spanish Grand Prix (Madrid),39,Green
+2026,Spanish Grand Prix (Madrid),40,Green
+2026,Spanish Grand Prix (Madrid),41,Green
+2026,Spanish Grand Prix (Madrid),42,Green
+2026,Spanish Grand Prix (Madrid),43,Green
+2026,Spanish Grand Prix (Madrid),44,Green
+2026,Spanish Grand Prix (Madrid),45,Green
+2026,Spanish Grand Prix (Madrid),46,Green
+2026,Spanish Grand Prix (Madrid),47,Green
+2026,Spanish Grand Prix (Madrid),48,Green
+2026,Spanish Grand Prix (Madrid),49,Green
+2026,Spanish Grand Prix (Madrid),50,Green
+2026,Spanish Grand Prix (Madrid),51,Green
+2026,Spanish Grand Prix (Madrid),52,Green
+2026,Spanish Grand Prix (Madrid),53,Green
+2026,Spanish Grand Prix (Madrid),54,Green
+2026,Spanish Grand Prix (Madrid),55,Green
+2026,Spanish Grand Prix (Madrid),56,Green
+2026,Spanish Grand Prix (Madrid),57,Green
+2026,Azerbaijan Grand Prix,1,Yellow Flag
+2026,Azerbaijan Grand Prix,2,Green
+2026,Azerbaijan Grand Prix,3,Green
+2026,Azerbaijan Grand Prix,4,Green
+2026,Azerbaijan Grand Prix,5,Green
+2026,Azerbaijan Grand Prix,6,Green
+2026,Azerbaijan Grand Prix,7,Green
+2026,Azerbaijan Grand Prix,8,Green
+2026,Azerbaijan Grand Prix,9,Yellow Flag
+2026,Azerbaijan Grand Prix,10,Green
+2026,Azerbaijan Grand Prix,11,Green
+2026,Azerbaijan Grand Prix,12,Green
+2026,Azerbaijan Grand Prix,13,Green
+2026,Azerbaijan Grand Prix,14,Green
+2026,Azerbaijan Grand Prix,15,Green
+2026,Azerbaijan Grand Prix,16,Green
+2026,Azerbaijan Grand Prix,17,Green
+2026,Azerbaijan Grand Prix,18,Green
+2026,Azerbaijan Grand Prix,19,Green
+2026,Azerbaijan Grand Prix,20,Green
+2026,Azerbaijan Grand Prix,21,Green
+2026,Azerbaijan Grand Prix,22,Green
+2026,Azerbaijan Grand Prix,23,Green
+2026,Azerbaijan Grand Prix,24,Green
+2026,Azerbaijan Grand Prix,25,Green
+2026,Azerbaijan Grand Prix,26,Green
+2026,Azerbaijan Grand Prix,27,Green
+2026,Azerbaijan Grand Prix,28,Green
+2026,Azerbaijan Grand Prix,29,Green
+2026,Azerbaijan Grand Prix,30,Yellow Flag
+2026,Azerbaijan Grand Prix,31,Safety Car
+2026,Azerbaijan Grand Prix,32,Safety Car
+2026,Azerbaijan Grand Prix,33,Safety Car
+2026,Azerbaijan Grand Prix,34,Safety Car
+2026,Azerbaijan Grand Prix,35,Safety Car
+2026,Azerbaijan Grand Prix,36,Safety Car
+2026,Azerbaijan Grand Prix,37,Safety Car
+2026,Azerbaijan Grand Prix,38,Safety Car
+2026,Azerbaijan Grand Prix,39,Green
+2026,Azerbaijan Grand Prix,40,Yellow Flag
+2026,Azerbaijan Grand Prix,41,Green
+2026,Azerbaijan Grand Prix,42,Green
+2026,Azerbaijan Grand Prix,43,Green
+2026,Azerbaijan Grand Prix,44,Green
+2026,Azerbaijan Grand Prix,45,Green
+2026,Azerbaijan Grand Prix,46,Green
+2026,Azerbaijan Grand Prix,47,Green
+2026,Azerbaijan Grand Prix,48,Green
+2026,Azerbaijan Grand Prix,49,Green
+2026,Azerbaijan Grand Prix,50,Yellow Flag
+2026,Azerbaijan Grand Prix,51,Yellow Flag
+2026,Malaysian Grand Prix,1,Safety Car
+2026,Malaysian Grand Prix,2,Safety Car
+2026,Malaysian Grand Prix,3,Safety Car
+2026,Malaysian Grand Prix,4,Safety Car
+2026,Malaysian Grand Prix,5,Safety Car
+2026,Malaysian Grand Prix,6,Safety Car
+2026,Malaysian Grand Prix,7,Safety Car
+2026,Malaysian Grand Prix,8,Safety Car
+2026,Malaysian Grand Prix,9,Safety Car
+2026,Malaysian Grand Prix,10,Safety Car
+2026,Malaysian Grand Prix,11,Safety Car
+2026,Malaysian Grand Prix,12,Safety Car
+2026,Malaysian Grand Prix,13,Yellow Flag
+2026,Malaysian Grand Prix,14,Green
+2026,Malaysian Grand Prix,15,Yellow Flag
+2026,Malaysian Grand Prix,16,Yellow Flag
+2026,Malaysian Grand Prix,17,Green
+2026,Malaysian Grand Prix,18,Green
+2026,Malaysian Grand Prix,19,Green
+2026,Malaysian Grand Prix,20,Green
+2026,Malaysian Grand Prix,21,Green
+2026,Malaysian Grand Prix,22,Green
+2026,Malaysian Grand Prix,23,Green
+2026,Malaysian Grand Prix,24,Green
+2026,Malaysian Grand Prix,25,Green
+2026,Malaysian Grand Prix,26,Green
+2026,Malaysian Grand Prix,27,Green
+2026,Malaysian Grand Prix,28,Green
+2026,Malaysian Grand Prix,29,Green
+2026,Malaysian Grand Prix,30,Green
+2026,Malaysian Grand Prix,31,Green
+2026,Malaysian Grand Prix,32,Green
+2026,Malaysian Grand Prix,33,Green
+2026,Malaysian Grand Prix,34,Green
+2026,Malaysian Grand Prix,35,Green
+2026,Malaysian Grand Prix,36,Green
+2026,Malaysian Grand Prix,37,Green
+2026,Malaysian Grand Prix,38,Green
+2026,Malaysian Grand Prix,39,Green
+2026,Malaysian Grand Prix,40,Green
+2026,Malaysian Grand Prix,41,Green
+2026,Malaysian Grand Prix,42,Green
+2026,Malaysian Grand Prix,43,VSC
+2026,Malaysian Grand Prix,44,VSC
+2026,Malaysian Grand Prix,45,Safety Car
+2026,Malaysian Grand Prix,46,Safety Car
+2026,Malaysian Grand Prix,47,Safety Car
+2026,Malaysian Grand Prix,48,Safety Car
+2026,Malaysian Grand Prix,49,Safety Car
+2026,Malaysian Grand Prix,50,Safety Car
+2026,Malaysian Grand Prix,51,Safety Car
+2026,Malaysian Grand Prix,52,Green
+2026,Malaysian Grand Prix,53,Green
+2026,Malaysian Grand Prix,54,Green
+2026,Malaysian Grand Prix,55,Green
+2026,Singapore Grand Prix,1,Green
+2026,Singapore Grand Prix,2,Green
+2026,Singapore Grand Prix,3,Green
+2026,Singapore Grand Prix,4,Green
+2026,Singapore Grand Prix,5,Green
+2026,Singapore Grand Prix,6,Green
+2026,Singapore Grand Prix,7,Green
+2026,Singapore Grand Prix,8,VSC
+2026,Singapore Grand Prix,9,VSC
+2026,Singapore Grand Prix,10,Green
+2026,Singapore Grand Prix,11,Green
+2026,Singapore Grand Prix,12,Green
+2026,Singapore Grand Prix,13,Green
+2026,Singapore Grand Prix,14,Green
+2026,Singapore Grand Prix,15,Green
+2026,Singapore Grand Prix,16,Green
+2026,Singapore Grand Prix,17,Green
+2026,Singapore Grand Prix,18,Green
+2026,Singapore Grand Prix,19,Green
+2026,Singapore Grand Prix,20,Green
+2026,Singapore Grand Prix,21,Green
+2026,Singapore Grand Prix,22,Green
+2026,Singapore Grand Prix,23,Green
+2026,Singapore Grand Prix,24,Green
+2026,Singapore Grand Prix,25,Green
+2026,Singapore Grand Prix,26,Green
+2026,Singapore Grand Prix,27,Green
+2026,Singapore Grand Prix,28,Green
+2026,Singapore Grand Prix,29,Green
+2026,Singapore Grand Prix,30,Green
+2026,Singapore Grand Prix,31,Yellow Flag
+2026,Singapore Grand Prix,32,Green
+2026,Singapore Grand Prix,33,Green
+2026,Singapore Grand Prix,34,Green
+2026,Singapore Grand Prix,35,Green
+2026,Singapore Grand Prix,36,Green
+2026,Singapore Grand Prix,37,Green
+2026,Singapore Grand Prix,38,Green
+2026,Singapore Grand Prix,39,VSC
+2026,Singapore Grand Prix,40,VSC
+2026,Singapore Grand Prix,41,Green
+2026,Singapore Grand Prix,42,Green
+2026,Singapore Grand Prix,43,Green
+2026,Singapore Grand Prix,44,Green
+2026,Singapore Grand Prix,45,Green
+2026,Singapore Grand Prix,46,Green
+2026,Singapore Grand Prix,47,Green
+2026,Singapore Grand Prix,48,Green
+2026,Singapore Grand Prix,49,Green
+2026,Singapore Grand Prix,50,Green
+2026,Singapore Grand Prix,51,Green
+2026,Singapore Grand Prix,52,Green
+2026,Singapore Grand Prix,53,Green
+2026,Singapore Grand Prix,54,Green
+2026,Singapore Grand Prix,55,Green
+2026,Singapore Grand Prix,56,Green
+2026,Singapore Grand Prix,57,Green
+2026,Singapore Grand Prix,58,Green
+2026,Singapore Grand Prix,59,Green
+2026,Singapore Grand Prix,60,Green
+2026,Singapore Grand Prix,61,Green
+2026,Singapore Grand Prix,62,Green
+2026,United States Grand Prix,1,Yellow Flag
+2026,United States Grand Prix,2,VSC
+2026,United States Grand Prix,3,Yellow Flag
+2026,United States Grand Prix,4,Yellow Flag
+2026,United States Grand Prix,5,Green
+2026,United States Grand Prix,6,Green
+2026,United States Grand Prix,7,Green
+2026,United States Grand Prix,8,Green
+2026,United States Grand Prix,9,Green
+2026,United States Grand Prix,10,Green
+2026,United States Grand Prix,11,Green
+2026,United States Grand Prix,12,Green
+2026,United States Grand Prix,13,Green
+2026,United States Grand Prix,14,Green
+2026,United States Grand Prix,15,Green
+2026,United States Grand Prix,16,Green
+2026,United States Grand Prix,17,Green
+2026,United States Grand Prix,18,Green
+2026,United States Grand Prix,19,Green
+2026,United States Grand Prix,20,Green
+2026,United States Grand Prix,21,Green
+2026,United States Grand Prix,22,Green
+2026,United States Grand Prix,23,Green
+2026,United States Grand Prix,24,Green
+2026,United States Grand Prix,25,Yellow Flag
+2026,United States Grand Prix,26,Green
+2026,United States Grand Prix,27,Green
+2026,United States Grand Prix,28,Green
+2026,United States Grand Prix,29,Green
+2026,United States Grand Prix,30,Green
+2026,United States Grand Prix,31,Green
+2026,United States Grand Prix,32,Green
+2026,United States Grand Prix,33,Green
+2026,United States Grand Prix,34,Green
+2026,United States Grand Prix,35,Green
+2026,United States Grand Prix,36,Green
+2026,United States Grand Prix,37,Green
+2026,United States Grand Prix,38,Green
+2026,United States Grand Prix,39,Green
+2026,United States Grand Prix,40,Green
+2026,United States Grand Prix,41,Green
+2026,United States Grand Prix,42,Green
+2026,United States Grand Prix,43,Green
+2026,United States Grand Prix,44,Green
+2026,United States Grand Prix,45,Green
+2026,United States Grand Prix,46,Green
+2026,United States Grand Prix,47,Green
+2026,United States Grand Prix,48,Green
+2026,United States Grand Prix,49,Green
+2026,United States Grand Prix,50,Green
+2026,United States Grand Prix,51,VSC
+2026,United States Grand Prix,52,VSC
+2026,United States Grand Prix,53,VSC
+2026,United States Grand Prix,54,Green
+2026,United States Grand Prix,55,Green
+2026,United States Grand Prix,56,Green
+2026,Mexico City Grand Prix,1,Yellow Flag
+2026,Mexico City Grand Prix,2,Green
+2026,Mexico City Grand Prix,3,Green
+2026,Mexico City Grand Prix,4,Green
+2026,Mexico City Grand Prix,5,Green
+2026,Mexico City Grand Prix,6,Green
+2026,Mexico City Grand Prix,7,VSC
+2026,Mexico City Grand Prix,8,VSC
+2026,Mexico City Grand Prix,9,Green
+2026,Mexico City Grand Prix,10,Green
+2026,Mexico City Grand Prix,11,Green
+2026,Mexico City Grand Prix,12,Green
+2026,Mexico City Grand Prix,13,Green
+2026,Mexico City Grand Prix,14,Green
+2026,Mexico City Grand Prix,15,Green
+2026,Mexico City Grand Prix,16,Green
+2026,Mexico City Grand Prix,17,Green
+2026,Mexico City Grand Prix,18,Green
+2026,Mexico City Grand Prix,19,Green
+2026,Mexico City Grand Prix,20,Green
+2026,Mexico City Grand Prix,21,Green
+2026,Mexico City Grand Prix,22,Green
+2026,Mexico City Grand Prix,23,Green
+2026,Mexico City Grand Prix,24,Green
+2026,Mexico City Grand Prix,25,Green
+2026,Mexico City Grand Prix,26,Green
+2026,Mexico City Grand Prix,27,Green
+2026,Mexico City Grand Prix,28,Green
+2026,Mexico City Grand Prix,29,Green
+2026,Mexico City Grand Prix,30,Green
+2026,Mexico City Grand Prix,31,Green
+2026,Mexico City Grand Prix,32,Green
+2026,Mexico City Grand Prix,33,Green
+2026,Mexico City Grand Prix,34,Green
+2026,Mexico City Grand Prix,35,Green
+2026,Mexico City Grand Prix,36,Green
+2026,Mexico City Grand Prix,37,Green
+2026,Mexico City Grand Prix,38,Green
+2026,Mexico City Grand Prix,39,Green
+2026,Mexico City Grand Prix,40,Green
+2026,Mexico City Grand Prix,41,Green
+2026,Mexico City Grand Prix,42,Green
+2026,Mexico City Grand Prix,43,Green
+2026,Mexico City Grand Prix,44,Safety Car
+2026,Mexico City Grand Prix,45,Red Flag
+2026,Mexico City Grand Prix,46,Red Flag
+2026,Mexico City Grand Prix,47,Safety Car
+2026,Mexico City Grand Prix,48,Safety Car
+2026,Mexico City Grand Prix,49,Safety Car
+2026,Mexico City Grand Prix,50,Safety Car
+2026,Mexico City Grand Prix,51,Safety Car
+2026,Mexico City Grand Prix,52,Safety Car
+2026,Mexico City Grand Prix,53,Safety Car
+2026,Mexico City Grand Prix,54,Safety Car
+2026,Mexico City Grand Prix,55,Safety Car
+2026,Mexico City Grand Prix,56,Safety Car
+2026,Mexico City Grand Prix,57,Safety Car
+2026,Mexico City Grand Prix,58,Safety Car
+2026,Mexico City Grand Prix,59,Safety Car
+2026,Mexico City Grand Prix,60,Safety Car
+2026,Mexico City Grand Prix,61,Safety Car
+2026,Mexico City Grand Prix,62,Safety Car
+2026,Mexico City Grand Prix,63,Green
+2026,Mexico City Grand Prix,64,Green
+2026,Mexico City Grand Prix,65,Green
+2026,Mexico City Grand Prix,66,Green
+2026,Mexico City Grand Prix,67,Green
+2026,Mexico City Grand Prix,68,Yellow Flag
+2026,Mexico City Grand Prix,69,Green
+2026,Mexico City Grand Prix,70,Green
+2026,Mexico City Grand Prix,71,Green
+2026,São Paulo Grand Prix,1,Yellow Flag
+2026,São Paulo Grand Prix,2,Green
+2026,São Paulo Grand Prix,3,Green
+2026,São Paulo Grand Prix,4,Green
+2026,São Paulo Grand Prix,5,Green
+2026,São Paulo Grand Prix,6,Green
+2026,São Paulo Grand Prix,7,Green
+2026,São Paulo Grand Prix,8,Green
+2026,São Paulo Grand Prix,9,Green
+2026,São Paulo Grand Prix,10,Green
+2026,São Paulo Grand Prix,11,Green
+2026,São Paulo Grand Prix,12,Green
+2026,São Paulo Grand Prix,13,Green
+2026,São Paulo Grand Prix,14,Green
+2026,São Paulo Grand Prix,15,Green
+2026,São Paulo Grand Prix,16,Green
+2026,São Paulo Grand Prix,17,Yellow Flag
+2026,São Paulo Grand Prix,18,Yellow Flag
+2026,São Paulo Grand Prix,19,Green
+2026,São Paulo Grand Prix,20,Yellow Flag
+2026,São Paulo Grand Prix,21,Green
+2026,São Paulo Grand Prix,22,Green
+2026,São Paulo Grand Prix,23,Green
+2026,São Paulo Grand Prix,24,Green
+2026,São Paulo Grand Prix,25,Green
+2026,São Paulo Grand Prix,26,Green
+2026,São Paulo Grand Prix,27,Green
+2026,São Paulo Grand Prix,28,Green
+2026,São Paulo Grand Prix,29,Green
+2026,São Paulo Grand Prix,30,Green
+2026,São Paulo Grand Prix,31,Green
+2026,São Paulo Grand Prix,32,Green
+2026,São Paulo Grand Prix,33,Green
+2026,São Paulo Grand Prix,34,Green
+2026,São Paulo Grand Prix,35,Green
+2026,São Paulo Grand Prix,36,Green
+2026,São Paulo Grand Prix,37,Green
+2026,São Paulo Grand Prix,38,Green
+2026,São Paulo Grand Prix,39,Green
+2026,São Paulo Grand Prix,40,Green
+2026,São Paulo Grand Prix,41,Green
+2026,São Paulo Grand Prix,42,Green
+2026,São Paulo Grand Prix,43,Green
+2026,São Paulo Grand Prix,44,Green
+2026,São Paulo Grand Prix,45,Green
+2026,São Paulo Grand Prix,46,Green
+2026,São Paulo Grand Prix,47,Green
+2026,São Paulo Grand Prix,48,Green
+2026,São Paulo Grand Prix,49,Green
+2026,São Paulo Grand Prix,50,Green
+2026,São Paulo Grand Prix,51,Green
+2026,São Paulo Grand Prix,52,Green
+2026,São Paulo Grand Prix,53,Green
+2026,São Paulo Grand Prix,54,Green
+2026,São Paulo Grand Prix,55,Green
+2026,São Paulo Grand Prix,56,Green
+2026,São Paulo Grand Prix,57,Green
+2026,São Paulo Grand Prix,58,Green
+2026,São Paulo Grand Prix,59,Green
+2026,São Paulo Grand Prix,60,Green
+2026,São Paulo Grand Prix,61,Yellow Flag
+2026,São Paulo Grand Prix,62,Green
+2026,São Paulo Grand Prix,63,Yellow Flag
+2026,São Paulo Grand Prix,64,Yellow Flag
+2026,São Paulo Grand Prix,65,Yellow Flag
+2026,São Paulo Grand Prix,66,Yellow Flag
+2026,São Paulo Grand Prix,67,Yellow Flag
+2026,São Paulo Grand Prix,68,Yellow Flag
+2026,São Paulo Grand Prix,69,Yellow Flag
+2026,São Paulo Grand Prix,70,Yellow Flag
+2026,São Paulo Grand Prix,71,Yellow Flag

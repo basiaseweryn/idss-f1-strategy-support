@@ -16,3 +16,8 @@ notebooks/f1_cache/
 
 documentation/report_compilation_result/
 **/f1_cache/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+rl/__pycache__/

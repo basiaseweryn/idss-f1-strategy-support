@@ -1,0 +1,5 @@
+=== REPORTE DE SIMULACIÓN DQN (RF) - 2026-11-28 14:42:30 ===
+Salida -> Posición: P8 | Compuesto inicial: SOFT
+  [Vuelta 5] PIT STOP -> Monta MEDIUM (Incidente: NONE, Posición antes de parar: P8)
+  [Vuelta 37] PIT STOP -> Monta MEDIUM (Incidente: NONE, Posición antes de parar: P8)
+Meta -> Posición final: P9 | Total paradas: 2 | Recompensa total: 75.50
