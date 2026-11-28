@@ -1,0 +1,194 @@
+{
+ "mode1": {
+  "cas": 606,
+  "cas_avec_arret_reel_et_agent": 354,
+  "erreur_moyenne_tours_sur_prochain_arret": 8.73728813559322,
+  "mediane_erreur_tours": 7.0,
+  "accord_sur_arret_dans_les_3_prochains_tours": 0.8514851485148515
+ },
+ "exemples": [
+  {
+   "course": "2024 Saudi Arabian Grand Prix",
+   "pilote": "OCO",
+   "tour_courant": 9,
+   "prochains_arrets_recommandes": [
+    "aucun"
+   ],
+   "arrets_reels": [
+    "tour 7 -> HARD"
+   ],
+   "position_finale_simulee": 11,
+   "position_finale_reelle": 13
+  },
+  {
+   "course": "2021 Spanish Grand Prix",
+   "pilote": "LEC",
+   "tour_courant": 14,
+   "prochains_arrets_recommandes": [
+    "tour 30 -> HARD"
+   ],
+   "arrets_reels": [
+    "tour 28 -> MEDIUM",
+    "tour 58 -> SOFT"
+   ],
+   "position_finale_simulee": 5,
+   "position_finale_reelle": 4
+  },
+  {
+   "course": "2026 Singapore Grand Prix",
+   "pilote": "ALO",
+   "tour_courant": 23,
+   "prochains_arrets_recommandes": [
+    "tour 54 -> HARD"
+   ],
+   "arrets_reels": [
+    "tour 1 -> MEDIUM",
+    "tour 35 -> MEDIUM"
+   ],
+   "position_finale_simulee": 16,
+   "position_finale_reelle": 16
+  }
+ ],
+ "replanification": {
+  "cas": 12,
+  "feuille_de_route_modifiee_apres_SC": 4,
+  "details": [
+   {
+    "course": "2022 Saudi Arabian Grand Prix",
+    "pilote": "STR",
+    "tour": 17,
+    "sans_evenement": {
+     "tour": 17,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": -1.47,
+      "SOFT": -5.14,
+      "MEDIUM": -4.0,
+      "HARD": -3.68
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 12
+    },
+    "avec_SC_au_tour_18": {
+     "tour": 17,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": -1.47,
+      "SOFT": -5.14,
+      "MEDIUM": -4.0,
+      "HARD": -3.68
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 12
+    }
+   },
+   {
+    "course": "2025 Saudi Arabian Grand Prix",
+    "pilote": "ALB",
+    "tour": 24,
+    "sans_evenement": {
+     "tour": 24,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": 1.91,
+      "SOFT": -4.26,
+      "MEDIUM": -3.1,
+      "HARD": -4.32
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 8
+    },
+    "avec_SC_au_tour_25": {
+     "tour": 24,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": 1.91,
+      "SOFT": -4.26,
+      "MEDIUM": -3.1,
+      "HARD": -4.32
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 11
+    }
+   },
+   {
+    "course": "2025 Singapore Grand Prix",
+    "pilote": "HAD",
+    "tour": 16,
+    "sans_evenement": {
+     "tour": 16,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": 9,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": -5.53,
+      "SOFT": -9.99,
+      "MEDIUM": -8.1,
+      "HARD": -7.89
+     },
+     "feuille_de_route": [
+      "tour 25 -> HARD"
+     ],
+     "position_finale_projetee": 10
+    },
+    "avec_SC_au_tour_17": {
+     "tour": 16,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": 10,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": -5.53,
+      "SOFT": -9.99,
+      "MEDIUM": -8.1,
+      "HARD": -7.89
+     },
+     "feuille_de_route": [
+      "tour 26 -> HARD"
+     ],
+     "position_finale_projetee": 10
+    }
+   },
+   {
+    "course": "2022 Singapore Grand Prix",
+    "pilote": "PER",
+    "tour": 18,
+    "sans_evenement": {
+     "tour": 18,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": 10.39,
+      "SOFT": 3.77,
+      "MEDIUM": 5.29,
+      "HARD": 5.27
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 4
+    },
+    "avec_SC_au_tour_19": {
+     "tour": 18,
+     "decision": "rester en piste",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "rester": 10.39,
+      "SOFT": 3.77,
+      "MEDIUM": 5.29,
+      "HARD": 5.27
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 4
+    }
+   }
+  ]
+ }
+}

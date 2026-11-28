@@ -23,7 +23,8 @@
 \Large Formula 1 pit stop strategy decision support system}
 
 \author{
-    Barbara Seweryn, Florian Franz Hackenberg, Pepijn Tennebroek, Victor Chen\\
+    Barbara Seweryn, Florian Franz Hackenberg, Pepijn Tennebroek,\\
+    Victor Chen, Benjamin Krief\\
 }
 
 \date{October 2026}
@@ -141,6 +142,35 @@ We will aggregate the data by lap, car and race which form a "race state" case a
 
 \section{Functional architecture of the IDSS prototype}
 
+\subsection{DQN approach with learned simulators}
+
+The reinforcement-learning component is organised in four layers (Figure~\ref{fig:dqn_architecture_text} lists them):
+\begin{enumerate}
+    \item \textbf{Data layer.} The cleaned race-state dataset of the RL team is turned into replayable races
+          (all cars' cumulative race times, pit stops, track status, weather) and into a table of ``normal'' laps used
+          to learn the pace of a driver.
+    \item \textbf{Learned simulator.} A regression model predicts the driver's lap time relative to the field median
+          from tyre, weather, team and circuit features. Two interchangeable models are trained and compared: a
+          \textbf{neural network} and a \textbf{random forest}.
+    \item \textbf{Environment and agent.} A Gymnasium environment simulates one driver, the other cars replaying their
+          real race. A Deep Q-Network (DQN) learns in it, once per simulator.
+    \item \textbf{Advisor and dashboard.} The trained agent answers the two decision modes of the specification
+          (``pit now or in $N$ laps'', and the remaining stops with re-planning) from the live race state typed in the
+          ``DQN approach'' page of the Streamlit application, which uses the same inputs as the CBR page.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\scriptsize
+\begin{tabular}{@{}c@{\,}c@{\,}c@{\,}c@{\,}c@{\,}c@{\,}c@{}}
+Race-state CSV & $\rightarrow$ & Replayable races & $\rightarrow$ & Pace model (NN \textbar\ RF) & $\rightarrow$ & Environment \\
+ & & & & & & $\downarrow$ \\
+Streamlit page & $\leftarrow$ & Advisor (now / in $N$ laps, roadmap) & $\leftarrow$ & Trained DQN (one per simulator) & $\leftarrow$ & Training \\
+\end{tabular}
+\caption{Data flow of the DQN approach.}
+\label{fig:dqn_architecture_text}
+\end{figure}
+
 
 \section{Data pre-processing summary}
 The objective of the data pre-processing was to gather detailed race data from seasons 2021-2026 and aggregate it to race states: rows containing information about each lap, each car, during each race.
@@ -162,6 +192,40 @@ The final dataset was saved into a CSV file to be used for further analysis and 
 %@Pepijn add your data preprocessing summary here
 
 %RL team - if you do any data preprocessing, add your summary here as well
+
+\subsection{Preparation of the data for the simulator}
+
+The simulator starts from the cleaned dataset built by the RL team (\texttt{rl/data/f1\_\allowbreak race\_\allowbreak states\_\allowbreak rl\_\allowbreak 2021\_\allowbreak 2026.csv}:
+147\,792 rows $\times$ 89 columns, one row per driver and lap). The source file is read-only; our preparation script
+(\texttt{dqn\_sim/simdata.py}) adds the following steps and checks.
+
+\begin{itemize}
+    \item \textbf{Consistency checks.} The script stops if a used column contains a missing value, if a track status
+          falls outside the five canonical values (Green, Yellow flag, VSC, Safety car, Red flag), or if the
+          mandatory-compound flag $D$ is inconsistent with its components (flag $=1$ if and only if at least two different
+          dry compounds were used or a wet/intermediate tyre was used).
+    \item \textbf{Replayable races.} For each race, the cumulative time of every car is rebuilt from its lap times.
+          A car whose series has a gap, or that retired, is treated as absent after that lap. For 23 races the last lap
+          is missing for most cars; for the cars still on the lead lap when the winner finishes it is imputed
+          (previous cumulative time plus the field-median lap time), otherwise the controlled driver would
+          systematically finish ahead of them. Race-wide track status (most severe status in case of a tie), rain
+          (majority of the cars) and temperatures are taken per lap.
+    \item \textbf{Circuit constants without leakage.} Pit-lane time loss under green, VSC and safety car, overtaking
+          difficulty and typical lap time are recomputed from the \emph{training} races only; a circuit that never
+          appears in training receives the median of the training circuits.
+    \item \textbf{Episodes.} One episode is one driver of one race, resumed at the start of lap~2 with his real state;
+          drivers who retired are excluded because the agent cannot cause a retirement.
+    \item \textbf{Pace table.} For the pace models we keep ``normal'' laps only: not lap~1, not an in-lap or out-lap, not
+          a lapped car, only green/yellow laps, no free tyre change under red flag, and a pace delta between $-6$ and
+          $+12$\,s. The target is the lap time minus the median lap time of the cars running normally on that lap.
+\end{itemize}
+
+We keep the within-season race split defined by the RL team (in each season the last five races of the file go to validation
+and test; the file is ordered alphabetically by Grand Prix name, not by calendar). As a consequence 7 of the 8 circuits of the
+validation and test sets never appear in training, so the evaluation also measures generalisation to unseen circuits, and one
+circuit (Spanish Grand Prix) appears in both validation and test. After filtering, the data contain 132 races
+(102 training, 12 validation, 18 test), i.e. 1\,726, 202 and 315 driver-races, and 127\,171 normal laps
+(97\,416, 11\,254 and 18\,501).
 
 
 \section{Flowchart of the data-driven IDSS model/s gathering}
@@ -239,11 +303,260 @@ The strategic objective combines race position improvement, gap management, and 
    
 \end{itemize}
 
+
+\subsection{DQN with learned simulators: neural network versus random forest}
+
+\subsubsection{Simulator}
+
+Only the controlled driver is simulated; the other cars replay their real race (cumulative times and pit stops), as do
+the track status and weather. For lap $t$ the driver's lap time is
+\[
+    \text{lap time}_t \;=\; m_t \;+\; \hat{\delta}_t \;+\; \mathbf{1}[\text{pit}]\; L(\text{status}_t),
+\]
+where $m_t$ is the median lap time of the field on that lap, $\hat{\delta}_t$ the pace delta predicted by the learned
+model, and $L$ the pit-stop time loss.
+
+\paragraph{Pace model.} The input vector has 13 values: tyre hardness (Pirelli C number), tyre role (soft, medium, hard,
+intermediate, wet), tyre age, rain, track and air temperature, race progress and lap number, the team's rolling
+pace delta, the typical lap time of the circuit (logarithm) and its pit-loss under green. Under VSC, safety car and red
+flag the predicted delta is set to zero. Two regressors are trained on the same table with the same split:
+\begin{itemize}
+    \item a \textbf{neural network}: fully connected, layers $128 \to 128 \to 64 \to 1$, SiLU activations, Huber loss,
+          AdamW (learning rate $2\cdot10^{-3}$), cosine schedule, early stopping on the validation races (patience 12);
+          inference is a plain NumPy product so that one prediction takes about 0.016\,ms;
+    \item a \textbf{random forest}: 60 trees, maximum depth 14, at least 30 samples per leaf; about 1.7\,ms per single
+          prediction (about 100 times slower, which dominates the training time of the DQN).
+\end{itemize}
+
+\paragraph{Pit stop, traffic and classification.} A stop costs the circuit's pit-lane time loss for the current status
+(green, VSC or safety car) plus the team's pit-stop delta (positive means a slower crew), with a minimum of 8\,s; it is
+free under a red flag, and the whole loss is charged on the in-lap. A car can pass the car ahead only if its pace
+advantage exceeds $\theta = 0.15 + 0.85\cdot\text{difficulty}$ seconds per lap, otherwise it stays 0.3\,s behind;
+overtaking is impossible under VSC and safety car, except for cars entering the pits, and not blocked under a red flag.
+Beyond the 99th percentile of the tyre age seen in training for a compound (38 to 50 laps; the age given to the pace model is capped there too), an assumed penalty of 0.25\,s per additional lap is added
+(the data do not contain such laps). The final classification orders cars by laps completed, then by time, so that
+lapped and retired cars are ranked correctly.
+
+\paragraph{Two-compound rule.} The rule only applies in a dry race: it is required as long as no intermediate or wet tyre
+has been used, and satisfied once two different dry compounds have been used (or a wet tyre was used). It is enforced as
+a hard constraint: on the last lap where a stop is still possible, any action that cannot satisfy a required rule is
+converted into a stop to a dry compound not yet used. A residual penalty of $-30$ and last place remains in the reward
+for a violation. There is no constant penalty per stop: the cost of a stop is the simulated time loss, which itself
+depends on the track status.
+
+\subsubsection{Markov decision process and reward}
+
+\paragraph{State (44 values).} Race progress, laps remaining and race length; position, starting position and places
+gained; current compound (one-hot), hardness, tyre age, number of stops and dry compounds used; rule-$D$ flags
+(required, satisfied, urgent); gaps to the cars ahead and behind with their one-lap change; pace of the previous
+lap and its drift within the stint; track status (one-hot), air and track temperature, rain and humidity; pit-loss
+under the current status, team pit-stop delta and overtaking difficulty; whether the cars immediately ahead and behind
+have just pitted (undercut alert); and four ``what if I pit now'' values (estimated rejoin position, gap ahead after
+the stop, number of cars within $\pm2.5$\,s of the pit exit, places lost). This covers every input of
+Table~\ref{tab:rl_inputs} except wind, which the feature selection of the RL team had rejected, and the absolute lap
+time, replaced by the pace delta to the field.
+
+\paragraph{Actions.} Four discrete actions: stay out, or pit for soft, medium or hard tyres (intermediates if it rains).
+Invalid actions (pit on the last lap or right after a stop) are executed as ``stay out''.
+
+\paragraph{Reward.}
+\[
+    r_t = 0.35\,(p_{t-1}-p_t) \;+\; 0.025\tanh\!\Big(\tfrac{\min(g^{\text{beh}}_t,15)-\min(g^{\text{ah}}_t,15)}{6}\Big)
+          \;+\; 0.08\,\big(m_t - \text{lap time}_t\big) \;+\; r_{\text{term}},
+\]
+with $p_t$ the position and $g^{\text{ah}}, g^{\text{beh}}$ the gaps ahead and behind in seconds. The first term is a
+position-gain shaping, the second the gap-management term (a driver without a car ahead has nothing to chase), the third a
+smooth stand-in for race time, clipped at $\pm40$\,s. At the flag, $r_{\text{term}} = 1.5\,(p_{\text{start}}-p_T) +
+0.25\,\text{Points}(p_T)$, and a rule-$D$ violation in a dry race gives $-30$ and last place. The retirement status of the
+specification is not part of the reward because retired drivers are excluded from the episodes.
+
+\subsubsection{Training}
+
+We use the DQN of stable-baselines3 (two hidden layers of 128 units, discount 0.995, learning rate $2.5\cdot10^{-4}$,
+batch 256, replay buffer 300\,000, target network updated every 2\,000 steps). Exploration is $\epsilon$-greedy,
+decreasing to 0.05 over the first 40\,\% of the steps, with random actions drawn mostly as ``stay out'' (94\,\%) because
+a uniform draw would pit almost every lap. The same environment and DQN hyper-parameters are used for both simulators; only
+the pace model changes, but the budget differs (see below). The network version is trained for 1.2 million steps (about 19 minutes per run, four runs in
+parallel), the forest version for 600\,000 steps (about 39 minutes per run, two runs in parallel). Every 40\,000 steps the
+agent is evaluated greedily on \emph{all} validation driver-races and the best checkpoint is kept.
+
+\subsubsection{Outputs}
+
+From any state the trained agent gives (i) the immediate decision (pit now, with which compound, or stay out), (ii) $N$, the
+number of laps before the next recommended stop (obtained by rolling the policy forward in the simulator; $N=0$ means
+now), and (iii) the roadmap of the remaining stops. Re-planning after an event is obtained by injecting the event (for
+instance a safety car on the next lap) into the state and rolling the policy forward again. In the Streamlit page the driver
+is inserted, at the position and gaps typed by the user, into a real race of the same circuit that the other cars replay;
+besides the inputs of the CBR page the page asks for the starting position, the number of stops already made and the
+other tyres already used (needed for the two-compound rule).
+
+
 \section{Description of the testing use cases}
+
+\subsection{Evaluation protocol of the DQN approach}
+
+\begin{itemize}
+    \item \textbf{Splits.} Training races train the pace models and the agents; the validation races select the best
+          checkpoint and the best run of each family; the 18 test races are used \emph{once}, at the end, with the single
+          selected run of each simulator.
+    \item \textbf{Reference policies} replayed in the same simulator: the real strategy of the driver (all its real stops and
+          compounds), a fixed one-stop strategy at 44\,\% of the race, and the same one-stop strategy that pits
+          earlier under the first safety car or VSC if the tyres have at least 12 laps.
+    \item \textbf{Metrics.} Mean final position, places gained against the grid, points, number of stops, share of stops made
+          under SC/VSC, rule-$D$ violations, and the paired difference in final position against the real strategy and against
+          the one-stop strategy, with a 95\,\% bootstrap interval obtained by resampling \emph{races} (drivers of the same race
+          share circuit, safety cars and simulator errors).
+    \item \textbf{Cross-evaluation.} Every agent is evaluated in both simulators, to detect an agent that only exploits the
+          errors of the simulator it was trained in.
+    \item \textbf{Simulator fidelity.} Replaying a driver's real strategy in the simulator should give his real finishing
+          position; we report the bias, the mean absolute error and the correlation.
+    \item \textbf{Oracle bound.} For each validation driver-race, all one-stop strategies (every lap, every compound) and a grid of
+          two-stop strategies are simulated; the best one tells how much a fixed strategy can gain in the simulator at most.
+    \item \textbf{Sensitivity.} The effect of the tyre age is multiplied by three in a variant of the simulator, to check that the
+          learning procedure can exploit a stronger signal; this variant is a sensitivity test, not a data-driven result.
+    \item \textbf{Independent reviews.} Four independent reviews (by separate reviewer agents, not by the author) examined the
+          environment and reward, the data pipeline and pace models, the conformity with this specification, and the
+          evaluation itself. They found and led to the correction of, among others: the missing
+          last lap in 23 races (which biased the simulated driver ahead of the cars still on the lead lap), a blocking rule that
+          wrongly prevented passing a car entering the pits under safety car, an inconsistent starting position, the
+          rule-$D$ penalty being unreachable, and the uniform random actions in the SB3 warm-up.
+\end{itemize}
+
 \section{Evaluation of the global IDSS and conclusions}
+
+\subsection{Results of the DQN approach}
+
+\paragraph{Pace models.} Table~\ref{tab:pace_mae} gives the error of the pace delta on laps not seen in training. Both
+learned models are clearly better than predicting the field median, but they are \emph{not clearly better} than a linear regression on two variables
+(team pace and tyre age): the network is 0.015\,s better on validation, the linear model 0.007\,s better on test; most of the gain comes from the team pace. The learned wear is small, about 0.012 to 0.019\,s per lap
+of tyre age on average (Figure~\ref{fig:degradation}), and the compounds are ordered as expected (soft faster than medium faster than hard on new tyres). The curve of the random forest is not monotonic: it decreases during the first laps and then jumps by about 0.5\,s for the soft tyre, so it behaves like a step rather than a smooth wear, and the curves are drawn beyond the tyre ages seen in training.
+
+\begin{table}[H]
+\centering
+\caption{Mean absolute error of the pace delta (seconds per lap) on validation and test laps (the test circuits differ from the training circuits).}
+\label{tab:pace_mae}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Predictor} & \textbf{Validation} & \textbf{Test} \\
+\midrule
+Field median (delta $=0$) & 0.901 & 0.816 \\
+Mean per compound & 0.904 & 0.818 \\
+Linear, team pace only & 0.691 & 0.648 \\
+Linear, team pace + tyre age & 0.670 & 0.624 \\
+Neural network & 0.655 & 0.631 \\
+Random forest & 0.678 & 0.627 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{plots/dqn/learned_tyre_degradation.png}
+    \caption{Pace delta learned by the two simulators as a function of tyre age (typical dry conditions, race of 57 laps).}
+    \label{fig:degradation}
+\end{figure}
+
+\paragraph{Fidelity of the simulator.} On the validation races, replaying the real strategies gives a mean position of
+9.12 against 9.09 in reality (mean absolute error 1.76 places, correlation 0.87). On the test races the fidelity is lower
+(bias $-0.84$ place: the replayed real strategies finish 0.84 place better in the simulator than in reality; mean absolute error 2.92,
+correlation 0.72; values of the network simulator, the forest simulator gives $-0.28$, 2.99 and 0.71). The real teams make 2.17 stops on average
+against about 1.1 for the agents, which suggests that the simulator under-estimates the cost of long stints.
+
+\paragraph{Learning curves.} Figure~\ref{fig:val_curves} shows the validation position during training. The curves are noisy
+(between two evaluations the validation position typically moves by 0.1 to 0.2 place and up to about 0.5--0.9), which is why four network runs and two forest runs were trained. The validation figures are slightly optimistic: besides the choice of the best checkpoint, the reward, the state and the hyper-parameters were tuned on the validation races over about fifteen runs.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{plots/dqn/val_training_curves.png}
+    \caption{Mean final position on the validation races during training (each curve is one run; lower is better).}
+    \label{fig:val_curves}
+\end{figure}
+
+\paragraph{Validation and test results.} Table~\ref{tab:dqn_results} summarises the comparison; Figure~\ref{fig:test_delta} shows the test gains.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Mean final position (lower is better); the columns give the simulator (NN or RF) in which each policy is evaluated. Validation: 202 driver-races, 12 races; test: 315 driver-races, 18 races. Values in brackets: 95\,\% interval by race of the difference with the real strategy replayed.}
+\label{tab:dqn_results}
+\begin{tabular}{@{}l cc cc@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Validation}} & \multicolumn{2}{c}{\textbf{Test}} \\
+\textbf{Policy} & NN sim. & RF sim. & NN sim. & RF sim. \\
+\midrule
+Real strategy, replayed & 9.12 & 9.38 & 8.54 & 9.10 \\
+One stop at 44\,\% & 8.85 & 9.23 & 7.31 & 7.86 \\
+One stop, reacts to SC/VSC & 8.66 & 9.01 & 7.37 & 7.88 \\
+DQN, NN simulator (best of 4 runs) & 8.70 & 9.12 & 7.15 [$-1.85$, $-0.93$] & 7.77 [$-1.77$, $-0.89$] \\
+DQN, RF simulator (best of 2 runs) & 8.85 & 9.21 & 7.27 [$-1.76$, $-0.76$] & 7.87 [$-1.63$, $-0.82$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{plots/dqn/test_delta_position.png}
+    \caption{Test races: change in final position against the real strategy replayed in the same simulator (95\,\% interval by race).}
+    \label{fig:test_delta}
+\end{figure}
+
+\paragraph{Reading of the results.}
+\begin{itemize}
+    \item \textbf{Neural network and random forest give similar results, at unequal budget.} On the test set the two agents differ by 0.12 place
+          (7.15 against 7.27), within the noise between seeds (the four network runs span 8.70 to 8.96 on validation); the agent trained
+          with the network is also as good as the forest agent in the forest simulator (7.77 against 7.87), so its gain is not specific to
+          its own simulator (both simulators share the same data and therefore the same biases). The forest agent received half the steps (0.6 million against 1.2 million) and two seeds instead of four, and its best checkpoint is its last one, so it may not have converged: the comparison holds at equal computing time, not at equal number of steps. The practical difference is speed: the pace prediction is about 100 times faster with the
+          network, and a training step is about four times faster (19 minutes for 1.2 million steps against 39 minutes for 600\,000 steps).
+    \item \textbf{The agents do not significantly beat a fixed one-stop strategy.} Against it the difference is $-0.16$ place
+          (interval $-0.42$ to $+0.06$) for the network agent and $-0.04$ for the forest agent on the test set. The agents mainly
+          find that, in the simulator learned from the data, one well-timed stop is hard to beat: the learned tyre wear
+          is low and a second stop costs about 20\,s or more (with hindsight, the best strategy with at most two stops is no better than the best one-stop strategy). The oracle bound shows that timing matters: on validation, the best one-stop
+          strategy chosen with hindsight reaches 8.20 against 9.12 for the real strategies and 8.70 for the agent, while the average over all one-stop
+          strategies is 10.0, so there remains margin between the agents and a perfect timing.
+    \item \textbf{Effect of the ``what if I pit now'' values.} Adding them to the state moved the validation position of the network agents
+          from about 8.9--9.4 (eight earlier runs with various rewards and settings) to 8.7--9.0 (four runs); against the two earlier runs with the same hyper-parameters the difference is about 0.1 place, which is within the noise between seeds. We therefore cannot claim an effect.
+    \item \textbf{Sensitivity.} In the variant where tyre age counts three times more, agents trained in that variant beat the real
+          strategy by 0.35 to 0.40 place (interval excluding zero) and also beat the one-stop strategy: the learning procedure
+          does exploit a stronger signal, the limit is the weak wear learned from the data. This variant fits the real races poorly (the
+          real strategies replayed in it finish 4.2 places worse than in reality), so it must not be read as a result.
+    \item \textbf{Caution.} The gain against the real strategies (about 1.4 places on the test set) is a gain \emph{inside the simulator}. The
+          simulator is less accurate on the test circuits (mean error 2.9 places), ignores the reaction of rival teams, and models rain poorly, so the figure must not be
+          presented as an improvement over real team strategy. The advisor's next-stop timing also differs from the real
+          next stop by 12 laps on average on the test set (median 9), partly because real teams stop more often.
+\end{itemize}
+
+\subsection{Limits of the DQN approach}
+\begin{itemize}
+    \item The wear learned from the data (about 0.015\,s per lap of tyre age) is small compared with the noise of the
+          pace (about 0.6\,s per lap), so the simulator favours one stop; a wear estimated per circuit would be more realistic.
+    \item Rivals replay their real race and do not react to an undercut by the controlled driver; a safety car injected for
+          re-planning changes only the simulated driver's lap times.
+    \item Rain and wet tyres are poorly modelled (very few examples); the two-compound rule is waived as soon as a wet tyre is used, as in the dataset flag.
+    \item Most validation and test circuits are absent from training, so circuit constants fall back to a training median. The five circuit constants are computed on training races only, but the team pit-stop delta and the rolling team pace come from the RL team's file, computed over all races (small effect, capped at about 2\,s).
+    \item The 95\,\% intervals resample races, but the 18 test races cover only five circuits that come back every season; intervals clustered by circuit would be wider. The gain against the real strategies is large enough to remain probably robust; the absence of a significant difference with the one-stop strategy is unchanged.
+    \item The team rolling pace delta of the RL dataset follows the alphabetical order of the Grands Prix inside a season instead of
+          the calendar order; we measured no effect on 2024, but it is not strictly causal.
+\end{itemize}
+
 \section{Future work and improvements}
+
+\begin{enumerate}
+    \item Estimate tyre wear and the performance cliff \emph{per circuit} (and per compound), and validate the simulated stop count against the
+          real distribution of stops.
+    \item Let rival cars react (undercut and overcut) with learned or best-response policies.
+    \item Sample safety cars and rain from learned event models so that the agent learns to anticipate them instead of reacting to them.
+    \item Average several agents (consensus of $Q$-values) and train more seeds to reduce the variance between runs.
+    \item Compare the advice of the DQN with the cases retrieved by the CBR approach on the same live states.
+\end{enumerate}
+
 \section{Gantt diagram with tasks planning}
 \section{Tasks assignment and responsibilities}
+
+% PROPOSAL (to validate, not yet visible in the PDF):
+% Benjamin Krief: neural-network simulator and comparison with the random forest, preparation of the data for the simulator,
+%   enriched environment and reward (inputs and rule D of the specification), DQN training and evaluation, advisor, Streamlit page.
+% Victor Chen: random-forest simulator and first DQN environment/training (basis of the comparison, see dqn_sim/phase_a_dropin).
+
 \section{Time sheet}
 
 

@@ -1,0 +1,286 @@
+{
+ "args": {
+  "sim": "rf",
+  "steps": 500000,
+  "seed": 0,
+  "tag": ""
+ },
+ "elapsed_s": 1583,
+ "history": [
+  {
+   "final_pos": 11.991666666666667,
+   "gain": -1.8333333333333333,
+   "points": 2.683333333333333,
+   "stops": 5.475,
+   "d_violations": 0,
+   "n": 120,
+   "step": 20000,
+   "elapsed_s": 77,
+   "train_ep_reward": -0.94207988
+  },
+  {
+   "final_pos": 13.525,
+   "gain": -3.3666666666666667,
+   "points": 2.6,
+   "stops": 18.158333333333335,
+   "d_violations": 0,
+   "n": 120,
+   "step": 40000,
+   "elapsed_s": 156,
+   "train_ep_reward": -0.8272125000000001
+  },
+  {
+   "final_pos": 17.366666666666667,
+   "gain": -7.208333333333333,
+   "points": 0.2,
+   "stops": 28.058333333333334,
+   "d_violations": 0,
+   "n": 120,
+   "step": 60000,
+   "elapsed_s": 241,
+   "train_ep_reward": -9.412059779999998
+  },
+  {
+   "final_pos": 17.591666666666665,
+   "gain": -7.433333333333334,
+   "points": 0.0,
+   "stops": 28.5,
+   "d_violations": 0,
+   "n": 120,
+   "step": 80000,
+   "elapsed_s": 326,
+   "train_ep_reward": -6.773206290000001
+  },
+  {
+   "final_pos": 17.591666666666665,
+   "gain": -7.433333333333334,
+   "points": 0.0,
+   "stops": 26.141666666666666,
+   "d_violations": 0,
+   "n": 120,
+   "step": 100000,
+   "elapsed_s": 404,
+   "train_ep_reward": -7.39599235
+  },
+  {
+   "final_pos": 15.925,
+   "gain": -5.766666666666667,
+   "points": 1.0333333333333334,
+   "stops": 18.9,
+   "d_violations": 0,
+   "n": 120,
+   "step": 120000,
+   "elapsed_s": 487,
+   "train_ep_reward": -6.284164269999999
+  },
+  {
+   "final_pos": 12.75,
+   "gain": -2.591666666666667,
+   "points": 3.05,
+   "stops": 13.425,
+   "d_violations": 0,
+   "n": 120,
+   "step": 140000,
+   "elapsed_s": 549,
+   "train_ep_reward": -1.01813644
+  },
+  {
+   "final_pos": 10.333333333333334,
+   "gain": -0.175,
+   "points": 4.266666666666667,
+   "stops": 5.141666666666667,
+   "d_violations": 0,
+   "n": 120,
+   "step": 160000,
+   "elapsed_s": 604,
+   "train_ep_reward": 2.41283106
+  },
+  {
+   "final_pos": 10.041666666666666,
+   "gain": 0.11666666666666667,
+   "points": 4.233333333333333,
+   "stops": 1.4666666666666666,
+   "d_violations": 0,
+   "n": 120,
+   "step": 180000,
+   "elapsed_s": 657,
+   "train_ep_reward": 2.9546218799999995
+  },
+  {
+   "final_pos": 9.891666666666667,
+   "gain": 0.26666666666666666,
+   "points": 4.108333333333333,
+   "stops": 1.4,
+   "d_violations": 0,
+   "n": 120,
+   "step": 200000,
+   "elapsed_s": 712,
+   "train_ep_reward": 2.7284690300000007
+  },
+  {
+   "final_pos": 10.083333333333334,
+   "gain": 0.075,
+   "points": 4.233333333333333,
+   "stops": 1.125,
+   "d_violations": 0,
+   "n": 120,
+   "step": 220000,
+   "elapsed_s": 766,
+   "train_ep_reward": 3.669223969999999
+  },
+  {
+   "final_pos": 9.725,
+   "gain": 0.43333333333333335,
+   "points": 4.466666666666667,
+   "stops": 1.6916666666666667,
+   "d_violations": 0,
+   "n": 120,
+   "step": 240000,
+   "elapsed_s": 829,
+   "train_ep_reward": 4.38788987
+  },
+  {
+   "final_pos": 9.783333333333333,
+   "gain": 0.375,
+   "points": 4.241666666666666,
+   "stops": 1.3833333333333333,
+   "d_violations": 0,
+   "n": 120,
+   "step": 260000,
+   "elapsed_s": 887,
+   "train_ep_reward": 5.7667531799999985
+  },
+  {
+   "final_pos": 10.4,
+   "gain": -0.24166666666666667,
+   "points": 3.825,
+   "stops": 1.0666666666666667,
+   "d_violations": 0,
+   "n": 120,
+   "step": 280000,
+   "elapsed_s": 944,
+   "train_ep_reward": 6.25043793
+  },
+  {
+   "final_pos": 10.083333333333334,
+   "gain": 0.075,
+   "points": 4.233333333333333,
+   "stops": 1.275,
+   "d_violations": 0,
+   "n": 120,
+   "step": 300000,
+   "elapsed_s": 1000,
+   "train_ep_reward": 5.033444809999999
+  },
+  {
+   "final_pos": 9.716666666666667,
+   "gain": 0.44166666666666665,
+   "points": 4.191666666666666,
+   "stops": 1.1916666666666667,
+   "d_violations": 0,
+   "n": 120,
+   "step": 320000,
+   "elapsed_s": 1060,
+   "train_ep_reward": 3.874569820000001
+  },
+  {
+   "final_pos": 9.866666666666667,
+   "gain": 0.2916666666666667,
+   "points": 4.216666666666667,
+   "stops": 2.0083333333333333,
+   "d_violations": 0,
+   "n": 120,
+   "step": 340000,
+   "elapsed_s": 1118,
+   "train_ep_reward": 5.419324519999999
+  },
+  {
+   "final_pos": 9.875,
+   "gain": 0.2833333333333333,
+   "points": 4.316666666666666,
+   "stops": 3.775,
+   "d_violations": 0,
+   "n": 120,
+   "step": 360000,
+   "elapsed_s": 1174,
+   "train_ep_reward": 3.9618057199999988
+  },
+  {
+   "final_pos": 9.758333333333333,
+   "gain": 0.4,
+   "points": 4.208333333333333,
+   "stops": 2.2083333333333335,
+   "d_violations": 0,
+   "n": 120,
+   "step": 380000,
+   "elapsed_s": 1230,
+   "train_ep_reward": 5.3167775299999995
+  },
+  {
+   "final_pos": 10.358333333333333,
+   "gain": -0.2,
+   "points": 4.108333333333333,
+   "stops": 4.891666666666667,
+   "d_violations": 0,
+   "n": 120,
+   "step": 400000,
+   "elapsed_s": 1284,
+   "train_ep_reward": 5.22502722
+  },
+  {
+   "final_pos": 9.75,
+   "gain": 0.4083333333333333,
+   "points": 4.45,
+   "stops": 2.275,
+   "d_violations": 0,
+   "n": 120,
+   "step": 420000,
+   "elapsed_s": 1339,
+   "train_ep_reward": 5.2767446499999995
+  },
+  {
+   "final_pos": 10.108333333333333,
+   "gain": 0.05,
+   "points": 4.3,
+   "stops": 4.475,
+   "d_violations": 0,
+   "n": 120,
+   "step": 440000,
+   "elapsed_s": 1393,
+   "train_ep_reward": 4.355876899999999
+  },
+  {
+   "final_pos": 9.591666666666667,
+   "gain": 0.5666666666666667,
+   "points": 4.416666666666667,
+   "stops": 2.05,
+   "d_violations": 0,
+   "n": 120,
+   "step": 460000,
+   "elapsed_s": 1460,
+   "train_ep_reward": 5.479765229999999
+  },
+  {
+   "final_pos": 9.966666666666667,
+   "gain": 0.19166666666666668,
+   "points": 4.05,
+   "stops": 1.5916666666666666,
+   "d_violations": 0,
+   "n": 120,
+   "step": 480000,
+   "elapsed_s": 1521,
+   "train_ep_reward": 5.2064932399999995
+  },
+  {
+   "final_pos": 10.033333333333333,
+   "gain": 0.125,
+   "points": 4.325,
+   "stops": 4.75,
+   "d_violations": 0,
+   "n": 120,
+   "step": 500000,
+   "elapsed_s": 1583,
+   "train_ep_reward": 7.40909727
+  }
+ ]
+}

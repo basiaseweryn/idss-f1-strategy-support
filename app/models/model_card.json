@@ -1,0 +1,61 @@
+{
+ "date": "2026-11-28",
+ "nn": {
+  "run": "dqn_nn_rj_s0_s0",
+  "args": {
+   "sim": "nn",
+   "steps": 1200000,
+   "seed": 0,
+   "tag": "_rj_s0",
+   "time_w": 0.08,
+   "deg_scale": 1.0,
+   "lr": 0.00025,
+   "batch": 256,
+   "target_update": 2000,
+   "explore_frac": 0.4,
+   "val_full": true,
+   "bunching": false
+  },
+  "temps_entrainement_s": 1128,
+  "meilleur_point_validation": {
+   "final_pos": 8.698019801980198,
+   "gain": 1.3663366336633664,
+   "points": 5.643564356435643,
+   "stops": 1.0346534653465347,
+   "d_violations": 0,
+   "n": 202,
+   "step": 840000,
+   "elapsed_s": 817,
+   "train_ep_reward": 3.42993667
+  }
+ },
+ "rf": {
+  "run": "dqn_rf_rj_s0_s0",
+  "args": {
+   "sim": "rf",
+   "steps": 600000,
+   "seed": 0,
+   "tag": "_rj_s0",
+   "time_w": 0.08,
+   "deg_scale": 1.0,
+   "lr": 0.00025,
+   "batch": 256,
+   "target_update": 2000,
+   "explore_frac": 0.4,
+   "val_full": true,
+   "bunching": false
+  },
+  "temps_entrainement_s": 2339,
+  "meilleur_point_validation": {
+   "final_pos": 9.207920792079207,
+   "gain": 0.8564356435643564,
+   "points": 4.772277227722772,
+   "stops": 1.004950495049505,
+   "d_violations": 0,
+   "n": 202,
+   "step": 600000,
+   "elapsed_s": 2339,
+   "train_ep_reward": 4.80850906
+  }
+ }
+}

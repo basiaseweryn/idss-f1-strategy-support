@@ -24,5 +24,11 @@ rl_page = st.Page(
     icon="🤖",
 )
 
-pg = st.navigation([cbr_page, rl_page])
+dqn_page = st.Page(
+    "pages/dqn_approach.py",
+    title="DQN approach",
+    icon="🧠",
+)
+
+pg = st.navigation([cbr_page, rl_page, dqn_page])
 pg.run()

@@ -1,0 +1,66 @@
+Evaluation des simulateurs (transition t -> t+1), split par course.
+MAE pos(arr.) = position arrondie et bornee comme dans l'env de Victor.
+
+--- VAL (n=12784, dont pit-in=311) ---
+modele      sous-ens.   MAE pos  MAE pos(arr.)  MAE ahead  MAE behind
+NN          tout          0.301          0.209      4.729       6.411
+NN          pit=1         1.180          1.141      4.279      15.216
+NN          pit=0         0.279          0.186      4.740       6.192
+NN-resid    tout          0.263          0.194      4.801       6.263
+NN-resid    pit=1         1.132          1.064      4.597      14.765
+NN-resid    pit=0         0.241          0.173      4.806       6.051
+RF          tout          0.306          0.226      5.249       7.000
+RF          pit=1         1.290          1.251      5.102      18.418
+RF          pit=0         0.281          0.200      5.253       6.715
+triviale    tout          0.224          0.224      6.254       7.427
+triviale    pit=1         2.267          2.267      5.516      15.689
+triviale    pit=0         0.173          0.173      6.272       7.221
+Effet moyen reel d'un arret (t+1 - t) [pos, ahead, behind] : +2.21, -0.08, +9.65
+  effet moyen predit NN      : +2.36, -1.45, +3.34
+  effet moyen predit NN-resid: +2.26, -0.32, +1.47
+  effet moyen predit RF      : +2.36, +0.40, +10.23
+  effet moyen predit triviale: +0.00, +0.00, +0.00
+
+--- TEST (n=20838, dont pit-in=748) ---
+modele      sous-ens.   MAE pos  MAE pos(arr.)  MAE ahead  MAE behind
+NN          tout          0.359          0.281      4.113       5.852
+NN          pit=1         1.327          1.313      4.425      13.951
+NN          pit=0         0.323          0.243      4.102       5.551
+NN-resid    tout          0.314          0.266      4.206       5.728
+NN-resid    pit=1         1.262          1.213      4.614      13.752
+NN-resid    pit=0         0.278          0.231      4.191       5.429
+RF          tout          0.358          0.291      4.572       6.551
+RF          pit=1         1.412          1.377      4.901      16.950
+RF          pit=0         0.319          0.250      4.560       6.164
+triviale    tout          0.318          0.318      5.341       6.572
+triviale    pit=1         2.643          2.643      5.401      14.787
+triviale    pit=0         0.231          0.231      5.339       6.266
+Effet moyen reel d'un arret (t+1 - t) [pos, ahead, behind] : +2.62, +1.30, +9.94
+  effet moyen predit NN      : +2.21, -0.58, +3.51
+  effet moyen predit NN-resid: +2.02, +0.38, +1.82
+  effet moyen predit RF      : +2.41, +1.29, +9.63
+  effet moyen predit triviale: +0.00, +0.00, +0.00
+
+--- TRAIN (n=111515, dont pit-in=4400) ---
+modele      sous-ens.   MAE pos  MAE pos(arr.)  MAE ahead  MAE behind
+NN          tout          0.327          0.255      4.143       5.848
+NN          pit=1         1.214          1.177      4.097      12.389
+NN          pit=0         0.291          0.217      4.145       5.579
+NN-resid    tout          0.300          0.252      4.238       5.566
+NN-resid    pit=1         1.209          1.171      4.369      11.725
+NN-resid    pit=0         0.263          0.214      4.232       5.313
+RF          tout          0.246          0.197      3.513       4.937
+RF          pit=1         0.591          0.528      3.641       7.413
+RF          pit=0         0.232          0.183      3.507       4.836
+triviale    tout          0.289          0.289      5.296       6.419
+triviale    pit=1         2.100          2.100      5.589      12.564
+triviale    pit=0         0.214          0.214      5.283       6.167
+Effet moyen reel d'un arret (t+1 - t) [pos, ahead, behind] : +1.89, +0.15, +6.79
+  effet moyen predit NN      : +1.80, -1.03, +3.01
+  effet moyen predit NN-resid: +1.72, -0.25, +1.25
+  effet moyen predit RF      : +1.91, +0.30, +6.61
+  effet moyen predit triviale: +0.00, +0.00, +0.00
+
+Latence NN: 0.029 ms pour les 3 predictions d'un pas
+Latence RF(n_jobs=1): 7.288 ms pour les 3 predictions d'un pas
+Latence NN-resid: 0.030 ms pour les 3 predictions d'un pas

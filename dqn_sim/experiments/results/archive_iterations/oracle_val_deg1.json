@@ -1,0 +1,13 @@
+{
+ "n": 202,
+ "split": "val",
+ "deg_scale": 1.0,
+ "replay_pos": 9.118811881188119,
+ "oracle_1stop_pos": 8.202970297029703,
+ "oracle_le2stop_pos": 8.202970297029703,
+ "moyenne_toutes_strategies_1arret": 9.997098576199793,
+ "moyenne_toutes_strategies_2arrets": 10.697866453671152,
+ "gain_temps_oracle_1stop_vs_replay_s": 10.939979844452298,
+ "gain_temps_oracle_le2_vs_replay_s": 10.947295300345775,
+ "n_pluie": 0
+}

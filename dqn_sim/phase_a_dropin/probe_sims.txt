@@ -1,0 +1,24 @@
+## NN
+  aucun arret (DSQ -80)    recompense   -66.0 | pos tour 31  8.00 | pos finale  8.00
+  1 arret tour 15 HARD     recompense    46.6 | pos tour 31 13.90 | pos finale 13.90
+  1 arret tour 25 HARD     recompense    66.2 | pos tour 31 10.20 | pos finale 10.20
+  1 arret tour 35 HARD     recompense    46.0 | pos tour 31  8.00 | pos finale 11.00
+  2 arrets 18+36           recompense    30.0 | pos tour 31 13.00 | pos finale 16.00
+  sensibilite (P8, gaps 1.5, MEDIUM, tour 20): Green/pit=0: pos 8.03 ahead 3.49 behind 4.19 | Green/pit=1: pos 13.76 ahead 3.62 behind 5.78 | Safety Car/pit=0: pos 7.95 ahead 3.05 behind 4.70 | Safety Car/pit=1: pos 9.38 ahead 3.31 behind 4.59 | VSC/pit=0: pos 7.75 ahead 4.06 behind 6.42 | VSC/pit=1: pos 10.52 ahead 4.32 behind 7.81
+
+## NN-resid
+  aucun arret (DSQ -80)    recompense   -66.0 | pos tour 31  8.00 | pos finale  8.00
+  1 arret tour 15 HARD     recompense    52.5 | pos tour 31 13.00 | pos finale 13.00
+  1 arret tour 25 HARD     recompense    48.0 | pos tour 31 13.00 | pos finale 13.00
+  1 arret tour 35 HARD     recompense    46.0 | pos tour 31  8.00 | pos finale 11.00
+  2 arrets 18+36           recompense    30.0 | pos tour 31 13.00 | pos finale 16.00
+  sensibilite (P8, gaps 1.5, MEDIUM, tour 20): Green/pit=0: pos 7.88 ahead 3.88 behind 3.70 | Green/pit=1: pos 13.66 ahead 4.54 behind 4.96 | Safety Car/pit=0: pos 7.91 ahead 3.78 behind 3.21 | Safety Car/pit=1: pos 8.98 ahead 3.91 behind 4.33 | VSC/pit=0: pos 7.82 ahead 4.39 behind 5.75 | VSC/pit=1: pos 10.23 ahead 4.81 behind 6.84
+
+## RF
+  aucun arret (DSQ -80)    recompense   -66.0 | pos tour 31  8.00 | pos finale  8.00
+  1 arret tour 15 HARD     recompense    46.6 | pos tour 31 13.90 | pos finale 13.90
+  1 arret tour 25 HARD     recompense    54.5 | pos tour 31 12.00 | pos finale 12.00
+  1 arret tour 35 HARD     recompense    46.0 | pos tour 31  8.00 | pos finale 11.00
+  2 arrets 18+36           recompense    30.0 | pos tour 31 14.00 | pos finale 16.00
+  sensibilite (P8, gaps 1.5, MEDIUM, tour 20): Green/pit=0: pos 7.90 ahead 4.59 behind 4.30 | Green/pit=1: pos 12.85 ahead 4.57 behind 4.60 | Safety Car/pit=0: pos 7.86 ahead 4.88 behind 4.25 | Safety Car/pit=1: pos 10.07 ahead 4.86 behind 9.00 | VSC/pit=0: pos 7.86 ahead 5.40 behind 4.35 | VSC/pit=1: pos 11.14 ahead 5.38 behind 5.52
+
