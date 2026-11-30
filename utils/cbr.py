@@ -480,3 +480,4 @@ def _short_incident_tag(inc_list: list[str]) -> str:
             tags.append(item[:6].upper())
     unique_tags = list(dict.fromkeys(tags))
     return " / ".join(unique_tags[:2])
+

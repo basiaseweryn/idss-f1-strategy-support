@@ -142,6 +142,22 @@ We will aggregate the data by lap, car and race which form a "race state" case a
 
 \section{Functional architecture of the IDSS prototype}
 
+\subsection{Global IDSS funtional architecture}
+insert architecture diagram here
+
+\subsection{CBR approach}
+
+The case-based reasoning (CBR) approach is the data-driven part of this project. Based on user input in the dashboard (the input describes a case, an F1 race state, or which a user needs assistance)
+this approach calculates the similarity of this input case to historical cases and outputs k-most similar ones in the dashboard. The user input contains circuit, current position, track status (green, yellow flag, safety car etc.), current lap, gap ahead and behind (in seconds), weather conditions (dry or rain), current tire, track temperature and tire age (in laps). After inputting this information
+the user specifies the k parameter (how many cases they want to retrieve). After submitting the input case the system calculates its similarity to all the cases present in the historical database (the ones where the driver finished the race) and displayes the k-most similar cases. 
+
+The user can also go to "Advanced settings" panel, where they can adjust the feature weights used in similarity calculation to their own. This way the user can adjust, which features are the most or least important in their case, to manipulate the results.
+For example, it they want the system to ignore a feature (like "Circuit"), they can set its corresponding weight to zero.
+Additionaly in the "Advanced settings" panel, the user can choose the ordey by which they want the retrieved cases to be displayed. By default, the cases are sorted by the similarity score, however the user can also choose for them to be ordered by best strategy outcome (most places gained first) or worse strategy outcome (most places lost first).
+This was the user can actually see that in they case, there are behaviours that they should avoid (bad strategies) and behaviours that may be beneficial for them (good stategies).
+ 
+The default weights of fetaures in similarity calculation are set to values that were retrieved during data exploration, specifically feature importance analyses.
+
 \subsection{DQN approach with learned simulators}
 
 The reinforcement-learning component is organised in four layers (Figure~\ref{fig:dqn_architecture_text} lists them):
@@ -173,6 +189,9 @@ Streamlit page & $\leftarrow$ & Advisor (now / in $N$ laps, roadmap) & $\leftarr
 
 
 \section{Data pre-processing summary}
+
+\subsection{Preparation of the data for case based reasoning}
+
 The objective of the data pre-processing was to gather detailed race data from seasons 2021-2026 and aggregate it to race states: rows containing information about each lap, each car, during each race.
 The data needed to contain information about the weather conditions, tire compounds used, tire degradation, safety car appearances, and rival strategies.
 
@@ -189,9 +208,7 @@ The data from each source was saved into a separate CSV file and then merged int
 Sanity checks, such as checking for missing values and outliers, checking if variable ranges were appropriate, checking if any values were left unmapped, were performed to ensure that the data was consistent and accurate.
 The final dataset was saved into a CSV file to be used for further analysis and model building.
 
-%@Pepijn add your data preprocessing summary here
 
-%RL team - if you do any data preprocessing, add your summary here as well
 
 \subsection{Preparation of the data for the simulator}
 
@@ -230,9 +247,12 @@ circuit (Spanish Grand Prix) appears in both validation and test. After filterin
 
 \section{Flowchart of the data-driven IDSS model/s gathering}
 
-%description of the CBR technique (case representation, similarity metrics etc.)
+basia: add flowchart of the CBR technique (case representation, normalization, similarity metrics etc.)
+
+
 
 \section{Data post-processing and validation}
+
 \section{Description of model-driven IDSS techniques used}
 
 \subsection{System Specification: Inputs, Outputs, and Optimization Goal}
