@@ -1,11 +1,11 @@
 """
-Conseiller de strategie : les deux sorties du rapport, construites au-dessus du DQN entraine.
+Strategy advisor: the two outputs of the report, built on top of the trained DQN.
 
-  Mode 1 (immediat) : "faut-il rentrer MAINTENANT ou dans N tours ?"  -> prochain tour d'arret recommande
-                      (N = 0 : maintenant), obtenu en deroulant la politique dans le simulateur.
-  Mode 2 (feuille de route) : tous les arrets restants (tour, gomme), avec replanification : on rejoue la
-                      course reelle jusqu'au tour courant (un evenement reel, ex. un SC, est donc pris en compte)
-                      puis on deroule a nouveau la politique.
+  Mode 1 (immediate): "should we pit NOW or in N laps?"  -> next recommended pit lap
+                      (N = 0: now), obtained by rolling the policy out in the simulator.
+  Mode 2 (roadmap): all remaining stops (lap, compound), with re-planning: the real race is replayed
+                    up to the current lap (so a real event, e.g. an SC, is taken into account)
+                    and the policy is then rolled out again.
 
     python advisor.py --run dqn_nn_s0 --sim nn --split val
 """
@@ -26,8 +26,8 @@ from paths import RACES, RESULTS, RUNS
 
 
 def replay_until(env: ev.F1StrategyEnvV2, episode, t_now: int) -> bool:
-    """Remet l'environnement sur l'episode et rejoue la VRAIE strategie jusqu'au debut du tour t_now.
-    Renvoie True si la course est deja finie."""
+    """Resets the environment on the episode and replays the REAL strategy up to the start of lap t_now.
+    Returns True if the race is already over."""
     env.reset(options={"episode": episode})
     real = dict(zip(env.E["real_pit_laps"], env.E["real_pit_compounds"]))
     done = False
@@ -38,9 +38,9 @@ def replay_until(env: ev.F1StrategyEnvV2, episode, t_now: int) -> bool:
 
 
 def trace(env: ev.F1StrategyEnvV2, model, episode, t_now: int, who: str, incident=None) -> dict:
-    """Position tour par tour + arrets, pour tracer les strategies.
-    who : 'real' (vraie strategie), 'agent' (vraie strategie jusqu'a t_now puis DQN), 'one_stop' (1 arret a 44 %).
-    incident : (tour, code) pour forcer un SC (3) / VSC (2) de 4 tours, applique seulement au deroule apres t_now."""
+    """Lap-by-lap position + stops, to plot the strategies.
+    who: 'real' (real strategy), 'agent' (real strategy up to t_now, then DQN), 'one_stop' (1 stop at 44 %).
+    incident: (lap, code) to force a 4-lap SC (3) / VSC (2), applied only to the rollout after t_now."""
     positions, stops = {}, []
     if who == "one_stop":
         env.reset(options={"episode": episode})
@@ -78,7 +78,7 @@ def trace(env: ev.F1StrategyEnvV2, model, episode, t_now: int, who: str, inciden
 
 
 def roadmap(env: ev.F1StrategyEnvV2, model, episode, t_now: int) -> dict:
-    """Rejoue la vraie course jusqu'au debut du tour t_now, puis laisse la politique decider jusqu'a l'arrivee."""
+    """Replays the real race up to the start of lap t_now, then lets the policy decide until the finish."""
     obs, _ = env.reset(options={"episode": episode})
     real = dict(zip(env.E["real_pit_laps"], env.E["real_pit_compounds"]))
     done = False
@@ -97,7 +97,7 @@ def roadmap(env: ev.F1StrategyEnvV2, model, episode, t_now: int) -> dict:
 
 
 def _rollout_from(env, model) -> tuple[list, int]:
-    """Deroule la politique depuis l'etat courant de `env` (sur une copie) ; renvoie les arrets restants."""
+    """Rolls the policy out from the current state of `env` (on a copy); returns the remaining stops."""
     c = env.clone()
     obs, stops, done, info = c._obs(), [], False, {}
     while not done:
@@ -110,10 +110,10 @@ def _rollout_from(env, model) -> tuple[list, int]:
 
 
 def recommend(env, model) -> dict:
-    """Mode 1 + mode 2 sur l'etat COURANT de l'environnement (apres reset/steps) :
-      - decision immediate (rentrer maintenant, avec quelle gomme, ou rester dehors) et valeurs Q associees ;
-      - N = nombre de tours avant le prochain arret recommande (0 = maintenant) ;
-      - feuille de route des arrets restants (tour, gomme)."""
+    """Mode 1 + mode 2 on the CURRENT state of the environment (after reset/steps):
+      - immediate decision (pit now, with which compound, or stay out) and the associated Q-values;
+      - N = number of laps before the next recommended stop (0 = now);
+      - roadmap of the remaining stops (lap, compound)."""
     import torch
     obs = env._obs()
     with torch.no_grad():
@@ -123,7 +123,7 @@ def recommend(env, model) -> dict:
     stops, final = _rollout_from(env, model)
     t_now = env.t
     next_n = (stops[0][0] - t_now) if stops else None
-    now = "rentrer maintenant" if next_n == 0 else "rester en piste"
+    now = "box now" if next_n == 0 else "stay out"
     return dict(tour=t_now, decision=now, prochain_arret_dans_N_tours=next_n,
                 gomme_conseillee=stops[0][1] if next_n == 0 else None,
                 q_values={n: round(float(q[i]), 2) for i, n in enumerate(["rester", "SOFT", "MEDIUM", "HARD"])},
@@ -131,7 +131,7 @@ def recommend(env, model) -> dict:
 
 
 def replan_demo(env, model, episode, t_now, incident=(3, "SC"), lap_offset=1) -> dict:
-    """Replanification : meme situation au tour t_now, avec et sans safety car declenchee au tour suivant."""
+    """Re-planning: same situation at lap t_now, with and without a safety car triggered on the next lap."""
     env.reset(options={"episode": episode})
     real = dict(zip(env.E["real_pit_laps"], env.E["real_pit_compounds"]))
     done = False
@@ -147,7 +147,7 @@ def replan_demo(env, model, episode, t_now, incident=(3, "SC"), lap_offset=1) ->
 
 
 def evaluate_mode1(env, model, horizon_laps=(10, 20, 30)) -> dict:
-    """Compare le prochain arret recommande au prochain arret reel (TargetNextPitLap) aux tours 10, 20, 30."""
+    """Compares the next recommended stop with the next real stop (TargetNextPitLap) at laps 10, 20, 30."""
     errs, agree_soon, n_both, n_cases = [], [], 0, 0
     for ep in env.episodes:
         env.reset(options={"episode": ep})
@@ -180,7 +180,7 @@ def demo(env, model, n=3, seed=0) -> list[dict]:
         t = int(rng.integers(8, max(9, env.T // 2)))
         r = roadmap(env, model, ep, t)
         out.append(dict(course=f"{env.R['year']} {env.R['gp']}", pilote=env.E["driver"], tour_courant=t,
-                        prochains_arrets_recommandes=[f"tour {l} -> {c}" for l, c in r["stops"]] or ["aucun"],
+                        prochains_arrets_recommandes=[f"tour {l} -> {c}" for l, c in r["stops"]] or ["none"],
                         arrets_reels=[f"tour {l} -> {c}" for l, c in zip(env.E["real_pit_laps"], env.E["real_pit_compounds"])],
                         position_finale_simulee=r["final_position"], position_finale_reelle=env.E["final_pos"]))
     return out
@@ -202,7 +202,7 @@ if __name__ == "__main__":
         t = int(rng.integers(12, max(13, env.races[ri]["T"] // 2)))
         try:
             reps.append(replan_demo(env, model, env.episodes[k], t))
-        except Exception as e:            # episode trop court, etc.
+        except Exception as e:            # episode too short, etc.
             continue
     changed = [r for r in reps if r["sans_evenement"]["feuille_de_route"] != next(v for kk, v in r.items() if kk.startswith("avec_"))["feuille_de_route"]]
     res = dict(mode1=evaluate_mode1(env, model), exemples=demo(env, model),

@@ -1,12 +1,12 @@
 """
-Modeles de simulation de rythme : reseau de neurones (torch) et Random Forest (sklearn).
+Pace simulation models: neural network (torch) and Random Forest (sklearn).
 
-Ils ont EXACTEMENT la meme interface (`predict(X) -> (n,)`) pour pouvoir se brancher au meme environnement
-et a la meme politique DQN. Cible : ecart de rythme du pilote par rapport a la mediane du peloton
-(secondes/tour, > 0 = plus lent). Entrainement sur les courses `train`, arret precoce sur `val`,
-mesure finale sur `test`, tout par COURSE (pas de fuite entre tours voisins).
+They have EXACTLY the same interface (`predict(X) -> (n,)`) so that both plug into the same environment
+and the same DQN policy. Target: the driver's pace gap to the field median
+(seconds/lap, > 0 = slower). Trained on the `train` races, early stopping on `val`,
+final measurement on `test`, everything split by RACE (no leakage between neighbouring laps).
 
-Usage : python pace_models.py   (entraine, evalue, sauvegarde pace_nn.npz et pace_rf.pkl)
+Usage: python pace_models.py   (trains, evaluates, saves pace_nn.npz and pace_rf.pkl)
 """
 from __future__ import annotations
 
@@ -28,7 +28,7 @@ RF_PATH = MODELS / "pace_rf.pkl"
 
 
 class NumpyMLP:
-    """MLP evalue en numpy pur (un echantillon par pas d'environnement : bien plus rapide que torch)."""
+    """MLP evaluated in plain numpy (one sample per environment step: much faster than torch)."""
 
     def __init__(self, params: dict):
         self.mu, self.sd = params["mu"], params["sd"]
@@ -88,7 +88,7 @@ def train_nn(Xtr, ytr, Xva, yva, hidden=128, epochs=60, seed=0, log=print):
         if ep % 10 == 0 or bad == 0 and ep % 5 == 0:
             log(f"  NN epoch {ep:2d} val huber={v:.4f}")
         if bad >= 12:
-            log(f"  arret precoce epoch {ep}")
+            log(f"  early stopping at epoch {ep}")
             break
     net.load_state_dict(best_state)
     lin = [m for m in net if isinstance(m, nn.Linear)]
@@ -105,7 +105,7 @@ def train_rf(Xtr, ytr, n_estimators=60):
     rf = RandomForestRegressor(n_estimators=n_estimators, max_depth=14, min_samples_leaf=30, n_jobs=-1, random_state=0)
     rf.fit(Xtr, ytr)
     joblib.dump(rf, RF_PATH, compress=3)
-    rf.n_jobs = 1                                   # un seul echantillon par pas : pas de surcout de threads
+    rf.n_jobs = 1                                   # one sample per step: no thread overhead
     return rf
 
 
@@ -120,7 +120,7 @@ def mae(y, p):
 
 
 def curve(model, comp_c, role, ages, track=35.0, lap_time=90.0, pit=22.0, total_laps=57):
-    """Pace en fonction de l'age du pneu, sur des couples (tour, age) realistes : le relais commence au tour 3."""
+    """Pace as a function of tyre age, on realistic (lap, age) pairs: the stint starts at lap 3."""
     laps = ages + 2
     X = sd.pace_features(np.full(len(ages), comp_c), role, ages, 0.0, track, 25.0, laps / total_laps, laps, 0.0,
                          lap_time, pit)
@@ -132,15 +132,15 @@ if __name__ == "__main__":
     x = sd.pace_frame()
     parts = {s: sd.pace_xy(x[x["Split"] == s]) for s in ("train", "val", "test")}
     (Xtr, ytr), (Xva, yva), (Xte, yte) = parts["train"], parts["val"], parts["test"]
-    print("lignes:", {k: len(v[1]) for k, v in parts.items()})
+    print("rows:", {k: len(v[1]) for k, v in parts.items()})
     report: dict = {"n": {k: len(v[1]) for k, v in parts.items()}}
 
-    print("entrainement NN ...")
+    print("training NN ...")
     m_nn = train_nn(Xtr, ytr, Xva, yva)
-    print("entrainement RF ...")
+    print("training RF ...")
     m_rf = train_rf(Xtr, ytr)
 
-    # references triviales
+    # trivial baselines
     zero_va, zero_te = mae(yva, 0 * yva), mae(yte, 0 * yte)
     comp_mean = {c: float(ytr[Xtr[:, 0] == c].mean()) for c in np.unique(Xtr[:, 0])}
     base = lambda X: np.array([comp_mean.get(c, 0.0) for c in X[:, 0]], dtype=np.float32)
@@ -154,20 +154,20 @@ if __name__ == "__main__":
             "moyenne par gomme": (mae(yva, base(Xva)), mae(yte, base(Xte))),
             "NN": (mae(yva, m_nn.predict(Xva)), mae(yte, m_nn.predict(Xte))),
             "RF": (mae(yva, m_rf.predict(Xva)), mae(yte, m_rf.predict(Xte)))}
-    print(f"{'modele':32s} MAE val   MAE test  (secondes/tour)")
+    print(f"{'model':32s} MAE val   MAE test  (seconds/lap)")
     for k, (a, b) in rows.items():
         print(f"{k:32s} {a:6.3f}   {b:6.3f}")
     report["mae"] = {k: {"val": a, "test": b} for k, (a, b) in rows.items()}
 
-    # tests de plausibilite physique, sur des (tour, age) realistes
+    # physical plausibility checks on realistic (lap, age) pairs
     ages = np.arange(1, 46)
     ia_col = sd.PACE_COLS.index("CompoundHardnessC")
     cap = {int(c): int(np.percentile(Xtr[Xtr[:, ia_col] == c, sd.PACE_COLS.index("TyreLife")], 99))
            for c in np.unique(Xtr[:, ia_col]) if c <= 5}
     report["age_cap_p99"] = cap
-    print("age max (p99) vu a l'entrainement par gomme:", cap)
+    print("max age (p99) seen in training per compound:", cap)
     report["curve"], report["ordre_gommes_pneu_neuf_age5"] = {}, {}
-    roles = {"SOFT": (5, 0), "MEDIUM": (4, 1), "HARD": (3, 2)}           # (numero C typique, role)
+    roles = {"SOFT": (5, 0), "MEDIUM": (4, 1), "HARD": (3, 2)}           # (typical C number, role)
     for name, m in (("NN", m_nn), ("RF", m_rf)):
         for rname, (c, role) in roles.items():
             y = curve(m, c, role, ages)
@@ -175,12 +175,12 @@ if __name__ == "__main__":
             slope = float(np.polyfit(ages[inside], y[inside], 1)[0])
             report["curve"][f"{name}_{rname}"] = {"pente_s_par_tour": round(slope, 4), "age5": round(float(y[4]), 3),
                                                    "age20": round(float(y[19]), 3), "monotone_croissante": bool(np.all(np.diff(y[inside]) > -0.02))}
-            print(f"{name} {rname}: pente {slope:+.4f} s/tour/tour, delta age 5 {y[4]:+.2f} -> age 20 {y[19]:+.2f}")
+            print(f"{name} {rname}: slope {slope:+.4f} s/lap/lap, delta age 5 {y[4]:+.2f} -> age 20 {y[19]:+.2f}")
         a5 = {r: float(curve(m, c, role, np.array([5]))[0]) for r, (c, role) in roles.items()}
         ok = a5["SOFT"] < a5["MEDIUM"] < a5["HARD"]
         report["ordre_gommes_pneu_neuf_age5"][name] = {**{k: round(v, 3) for k, v in a5.items()}, "ordre_S<M<H": ok}
-        print(f"{name} ordre a age 5 (attendu SOFT < MEDIUM < HARD) : {a5} -> {'OK' if ok else 'VIOLE'}")
-    # vitesse
+        print(f"{name} order at age 5 (expected SOFT < MEDIUM < HARD): {a5} -> {'OK' if ok else 'VIOLATED'}")
+    # speed
     X1 = Xte[:1]
     for name, m in (("NN", m_nn), ("RF", m_rf)):
         t = time.perf_counter()
@@ -189,4 +189,4 @@ if __name__ == "__main__":
         report[f"ms_par_prediction_{name}"] = round((time.perf_counter() - t) / 300 * 1000, 3)
     print("ms/prediction:", report["ms_par_prediction_NN"], "(NN)", report["ms_par_prediction_RF"], "(RF)")
     (MODELS / "pace_report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
-    print(f"fini en {time.time() - t0:.0f}s")
+    print(f"done in {time.time() - t0:.0f}s")

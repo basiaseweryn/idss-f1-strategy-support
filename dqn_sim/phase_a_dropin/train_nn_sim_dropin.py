@@ -1,6 +1,6 @@
-"""Entraine 3 MLP (2x128) pour Next_Position / Next_GapAhead / Next_GapBehind -> sim_nn.pkl.
+"""Trains 3 MLPs (2x128) for Next_Position / Next_GapAhead / Next_GapBehind -> sim_nn.pkl.
 
-Memes transitions, memes 23 colonnes et meme split par course que train_rf_sim_baseline.py.
+Same transitions, same 23 columns and same split by race as train_rf_sim_baseline.py.
 """
 import argparse
 import copy
@@ -22,14 +22,14 @@ RES = {'pos': common.FEATURE_COLS.index('Position'),
 
 
 def train_one(Xtr, ytr, Xva, yva, seed, max_epochs, patience, lr, batch, hidden, residual_idx=None):
-    if residual_idx is not None:  # le reseau apprend le delta (t+1 - t)
+    if residual_idx is not None:  # the network learns the delta (t+1 - t)
         ytr = ytr - Xtr[:, residual_idx]
         yva = yva - Xva[:, residual_idx]
     torch.manual_seed(seed)
     np.random.seed(seed)
     x_mean = Xtr.mean(0)
     x_std = Xtr.std(0)
-    x_std[x_std < 1e-6] = 1.0  # colonnes constantes (ex: Compound_UNKNOWN) -> pas de division par 0
+    x_std[x_std < 1e-6] = 1.0  # constant columns (e.g. Compound_UNKNOWN) -> no division by 0
     y_mean, y_std = float(ytr.mean()), float(ytr.std())
     f = lambda X: torch.tensor((X - x_mean) / x_std, dtype=torch.float32)
     g = lambda y: torch.tensor(((y - y_mean) / y_std)[:, None], dtype=torch.float32)
@@ -78,7 +78,7 @@ def main():
     ap.add_argument("--batch", type=int, default=512)
     ap.add_argument("--hidden", type=int, default=128)
     ap.add_argument("--residual", action="store_true",
-                    help="variante : predire le delta (t+1 - t) au lieu de la valeur absolue")
+                    help="variant: predict the delta (t+1 - t) instead of the absolute value")
     ap.add_argument("--out", default=os.path.join(HERE, "sim_nn.pkl"))
     a = ap.parse_args()
 
@@ -94,12 +94,12 @@ def main():
         m, ep, best = train_one(Xtr, Ytr[:, j], Xva, Yva[:, j], a.seed + j, a.epochs, a.patience,
                                 a.lr, a.batch, a.hidden, RES[name] if a.residual else None)
         models[name] = m
-        print(f"[{name}] {ep} epochs, meilleure perte val (Huber std) {best:.4f}, "
+        print(f"[{name}] {ep} epochs, best val loss (Huber std) {best:.4f}, "
               f"val MAE {common.mae(Yva[:, j], m.predict(Xva)):.3f}, {time.time() - t0:.0f}s")
 
     joblib.dump(models, a.out)
     joblib.dump(list(common.FEATURE_COLS), os.path.join(HERE, "rf_feature_columns.pkl"))
-    print("Sauvegarde:", a.out)
+    print("Saved:", a.out)
 
 
 if __name__ == "__main__":

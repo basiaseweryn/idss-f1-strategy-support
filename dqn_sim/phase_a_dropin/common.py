@@ -1,8 +1,8 @@
-"""Donnees et utilitaires partages par les scripts de la phase A (simulateur NN vs RF).
+"""Data and utilities shared by the phase A scripts (NN vs RF simulator).
 
-Construit les transitions (ligne du tour t -> Position / GapToCarAhead / GapToCarBehind du tour t+1,
-meme (Year, GrandPrix, Driver)) comme train_rf_sim_en.py de Victor, mais sur le CSV nettoye de Florian
-et avec un split par COURSE (rl/data/race_splits.csv).
+Builds the transitions (row of lap t -> Position / GapToCarAhead / GapToCarBehind of lap t+1,
+same (Year, GrandPrix, Driver)) like Victor's train_rf_sim_en.py, but on Florian's cleaned CSV
+and with a split by RACE (rl/data/race_splits.csv).
 """
 import os
 import pickletools
@@ -31,7 +31,7 @@ TARGET_COLS = ["Next_Position", "Next_GapAhead", "Next_GapBehind"]
 
 
 def victor_columns_from_pickle(path=VICTOR_COLS_PKL):
-    """Lit la liste de noms de colonnes du .pkl de Victor SANS le desserialiser (pickletools)."""
+    """Reads the list of column names from Victor's .pkl WITHOUT unpickling it (pickletools)."""
     with open(path, "rb") as f:
         data = f.read()
     strings = [arg for op, arg, _ in pickletools.genops(data)
@@ -41,11 +41,11 @@ def victor_columns_from_pickle(path=VICTOR_COLS_PKL):
 
 def check_columns():
     victor = victor_columns_from_pickle()
-    assert victor == FEATURE_COLS, f"Ordre de colonnes different de Victor:\n{victor}\n{FEATURE_COLS}"
+    assert victor == FEATURE_COLS, f"Column order differs from Victor's:\n{victor}\n{FEATURE_COLS}"
 
 
 def load_transitions():
-    """Retourne dict split -> (X (n,23) float32, Y (n,3) float32, pit (n,) bool, meta DataFrame)."""
+    """Returns dict split -> (X (n,23) float32, Y (n,3) float32, pit (n,) bool, meta DataFrame)."""
     check_columns()
     df = pd.read_csv(CSV, low_memory=False)
     spl = pd.read_csv(SPLITS)
@@ -57,7 +57,7 @@ def load_transitions():
     df = df.dropna(subset=TARGET_COLS)
     df = df.merge(spl, on=["Year", "GrandPrix"], how="left", validate="m:1")
     if df["Split"].isna().any():
-        raise RuntimeError("Courses sans split dans race_splits.csv")
+        raise RuntimeError("Races without a split in race_splits.csv")
 
     X = pd.DataFrame(0.0, index=df.index, columns=FEATURE_COLS)
     for c in ["LapNumber", "TyreLife", "AirTemp", "TrackTemp", "Rainfall", "GapToCarAhead",
@@ -71,9 +71,9 @@ def load_transitions():
     unknown = set(df["Compound"].unique()) - {"HARD", "INTERMEDIATE", "MEDIUM", "SOFT", "WET"}
     unknown_i = set(df["IncidentStatus"].unique()) - {"Green", "Red Flag", "Safety Car", "VSC", "Yellow Flag"}
     if unknown or unknown_i:
-        raise RuntimeError(f"Valeurs inattendues: {unknown} {unknown_i}")
+        raise RuntimeError(f"Unexpected values: {unknown} {unknown_i}")
     if X.isna().any().any():
-        raise RuntimeError("NaN dans les entrees")
+        raise RuntimeError("NaN in the inputs")
 
     out = {}
     for s in ["train", "val", "test"]:
@@ -92,6 +92,6 @@ def mae(y, p):
 
 
 def ensure_local_import():
-    """Les .pkl du NN referencent sim_nn_lib : le dossier phase_a doit etre dans sys.path."""
+    """The NN .pkl files reference sim_nn_lib: the phase_a folder must be in sys.path."""
     if HERE not in sys.path:
         sys.path.insert(0, HERE)

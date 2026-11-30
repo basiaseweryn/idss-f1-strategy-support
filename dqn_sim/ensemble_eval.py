@@ -1,4 +1,4 @@
-"""Consensus de plusieurs DQN (moyenne des Q-valeurs) : reduit la variance entre graines. Evalue sur val (ou test)."""
+"""Consensus of several DQNs (mean of the Q-values): reduces the variance between seeds. Evaluated on val (or test)."""
 import argparse, pickle, numpy as np, torch
 from stable_baselines3 import DQN
 import env_v2 as ev, pace_models as pm
@@ -37,6 +37,6 @@ if __name__ == "__main__":
     fp = np.array([i["final_position"] for i in infos], float)
     g = [ri for ri, _ in env.episodes]; m, lo, hi = boot_ci(fp - rep, g); m1, lo1, hi1 = boot_ci(fp - one, g)
     nst = sum(i["stops"] for i in infos); neu = sum(i.get("pit_neutral_count", 0) for i in infos)
-    print(f"consensus de {len(a.runs)} modeles ({a.split}, deg x{a.deg_scale}, sim {a.sim}): pos {fp.mean():.2f} | rejeu {rep.mean():.2f} | 1 arret {one.mean():.2f} | "
-          f"delta vs rejeu {m:+.2f} [{lo:+.2f},{hi:+.2f}] | delta vs 1 arret {m1:+.2f} [{lo1:+.2f},{hi1:+.2f}] | "
-          f"arrets {nst/len(infos):.2f} | sous SC/VSC {100*neu/max(nst,1):.0f}% | viol D {sum(i['rule_d_violation'] for i in infos)}")
+    print(f"consensus of {len(a.runs)} models ({a.split}, deg x{a.deg_scale}, sim {a.sim}): pos {fp.mean():.2f} | replay {rep.mean():.2f} | 1 stop {one.mean():.2f} | "
+          f"delta vs replay {m:+.2f} [{lo:+.2f},{hi:+.2f}] | delta vs 1 stop {m1:+.2f} [{lo1:+.2f},{hi1:+.2f}] | "
+          f"stops {nst/len(infos):.2f} | under SC/VSC {100*neu/max(nst,1):.0f}% | D viol {sum(i['rule_d_violation'] for i in infos)}")

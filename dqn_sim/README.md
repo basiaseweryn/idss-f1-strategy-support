@@ -1,49 +1,49 @@
-# dqn_sim : DQN + simulateurs appris (réseau de neurones et Random Forest)
+# dqn_sim: DQN + learned simulators (neural network and Random Forest)
 
-Partie de Benjamin. Le DQN apprend dans un simulateur dont le **modèle de rythme** est soit un réseau de neurones,
-soit un Random Forest ; les autres voitures rejouent leur course réelle.
+Benjamin's part. The DQN learns in a simulator whose **pace model** is either a neural network or a Random Forest;
+the other cars replay their real race.
 
-## Lancer la page Streamlit
-Depuis la racine du dépôt (`idss-f1-strategy-support/`) :
+## Run the Streamlit page
+From the repository root (`idss-f1-strategy-support/`):
 ```bash
 ~/.venvs/f1nn/bin/streamlit run app/app.py
 ```
-Page « DQN approach » dans le menu de gauche (enregistrée dans `app/app.py`). Elle charge, depuis `app/models/` :
-`dqn_nn.zip`, `dqn_rf.zip` (les deux DQN retenus), `pace_nn.npz`, `pace_rf.pkl` (les deux simulateurs de rythme),
-`races.pkl` (courses rejouables), `pace_report.json`, `model_card.json` (quel entraînement a été retenu, avec ses scores).
+Page "DQN approach" in the left menu (registered in `app/app.py`). It loads from `app/models/`:
+`dqn_nn.zip`, `dqn_rf.zip` (the two selected DQNs), `pace_nn.npz`, `pace_rf.pkl` (the two pace simulators),
+`races.pkl` (replayable races), `pace_report.json`, `model_card.json` (which training run was selected, with its scores).
 
-## Reproduire de bout en bout (depuis `dqn_sim/`)
+## Reproduce end to end (from `dqn_sim/`)
 ```bash
 PY=~/.venvs/f1nn/bin/python
-$PY simdata.py                      # CSV de Florian -> app/models/races.pkl (nettoyage + vérifications)
-$PY pace_models.py                  # entraîne et évalue les deux modèles de rythme -> app/models/pace_*
+$PY simdata.py                      # Florian's CSV -> app/models/races.pkl (cleaning + checks)
+$PY pace_models.py                  # trains and evaluates the two pace models -> app/models/pace_*
 $PY train_dqn_v2.py --sim nn --tag _rj_s0 --seed 0 --steps 1200000 --time_w 0.08 --lr 2.5e-4 --batch 256 \
                     --target_update 2000 --explore_frac 0.4 --val_full
 $PY train_dqn_v2.py --sim rf --tag _rj_s0 --seed 0 --steps 600000  --time_w 0.08 --lr 2.5e-4 --batch 256 \
                     --target_update 2000 --explore_frac 0.4 --val_full
-$PY evaluate_v2.py --split val --runs dqn_nn_rj_s0_s0 dqn_rf_rj_s0_s0 --out val     # comparaison sur la validation
-$PY promote_models.py --nn dqn_nn_rj_s0_s0 --rf dqn_rf_rj_s0_s0                     # copie dans app/models/
-$PY evaluate_v2.py --split test --runs dqn_nn_rj_s0_s0 dqn_rf_rj_s0_s0 --out test   # UNE seule fois, à la fin
+$PY evaluate_v2.py --split val --runs dqn_nn_rj_s0_s0 dqn_rf_rj_s0_s0 --out val     # comparison on validation
+$PY promote_models.py --nn dqn_nn_rj_s0_s0 --rf dqn_rf_rj_s0_s0                     # copy into app/models/
+$PY evaluate_v2.py --split test --runs dqn_nn_rj_s0_s0 dqn_rf_rj_s0_s0 --out test   # ONCE, at the very end
 ```
 
-## Fichiers
-| Fichier | Rôle |
+## Files
+| File | Role |
 |---|---|
-| `paths.py` | tous les chemins (modèles, courses, runs, résultats) |
-| `simdata.py` | nettoie le CSV de Florian (`rl/data/f1_race_states_rl_2021_2026.csv`), construit les courses rejouables |
-| `pace_models.py` | réseau de neurones et Random Forest : écart de rythme du pilote par rapport au peloton |
-| `env_v2.py` | environnement gymnasium : observation de 44 valeurs, récompense, règle des deux gommes (seulement en course sèche) |
-| `train_dqn_v2.py` | entraînement DQN (stable-baselines3), sélection du meilleur point sur la validation |
-| `evaluate_v2.py` | évaluation avec IC bootstrap par course, comparaison au rejeu et à l'heuristique « 1 arrêt » |
-| `advisor.py` | sorties du rapport : « rentrer maintenant ou dans N tours », feuille de route, replanification |
-| `oracle_bound.py` | borne avec connaissance du futur (meilleure stratégie fixe par pilote-course) |
-| `ensemble_eval.py` | consensus de plusieurs DQN (moyenne des Q-valeurs) |
-| `check_env.py`, `check_fidelity.py` | vérifications rapides de l'environnement et de la fidélité du rejeu |
-| `loader.py`, `promote_models.py` | chargement des modèles pour l'app, et copie des modèles retenus dans `app/models/` |
-| `phase_a_dropin/` | test du réseau de neurones sous le DQN actuel de Victor, sans l'adapter |
-| `experiments/` | entraînements (`runs/`), journaux (`logs/`), résultats (`results/`) |
+| `paths.py` | all paths (models, races, runs, results) |
+| `simdata.py` | cleans Florian's CSV (`rl/data/f1_race_states_rl_2021_2026.csv`), builds the replayable races |
+| `pace_models.py` | neural network and Random Forest: the driver's pace gap to the field |
+| `env_v2.py` | gymnasium environment: 44-value observation, reward, two-compound rule (dry races only) |
+| `train_dqn_v2.py` | DQN training (stable-baselines3), best checkpoint selected on validation |
+| `evaluate_v2.py` | evaluation with per-race bootstrap CIs, compared with the replay and the "1 stop" heuristic |
+| `advisor.py` | report outputs: "pit now or in N laps", roadmap, re-planning |
+| `oracle_bound.py` | bound with knowledge of the future (best fixed strategy per driver-race) |
+| `ensemble_eval.py` | consensus of several DQNs (mean of the Q-values) |
+| `check_env.py`, `check_fidelity.py` | quick checks of the environment and of the replay fidelity |
+| `loader.py`, `promote_models.py` | model loading for the app, and copy of the selected models into `app/models/` |
+| `phase_a_dropin/` | test of the neural network under Victor's current DQN, without adapting it |
+| `experiments/` | training runs (`runs/`), logs (`logs/`), results (`results/`) |
 
-## Limites connues (voir aussi la page Streamlit)
-- La dégradation des pneus apprise des données est faible (~0,015 s/tour par tour d'âge) : le simulateur favorise un seul arrêt.
-- Les adversaires ne réagissent pas ; la pluie est mal modélisée ; circuits de validation/test presque tous absents de l'entraînement.
-- Le meilleur point de chaque entraînement est choisi sur la validation (légèrement optimiste) ; le test sert une seule fois.
+## Known limitations (see also the Streamlit page)
+- Tyre degradation learned from the data is small (~0.015 s/lap per lap of tyre age): the simulator favours a single stop.
+- Opponents do not react; rain is poorly modelled; almost all validation/test circuits are absent from training.
+- The best checkpoint of each training run is selected on validation (slightly optimistic); the test set is used once.

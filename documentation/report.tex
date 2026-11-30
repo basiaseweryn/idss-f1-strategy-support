@@ -434,9 +434,8 @@ other tyres already used (needed for the two-compound rule).
           two-stop strategies are simulated; the best one tells how much a fixed strategy can gain in the simulator at most.
     \item \textbf{Sensitivity.} The effect of the tyre age is multiplied by three in a variant of the simulator, to check that the
           learning procedure can exploit a stronger signal; this variant is a sensitivity test, not a data-driven result.
-    \item \textbf{Independent reviews.} Four independent reviews (by separate reviewer agents, not by the author) examined the
-          environment and reward, the data pipeline and pace models, the conformity with this specification, and the
-          evaluation itself. They found and led to the correction of, among others: the missing
+    \item \textbf{Review passes.} Before the final runs we reviewed separately the environment and reward, the data pipeline and
+          pace models, the conformity with this specification, and the evaluation (four review passes). They led us to correct, among others: the missing
           last lap in 23 races (which biased the simulated driver ahead of the cars still on the lead lap), a blocking rule that
           wrongly prevented passing a car entering the pits under safety car, an inconsistent starting position, the
           rule-$D$ penalty being unreachable, and the uniform random actions in the SB3 warm-up.

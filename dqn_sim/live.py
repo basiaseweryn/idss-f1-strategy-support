@@ -1,9 +1,9 @@
 """
-Recommandation a partir d'un etat saisi a la main (memes entrees que la page CBR), sans rejouer une course precise.
+Recommendation from a hand-entered state (same inputs as the CBR page), without replaying a specific race.
 
-Le pilote est insere dans une course de REFERENCE du meme circuit : les autres voitures rejouent cette course
-(rythme, arrets), le statut de piste/meteo/temperature saisis valent pour la suite. Le DQN repond alors a :
-rentrer maintenant ? dans N tours ? quelle feuille de route d'arrets ?
+The driver is inserted into a REFERENCE race of the same circuit: the other cars replay that race
+(pace, stops), and the track status/weather/temperature entered apply to the rest of the race. The DQN then answers:
+pit now? in N laps? what roadmap of stops?
 """
 from __future__ import annotations
 
@@ -32,11 +32,11 @@ class Scenario:
     rain: bool = False
     track_temp: float = 34.0
     start_pos: int = 10
-    compounds_used: tuple = ()          # gommes deja utilisees dans la course (en plus de la gomme actuelle)
+    compounds_used: tuple = ()          # compounds already used in the race (besides the current one)
     stops_done: int = 0
     follow_reference_events: bool = False
     team_pit_delta: float = 0.0
-    reference: tuple | None = None      # (annee, circuit) force ; sinon choisie automatiquement
+    reference: tuple | None = None      # (year, circuit) forced; otherwise chosen automatically
 
 
 def circuits(races: list[dict]) -> list[str]:
@@ -44,13 +44,13 @@ def circuits(races: list[dict]) -> list[str]:
 
 
 def reference_race(races: list[dict], sc: Scenario) -> dict:
-    """Course du circuit avec le moins de tours neutralises (SC/VSC/rouge) apres le tour courant, la plus recente ensuite."""
+    """Race at the circuit with the fewest neutralised laps (SC/VSC/red) after the current lap, then the most recent."""
     cands = [r for r in races if r["gp"] == sc.circuit]
     if sc.reference:
         forced = [r for r in cands if (r["year"], r["gp"]) == tuple(sc.reference)]
         cands = forced or cands
     if not cands:
-        raise ValueError(f"aucune course de reference pour {sc.circuit}")
+        raise ValueError(f"no reference race for {sc.circuit}")
 
     def key(r):
         inc = r["inc"][min(sc.lap, r["T"]):r["T"] + 1]
@@ -81,7 +81,7 @@ def recommend_live(sc: Scenario, races: list[dict], pace_model, model) -> dict:
     env, info = build_env(sc, races, pace_model)
     rec = advisor.recommend(env, model)
     T, lap = info["total_laps"], env.t
-    # blocs pour la barre de strategie (meme format que la page CBR)
+    # blocks for the strategy bar (same format as the CBR page)
     stops = []
     for txt in rec["feuille_de_route"]:
         l, c = txt.replace("tour ", "").split(" -> ")

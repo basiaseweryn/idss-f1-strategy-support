@@ -1,8 +1,8 @@
 """
-Page Streamlit « DQN approach » : meme formulaire d'entree que la page CBR, reponse du DQN.
+Streamlit page "DQN approach": same input form as the CBR page, answered by the DQN.
 
-Deux simulateurs appris (reseau de neurones / Random Forest), un DQN entraine dans chacun. Fichiers charges depuis
-app/models/ (voir dqn_sim/README.md et la carte des modeles en bas de page). Code de simulation : dqn_sim/.
+Two learned simulators (neural network / Random Forest), one DQN trained in each. Files loaded from
+app/models/ (see dqn_sim/README.md). Simulation code: dqn_sim/.
 """
 import sys
 from pathlib import Path
@@ -10,7 +10,7 @@ from pathlib import Path
 import streamlit as st
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT_DIR))                 # pour `utils.cbr`, comme dans app.py
+sys.path.insert(0, str(ROOT_DIR))                 # for `utils.cbr`, as in app.py
 sys.path.insert(0, str(ROOT_DIR / "dqn_sim"))
 
 import live  # noqa: E402
@@ -38,7 +38,7 @@ except FileNotFoundError as e:
     st.stop()
 
 CIRCUITS = live.circuits(A["races"])
-# ======================================================================================= etat en direct
+# ======================================================================================= live state
 with st.form("dqn_query_form", border=True):
     st.subheader("1. Input Live Race State")
     col1, col2, col3 = st.columns(3)

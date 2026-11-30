@@ -1,4 +1,4 @@
-"""Figure du rapport : position finale moyenne en validation pendant l'entrainement (une courbe par run)."""
+"""Report figure: mean final position on validation during training (one curve per run)."""
 import json
 from pathlib import Path
 import matplotlib
@@ -24,4 +24,4 @@ axes[0].set_ylabel("mean final position (validation)")
 fig.tight_layout()
 OUT.parent.mkdir(parents=True, exist_ok=True)
 fig.savefig(OUT, dpi=160)
-print("ecrit", OUT)
+print("wrote", OUT)

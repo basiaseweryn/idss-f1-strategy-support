@@ -1,11 +1,11 @@
 """
-Entrainement du DQN (stable-baselines3, comme le DQN de Victor) sur l'environnement v2.
+DQN training (stable-baselines3, like Victor's DQN) on environment v2.
 
     python train_dqn_v2.py --sim nn --steps 400000 --seed 0
     python train_dqn_v2.py --sim rf --steps 400000 --seed 0
 
-Le simulateur (--sim nn|rf) est le seul changement entre les deux entrainements : meme env, meme DQN,
-memes hyperparametres. Le meilleur modele sur la validation (courses jamais vues) est conserve.
+The simulator (--sim nn|rf) is the only difference between the two trainings: same env, same DQN,
+same hyperparameters. The best model on validation (races never seen in training) is kept.
 """
 from __future__ import annotations
 
@@ -23,14 +23,14 @@ import env_v2 as ev
 import pace_models as pm
 
 from paths import RACES, RUNS
-EXPLORE_PROBS = np.array([0.94, 0.02, 0.02, 0.02])      # l'exploration aleatoire ne doit pas rentrer a tous les tours
+EXPLORE_PROBS = np.array([0.94, 0.02, 0.02, 0.02])      # random exploration must not pit on every lap
 
 
 class BiasedDQN(DQN):
-    """DQN dont l'exploration epsilon tire 'rester en piste' la plupart du temps (un arret est rare)."""
+    """DQN whose epsilon exploration mostly picks 'stay out' (a stop is rare)."""
 
     def _sample_action(self, learning_starts, action_noise=None, n_envs=1):
-        """Meme exploration biaisee pendant les `learning_starts` premiers pas (SB3 tire sinon uniformement)."""
+        """Same biased exploration during the first `learning_starts` steps (SB3 otherwise samples uniformly)."""
         if self.num_timesteps < learning_starts:
             a = np.random.choice(4, size=n_envs, p=EXPLORE_PROBS)
             return a, a
@@ -86,9 +86,9 @@ class ValCallback(BaseCallback):
             if score > self.best:
                 self.best = score
                 self.model.save(self.out / "best_model")
-                tag = "  <- meilleur"
-            print(f"[val] pas {m['step']:7d} pos finale {m['final_pos']:.2f} gain {m['gain']:+.2f} pts {m['points']:.2f} "
-                  f"arrets {m['stops']:.2f} violD {m['d_violations']} ep_rew_train {ep_rew:.1f} ({m['elapsed_s']}s){tag}", flush=True)
+                tag = "  <- best"
+            print(f"[val] step {m['step']:7d} final pos {m['final_pos']:.2f} gain {m['gain']:+.2f} pts {m['points']:.2f} "
+                  f"stops {m['stops']:.2f} violD {m['d_violations']} ep_rew_train {ep_rew:.1f} ({m['elapsed_s']}s){tag}", flush=True)
         return True
 
 
@@ -105,7 +105,7 @@ def main():
     ap.add_argument("--target_update", type=int, default=1000)
     ap.add_argument("--explore_frac", type=float, default=0.5)
     ap.add_argument("--val_full", action="store_true")
-    ap.add_argument("--bunching", action="store_true", help="essai : resserrement du peloton sous SC (double compte la perte SC deja nette, fidelite degradee)")
+    ap.add_argument("--bunching", action="store_true", help="experiment: field bunching under SC (double-counts the already-net SC loss, degraded fidelity)")
     args = ap.parse_args()
 
     races = pickle.load(open(RACES, "rb"))
@@ -127,7 +127,7 @@ def main():
     model.save(out / "final_model")
     (out / "history.json").write_text(json.dumps({"args": vars(args), "elapsed_s": round(time.time() - t0),
                                                   "history": cb.history}, indent=1))
-    print(f"termine en {time.time() - t0:.0f}s, modeles dans {out}")
+    print(f"finished in {time.time() - t0:.0f}s, models in {out}")
 
 
 if __name__ == "__main__":

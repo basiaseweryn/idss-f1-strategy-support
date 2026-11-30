@@ -1,12 +1,12 @@
 """
-Chargement des modeles pour la page Streamlit (ou un script) : un seul point d'entree.
+Model loading for the Streamlit page (or a script): a single entry point.
 
-Les fichiers lus sont dans app/models/ :
-  races.pkl                  courses nettoyees rejouables (simdata.py)
-  pace_nn.npz, pace_rf.pkl   les DEUX simulateurs de rythme (reseau de neurones / Random Forest)
-  pace_report.json           ages de pneu maximaux vus a l'entrainement
-  dqn_nn.zip, dqn_rf.zip     le DQN entraine avec chacun des deux simulateurs (voir promote_models.py)
-  model_card.json            quel entrainement a ete retenu, avec quels scores
+The files read are in app/models/:
+  races.pkl                  cleaned replayable races (simdata.py)
+  pace_nn.npz, pace_rf.pkl   the TWO pace simulators (neural network / Random Forest)
+  pace_report.json           maximum tyre ages seen during training
+  dqn_nn.zip, dqn_rf.zip     the DQN trained with each of the two simulators (see promote_models.py)
+  model_card.json            which training run was selected, and its scores
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ import pickle
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))      # les modules de dqn_sim s'importent par leur nom
+sys.path.insert(0, str(Path(__file__).resolve().parent))      # dqn_sim modules are imported by name
 
 import joblib                                                  # noqa: E402
 from stable_baselines3 import DQN                              # noqa: E402
@@ -45,7 +45,7 @@ def _load_rf():
 def load_dqn(sim: str) -> DQN:
     path = MODELS / f"dqn_{sim}.zip"
     if not path.exists():
-        raise FileNotFoundError(f"{path} manquant : lancer promote_models.py apres l'entrainement")
+        raise FileNotFoundError(f"{path} missing: run promote_models.py after training")
     return DQN.load(path, device="cpu")
 
 

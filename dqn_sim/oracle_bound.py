@@ -1,8 +1,8 @@
 """
-Borne avec connaissance du futur ("oracle") : pour chaque pilote-course, on essaie TOUTES les strategies a 1 arret
-(chaque tour, chaque gomme) et une grille de strategies a 2 arrets dans le simulateur (deterministe), et on garde la
-meilleure. Ce n'est pas une politique realisable (elle connait la course) : c'est la marge maximale que le simulateur
-laisse a une strategie fixe. Si la marge est petite, un DQN ne peut pas faire beaucoup mieux que le rejeu.
+Bound with knowledge of the future ("oracle"): for each driver-race, we try ALL 1-stop strategies
+(every lap, every compound) and a grid of 2-stop strategies in the (deterministic) simulator, and keep the
+best one. This is not an achievable policy (it knows the race): it is the maximum margin the simulator
+leaves to a fixed strategy. If the margin is small, a DQN cannot do much better than the replay.
     python oracle_bound.py --split val --sim nn
 """
 import argparse, itertools, json, pickle

@@ -1,10 +1,10 @@
 """
-Copie dans app/models/ les DEUX DQN retenus (un par simulateur) et ecrit model_card.json.
+Copies the TWO selected DQNs (one per simulator) into app/models/ and writes model_card.json.
 
     python promote_models.py --nn dqn_nn_rj_s1_s1 --rf dqn_rf_rj_s0_s0
 
-La carte garde la trace de ce qui est charge par l'app : entrainement d'origine, hyperparametres, score de validation
-du meilleur point (choisi sur la validation : legerement optimiste, le jeu de test sert a part, une seule fois).
+The card records what the app loads: source training run, hyperparameters, and the validation score of the best
+checkpoint (selected on validation, so slightly optimistic; the test set is used separately, only once).
 """
 import argparse
 import datetime
