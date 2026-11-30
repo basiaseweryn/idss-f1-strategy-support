@@ -1,0 +1,120 @@
+{
+  "purpose": "Predict observed pit stop within next 3 laps; not optimal strategy quality",
+  "dataset": "data/f1_race_states_combined_2021_2026.csv",
+  "method": "HistGradientBoostingClassifier; chronological race-separated split; 2025 held-out permutation importance, AP metric",
+  "features": [
+    "GrandPrix",
+    "RaceProgress",
+    "Compound",
+    "TyreLife",
+    "IncidentStatus",
+    "Rainfall",
+    "Position",
+    "GapToCarAhead",
+    "GapToCarBehind",
+    "TrackTemp"
+  ],
+  "sample_size_2025_for_permutation": 9000,
+  "baseline_average_precision_on_importance_sample": 0.22353542143717353,
+  "metrics": {
+    "train_2021_2024": {
+      "rows": 76094,
+      "positive_fraction": 0.09337135648014298,
+      "average_precision": 0.5329961296263284,
+      "roc_auc": 0.9069645142971676,
+      "brier_score": 0.060688142940713355
+    },
+    "validation_2025": {
+      "rows": 23872,
+      "positive_fraction": 0.08562332439678284,
+      "average_precision": 0.21736057058644898,
+      "roc_auc": 0.7373415023415588,
+      "brier_score": 0.075362769816815
+    },
+    "test_2026": {
+      "rows": 20767,
+      "positive_fraction": 0.09452496749650889,
+      "average_precision": 0.17966026673324292,
+      "roc_auc": 0.6665763985356408,
+      "brier_score": 0.08989347414184912
+    }
+  },
+  "importance": {
+    "GrandPrix": {
+      "mean_ap_drop": 0.01902136890808065,
+      "repeats": [
+        0.014420373751919402,
+        0.023622364064241896
+      ]
+    },
+    "RaceProgress": {
+      "mean_ap_drop": 0.08102093416214462,
+      "repeats": [
+        0.08477875116856926,
+        0.07726311715571998
+      ]
+    },
+    "Compound": {
+      "mean_ap_drop": 0.04038641539232023,
+      "repeats": [
+        0.04235333870801214,
+        0.038419492076628314
+      ]
+    },
+    "TyreLife": {
+      "mean_ap_drop": 0.11131325397312249,
+      "repeats": [
+        0.11641700878031531,
+        0.10620949916592966
+      ]
+    },
+    "IncidentStatus": {
+      "mean_ap_drop": 0.0011714699819341257,
+      "repeats": [
+        -0.00023304324419595734,
+        0.0025759832080642087
+      ]
+    },
+    "Rainfall": {
+      "mean_ap_drop": -0.0003359207947531001,
+      "repeats": [
+        -0.0004001182919892432,
+        -0.000271723297516957
+      ]
+    },
+    "Position": {
+      "mean_ap_drop": 0.0025469958488116423,
+      "repeats": [
+        0.003047866671026106,
+        0.0020461250265971787
+      ]
+    },
+    "GapToCarAhead": {
+      "mean_ap_drop": 0.0017702253383113098,
+      "repeats": [
+        0.00028168259538671747,
+        0.003258768081235902
+      ]
+    },
+    "GapToCarBehind": {
+      "mean_ap_drop": 0.0030778253606228156,
+      "repeats": [
+        0.003618094479972883,
+        0.002537556241272748
+      ]
+    },
+    "TrackTemp": {
+      "mean_ap_drop": 0.007675574925913947,
+      "repeats": [
+        0.007377505737134804,
+        0.00797364411469309
+      ]
+    }
+  },
+  "important_limitations": [
+    "Rain and safety car are rare: their global AP importance underrepresents large scenario-specific effects.",
+    "Feature importance is associative: it does not measure causal benefits or optimal decisions.",
+    "Future pit events are constructed only within each driver/race and do not enter input features.",
+    "This is a pit-timing proxy; tyre choice and finishing position were not directly evaluated."
+  ]
+}

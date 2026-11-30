@@ -1,6 +1,7 @@
 import pandas as pd
 import streamlit as st
 from utils.cbr import load_and_prepare_data, render_strategy_bar, retrieve_similar_cases
+from utils.cbr_settings import DEFAULT_WEIGHTS, effective_weights, validate_cbr_inputs
 
 st.title("Case-Based Formula 1 Strategy Advisor")
 st.caption("Retrieve and compare historical F1 race strategies similar to the current live situation.")
@@ -19,51 +20,14 @@ SORT_OPTIONS = {
     "worst_loss": "Worst strategy outcome (most places lost)",
 }
 
-default_weights = {
-        "GrandPrix": 1.0,
-        "RaceProgress": 2.5,
-        "Compound": 2.0,
-        "TyreLife": 2.0,
-        "IncidentStatus": 3.0,
-        "Rainfall": 3.0,
-        "Position": 0.5,
-        "GapToCarAhead": 1.0,
-        "TrackTemp": 1.5,
-}
+# Only features used by the existing CBR scoring function have weights.
+default_weights = DEFAULT_WEIGHTS
 
-gp_options = [
-    "Abu Dhabi Grand Prix",
-    "Austrian Grand Prix",
-    "Azerbaijan Grand Prix",
-    "Bahrain Grand Prix",
-    "Belgian Grand Prix",
-    "British Grand Prix",
-    "Dutch Grand Prix",
-    "Emilia Romagna Grand Prix",
-    "French Grand Prix",
-    "Hungarian Grand Prix",
-    "Italian Grand Prix",
-    "Mexico City Grand Prix",
-    "Monaco Grand Prix",
-    "Portuguese Grand Prix",
-    "Qatar Grand Prix",
-    "Russian Grand Prix",
-    "Saudi Arabian Grand Prix",
-    "Spanish Grand Prix",
-    "Styrian Grand Prix",
-    "São Paulo Grand Prix",
-    "Turkish Grand Prix",
-    "United States Grand Prix",
-    "Australian Grand Prix",
-    "Canadian Grand Prix",
-    "Japanese Grand Prix",
-    "Miami Grand Prix",
-    "Singapore Grand Prix",
-    "Las Vegas Grand Prix",
-    "Chinese Grand Prix",
-    "Malaysian Grand Prix",
-    "Spanish Grand Prix (Madrid)",
-]
+# Dynamic choice of available circuits and the observed maximum race lap. These
+# are historical dataset bounds, not official distances for future races.
+gp_lap_limits = df.groupby("GrandPrix")["TotalLaps"].max().astype(int).to_dict()
+gp_options = sorted(gp_lap_limits)
+
 
 def _reset_advanced_settings():
     st.session_state["sort_by_select"] = "similarity"
@@ -71,21 +35,26 @@ def _reset_advanced_settings():
         st.session_state[f"w_{feat}"] = float(default_w)
     st.session_state["_force_refresh"] = True
 
+# Outside the form so the per-circuit lap bounds update on circuit selection.
+st.subheader("1. Input Live Race State")
+selected_gp = st.selectbox("Circuit", gp_options, key="cbr_gp")
+gp_max_laps = gp_lap_limits[selected_gp]
+st.caption(f"Historical maximum at this circuit in the dataset: {gp_max_laps} laps.")
+
 with st.form("cbr_query_form", border=True):
-    st.subheader("1. Input Live Race State")
 
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        selected_gp = st.selectbox("Circuit", gp_options)
-        current_lap = st.slider("Current lap", 1, 80, 20)
+        current_lap = st.slider("Current lap", 1, gp_max_laps, min(20, gp_max_laps))
         compound = st.selectbox("Current tire", ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"], index=1)
-        tyre_life = st.number_input("Tire age (laps)", 0, 60, 12)
+        tyre_life = st.number_input("Tire age (laps)", min_value=0, max_value=gp_max_laps + 10, value=12, step=1)
 
     with col2:
         position = st.number_input("Position", 1, 22, 3)
-        gap_ahead = st.number_input("Gap ahead (sec)", 0.0, 60.0, 1.4, 0.1)
-        gap_behind = st.number_input("Gap behind (sec)", 0.0, 60.0, 1.8, 0.1)
+        gap_ahead = st.number_input("Gap ahead (sec)", 0.0, 180.0, 1.4, 0.1)
+        gap_behind = st.number_input("Gap behind (sec)", 0.0, 180.0, 1.8, 0.1)
+        st.caption("Gap behind is currently for context only; it is not included in CBR scoring.")
 
     with col3:
         incident = st.selectbox(
@@ -105,6 +74,7 @@ with st.form("cbr_query_form", border=True):
             options=list(SORT_OPTIONS.keys()),
             format_func=lambda key: SORT_OPTIONS[key],
             index=0,
+            key="sort_by_select",
         )
 
         st.caption("Customize similarity feature weights (set to 0.0 to ignore a feature)")
@@ -131,32 +101,44 @@ with st.form("cbr_query_form", border=True):
             applied = st.form_submit_button("Apply settings", type="secondary")
 
 force_refresh = st.session_state.pop("_force_refresh", False)
+active_sort = st.session_state.get("sort_by_select", "similarity")
+gp_changed = st.session_state.get("cbr_last_gp") != selected_gp
 
-
-if "cbr_results" not in st.session_state or submitted or applied or reset_defaults or force_refresh:
+if "cbr_results" not in st.session_state or submitted or applied or reset_defaults or force_refresh or gp_changed:
+    st.session_state["cbr_last_gp"] = selected_gp
     active_weights = {
         feat: float(st.session_state.get(f"w_{feat}", default_w))
         for feat, default_w in default_weights.items()
     }
-    active_sort = st.session_state.get("sort_by_select", "similarity")
-    
-    gp_laps_series = df.loc[df["GrandPrix"] == selected_gp, "TotalLaps"]
-    gp_total_laps = int(gp_laps_series.median()) if not gp_laps_series.empty else 70
-
     query = {
         "GrandPrix": selected_gp,
-        "RaceProgress": current_lap / gp_total_laps,
+        "RaceProgress": current_lap / gp_max_laps,
+        "CurrentLap": current_lap,
+        "k": k_cases,
         "Compound": compound,
         "TyreLife": tyre_life,
         "Position": position,
         "GapToCarAhead": gap_ahead,
+        "GapToCarBehind": gap_behind,  # Validated, but not scored by the existing CBR implementation.
         "IncidentStatus": incident,
         "Rainfall": 1 if rainfall == "Rain" else 0,
         "TrackTemp": track_temp,
     }
+    errors, warnings = validate_cbr_inputs(query, active_weights, gp_lap_limits)
+    st.session_state["cbr_validation_errors"] = errors
+    st.session_state["cbr_validation_warnings"] = warnings
+    if errors:
+        # Do not keep showing results for an earlier (valid) submission.
+        st.session_state["cbr_results"] = pd.DataFrame()
+    else:
+        st.session_state["cbr_results"] = retrieve_similar_cases(
+            df, query, effective_weights(query, active_weights), bounds, k=k_cases
+        )
 
-    st.session_state["cbr_results"] = retrieve_similar_cases(
-        df, query, active_weights, bounds, k=k_cases)
+for message in st.session_state.get("cbr_validation_errors", []):
+    st.error(message)
+for message in st.session_state.get("cbr_validation_warnings", []):
+    st.warning(message)
 
 top_cases = st.session_state["cbr_results"].copy()
 
@@ -171,11 +153,11 @@ if not top_cases.empty:
 
     top_cases["_pos_delta"] = top_cases.apply(_row_delta, axis=1)
 
-    if sort_by == "best_gain":
+    if active_sort == "best_gain":
         top_cases = top_cases.sort_values(
             ["_pos_delta", "Similarity"], ascending=[False, False], na_position="last"
         )
-    elif sort_by == "worst_loss":
+    elif active_sort == "worst_loss":
         top_cases = top_cases.sort_values(["_pos_delta", "Similarity"], ascending=[True, False], na_position="last")
     else:
         top_cases = top_cases.sort_values("Similarity", ascending=False)
@@ -190,7 +172,7 @@ def _format_delta(delta_val: int | None) -> str | None:
         return f"{delta_val} places"
     return "0 places"
 
-if top_cases.empty: 
+if top_cases.empty and not st.session_state.get("cbr_validation_errors"):
     st.info("No historical cases matched those exact filters.")
 
 for rank, (_, row) in enumerate(top_cases.iterrows(), start=1):

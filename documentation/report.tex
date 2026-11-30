@@ -156,7 +156,56 @@ For example, it they want the system to ignore a feature (like "Circuit"), they 
 Additionaly in the "Advanced settings" panel, the user can choose the ordey by which they want the retrieved cases to be displayed. By default, the cases are sorted by the similarity score, however the user can also choose for them to be ordered by best strategy outcome (most places gained first) or worse strategy outcome (most places lost first).
 This was the user can actually see that in they case, there are behaviours that they should avoid (bad strategies) and behaviours that may be beneficial for them (good stategies).
  
-The default weights of fetaures in similarity calculation are set to values that were retrieved during data exploration, specifically feature importance analyses.
+\paragraph{Default CBR similarity weights and justification.}
+The feature weights are heuristic starting values informed by a reproducible
+predictive feature-importance study, not fitted optimal similarity weights.
+In \texttt{scripts/evaluate\_cbr\_feature\_importance.py}, the target is whether
+a driver pits during the next three laps. A histogram gradient-boosting model is
+trained on 2021--2024 races. In the 2025 validation set, permutation importance is
+measured as the loss of average precision (AP) when an input is shuffled
+(9,000 sampled states, two repetitions); 2026 is reserved as an out-of-time test.
+See \texttt{documentation/cbr\_feature\_importance.json} for the full results.
+
+The highest 2025 AP decreases were for tyre age (0.1113), race progress (0.0810),
+compound (0.0404), and circuit (0.0190). Other features had smaller global
+signals. AP on the full 2025 set was 0.2174 and on 2026 was 0.1797. These
+figures motivate giving tyre age and race progress relatively high weights;
+however, predictive importance for observed pit behaviour is neither causal
+impact nor an estimate of which pit decision is optimal. Rain and incident
+statuses are rare, so small global importance does not mean they are irrelevant
+for pit strategy in a specific wet or safety-car situation.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}l r p{7.2cm}@{}}
+\toprule
+Scored feature & Default weight & Justification \\
+\midrule
+Tyre life & 3.5 & Largest held-out predictive signal \\
+Race progress & 3.0 & Second largest held-out predictive signal \\
+Incident / track status & 2.5 & High impact on effective pit-stop time under SC/VSC \\
+Tyre compound & 2.0 & Measured signal and differing tyre degradation \\
+Rainfall & 2.0 & Scenario-specific tyre suitability \\
+Circuit & 1.5 & Circuit-dependent degradation and pit-stop loss \\
+Track temperature & 1.0 & Smaller measured association \\
+Position & 0.5 & Relatively weak direct association \\
+Gap to car ahead & 0.5 & Limited direct association; strategic traffic context \\
+\bottomrule
+\end{tabular}
+\caption{Default base weights for the nine features used by the current CBR scorer.}
+\label{tab:cbr_default_weights}
+\end{table}
+
+The user may override these weights using the Streamlit advanced settings. In the
+existing CBR code, the incident-status weight is tripled for a non-green track
+status, meaning the effective weighting varies by query. The gap to the car
+behind is collected by the interface but is \emph{not} used by the current CBR
+scorer; consequently it has no default scoring weight in Table~\ref{tab:cbr_default_weights}.
+We intentionally leave that scoring implementation unchanged in this contribution.
+The model should ultimately be assessed with held-out retrieval-quality tests,
+rather than treating the importance study as a substitute for CBR evaluation.
+
 
 \subsection{DQN approach with learned simulators}
 
@@ -252,6 +301,31 @@ basia: add flowchart of the CBR technique (case representation, normalization, s
 
 
 \section{Data post-processing and validation}
+
+\subsection{CBR form input validation}
+Before similarity retrieval, the Streamlit form checks lap and tyre age as
+non-negative whole-number inputs, and checks race position, requested case
+count, categorical selections, finite gap values, and feature-weight bounds.
+A lap may not exceed the largest race lap observed at the selected Grand Prix
+in the historical dataset. This is a practical UI bound, not an official race
+length for each season, and will need revisiting if the dataset or schedule
+changes. The form retrieves circuit options directly from available history.
+
+Invalid inputs and a weight vector containing only zeroes block retrieval;
+old results are cleared to prevent a misleading stale recommendation. The
+interface warns but does not block when tyre age is unusually large, when the
+current tyre conflicts with rain conditions, or during a red flag. A tyre set
+can have been used in qualifying, so tyre age may legitimately exceed the
+current race lap. P1 has no car ahead: its gap-ahead weight is suppressed for
+that query and a warning is displayed when a positive gap was supplied.
+The submitted gap-behind field is validated but remains informational only,
+because the existing CBR scoring function does not consume it.
+
+Pure-Python validation tests in \texttt{tests/test\_cbr\_validation.py}
+check the error and warning paths separately from the dashboard. The CBR
+retrieval/scoring implementation and historical case preparation are not
+modified as part of this input-validation and weight-selection contribution.
+
 
 \section{Description of model-driven IDSS techniques used}
 
