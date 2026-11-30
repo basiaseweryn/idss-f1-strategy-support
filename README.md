@@ -10,6 +10,24 @@ To run the Streamlit UI:
 streamlit run app/app.py
 ```
 
+If you want to do it a virtual environment (using venv):
+```bash
+python -m venv .venv    
+```
+
+```bash
+.venv\Scripts\Activate.ps1   
+```
+
+```bash
+python -m pip install -r requirements.txt 
+```
+
+```bash
+python -m streamlit run app/app.py  
+```
+
 CURRENT CBR DATASET: idss-f1-strategy-support/data/f1_race_states_combined_2021_2026.csv
 
+---
 
