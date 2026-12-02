@@ -1,21 +1,21 @@
 """
-Environnement gymnasium v2 : strategie d'arrets aux stands, simulateur de rythme APPRIS (NN ou RF).
+Gymnasium environment v2: pit-stop strategy with a LEARNED pace simulator (NN or RF).
 
-Principe (voir RAPPORT_PHASE_B.md) :
-  * un episode = un pilote reel d'une course reelle, repris au debut du tour 2 (etat reel apres le tour 1) ;
-  * les 19-21 autres voitures rejouent leur course reelle (temps cumules reels) ; statut de piste et meteo
-    sont ceux de la course reelle (ils ne dependent pas de notre pilote) ;
-  * seul le pilote controle est simule : son temps au tour = mediane du peloton sur ce tour + ecart de rythme
-    predit par le modele appris (gomme, age du pneu, temperature, equipe, circuit...) ; un arret ajoute la
-    perte nette d'arret (table de circuit, selon vert / VSC / SC, rouge = gratuit) ;
-  * position et ecarts = rang du pilote parmi les temps cumules reels des adversaires, avec une regle de
-    depassement (il faut un avantage de rythme > seuil, impossible sous SC/VSC/drapeau rouge) ;
-  * regle des deux gommes : ne s'applique QU'EN COURSE SECHE (si pneus pluie/inter utilises, elle est levee).
+Principle (see documentation/report.tex):
+  * one episode = one real driver in one real race, resumed at the start of lap 2 (real state after lap 1);
+  * the 19-21 other cars replay their real race (real cumulative times); track status and weather
+    are those of the real race (they do not depend on our driver);
+  * only the controlled driver is simulated: lap time = field median on that lap + pace gap predicted
+    by the learned model (compound, tyre age, temperature, team, circuit...); a pit stop adds the
+    net pit loss (circuit table, depending on green / VSC / SC, red flag = free);
+  * position and gaps = rank of the driver among the real cumulative times of the rivals, with an
+    overtaking rule (a pace advantage > threshold is needed, impossible under SC/VSC/red flag);
+  * two-compound rule: applies ONLY IN A DRY RACE (it is lifted once wet/inter tyres have been used).
 
-Actions (Discrete 4) : 0 = rester en piste, 1/2/3 = rentrer et monter SOFT/MEDIUM/HARD. S'il pleut, tout
-arret monte des INTERMEDIAIRES. Une action invalide (arret au dernier tour, ou juste apres un arret) est
-executee comme "rester en piste". Au dernier tour d'arret possible, si la regle D est exigee et non remplie,
-"rester" est converti en arret vers une gomme seche pas encore utilisee.
+Actions (Discrete 4): 0 = stay out, 1/2/3 = pit and fit SOFT/MEDIUM/HARD. When it rains, any
+stop fits INTERMEDIATES. An invalid action (stop on the last lap, or right after a stop) is
+executed as "stay out". On the last possible pit lap, if rule D is required and not satisfied,
+"stay" is converted into a stop onto a dry compound not yet used.
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ F1_POINTS = {1: 25, 2: 18, 3: 15, 4: 12, 5: 10, 6: 8, 7: 6, 8: 4, 9: 2, 10: 1}
 COMPOUND_NAMES = ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"]
 NAME_TO_ACTION = {"SOFT": 1, "MEDIUM": 2, "HARD": 3}
 OBS_DIM = 44
-CLIFF_PENALTY = 0.25            # s/tour par tour au-dela de l'age max vu dans les donnees (hypothese, voir rapport)
+CLIFF_PENALTY = 0.25            # s/lap per lap beyond the max age seen in the data (assumption, see report)
 
 
 def _load_age_caps() -> dict[int, int]:
@@ -49,12 +49,12 @@ class F1StrategyEnvV2(gym.Env):
 
     def __init__(self, races: list[dict], pace_model, split: str = "train", seed: int = 0,
                  time_w: float = 0.0, deg_scale: float = 1.0, bunching: bool = False):
-        """time_w : poids (par seconde) d'un terme de recompense 'temps gagne sur le peloton' (substitut lisse de la
-        position finale) ; deg_scale : multiplicateur d'essai de l'effet de l'age du pneu (1.0 = appris des donnees)."""
+        """time_w: weight (per second) of a 'time gained on the field' reward term (smooth substitute for the
+        final position); deg_scale: trial multiplier of the tyre-age effect (1.0 = as learned from the data)."""
         self.time_w, self.deg_scale, self.bunching = time_w, deg_scale, bunching
         super().__init__()
         self.races = [r for r in races if r["split"] == split]
-        assert self.races, f"aucune course pour le split {split}"
+        assert self.races, f"no race for split {split}"
         self.episodes = [(ri, ei) for ri, r in enumerate(self.races) for ei in range(len(r["egos"]))]
         self.pace = pace_model
         self.caps = _load_age_caps()
@@ -62,20 +62,20 @@ class F1StrategyEnvV2(gym.Env):
         self.observation_space = spaces.Box(-5.0, 5.0, shape=(OBS_DIM,), dtype=np.float32)
         self.rng = np.random.default_rng(seed)
 
-    # ------------------------------------------------------------------ utilitaires
+    # ------------------------------------------------------------------ helpers
     def _comp_c(self, name: str) -> int:
         c = self.R["circuit"]
         return {"SOFT": c["soft_c"], "MEDIUM": c["med_c"], "HARD": c["hard_c"], "INTERMEDIATE": 6, "WET": 7}[name]
 
     def _pit_loss(self, inc: int) -> float:
         c = self.R["circuit"]
-        if inc == 4:                                    # drapeau rouge : changement de pneus gratuit
+        if inc == 4:                                    # red flag: free tyre change
             return 0.0
         base = {0: c["pit_green"], 1: c["pit_green"], 2: c["pit_vsc"], 3: c["pit_sc"]}[inc]
         return max(8.0, base + self.E["team_pit_delta"])
 
     def _required(self) -> bool:
-        """La regle des deux gommes est exigee tant qu'aucun pneu pluie/inter n'a ete utilise."""
+        """The two-compound rule is required as long as no wet/inter tyre has been used."""
         return not self.wet_used
 
     def _satisfied(self) -> bool:
@@ -122,10 +122,10 @@ class F1StrategyEnvV2(gym.Env):
                    gap_behind: float, start_pos: int, dry_used: set, wet_used: bool, stops: int,
                    incident: int = 0, rain: float = 0.0, track_temp: float | None = None,
                    follow_reference_events: bool = False, team_pit_delta: float = 0.0):
-        """Etat 'en direct' saisi a la main (comme le formulaire de la page CBR) : le pilote est INSERE dans la course de
-        reference `episode` au debut du tour `lap`, avec la position et les ecarts donnes ; les autres voitures rejouent
-        la course de reference. Statut de piste, pluie et temperature saisis valent pour la suite de la course
-        (statut : seulement le tour courant, 4 tours pour un SC/VSC), sauf si follow_reference_events=True."""
+        """'Live' state entered by hand (like the CBR page form): the driver is INSERTED into the reference race
+        `episode` at the start of lap `lap`, with the given position and gaps; the other cars replay the
+        reference race. The track status, rain and temperature entered apply to the rest of the race
+        (status: current lap only, 4 laps for an SC/VSC), unless follow_reference_events=True."""
         self.reset(options={"episode": episode})
         R = dict(self.R)
         for k in ("inc", "rain", "track"):
@@ -147,7 +147,7 @@ class F1StrategyEnvV2(gym.Env):
         self.stops = int(stops)
         self.dry_used = set(dry_used)
         self.wet_used = bool(wet_used) or self.comp_c >= 6
-        # temps cumule du pilote : on l'insere entre les voitures de la course de reference
+        # cumulative time of the driver: insert it between the cars of the reference race
         others = R["cum"][:, lap - 1].copy()
         others[self.i] = np.inf
         field = np.sort(others[np.isfinite(others)])
@@ -174,9 +174,9 @@ class F1StrategyEnvV2(gym.Env):
         return self._obs(), {"effective_gap_ahead": self.gap_a, "effective_gap_behind": self.gap_b, "position": self.position}
 
     def clone(self, inject_incident: tuple[int, int] | None = None) -> "F1StrategyEnvV2":
-        """Copie de l'etat courant (partage les donnees de course en lecture seule) pour derouler la politique
-        sans modifier l'episode. inject_incident=(tour, code) force un statut de piste a partir de ce tour
-        (code 2=VSC, 3=SC) pendant 4 tours : sert a montrer la replanification apres un evenement."""
+        """Copy of the current state (shares the race data read-only) to roll out the policy
+        without modifying the episode. inject_incident=(lap, code) forces a track status from that lap
+        (code 2=VSC, 3=SC) for 4 laps: used to show re-planning after an event."""
         import copy
         c = copy.copy(self)
         c.dry_used, c.cum_hist = set(self.dry_used), dict(self.cum_hist)
@@ -187,9 +187,9 @@ class F1StrategyEnvV2(gym.Env):
             c.R["inc"][lap:min(lap + 4, self.T + 1)] = code
         return c
 
-    # ------------------------------------------------------------------ voisins
+    # ------------------------------------------------------------------ neighbours
     def _neighbours(self, lap: int, cum: float | None = None):
-        """Ecarts et voitures voisines a la fin du tour `lap`, d'apres les temps cumules des adversaires."""
+        """Gaps and neighbouring cars at the end of lap `lap`, from the rivals' cumulative times."""
         cum = self.cum_prev if cum is None else cum
         others = self.R["cum"][:, lap].copy()
         others[self.i] = np.inf
@@ -209,8 +209,8 @@ class F1StrategyEnvV2(gym.Env):
             self.gap_b, self.has_b, self.j_behind = 99.0, 0, -1
 
     def classify(self) -> int:
-        """Classement final : tours completes (decroissant) puis temps. Une voiture doublee termine un tour de moins
-        (elle franchit la ligne apres l'arrivee du leader), un abandon termine moins de tours."""
+        """Final classification: completed laps (descending) then time. A lapped car finishes one lap fewer
+        (it crosses the line after the leader's finish), a retirement completes fewer laps."""
         cum_all = self.R["cum"]
         T = self.T
         rivals = cum_all.copy()
@@ -228,8 +228,8 @@ class F1StrategyEnvV2(gym.Env):
 
     # ------------------------------------------------------------------ observation
     def _rejoin(self, inc: int) -> tuple[float, float, float, float]:
-        """Si le pilote rentrait maintenant : position estimee en repartant, ecart devant apres l'arret, nombre de voitures
-        a +-2,5 s autour du point de sortie (trafic), places perdues."""
+        """If the driver pitted now: estimated position on rejoining, gap ahead after the stop, number of cars
+        within +-2.5 s around the exit point (traffic), places lost."""
         others = self.R["cum"][:, min(self.t - 1, self.T)].copy()
         others[self.i] = np.inf
         fin = others[np.isfinite(others)]
@@ -248,7 +248,7 @@ class F1StrategyEnvV2(gym.Env):
         inc = int(R["inc"][tt])
         inc_oh = np.zeros(5, dtype=np.float32)
         inc_oh[inc] = 1.0
-        # gomme actuelle : SOFT/MEDIUM/HARD/INTER/WET (par nom, pas par numero Pirelli)
+        # current compound: SOFT/MEDIUM/HARD/INTER/WET (by name, not by Pirelli number)
         comp_oh = np.zeros(5, dtype=np.float32)
         comp_oh[COMPOUND_NAMES.index(self.compound) if self.compound in COMPOUND_NAMES else 1] = 1.0
         required = 1.0 if self._required() else 0.0
@@ -273,7 +273,7 @@ class F1StrategyEnvV2(gym.Env):
         assert v.shape[0] == OBS_DIM, v.shape
         return v
 
-    # ------------------------------------------------------------------ pas
+    # ------------------------------------------------------------------ step
     def action_valid(self, a: int) -> bool:
         return a == 0 or (self.t < self.T and self.tyre_life > 1)
 
@@ -286,7 +286,7 @@ class F1StrategyEnvV2(gym.Env):
 
         if forced_compound is None and not self.action_valid(a):
             a, info["invalid"] = 0, 1
-        # dernier tour d'arret possible : si la regle D est exigee et non remplie, "rester" devient un arret force
+        # last possible pit lap: if rule D is required and not satisfied, "stay" becomes a forced stop
         if forced_compound is None and self._required() and not self._satisfied() and t == self.T - 1:
             wanted = COMPOUND_NAMES[a - 1] if a > 0 and rain < 0.5 else None
             if a == 0 or wanted in self.dry_used or wanted is None:
@@ -300,14 +300,14 @@ class F1StrategyEnvV2(gym.Env):
                 new_name = "INTERMEDIATE"
             else:
                 new_name = COMPOUND_NAMES[a - 1]
-                if info.get("forced_rule_d") and new_name in self.dry_used:   # gomme seche pas encore utilisee
+                if info.get("forced_rule_d") and new_name in self.dry_used:   # dry compound not yet used
                     for nm in ("HARD", "MEDIUM", "SOFT"):
                         if nm not in self.dry_used:
                             new_name = nm
                             break
             new_c = self._comp_c(new_name)
 
-        # ----- temps au tour du pilote controle (gomme actuelle : l'arret a lieu a la fin du tour)
+        # ----- lap time of the controlled driver (current compound: the stop happens at the end of the lap)
         neutral = inc in sd.NEUTRALISED
         if neutral:
             delta = 0.0
@@ -325,8 +325,8 @@ class F1StrategyEnvV2(gym.Env):
         lap_time = float(R["fmed"][t]) + delta
         pit_part = self._pit_loss(inc) if pit else 0.0
         cum_new = self.cum_prev + lap_time
-        # SC / VSC : le peloton se resserre derriere la voiture de securite ; le pilote rattrape la voiture devant
-        # (c'est ce qui rend un arret sous SC bon marche), puis paie l'arret par-dessus.
+        # SC / VSC: the field bunches up behind the safety car; the driver catches the car ahead
+        # (this is what makes a stop under SC cheap), then pays the stop on top.
         if self.bunching and inc in (2, 3) and self.j_ahead >= 0:
             tgt = R["cum"][self.j_ahead, t]
             if np.isfinite(tgt):
@@ -334,23 +334,23 @@ class F1StrategyEnvV2(gym.Env):
         cum_new += pit_part
         lap_time = cum_new - self.cum_prev
 
-        # ----- depassements : il faut un avantage de rythme > seuil, impossible sous SC/VSC/rouge
+        # ----- overtaking: a pace advantage > threshold is needed, impossible under SC/VSC/red
         theta = 0.15 + 0.85 * R["circuit"]["overtake"]
         prev = R["cum"][:, t - 1].copy()
         prev[self.i] = np.inf
         nowc = R["cum"][:, t]
         cand = np.where(np.isfinite(prev) & (prev < self.cum_prev))[0]
-        for j in cand[np.argsort(-prev[cand])]:          # du plus proche au plus eloigne
+        for j in cand[np.argsort(-prev[cand])]:          # from closest to furthest
             if not np.isfinite(nowc[j]) or cum_new >= nowc[j]:
-                continue                                  # ne le depasse pas (ou le rival a abandonne)
+                continue                                  # does not pass him (or the rival has retired)
             if inc == 4:
-                continue                                  # drapeau rouge : voitures a l'arret, pas de blocage
+                continue                                  # red flag: cars stopped, no blocking
             rival_pits = R["pit_in"][j, t] == 1 or R["pit_in"][j, t - 1] == 1
             if neutral and rival_pits:
-                continue                                  # sous SC/VSC on double une voiture qui rentre aux stands
+                continue                                  # under SC/VSC a car entering the pits can be passed
             adv = (R["lap_time"][j, t] - lap_time) if np.isfinite(R["lap_time"][j, t]) else 0.0
             if neutral or adv < theta:
-                cum_new = float(nowc[j]) + 0.3            # reste coince derriere lui
+                cum_new = float(nowc[j]) + 0.3            # stays stuck behind him
         self.prev_gap_a, self.prev_gap_b, prev_pos = self.gap_a, self.gap_b, self.position
         self._neighbours(t, cum_new)
         self.cum_prev = cum_new
@@ -359,7 +359,7 @@ class F1StrategyEnvV2(gym.Env):
         self.ahead_pitted = int(R["pit_in"][self.j_ahead, t]) if self.j_ahead >= 0 else 0
         self.behind_pitted = int(R["pit_in"][self.j_behind, t]) if self.j_behind >= 0 else 0
 
-        # ----- rythme observe + etat des pneus pour le tour suivant
+        # ----- observed pace + tyre state for the next lap
         if not neutral:
             self.last_pace = delta
             self.best_pace_stint = min(self.best_pace_stint, delta) if self.tyre_life > 1 else delta
@@ -374,7 +374,7 @@ class F1StrategyEnvV2(gym.Env):
         else:
             self.tyre_life += 1
 
-        # ----- recompense (rapport : gain de position, gestion des ecarts, regle D conditionnelle)
+        # ----- reward (report: position gain, gap management, conditional rule D)
         reward = 0.35 * (prev_pos - self.position)
         if self.time_w:
             reward += self.time_w * float(np.clip(R["fmed"][t] - lap_time, -40.0, 40.0))
@@ -384,7 +384,7 @@ class F1StrategyEnvV2(gym.Env):
         terminated = self.t > self.T
         if terminated:
             final_pos = self.classify()
-            if self._required() and not self._satisfied():     # malus uniquement en course seche
+            if self._required() and not self._satisfied():     # penalty only in a dry race
                 self.violation = True
                 reward -= 30.0
                 final_pos = self.F
@@ -401,9 +401,9 @@ class F1StrategyEnvV2(gym.Env):
         return obs, float(reward), terminated, False, info
 
 
-# ---------------------------------------------------------------------- politiques scriptees
+# ---------------------------------------------------------------------- scripted policies
 def run_scripted(env: F1StrategyEnvV2, episode: tuple[int, int], kind: str) -> dict:
-    """kind : 'replay' (vraie strategie), 'one_stop' (arret au tour 44 % sur la gomme la plus dure)."""
+    """kind: 'replay' (real strategy), 'one_stop' (stop at 44 % of the race onto the hardest compound)."""
     env.reset(options={"episode": episode})
     E, T = env.E, env.T
     real = dict(zip(E["real_pit_laps"], E["real_pit_compounds"]))
@@ -419,7 +419,7 @@ def run_scripted(env: F1StrategyEnvV2, episode: tuple[int, int], kind: str) -> d
         else:
             go = (t == int(round(0.44 * T)) and env.stops == 0 and env.R["rain"][t] < 0.5)
             if kind == "one_stop_sc" and env.stops == 0 and env.R["rain"][t] < 0.5:
-                # variante reactive : rentre sous le premier SC/VSC si le pneu a deja 12+ tours (arret bon marche)
+                # reactive variant: pits under the first SC/VSC if the tyre is already 12+ laps old (cheap stop)
                 go = go or (int(env.R["inc"][t]) in (2, 3) and env.tyre_life >= 12 and t >= int(0.2 * T) and t < T - 3)
             comp = None
             if go:

@@ -1,7 +1,7 @@
-"""Meme script DQN que train_dqn_rf_en.py (memes hyperparametres), mais sim_path / cols_path /
-log_dir / nombre de pas passes en ligne de commande, et l'env corrige f1_env_fixed.
+"""Same DQN script as train_dqn_rf_en.py (same hyperparameters), but sim_path / cols_path /
+log_dir / number of steps are passed on the command line, and the env is the fixed f1_env_fixed.
 
-Usage (depuis dqn_sim/phase_a_dropin/) :
+Usage (from dqn_sim/phase_a_dropin/):
   python train_dqn_generic.py --sim sim_nn.pkl --cols rf_feature_columns.pkl --log-dir logs_dqn_nn --steps 30000
 """
 import argparse
@@ -17,7 +17,7 @@ from stable_baselines3.common.logger import configure
 
 import common
 
-common.ensure_local_import()  # pour que joblib.load retrouve sim_nn_lib
+common.ensure_local_import()  # so that joblib.load finds sim_nn_lib
 from f1_env_fixed import F1PitStopEnv  # noqa: E402
 
 COMPOUNDS = ["SOFT", "MEDIUM", "HARD"]
@@ -47,14 +47,14 @@ def run_report(model, env, label, seed=None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sim", required=True, help="chemin du dict de 3 modeles (.pkl)")
+    ap.add_argument("--sim", required=True, help="path of the dict of 3 models (.pkl)")
     ap.add_argument("--cols", default="rf_feature_columns.pkl")
     ap.add_argument("--log-dir", required=True)
     ap.add_argument("--steps", type=int, default=30000)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--total-laps", type=int, default=55)
     ap.add_argument("--eval-episodes", type=int, default=20,
-                    help="episodes supplementaires (depart P8 SOFT) pour une moyenne ; 0 = aucun")
+                    help="extra episodes (start P8 SOFT) to average over; 0 = none")
     a = ap.parse_args()
 
     torch.set_num_threads(1)
@@ -89,7 +89,7 @@ def main():
     with open(os.path.join(a.log_dir, "resultado_simulacion.txt"), "w", encoding="utf-8") as f:
         f.write(txt + "\n")
 
-    # evolution de ep_rew_mean (progress.csv ecrit par le logger SB3)
+    # ep_rew_mean evolution (progress.csv written by the SB3 logger)
     pc = os.path.join(a.log_dir, "progress.csv")
     evo = []
     with open(pc, newline="") as f:
@@ -100,7 +100,7 @@ def main():
         f.write("timesteps\tep_rew_mean\n")
         for t, v in evo:
             f.write(f"{t}\t{v:.2f}\n")
-    print(f"Logs dans {a.log_dir}")
+    print(f"Logs in {a.log_dir}")
 
 
 if __name__ == "__main__":

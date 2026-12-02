@@ -1,7 +1,7 @@
 """
-Outil de VERIFICATION (pas une page de l'application) : rejoue une vraie course et compare le DQN a la vraie strategie.
-Sert a verifier le travail et a illustrer la replanification apres un evenement ; hors menu.
-    streamlit run dqn_sim/replay_check_app.py      (depuis la racine du depot)
+CHECKING tool (not an application page): replays a real race and compares the DQN with the real strategy.
+Used to check the work and to illustrate re-planning after an event; not in the menu.
+    streamlit run dqn_sim/replay_check_app.py      (from the repository root)
 """
 import sys
 from pathlib import Path

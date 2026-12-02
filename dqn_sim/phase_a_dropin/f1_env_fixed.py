@@ -4,16 +4,16 @@ import joblib
 import gymnasium as gym
 from gymnasium import spaces
 
-# COPIE CORRIGEE de RF+RL/f1_env_en.py (phase A, test "drop-in" du simulateur NN).
-# Seul changement de logique : le mapping des colonnes d'incident (INCIDENT_COL ci-dessous).
-# L'original construisait IncidentStatus_NONE / _SC, absentes de rf_feature_columns.pkl, donc le
-# statut de piste n'atteignait jamais le modele (seul _VSC existait).
+# FIXED COPY of RF+RL/f1_env_en.py (phase A, "drop-in" test of the NN simulator).
+# Only logic change: the incident column mapping (INCIDENT_COL below).
+# The original built IncidentStatus_NONE / _SC, which are absent from rf_feature_columns.pkl, so the
+# track status never reached the model (only _VSC existed).
 
 # Suppress the sklearn warning when predicting with NumPy arrays (much faster for RL)
 warnings.filterwarnings("ignore", category=UserWarning)
 
 
-# index d'incident de l'env -> colonne reelle du vecteur d'entree du simulateur
+# env incident index -> actual column of the simulator input vector
 INCIDENT_COL = {
     "NONE": "IncidentStatus_Green",
     "SC": "IncidentStatus_Safety Car",

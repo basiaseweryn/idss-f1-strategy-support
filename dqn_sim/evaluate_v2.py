@@ -1,9 +1,9 @@
 """
-Evaluation finale (val ou test, UNE fois) des politiques, dans chacun des deux simulateurs (evaluation croisee).
+Final evaluation (val or test, ONCE) of the policies, in each of the two simulators (cross-evaluation).
 
-Politiques : vraie strategie rejouee, 1 arret a 44 % de la course, DQN entraine avec le simulateur NN, DQN entraine
-avec le simulateur RF. Chaque politique est evaluee dans le simulateur NN ET dans le simulateur RF : un DQN qui ne
-gagne que dans le simulateur sur lequel il s'est entraine exploite ses erreurs.
+Policies: real strategy replayed, 1 stop at 44 % of the race, DQN trained with the NN simulator, DQN trained
+with the RF simulator. Each policy is evaluated in the NN simulator AND in the RF simulator: a DQN that only
+wins in the simulator it was trained on is exploiting that simulator's errors.
 
     python evaluate_v2.py --split test --seeds 0
 """
@@ -33,8 +33,8 @@ def run_dqn(model, env, ep):
 
 
 def boot_ci(x, groups=None, n=3000, seed=0):
-    """Moyenne et IC95 bootstrap. Avec `groups` (identifiant de course), on reechantillonne les COURSES
-    (les pilotes d'une meme course partagent circuit, SC et erreurs du simulateur : ils ne sont pas independants)."""
+    """Mean and 95 % bootstrap CI. With `groups` (race identifier), RACES are resampled
+    (drivers of the same race share circuit, SC and simulator errors: they are not independent)."""
     rng = np.random.default_rng(seed)
     x = np.asarray(x, dtype=float)
     if groups is None:
@@ -54,9 +54,9 @@ def boot_ci(x, groups=None, n=3000, seed=0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", default="test", choices=["val", "test"])
-    ap.add_argument("--runs", nargs="+", required=True, help="noms de dossiers sous runs/ (ex. dqn_nn_s0)")
+    ap.add_argument("--runs", nargs="+", required=True, help="folder names under runs/ (e.g. dqn_nn_s0)")
     ap.add_argument("--eval_sims", nargs="+", default=["nn", "rf"], choices=["nn", "rf"])
-    ap.add_argument("--deg_scale", type=float, default=1.0, help="evaluer aussi dans un monde a degradation x k")
+    ap.add_argument("--deg_scale", type=float, default=1.0, help="also evaluate in a world with tyre degradation x k")
     ap.add_argument("--out", default="")
     args = ap.parse_args()
 
@@ -101,13 +101,13 @@ def main():
 
     tag = args.out or args.split
     (RESULTS / f"results_{tag}.json").write_text(json.dumps(results, indent=1))
-    lines = [f"# Resultats {args.split} (N = {len(episodes)} pilotes-courses), degradation x{args.deg_scale}\n"]
+    lines = [f"# Results {args.split} (N = {len(episodes)} driver-races), degradation x{args.deg_scale}\n"]
     for eval_sim, table in results.items():
         f = table.pop("_fidelity")
-        lines.append(f"\n## Evalue dans le simulateur {eval_sim.upper()}  "
-                     f"(rejeu de la vraie strategie : position moyenne {f['bias_pos_replay_minus_real']:+.2f} vs reelle, "
+        lines.append(f"\n## Evaluated in the {eval_sim.upper()} simulator  "
+                     f"(replay of the real strategy: mean position {f['bias_pos_replay_minus_real']:+.2f} vs real, "
                      f"MAE {f['mae_pos_replay_vs_real']:.2f}, corr {f['corr']:.2f})\n")
-        lines.append("| politique | pos finale | gain/grille | points | arrets | arrets sous SC/VSC % | viol. D % | delta pos vs rejeu [IC95 par course] | delta pos vs 1 arret [IC95 par course] |")
+        lines.append("| policy | final pos | gain/grid | points | stops | stops under SC/VSC % | D viol. % | delta pos vs replay [95% CI per race] | delta pos vs 1 stop [95% CI per race] |")
         lines.append("|---|---|---|---|---|---|---|---|---|")
         for name, r in table.items():
             lines.append(f"| {name} | {r['final_pos']:.2f} | {r['gain_vs_grid']:+.2f} | {r['points']:.2f} | {r['stops']:.2f} | "

@@ -8,9 +8,9 @@ for name in ('nn','rf'):
     for ep in env.episodes:
         i=ev.run_scripted(env,ep,'replay'); res.append(i); steps+=env.T-1
     fp=np.array([r['final_position'] for r in res]); rp=np.array([r['real_final_position'] for r in res])
-    print(name,'replay val: N',len(res),'pos sim moy',fp.mean().round(2),'reel',rp.mean().round(2),'MAE pos',np.abs(fp-rp).mean().round(2),
-          'corr',np.corrcoef(fp,rp)[0,1].round(3),'viol D',sum(r['rule_d_violation'] for r in res),'arrêts',np.mean([r['stops'] for r in res]).round(2),
-          f'{steps/(time.time()-t0):.0f} pas/s')
+    print(name,'replay val: N',len(res),'mean sim pos',fp.mean().round(2),'real',rp.mean().round(2),'MAE pos',np.abs(fp-rp).mean().round(2),
+          'corr',np.corrcoef(fp,rp)[0,1].round(3),'viol D',sum(r['rule_d_violation'] for r in res),'stops',np.mean([r['stops'] for r in res]).round(2),
+          f'{steps/(time.time()-t0):.0f} steps/s')
     # random policy sanity
     env.reset(seed=0); rng=np.random.default_rng(0); R=0; n=0; d=False
     while not d:
