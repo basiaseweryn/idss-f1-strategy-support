@@ -1,0 +1,4 @@
+StateSubset,N_Features,N_DriverRaces,MeanFinalPosition,MeanPositionsGained,MeanPoints,MeanRaceTimeDeltaVsReal_s,MeanStops,SC_VSC_PitShare_pct,RuleD_Compliance_pct
+Minimal MDP Core (8 features),8,205,7.971,2.302,9.356,-153.43,1.89,7.7,100.0
+Core + Pace & Weather (13 features),13,205,9.068,1.205,7.995,-139.28,2.04,5.7,100.0
+Full MDP State (18 features: +Circuit & Traffic),18,205,8.863,1.41,8.01,-137.16,1.46,9.3,100.0

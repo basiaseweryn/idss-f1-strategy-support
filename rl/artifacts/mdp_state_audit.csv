@@ -1,0 +1,19 @@
+Feature,Category,TrainMean,TrainStd,MaxAbsSpearmanInState,LaggedSpearmanVsActionPit,MDP_Rationale
+LapsRemaining,Horizon,31.158,18.418,0.633,0.0305,Remaining race horizon for stint length & FIA Rule D deadline
+CircuitOvertakeDifficulty,Circuit,0.492,0.241,0.378,0.0165,Track-specific overtaking barrier (Monaco vs. Monza) governing rejoin cost
+NormalizedPosition,Position,0.465,0.287,0.706,-0.0017,Field-size-invariant race rank (20-car 2021-2025 vs. 22-car 2026)
+CompoundHardnessC,Tire,3.027,1.218,0.378,0.0527,Era-invariant Pirelli C1-C5 / Inter(6) / Wet(7) hardness scale
+TyreLife,Tire,14.723,10.538,0.428,0.0426,Current stint age driving linear + quadratic cliff degradation
+Stint,Tire,2.075,0.979,0.716,-0.0517,Completed stop count / strategy progression
+MandatoryCompoundSatisfied,Rule D,0.677,0.468,0.716,-0.06,Binary FIA Sporting Regulation two-dry-compound compliance flag
+CleanGreenPaceDelta,Pace,2.57,8.424,0.491,0.064,Current car+tire pace relative to clean-air field median (s/lap)
+LapTimeTrendStint,Pace,1.693,5.093,0.324,0.0632,Observed degradation trend relative to best lap in current stint
+TeamRollingPaceDelta,Pace,-0.054,0.671,0.706,0.0029,Causal 3-race rolling team baseline pace (s/lap)
+GapToCarAhead,Traffic,4.969,8.749,0.64,0.0001,Direct dirty-air / undercut opportunity window to car ahead (s)
+GapToCarBehind,Traffic,10.336,22.929,0.64,0.0053,Direct undercut defense pressure from car behind (s)
+BehindPittedPrevLap,Traffic,0.036,0.187,0.121,0.1284,Immediate undercut alert when rival directly behind just pitted
+ExpectedPitTimeLoss,Pit Cost,21.947,3.471,0.364,-0.0805,Condition-dependent net pit-lane loss (Green/VSC/SC/Red + team delta)
+EstimatedRejoinPosition,Traffic,15.043,4.867,0.655,-0.0188,Projected track position immediately after exiting the pit lane
+IncidentStatus_Code,Track,0.217,0.709,0.341,0.1459,Live track state (Green/Yellow/VSC/SC/Red Flag)
+Rainfall,Weather,0.03,0.169,0.221,0.0369,Binary wet-track state determining dry vs. wet tire physics & mask
+TrackTemp,Weather,36.293,9.323,0.221,-0.0128,Asphalt temperature modulating thermal tire wear

@@ -224,12 +224,20 @@ def train_masked_dueling_dqn(
     sim: EmpiricalSimulatorParams,
     train_episodes: list[dict],
     val_episodes: list[dict],
-    n_episodes: int = 1300,
+    n_episodes: int = 1800,
     gamma: float = 0.992,
-) -> tuple[DuelingDQNNet, list[float]]:
-    print("\n=== [2/3] Training Masked Dueling Double-DQN (TRAIN Split) ===")
-    env = F1StrategyEnv(sim, train_episodes, mode="mixed", seed=101)
-    rng = np.random.default_rng(101)
+    seed: int = 101,
+    save_path: Path | None = None,
+    feature_keep_mask: np.ndarray | None = None,
+    tag: str = "",
+) -> tuple[DuelingDQNNet, list[float], dict]:
+    set_all_seeds(seed)
+    label_suffix = f" [{tag}]" if tag else ""
+    print(f"\n=== Training Masked Dueling Double-DQN (seed={seed}{label_suffix}) ===")
+    env = F1StrategyEnv(sim, train_episodes, mode="mixed", seed=seed)
+    rng = np.random.default_rng(seed)
+
+    f_mask = np.ones(len(STATE_FEATURES), dtype=np.float32) if feature_keep_mask is None else feature_keep_mask.astype(np.float32)
 
     q_net = DuelingDQNNet(state_dim=len(STATE_FEATURES), n_actions=6, hidden_dim=128)
     target_net = DuelingDQNNet(state_dim=len(STATE_FEATURES), n_actions=6, hidden_dim=128)
@@ -238,17 +246,23 @@ def train_masked_dueling_dqn(
 
     opt = torch.optim.AdamW(q_net.parameters(), lr=3.5e-4, weight_decay=2e-5)
     buf = MaskedReplayBuffer(capacity=95_000, state_dim=len(STATE_FEATURES))
-    prefill_buffer_with_historical_rollouts(buf, env, train_episodes, n_trajectories=420, seed=101)
+    prefill_buffer_with_historical_rollouts(buf, env, train_episodes, n_trajectories=380, seed=seed)
+    if feature_keep_mask is not None:
+        buf.obs[: buf.size] *= f_mask
+        buf.next_obs[: buf.size] *= f_mask
     print(f"  Replay buffer warm-started with {buf.size:,} real-strategy transitions.")
 
     ep_rewards: list[float] = []
     best_val_gain = -999.0
+    best_val_metrics: dict = {}
     best_state = {k: v.clone() for k, v in q_net.state_dict().items()}
     total_steps = 0
+    eval_points = {max(200, n_episodes // 4), max(400, n_episodes // 2), max(600, (3 * n_episodes) // 4), n_episodes}
 
     for ep_idx in range(1, n_episodes + 1):
         eps = max(0.03, 0.55 - 0.52 * (ep_idx / (0.75 * n_episodes)))
         obs, info = env.reset()
+        obs = obs * f_mask
         ep_r = 0.0
 
         while True:
@@ -260,6 +274,7 @@ def train_masked_dueling_dqn(
                 action = int(np.argmax(q_vals))
 
             next_obs, r, done, _, next_info = env.step(action)
+            next_obs = next_obs * f_mask
             buf.add(obs, mask, action, r, next_obs, next_info["action_mask"], done)
             obs, info = next_obs, next_info
             ep_r += r
@@ -271,11 +286,9 @@ def train_masked_dueling_dqn(
                 q_pred = q_net(s_b, m_b).gather(1, a_b.unsqueeze(1)).squeeze(1)
 
                 with torch.no_grad():
-                    # Double-DQN: select greedy valid action with online net, evaluate with target net
                     next_q_online = q_net(sn_b, mn_b)
                     best_next_a = next_q_online.argmax(dim=1, keepdim=True)
                     next_q_targ = target_net(sn_b, mn_b).gather(1, best_next_a).squeeze(1)
-                    # Guard in case all actions were masked (should never happen, clamp just in case)
                     next_q_targ = torch.clamp(next_q_targ, -40.0, 40.0)
                     y_targ = r_b + gamma * (1.0 - d_b) * next_q_targ
 
@@ -285,7 +298,6 @@ def train_masked_dueling_dqn(
                 nn.utils.clip_grad_norm_(q_net.parameters(), 2.0)
                 opt.step()
 
-                # Polyak target update (slower smoothing reduces Q-value overestimation on pit actions)
                 with torch.no_grad():
                     for p, tp in zip(q_net.parameters(), target_net.parameters()):
                         tp.data.mul_(0.992).add_(p.data, alpha=0.008)
@@ -296,26 +308,28 @@ def train_masked_dueling_dqn(
 
         ep_rewards.append(ep_r)
 
-        if ep_idx in (300, 650, 1000, n_episodes):
+        if ep_idx in eval_points:
             val_metrics = evaluate_policy_on_episodes(
                 sim,
                 val_episodes,
-                policy_fn=lambda o, m: int(np.argmax(q_net.predict_q(o, m))),
+                policy_fn=lambda o, m: int(np.argmax(q_net.predict_q(o * f_mask, m))),
                 max_drivers_per_race=8,
             )
             vg = val_metrics["MeanPositionsGained"]
             print(
-                f"  DDQN Ep {ep_idx:4d}/{n_episodes} | eps={eps:.2f} | TrainR(100)={np.mean(ep_rewards[-100:]):+.2f} "
+                f"  DDQN(s={seed}) Ep {ep_idx:4d}/{n_episodes} | eps={eps:.2f} | TrainR(100)={np.mean(ep_rewards[-100:]):+.2f} "
                 f"| Val PosGained={vg:+.2f} | Val Stops={val_metrics['MeanStops']:.2f}"
             )
             if vg >= best_val_gain:
                 best_val_gain = vg
+                best_val_metrics = val_metrics
                 best_state = {k: v.clone() for k, v in q_net.state_dict().items()}
 
     q_net.load_state_dict(best_state)
     q_net.eval()
-    torch.save(q_net.state_dict(), MODELS_DIR / "dueling_dqn.pt")
-    return q_net, ep_rewards
+    if save_path is not None:
+        torch.save(q_net.state_dict(), save_path)
+    return q_net, ep_rewards, best_val_metrics
 
 
 # ---------------------------------------------------------------------------
@@ -328,13 +342,16 @@ def train_maskable_ppo(
     X_bc: np.ndarray,
     y_bc: np.ndarray,
     m_bc: np.ndarray,
-    n_updates: int = 85,
+    n_updates: int = 100,
     rollout_steps: int = 1024,
     gamma: float = 0.994,
     gae_lambda: float = 0.95,
-) -> tuple[MaskableActorCriticNet, list[float]]:
-    print("\n=== [3/3] Training Maskable PPO Actor-Critic (TRAIN Split) ===")
-    env = F1StrategyEnv(sim, train_episodes, mode="mixed", seed=202)
+    seed: int = 202,
+    save_path: Path | None = None,
+) -> tuple[MaskableActorCriticNet, list[float], dict]:
+    set_all_seeds(seed)
+    print(f"\n=== Training Maskable PPO Actor-Critic (seed={seed}) ===")
+    env = F1StrategyEnv(sim, train_episodes, mode="mixed", seed=seed)
     ac_net = MaskableActorCriticNet(state_dim=len(STATE_FEATURES), n_actions=6, hidden_dim=128)
 
     # Set initial STAY_OUT logit bias (+2.5) + brief BC warm-start so initial stints are realistic (~15-25 laps)
@@ -370,6 +387,7 @@ def train_maskable_ppo(
     cur_ep_r = 0.0
     ppo_ep_rewards: list[float] = []
     best_val_gain = -999.0
+    best_val_metrics: dict = {}
     best_state = {k: v.clone() for k, v in ac_net.state_dict().items()}
 
     for upd in range(1, n_updates + 1):
@@ -448,7 +466,8 @@ def train_maskable_ppo(
                 opt.step()
 
         ac_net.eval()
-        if upd in (20, 45, 70, n_updates):
+        eval_upds = {max(20, n_updates // 4), max(40, n_updates // 2), max(60, (3 * n_updates) // 4), n_updates}
+        if upd in eval_upds:
             val_metrics = evaluate_policy_on_episodes(
                 sim,
                 val_episodes,
@@ -458,17 +477,19 @@ def train_maskable_ppo(
             vg = val_metrics["MeanPositionsGained"]
             recent_r = float(np.mean(ppo_ep_rewards[-80:])) if ppo_ep_rewards else 0.0
             print(
-                f"  PPO Update {upd:3d}/{n_updates} | TrainR(80)={recent_r:+.2f} "
+                f"  PPO(s={seed}) Upd {upd:3d}/{n_updates} | TrainR(80)={recent_r:+.2f} "
                 f"| Val PosGained={vg:+.2f} | Val Stops={val_metrics['MeanStops']:.2f}"
             )
             if vg >= best_val_gain:
                 best_val_gain = vg
+                best_val_metrics = val_metrics
                 best_state = {k: v.clone() for k, v in ac_net.state_dict().items()}
 
     ac_net.load_state_dict(best_state)
     ac_net.eval()
-    torch.save(ac_net.state_dict(), MODELS_DIR / "maskable_ppo.pt")
-    return ac_net, ppo_ep_rewards
+    if save_path is not None:
+        torch.save(ac_net.state_dict(), save_path)
+    return ac_net, ppo_ep_rewards, best_val_metrics
 
 
 # ---------------------------------------------------------------------------
@@ -563,14 +584,28 @@ def generate_shap_plots(
     bg_obs = X_train_norm[bg_idx]
     np.save(MODELS_DIR / "shap_background.npy", bg_obs)
 
-    # Primary explanation target: Maskable PPO Pit Log-Odds Advantage (all pit actions 1..5 vs STAY_OUT)
+    # Weather-masked legal pit advantage (dry states compare dry pits 1..3 vs STAY_OUT; wet compare 4..5 vs STAY_OUT)
+    rain_idx = STATE_FEATURES.index("Rainfall")
+    rain_mean = float(sim.feature_mean[rain_idx])
+    rain_std = float(sim.feature_std[rain_idx])
+
+    def _weather_pit_mask(x_batch: torch.Tensor) -> torch.Tensor:
+        raw_rain = x_batch[:, rain_idx] * rain_std + rain_mean
+        is_wet = raw_rain >= 0.5
+        m = torch.zeros((x_batch.shape[0], 6), dtype=torch.bool, device=x_batch.device)
+        m[:, 0] = True
+        m[~is_wet, 1:4] = True
+        m[is_wet, 4:6] = True
+        return m
+
     def ppo_pit_advantage_fn(x_batch: torch.Tensor) -> torch.Tensor:
-        logits, _ = ppo_net(x_batch, None)
+        w_mask = _weather_pit_mask(x_batch)
+        logits, _ = ppo_net(x_batch, w_mask)
         return logits[:, 1:6].max(dim=-1).values - logits[:, 0]
 
-    # Secondary explanation target: Masked Dueling DDQN Pit Q-Value Advantage (actions 1..5 vs STAY_OUT)
     def dqn_pit_advantage_fn(x_batch: torch.Tensor) -> torch.Tensor:
-        q_all = dqn_net(x_batch, None)
+        w_mask = _weather_pit_mask(x_batch)
+        q_all = dqn_net(x_batch, w_mask)
         return q_all[:, 1:6].max(dim=-1).values - q_all[:, 0]
 
     explainer_ppo = BatchedShapleyExplainer(ppo_pit_advantage_fn, bg_obs, seed=42)
@@ -695,11 +730,125 @@ def main() -> None:
     X_bc, y_bc, m_bc = build_offline_train_tensors(df, splits, sim)
     bc_net = train_behavioral_cloning(X_bc, y_bc, m_bc)
 
-    # 2. Train Masked Dueling Double-DQN (extended schedule)
-    dqn_net, dqn_curve = train_masked_dueling_dqn(sim, train_episodes, val_episodes, n_episodes=2200)
+    # 2. Multi-Seed Training (3 independent seeds) for Masked Dueling Double-DQN & Maskable PPO
+    SEEDS = [42, 101, 202]
+    multiseed_rows = []
 
-    # 3. Train Maskable PPO (extended schedule)
-    ppo_net, ppo_curve = train_maskable_ppo(sim, train_episodes, val_episodes, X_bc, y_bc, m_bc, n_updates=130, rollout_steps=1024)
+    best_dqn_net: DuelingDQNNet | None = None
+    best_dqn_curve: list[float] = []
+    best_dqn_val_pos = 999.0
+
+    for sd in SEEDS:
+        net_s, curve_s, _ = train_masked_dueling_dqn(
+            sim,
+            train_episodes,
+            val_episodes,
+            n_episodes=1600,
+            seed=sd,
+            save_path=MODELS_DIR / f"dueling_dqn_s{sd}.pt",
+        )
+        full_val = evaluate_policy_on_episodes(
+            sim, val_episodes, policy_fn=lambda o, m, n=net_s: int(np.argmax(n.predict_q(o, m))), max_drivers_per_race=None
+        )
+        multiseed_rows.append({"Model": "Masked Dueling Double-DQN", "Seed": sd, **full_val})
+        if full_val["MeanFinalPosition"] < best_dqn_val_pos:
+            best_dqn_val_pos = full_val["MeanFinalPosition"]
+            best_dqn_net = net_s
+            best_dqn_curve = curve_s
+
+    assert best_dqn_net is not None
+    dqn_net, dqn_curve = best_dqn_net, best_dqn_curve
+    torch.save(dqn_net.state_dict(), MODELS_DIR / "dueling_dqn.pt")
+
+    best_ppo_net: MaskableActorCriticNet | None = None
+    best_ppo_curve: list[float] = []
+    best_ppo_val_pos = 999.0
+
+    for sd in SEEDS:
+        net_p, curve_p, _ = train_maskable_ppo(
+            sim,
+            train_episodes,
+            val_episodes,
+            X_bc,
+            y_bc,
+            m_bc,
+            n_updates=100,
+            rollout_steps=1024,
+            seed=sd,
+            save_path=MODELS_DIR / f"maskable_ppo_s{sd}.pt",
+        )
+        full_val = evaluate_policy_on_episodes(
+            sim, val_episodes, policy_fn=lambda o, m, n=net_p: int(np.argmax(n.predict_probs_and_value(o, m)[0])), max_drivers_per_race=None
+        )
+        multiseed_rows.append({"Model": "Maskable PPO", "Seed": sd, **full_val})
+        if full_val["MeanFinalPosition"] < best_ppo_val_pos:
+            best_ppo_val_pos = full_val["MeanFinalPosition"]
+            best_ppo_net = net_p
+            best_ppo_curve = curve_p
+
+    assert best_ppo_net is not None
+    ppo_net, ppo_curve = best_ppo_net, best_ppo_curve
+    torch.save(ppo_net.state_dict(), MODELS_DIR / "maskable_ppo.pt")
+
+    ms_df = pd.DataFrame(multiseed_rows)
+    ms_df.to_csv(ARTIFACTS_DIR / "multiseed_val_summary.csv", index=False)
+    print("\n=== MULTI-SEED VALIDATION STABILITY (3 SEEDS) ===")
+    print(ms_df[["Model", "Seed", "MeanFinalPosition", "MeanPositionsGained", "MeanPoints", "MeanStops"]].to_string(index=False))
+
+    # 3. Genuine RL State Ablation Study on Validation Split (replaces supervised Boruta)
+    print("\n=== Running RL State Ablation Study (TRAIN -> VAL, Masked Dueling DDQN) ===")
+    ablation_configs = [
+        (
+            "Minimal MDP Core (8 features)",
+            [
+                "LapsRemaining", "NormalizedPosition", "CompoundHardnessC", "TyreLife",
+                "Stint", "MandatoryCompoundSatisfied", "ExpectedPitTimeLoss", "IncidentStatus_Code",
+            ],
+        ),
+        (
+            "Core + Pace & Weather (13 features)",
+            [
+                "LapsRemaining", "NormalizedPosition", "CompoundHardnessC", "TyreLife",
+                "Stint", "MandatoryCompoundSatisfied", "ExpectedPitTimeLoss", "IncidentStatus_Code",
+                "CleanGreenPaceDelta", "LapTimeTrendStint", "TeamRollingPaceDelta", "Rainfall", "TrackTemp",
+            ],
+        ),
+        (
+            "Full MDP State (18 features: +Circuit & Traffic)",
+            list(STATE_FEATURES),
+        ),
+    ]
+    ablation_rows = []
+    for abl_name, feat_subset in ablation_configs:
+        keep_mask = np.array([1.0 if f in feat_subset else 0.0 for f in STATE_FEATURES], dtype=np.float32)
+        if len(feat_subset) == len(STATE_FEATURES):
+            # Reuse seed=42 full DDQN for exact apples-to-apples seed comparison
+            abl_net = DuelingDQNNet(state_dim=len(STATE_FEATURES), n_actions=6, hidden_dim=128)
+            abl_net.load_state_dict(torch.load(MODELS_DIR / "dueling_dqn_s42.pt", map_location="cpu", weights_only=True))
+            abl_net.eval()
+        else:
+            abl_net, _, _ = train_masked_dueling_dqn(
+                sim,
+                train_episodes,
+                val_episodes,
+                n_episodes=1600,
+                seed=42,
+                save_path=None,
+                feature_keep_mask=keep_mask,
+                tag=abl_name,
+            )
+        abl_val = evaluate_policy_on_episodes(
+            sim,
+            val_episodes,
+            policy_fn=lambda o, m, n=abl_net, km=keep_mask: int(np.argmax(n.predict_q(o * km, m))),
+            max_drivers_per_race=None,
+        )
+        ablation_rows.append({"StateSubset": abl_name, "N_Features": len(feat_subset), **abl_val})
+
+    abl_df = pd.DataFrame(ablation_rows)
+    abl_df.to_csv(ARTIFACTS_DIR / "rl_state_ablation.csv", index=False)
+    print("\n=== RL STATE ABLATION RESULTS (UNSEEN VALIDATION RACES) ===")
+    print(abl_df[["StateSubset", "N_Features", "MeanFinalPosition", "MeanPositionsGained", "MeanPoints", "MeanStops"]].to_string(index=False))
 
     # Save training learning curves plot
     fig, axes = plt.subplots(1, 2, figsize=(14, 5))

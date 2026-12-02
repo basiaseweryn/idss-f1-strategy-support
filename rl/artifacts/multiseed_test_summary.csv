@@ -1,0 +1,7 @@
+Model,Seed,MeanFinalPos,MeanPoints,NetTimeVsReal_s,MeanStops
+Masked Dueling Double-DQN,42,10.141,6.318,61.09,1.35
+Maskable PPO,42,8.485,8.007,-9.75,2.02
+Masked Dueling Double-DQN,101,8.797,8.03,0.72,1.57
+Maskable PPO,101,8.423,8.193,-9.48,1.85
+Masked Dueling Double-DQN,202,8.692,8.187,8.44,1.41
+Maskable PPO,202,8.22,8.439,-11.63,2.17

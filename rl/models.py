@@ -251,18 +251,20 @@ def make_fixed_heuristic_policy(feature_mean: np.ndarray, feature_std: np.ndarra
     def _policy(obs: np.ndarray, mask: np.ndarray) -> int:
         raw = obs * feature_std + feature_mean
         laps_rem = raw[0]
-        prog = raw[1]
         hard_c = int(round(raw[3]))
         tyre_life = raw[4]
+        stint = int(round(raw[5]))
         mand = int(round(raw[6]))
         rain = int(round(raw[16]))
+        # On stint 1, tyre_life / (tyre_life + laps_rem) equals exact race progress
+        est_prog = tyre_life / max(1.0, tyre_life + laps_rem) if stint <= 1 else 0.5
         if not mask[0]:
             return int(np.flatnonzero(mask)[0])
         if rain == 1 and hard_c <= 5 and mask[4]:
             return 4
         if rain == 0 and hard_c >= 6:
             return 3 if mask[3] else 2
-        if mand == 0 and prog >= 0.44 and tyre_life >= 14 and laps_rem >= 8:
+        if mand == 0 and est_prog >= 0.44 and tyre_life >= 14 and laps_rem >= 8:
             return 3 if (hard_c != 1 and mask[3]) else (2 if mask[2] else 1)
         return 0
     return _policy

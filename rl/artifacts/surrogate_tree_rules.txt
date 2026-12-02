@@ -1,0 +1,22 @@
+Global Depth-4 Surrogate Decision Tree for Masked Dueling Double-DQN (18 Holdout Test Races)
+Overall Action Fidelity (Pit vs. Stay Out): 97.74% | Pit Recall: 0.00%
+------------------------------------------------------------------------------
+IF LapTimeTrendStint <= 0.90:
+  -> STAY_OUT (p_pit=0.01, n=5139)
+ELSE (LapTimeTrendStint > 0.90):
+  IF MandatoryCompoundSatisfied <= 0.00:
+    IF NormalizedPosition <= 0.89:
+      IF LapsRemaining <= 51.00:
+        -> STAY_OUT (p_pit=0.10, n=1201)
+      ELSE (LapsRemaining > 51.00):
+        -> STAY_OUT (p_pit=0.00, n=112)
+    ELSE (NormalizedPosition > 0.89):
+      -> STAY_OUT (p_pit=0.00, n=379)
+  ELSE (MandatoryCompoundSatisfied > 0.00):
+    IF GapToCarBehind <= 53.97:
+      IF LapTimeTrendStint <= 1.79:
+        -> STAY_OUT (p_pit=0.00, n=486)
+      ELSE (LapTimeTrendStint > 1.79):
+        -> STAY_OUT (p_pit=0.06, n=323)
+    ELSE (GapToCarBehind > 53.97):
+      -> STAY_OUT (p_pit=0.00, n=808)

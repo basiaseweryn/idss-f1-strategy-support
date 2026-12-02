@@ -28,7 +28,7 @@ COMPOUND_COLORS: dict[str, dict[str, str]] = {
 INCIDENT_BADGES: dict[str, tuple[str, str, str]] = {
     "Green": ("GREEN FLAG", "#16A34A", "#FFFFFF"),
     "Yellow Flag": ("YELLOW FLAG", "#EAB308", "#111827"),
-    "VSC": ("VSC · RABATT", "#F97316", "#FFFFFF"),
+    "VSC": ("VSC · DISCOUNT", "#F97316", "#FFFFFF"),
     "Safety Car": ("SAFETY CAR", "#F59E0B", "#111827"),
     "Red Flag": ("RED FLAG", "#DC2626", "#FFFFFF"),
 }
@@ -230,7 +230,7 @@ def render_circuit_svg(
     pref_sf = (sf[0] - sfn[0] * 48.0, sf[1] - sfn[1] * 48.0)
     pref_pit = (pit_mid[0] + sfn[0] * 50.0, pit_mid[1] + sfn[1] * 50.0)
 
-    pit_loss_txt = f"Box: {expected_pit_loss:.1f}s"
+    pit_loss_txt = f"Pit: {expected_pit_loss:.1f}s"
     if pit_discount_s >= 1.0:
         pit_loss_txt += f" (-{pit_discount_s:.1f}s)"
     if is_pit_call and pit_target_comp:
@@ -277,15 +277,15 @@ def render_circuit_svg(
     loc = html.escape(circuit_vec.get("location", ""))
     length_km = circuit_vec.get("length_m", 5000) / 1000.0
     pit_spd = int(circuit_vec.get("pit_speed_kmh", 80))
-    direction = "Rechtskurs" if circuit_vec.get("direction") == "Clockwise" else "Linkskurs"
-    subtitle = f"{loc}  •  {length_km:.3f} km  •  {total_laps} Rd.  •  Boxenlimit {pit_spd} km/h  •  {direction}"
+    direction = "Clockwise" if circuit_vec.get("direction") == "Clockwise" else "Counter-Clockwise"
+    subtitle = f"{loc}  •  {length_km:.3f} km  •  {total_laps} Laps  •  Pit Limit {pit_spd} km/h  •  {direction}"
 
     rain_badge = ""
     if int(rainfall) == 1:
         rain_badge = (
             f'<g transform="translate({vb_w - 238:.0f}, 14)">'
             f'<rect width="78" height="24" rx="12" fill="#2563EB"/>'
-            f'<text x="39" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">REGEN</text>'
+            f'<text x="39" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">RAIN</text>'
             f"</g>"
         )
 
@@ -303,7 +303,7 @@ def render_circuit_svg(
         else text_primary
     )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {vb_w:.0f} {vb_h:.0f}" width="{vb_w:.0f}" height="{vb_h:.0f}" role="img" aria-label="Vektor-Streckenkarte {html.escape(gp_name)} mit Sektoren, Boxeneinfahrt, Boxengasse und Boxenausfahrt" style="display:block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;border-radius:12px;">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {vb_w:.0f} {vb_h:.0f}" width="{vb_w:.0f}" height="{vb_h:.0f}" role="img" aria-label="Vector circuit map {html.escape(gp_name)} with sectors, pit entry, pit lane, and pit exit" style="display:block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;border-radius:12px;">
   <defs>
     <pattern id="f1grid_{circuit_vec['id']}" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="{bg_grid}" stroke-width="0.7" opacity="0.65"/>
@@ -342,7 +342,7 @@ def render_circuit_svg(
   <circle cx="{s1_pt[0]:.1f}" cy="{s1_pt[1]:.1f}" r="4.8" fill="{bg_card}" stroke="#3B82F6" stroke-width="2.2"/>
   <circle cx="{s2_pt[0]:.1f}" cy="{s2_pt[1]:.1f}" r="4.8" fill="{bg_card}" stroke="#EAB308" stroke-width="2.2"/>
 
-  <!-- Pit Lane (Boxengasse) + Directional Arrow -->
+  <!-- Pit Lane + Directional Arrow -->
   {pit_glow_svg}
   <polyline points="{_pts_to_svg_polyline(pit_pts)}" fill="none"
             stroke="{bg_card}" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
@@ -377,25 +377,25 @@ def render_circuit_svg(
   <line x1="{pit_mid[0]:.1f}" y1="{pit_mid[1]:.1f}" x2="{pit_cx:.1f}" y2="{pit_cy:.1f}"
         stroke="{pit_stroke}" stroke-width="1.4" stroke-dasharray="2.5,2"/>
 
-  <!-- Callout Pill: Boxeneinfahrt -->
+  <!-- Callout Pill: Pit Entry -->
   <g transform="translate({entry_cx - 64:.1f}, {entry_cy - 13:.1f})">
     <rect width="128" height="26" rx="7" fill="{pill_bg}" stroke="#F97316" stroke-width="1.6"/>
-    <text x="64" y="17" text-anchor="middle" font-size="11.5" font-weight="700" fill="{text_primary}">IN · Boxeneinfahrt</text>
+    <text x="64" y="17" text-anchor="middle" font-size="11.5" font-weight="700" fill="{text_primary}">IN · Pit Entry</text>
   </g>
 
-  <!-- Callout Pill: Boxenausfahrt -->
+  <!-- Callout Pill: Pit Exit -->
   <g transform="translate({exit_cx - 67:.1f}, {exit_cy - 13:.1f})">
     <rect width="134" height="26" rx="7" fill="{pill_bg}" stroke="#10B981" stroke-width="1.6"/>
-    <text x="67" y="17" text-anchor="middle" font-size="11.5" font-weight="700" fill="{text_primary}">OUT · Boxenausfahrt</text>
+    <text x="67" y="17" text-anchor="middle" font-size="11.5" font-weight="700" fill="{text_primary}">OUT · Pit Exit</text>
   </g>
 
-  <!-- Callout Pill: Start / Ziel -->
-  <g transform="translate({sf_cx - 51:.1f}, {sf_cy - 12:.1f})">
-    <rect width="102" height="24" rx="6" fill="{pill_bg}" stroke="{pill_border}" stroke-width="1.4"/>
-    <text x="51" y="16" text-anchor="middle" font-size="11.2" font-weight="700" fill="{text_primary}">START / ZIEL</text>
+  <!-- Callout Pill: Start / Finish -->
+  <g transform="translate({sf_cx - 56:.1f}, {sf_cy - 12:.1f})">
+    <rect width="112" height="24" rx="6" fill="{pill_bg}" stroke="{pill_border}" stroke-width="1.4"/>
+    <text x="56" y="16" text-anchor="middle" font-size="11.2" font-weight="700" fill="{text_primary}">START / FINISH</text>
   </g>
 
-  <!-- Callout Pill: Boxengasse + Live Pit Loss / BOX Call -->
+  <!-- Callout Pill: Pit Lane + Live Pit Loss / BOX Call -->
   <g transform="translate({pit_cx - pit_pill_w * 0.5:.1f}, {pit_cy - 13:.1f})">
     <rect width="{pit_pill_w:.0f}" height="26" rx="7"
           fill="{pit_glow if is_pit_call else pill_bg}"
@@ -421,22 +421,22 @@ def render_circuit_svg(
   <line x1="12" y1="{vb_h - 34:.0f}" x2="{vb_w - 12:.0f}" y2="{vb_h - 34:.0f}" stroke="{border_card}" stroke-width="1" opacity="0.75"/>
   <g font-size="11.2" fill="{text_muted}">
     <rect x="16" y="{leg_y - 7:.0f}" width="14" height="5" rx="2.5" fill="#EF4444"/>
-    <text x="35" y="{leg_y:.0f}">Sektor 1</text>
+    <text x="35" y="{leg_y:.0f}">Sector 1</text>
 
     <rect x="94" y="{leg_y - 7:.0f}" width="14" height="5" rx="2.5" fill="#3B82F6"/>
-    <text x="113" y="{leg_y:.0f}">Sektor 2</text>
+    <text x="113" y="{leg_y:.0f}">Sector 2</text>
 
     <rect x="172" y="{leg_y - 7:.0f}" width="14" height="5" rx="2.5" fill="#EAB308"/>
-    <text x="191" y="{leg_y:.0f}">Sektor 3</text>
+    <text x="191" y="{leg_y:.0f}">Sector 3</text>
 
     <line x1="252" y1="{leg_y - 4:.0f}" x2="272" y2="{leg_y - 4:.0f}" stroke="{pit_stroke}" stroke-width="3.2" stroke-dasharray="4,3"/>
-    <text x="278" y="{leg_y:.0f}">Boxengasse ({pit_spd} km/h)</text>
+    <text x="278" y="{leg_y:.0f}">Pit Lane ({pit_spd} km/h)</text>
 
     <circle cx="426" cy="{leg_y - 4:.0f}" r="5.5" fill="{text_primary}" stroke="{ego_comp_color}" stroke-width="2.2"/>
-    <text x="437" y="{leg_y:.0f}">Aktuell (P{ego_position})</text>
+    <text x="437" y="{leg_y:.0f}">Live Car (P{ego_position})</text>
 
-    <circle cx="536" cy="{leg_y - 4:.0f}" r="5.5" fill="{bg_card}" stroke="#A855F7" stroke-width="2.2" stroke-dasharray="2.5,1.5"/>
-    <text x="547" y="{leg_y:.0f}">Rejoin nach Stopp (P{rejoin_position})</text>
+    <circle cx="542" cy="{leg_y - 4:.0f}" r="5.5" fill="{bg_card}" stroke="#A855F7" stroke-width="2.2" stroke-dasharray="2.5,1.5"/>
+    <text x="553" y="{leg_y:.0f}">Projected Rejoin (P{rejoin_position})</text>
   </g>
 </svg>"""
     return svg.strip()

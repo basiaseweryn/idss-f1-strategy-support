@@ -349,10 +349,13 @@ class F1StrategyEnv(gym.Env):
 
         mask[0] = True  # STAY_OUT allowed
 
-        # Prevent back-to-back pit on brand-new 1-lap-old tires unless weather mismatched!
+        # Prevent wasteful back-to-back pits on fresh tires unless weather mismatched!
         weather_mismatch = (rain_now == 1 and not on_wet_tire) or (rain_now == 0 and on_wet_tire)
-        if self.tyre_life <= 1 and not weather_mismatch:
-            return mask
+        if not weather_mismatch:
+            if rain_now == 1 and on_wet_tire and self.tyre_life < 10:
+                return mask
+            if rain_now == 0 and self.tyre_life <= 2:
+                return mask
 
         if rain_now == 1:
             mask[4] = True  # INTERMEDIATE
@@ -392,7 +395,7 @@ class F1StrategyEnv(gym.Env):
         raw = np.array(
             [
                 float(self.total_laps - ln),                  # 0: LapsRemaining
-                float(ln / self.total_laps),                  # 1: RaceProgress
+                float(self.meta["OvertakeDifficulty"]),       # 1: CircuitOvertakeDifficulty
                 float(norm_pos),                              # 2: NormalizedPosition
                 float(self._compound_to_hardness(self.compound)),  # 3: CompoundHardnessC
                 float(self.tyre_life),                        # 4: TyreLife
@@ -435,15 +438,25 @@ class F1StrategyEnv(gym.Env):
 
         rain_p0 = min(0.25, max(0.02, c["HistoricalRainLapShare"] * 1.5))
         self.rain_seq[1] = 1 if self.rng.random() < rain_p0 else 0
+        # Inject structured mid-race rain onset episodes (20%) so policies learn Slick->Inter transitions
+        inject_rain_onset = (self.rain_seq[1] == 0) and (self.rng.random() < 0.20)
+        onset_lap = int(self.rng.integers(max(6, self.total_laps // 5), max(8, int(self.total_laps * 0.85)))) if inject_rain_onset else -1
+        onset_dur = int(self.rng.integers(6, 18)) if inject_rain_onset else 0
         for ln in range(2, self.total_laps + 1):
             r_prev = self.rain_seq[ln - 1]
-            self.rain_seq[ln] = int(self.rng.choice([0, 1], p=self.sim.rain_trans[r_prev]))
+            if inject_rain_onset and onset_lap <= ln < min(self.total_laps + 1, onset_lap + onset_dur):
+                self.rain_seq[ln] = 1
+            else:
+                self.rain_seq[ln] = int(self.rng.choice([0, 1], p=self.sim.rain_trans[r_prev]))
             if self.rain_seq[ln] == 1 and r_prev == 0:
                 self.temp_seq[ln:] = np.maximum(16.0, self.temp_seq[ln:] - 5.0)
             mat = self.sim.incident_trans_wet if self.rain_seq[ln] == 1 else self.sim.incident_trans
-            #Lap 1-2 mostly green/yellow
+            # Lap 1-2 mostly green/yellow
             inc_prev = self.inc_seq[ln - 1]
-            self.inc_seq[ln] = int(self.rng.choice(5, p=mat[inc_prev]))
+            if inject_rain_onset and ln == onset_lap and self.rng.random() < 0.35:
+                self.inc_seq[ln] = 3  # Realistic SC triggered by sudden rain onset
+            else:
+                self.inc_seq[ln] = int(self.rng.choice(5, p=mat[inc_prev]))
             if self.inc_seq[ln] == 4 and inc_prev == 4:
                 # Red flags last 1 lap in discrete lap time
                 self.inc_seq[ln] = 0
@@ -658,8 +671,10 @@ class F1StrategyEnv(gym.Env):
         hc = self._compound_to_hardness(self.compound)
         tire_delta, stint_deg = self.sim.tire_pace_delta(hc, self.tyre_life, self.temp_seq[ln], rain_l)
         pace_mult = 0.25 if inc_l in (2, 3, 4) else 1.0
+        # Never damp away severe Slick-in-Rain aquaplaning penalty under SC/VSC!
+        tire_mult = 0.70 if (inc_l in (2, 3) and rain_l == 1 and hc <= 5) else pace_mult
         noise = 0.0 if self.active_mode == "historical" else float(self.rng.normal(0.0, 0.12))
-        free_air_lap_time = self.clean_med_seq[ln] + pace_mult * (self.intrinsic_pace + tire_delta) + noise
+        free_air_lap_time = self.clean_med_seq[ln] + pace_mult * self.intrinsic_pace + tire_mult * tire_delta + noise
 
         prev_ego_t = self.ego_cum_time
         proposed_ego_t = prev_ego_t + free_air_lap_time

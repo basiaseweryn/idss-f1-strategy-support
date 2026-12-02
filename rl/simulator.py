@@ -29,7 +29,7 @@ SIM_PARAMS_JSON = ARTIFACTS_DIR / "simulator_params.json"
 
 STATE_FEATURES = [
     "LapsRemaining",
-    "RaceProgress",
+    "CircuitOvertakeDifficulty",
     "NormalizedPosition",
     "CompoundHardnessC",
     "TyreLife",

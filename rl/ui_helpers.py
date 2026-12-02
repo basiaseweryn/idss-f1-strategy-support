@@ -44,14 +44,15 @@ MODELS_DIR = RL_DIR / "models"
 ARTIFACTS_DIR = RL_DIR / "artifacts"
 CIRCUIT_VECTORS_JSON = RL_DIR / "data" / "circuit_vectors.json"
 
-ACTION_LABELS_DE = {
-    0: "Draußen bleiben (Stay out)",
-    1: "Boxenstopp → Soft",
-    2: "Boxenstopp → Medium",
-    3: "Boxenstopp → Hard",
-    4: "Boxenstopp → Intermediate",
-    5: "Boxenstopp → Wet",
+ACTION_LABELS = {
+    0: "Stay out",
+    1: "Box now → Soft",
+    2: "Box now → Medium",
+    3: "Box now → Hard",
+    4: "Box now → Intermediate",
+    5: "Box now → Wet",
 }
+ACTION_LABELS_DE = ACTION_LABELS  # Backward-compatible alias
 
 ACTION_SHORT = {
     0: "Stay out",
@@ -62,30 +63,31 @@ ACTION_SHORT = {
     5: "Pit Wet",
 }
 
-FEATURE_LABELS_DE = {
-    "LapsRemaining": "Restrunden",
-    "RaceProgress": "Rennfortschritt",
-    "NormalizedPosition": "Aktuelle Position",
-    "CompoundHardnessC": "Reifenmischung (C1–C5)",
-    "TyreLife": "Reifenalter (Rd.)",
-    "Stint": "Aktueller Stint",
-    "MandatoryCompoundSatisfied": "FIA-Regel D erfüllt",
-    "CleanGreenPaceDelta": "Runden-Pace vs. Feld",
-    "LapTimeTrendStint": "Stint-Abbau (s/Rd.)",
-    "TeamRollingPaceDelta": "Team-Grundpace",
-    "GapToCarAhead": "Abstand nach vorn",
-    "GapToCarBehind": "Abstand nach hinten",
-    "BehindPittedPrevLap": "Hintermann boxte (Undercut)",
-    "ExpectedPitTimeLoss": "Erw. Boxenverlust (s)",
-    "EstimatedRejoinPosition": "Erw. Rejoin-Position",
-    "IncidentStatus_Code": "Streckenstatus (SC/VSC)",
-    "Rainfall": "Regen",
-    "TrackTemp": "Streckentemperatur",
+FEATURE_LABELS = {
+    "LapsRemaining": "Laps remaining",
+    "CircuitOvertakeDifficulty": "Overtaking difficulty",
+    "NormalizedPosition": "Current position",
+    "CompoundHardnessC": "Tire compound (C1–C5)",
+    "TyreLife": "Tire age (laps)",
+    "Stint": "Current stint",
+    "MandatoryCompoundSatisfied": "FIA Rule D satisfied",
+    "CleanGreenPaceDelta": "Lap pace vs. field",
+    "LapTimeTrendStint": "Stint degradation (s/lap)",
+    "TeamRollingPaceDelta": "Team base pace",
+    "GapToCarAhead": "Gap to car ahead",
+    "GapToCarBehind": "Gap to car behind",
+    "BehindPittedPrevLap": "Car behind pitted (undercut)",
+    "ExpectedPitTimeLoss": "Expected pit loss (s)",
+    "EstimatedRejoinPosition": "Projected rejoin position",
+    "IncidentStatus_Code": "Track status (SC/VSC)",
+    "Rainfall": "Rainfall",
+    "TrackTemp": "Track temperature",
 }
+FEATURE_LABELS_DE = FEATURE_LABELS  # Backward-compatible alias
 
 # One-click demo presets (concise labels so all 5 fit cleanly in one horizontal row!)
 DEMO_PRESETS: dict[str, dict[str, Any]] = {
-    "SC · Alte Reifen": {
+    "SC · Worn Tires": {
         "gp": "Australian Grand Prix",
         "team": "McLaren",
         "lap": 25,
@@ -104,7 +106,7 @@ DEMO_PRESETS: dict[str, dict[str, Any]] = {
         "stint_deg": 2.15,
         "clean_pace": 1.65,
     },
-    "Undercut-Gefahr": {
+    "Undercut Threat": {
         "gp": "Spanish Grand Prix",
         "team": "Ferrari",
         "lap": 22,
@@ -123,7 +125,7 @@ DEMO_PRESETS: dict[str, dict[str, Any]] = {
         "stint_deg": 1.95,
         "clean_pace": 1.25,
     },
-    "Regen auf Slicks": {
+    "Rain on Slicks": {
         "gp": "British Grand Prix",
         "team": "Mercedes",
         "lap": 28,
@@ -142,7 +144,7 @@ DEMO_PRESETS: dict[str, dict[str, Any]] = {
         "stint_deg": 7.50,
         "clean_pace": 6.80,
     },
-    "Madrid 2026 (22 Autos)": {
+    "Madrid 2026 (22 Cars)": {
         "gp": "Spanish Grand Prix (Madrid)",
         "team": "Red Bull Racing",
         "lap": 18,
@@ -161,7 +163,7 @@ DEMO_PRESETS: dict[str, dict[str, Any]] = {
         "stint_deg": 0.15,
         "clean_pace": -0.35,
     },
-    "Regel-D-Pflichtstopp": {
+    "Rule D Mandatory": {
         "gp": "Monaco Grand Prix",
         "team": "Aston Martin",
         "lap": 77,
@@ -210,12 +212,25 @@ def load_rl_bundle() -> dict[str, Any]:
 
     bg_obs = np.load(MODELS_DIR / "shap_background.npy")
 
+    rain_idx = STATE_FEATURES.index("Rainfall")
+    rain_mean = float(sim.feature_mean[rain_idx])
+    rain_std = float(sim.feature_std[rain_idx])
+
+    def _weather_pit_mask(x: torch.Tensor) -> torch.Tensor:
+        raw_rain = x[:, rain_idx] * rain_std + rain_mean
+        is_wet = raw_rain >= 0.5
+        m = torch.zeros((x.shape[0], 6), dtype=torch.bool, device=x.device)
+        m[:, 0] = True
+        m[~is_wet, 1:4] = True
+        m[is_wet, 4:6] = True
+        return m
+
     def dqn_pit_adv_fn(x: torch.Tensor) -> torch.Tensor:
-        q_all = dqn_net(x, None)
+        q_all = dqn_net(x, _weather_pit_mask(x))
         return q_all[:, 1:6].max(dim=-1).values - q_all[:, 0]
 
     def ppo_pit_adv_fn(x: torch.Tensor) -> torch.Tensor:
-        logits, _ = ppo_net(x, None)
+        logits, _ = ppo_net(x, _weather_pit_mask(x))
         return logits[:, 1:6].max(dim=-1).values - logits[:, 0]
 
     explainers = {
@@ -235,14 +250,24 @@ def load_rl_bundle() -> dict[str, Any]:
     }
 
 
-def load_benchmark_tables() -> dict[str, pd.DataFrame]:
-    """Loads precomputed Validation, Holdout Test, Era/Slice, and Global SHAP tables."""
-    return {
+def load_benchmark_tables() -> dict[str, Any]:
+    """Loads precomputed Validation, Holdout Test, Era/Slice, Ablation, Multi-Seed, Surrogate Tree, and Global SHAP."""
+    out: dict[str, Any] = {
         "val": pd.read_csv(ARTIFACTS_DIR / "val_benchmark_results.csv"),
         "test": pd.read_csv(ARTIFACTS_DIR / "test_benchmark_results.csv"),
         "slices": pd.read_csv(ARTIFACTS_DIR / "test_era_slice_results.csv"),
         "shap_global": pd.read_csv(ARTIFACTS_DIR / "shap_global_importance.csv"),
     }
+    abl_p = ARTIFACTS_DIR / "rl_state_ablation.csv"
+    if abl_p.exists():
+        out["ablation"] = pd.read_csv(abl_p)
+    ms_p = ARTIFACTS_DIR / "multiseed_test_summary.csv"
+    if ms_p.exists():
+        out["multiseed_test"] = pd.read_csv(ms_p)
+    tree_p = ARTIFACTS_DIR / "surrogate_tree_rules.txt"
+    if tree_p.exists():
+        out["surrogate_tree"] = tree_p.read_text(encoding="utf-8")
+    return out
 
 
 def load_test_episodes(sim: EmpiricalSimulatorParams) -> list[dict[str, Any]]:
@@ -312,10 +337,12 @@ def build_live_state_and_mask(
 
     mand_flag = 1 if (mandatory_done or compound in WET_COMPOUNDS or int(rainfall) == 1) else 0
 
+    ov_diff = float(c_meta.get("OvertakeDifficulty", 0.5))
+
     raw = np.array(
         [
             float(laps_rem),
-            float(race_prog),
+            float(ov_diff),
             float(norm_pos),
             float(hardness_c),
             float(max(1, tyre_life)),
@@ -339,32 +366,34 @@ def build_live_state_and_mask(
 
     # Exact F1StrategyEnv action mask rules
     mask = np.zeros(6, dtype=bool)
-    mask_reason = "Alle regulären Optionen verfügbar."
+    mask_reason = "All regular pit options available."
     if laps_rem <= 0:
         mask[0] = True
-        mask_reason = "Letzte Runde (Zielflagge): Boxenstopp gesperrt."
+        mask_reason = "Final lap (chequered flag): pit lane closed."
     elif laps_rem == 1 and mand_flag == 0 and int(rainfall) == 0:
         for a_idx, c_name in [(1, "SOFT"), (2, "MEDIUM"), (3, "HARD")]:
             if c_name != compound:
                 mask[a_idx] = True
         if not mask.any():
             mask[1:4] = True
-        mask_reason = "Vorletzte Runde & FIA-Regel D offen: Pflicht-Boxenstopp auf andere Trockenmischung erzwungen!"
+        mask_reason = "Penultimate lap & FIA Rule D pending: mandatory pit stop onto a second dry compound enforced."
     else:
         mask[0] = True
         on_wet = compound in WET_COMPOUNDS
         weather_mismatch = (int(rainfall) == 1 and not on_wet) or (int(rainfall) == 0 and on_wet)
-        if tyre_life <= 1 and not weather_mismatch:
-            mask_reason = "Brandneue Reifen (1 Rd.): Direkter Doppelstopp blockiert."
+        if not weather_mismatch and int(rainfall) == 1 and on_wet and tyre_life < 10:
+            mask_reason = "Fresh wet tires (<10 laps): immediate double-stop blocked."
+        elif not weather_mismatch and int(rainfall) == 0 and tyre_life <= 2:
+            mask_reason = "Fresh dry tires (≤2 laps): immediate double-stop blocked."
         elif int(rainfall) == 1:
             mask[4] = True
             mask[5] = True
-            mask_reason = "Regen aktiv: Nur Intermediate & Wet erlaubt (Slicks gesperrt)."
+            mask_reason = "Rain active: only Intermediate & Wet compounds permitted (slicks blocked)."
         else:
             mask[1] = True
             mask[2] = True
             mask[3] = True
-            mask_reason = "Trocken: Slicks (Soft/Medium/Hard) freigegeben (Regenreifen gesperrt)."
+            mask_reason = "Dry track: slicks (Soft/Medium/Hard) permitted (wet tires blocked)."
 
     context = {
         "total_laps": total_laps,
@@ -420,17 +449,17 @@ def evaluate_live_decision(
 
     def _fmt_raw_val(feat: str, val: float) -> str:
         if feat == "MandatoryCompoundSatisfied":
-            return "Ja" if val >= 0.5 else "Nein"
+            return "Yes" if val >= 0.5 else "No"
         if feat == "Rainfall":
-            return "Regen" if val >= 0.5 else "Trocken"
+            return "Rain" if val >= 0.5 else "Dry"
         if feat == "BehindPittedPrevLap":
-            return "Ja" if val >= 0.5 else "Nein"
+            return "Yes" if val >= 0.5 else "No"
         if feat == "IncidentStatus_Code":
             idx = int(round(val))
-            return ["Grün", "Gelb", "VSC", "SC", "Rot"][max(0, min(4, idx))]
+            return ["Green", "Yellow", "VSC", "SC", "Red"][max(0, min(4, idx))]
         if feat == "NormalizedPosition":
             return f"Top {int(round(val * 100))}%"
-        if feat == "RaceProgress":
+        if feat == "CircuitOvertakeDifficulty":
             return f"{int(round(val * 100))}%"
         if feat == "CompoundHardnessC":
             c = int(round(val))
@@ -442,7 +471,7 @@ def evaluate_live_decision(
     shap_df = pd.DataFrame(
         {
             "Feature": STATE_FEATURES,
-            "Label": [FEATURE_LABELS_DE[f] for f in STATE_FEATURES],
+            "Label": [FEATURE_LABELS[f] for f in STATE_FEATURES],
             "RawValue": [round(float(raw_obs[i]), 2) for i in range(len(STATE_FEATURES))],
             "DisplayValue": [_fmt_raw_val(STATE_FEATURES[i], float(raw_obs[i])) for i in range(len(STATE_FEATURES))],
             "SHAP": [round(float(phi[i]), 4) for i in range(len(STATE_FEATURES))],
@@ -450,16 +479,16 @@ def evaluate_live_decision(
         }
     ).sort_values("AbsSHAP", ascending=False)
 
-    # Human-friendly plain-German summary of top drivers
+    # Human-friendly plain-English summary of top drivers
     top_pos = shap_df[shap_df["SHAP"] > 0.01].head(2)
     top_neg = shap_df[shap_df["SHAP"] < -0.01].head(2)
     reasons: list[str] = []
     if not top_pos.empty:
         pos_txt = ", ".join(f"**{r.Label}** (`{r.DisplayValue}`)" for r in top_pos.itertuples())
-        reasons.append(f"Spricht für **Boxenstopp**: {pos_txt}.")
+        reasons.append(f"Pushes toward **Pit now**: {pos_txt}.")
     if not top_neg.empty:
         neg_txt = ", ".join(f"**{r.Label}** (`{r.DisplayValue}`)" for r in top_neg.itertuples())
-        reasons.append(f"Spricht für **Draußen bleiben**: {neg_txt}.")
+        reasons.append(f"Pushes toward **Stay out**: {neg_txt}.")
 
     # Action comparison table for ECharts
     action_rows = []
@@ -468,11 +497,11 @@ def evaluate_live_decision(
             continue
         action_rows.append(
             {
-                "Aktion": ACTION_SHORT[a_idx],
+                "Action": ACTION_SHORT[a_idx],
                 "DDQN (%)": round(100.0 * float(scores["q_probs"][a_idx]), 1),
                 "PPO (%)": round(100.0 * float(scores["ppo_probs"][a_idx]), 1),
                 "BC (%)": round(100.0 * float(scores["bc_probs"][a_idx]), 1),
-                "Konsens (%)": round(100.0 * float(scores["consensus_probs"][a_idx]), 1),
+                "Consensus (%)": round(100.0 * float(scores["consensus_probs"][a_idx]), 1),
                 "DDQN Q": round(float(scores["q_values"][a_idx]), 3),
             }
         )
@@ -484,6 +513,7 @@ def evaluate_live_decision(
         "bc_action": bc_a,
         "consensus_action": cons_a,
         "agreement_count": agreement_count,
+        "q_values": scores["q_values"],
         "scores": scores,
         "action_df": pd.DataFrame(action_rows),
         "shap_df": shap_df,
@@ -510,8 +540,9 @@ def simulate_forward_roadmap(
     rainfall_now: int,
     track_temp: float,
     primary_model: str = "DDQN",
-    shock_type: str = "Kein Ereignis",
+    shock_type: str = "No event",
     shock_lap: int | None = None,
+    forced_first_action: int | None = None,
 ) -> dict[str, Any]:
     """
     Rolls the selected RL policy forward from the current live state to the chequered flag
@@ -551,11 +582,11 @@ def simulate_forward_roadmap(
 
     # Inject optional What-If shock
     if shock_lap is not None and start_lap <= shock_lap < total_laps:
-        if shock_type == "Safety Car (3 Runden)":
+        if shock_type in ("Safety Car (3 laps)", "Safety Car (3 Runden)"):
             env.inc_seq[shock_lap : min(total_laps + 1, shock_lap + 3)] = 3
-        elif shock_type == "Virtual Safety Car (2 Runden)":
+        elif shock_type in ("Virtual Safety Car (2 laps)", "Virtual Safety Car (2 Runden)"):
             env.inc_seq[shock_lap : min(total_laps + 1, shock_lap + 2)] = 2
-        elif shock_type == "Regenschauer (10 Runden)":
+        elif shock_type in ("Rain shower (10 laps)", "Regenschauer (10 Runden)"):
             env.rain_seq[shock_lap : min(total_laps + 1, shock_lap + 10)] = 1
             env.temp_seq[shock_lap:] = np.maximum(17.0, env.temp_seq[shock_lap:] - 5.0)
 
@@ -611,13 +642,20 @@ def simulate_forward_roadmap(
     stints: list[dict[str, Any]] = []
     cur_stint_start = int(start_lap)
     cur_comp = compound
+    pit_loss_total_s = 0.0
+    first_step = True
 
     if start_lap < total_laps:
         while True:
-            a = int(policy_fn(obs, mask))
-            if not mask[a]:
-                a = 0 if mask[0] else int(np.flatnonzero(mask)[0])
+            if first_step and forced_first_action is not None and mask[int(forced_first_action)]:
+                a = int(forced_first_action)
+            else:
+                a = int(policy_fn(obs, mask))
+                if not mask[a]:
+                    a = 0 if mask[0] else int(np.flatnonzero(mask)[0])
+            first_step = False
             if a in COMPOUND_FROM_ACTION:
+                pit_loss_total_s += float(env._expected_pit_loss(int(env.inc_seq[env.lap])))
                 stints.append(
                     {
                         "Stint": len(stints) + 1,
@@ -649,7 +687,211 @@ def simulate_forward_roadmap(
         "pit_stops": list(env.pit_history),
         "projected_final_pos": int(env.position),
         "total_laps": total_laps,
+        "final_cum_time": float(env.ego_cum_time),
+        "pit_loss_total_s": round(pit_loss_total_s, 1),
     }
+
+
+def compute_action_counterfactuals(
+    bundle: dict[str, Any],
+    *,
+    gp: str,
+    team: str,
+    start_lap: int,
+    compound: str,
+    tyre_life: int,
+    stint: int,
+    mandatory_done: bool,
+    position: int,
+    field_size: int,
+    incident_now: str,
+    rainfall_now: int,
+    track_temp: float,
+    mask: np.ndarray,
+    q_values: np.ndarray,
+    primary_model: str = "DDQN",
+) -> pd.DataFrame:
+    """
+    Counterfactual Action Rollout & Seconds Decomposition (XRL):
+    Simulates every currently legal action (Stay Out vs. Box Soft/Med/Hard/Inter/Wet)
+    to the chequered flag and decomposes total time into Pit Loss vs. Tire/Pace Gain.
+    """
+    rows = []
+    for a_idx in range(6):
+        if not mask[a_idx]:
+            continue
+        rm = simulate_forward_roadmap(
+            bundle,
+            gp=gp,
+            team=team,
+            start_lap=start_lap,
+            compound=compound,
+            tyre_life=tyre_life,
+            stint=stint,
+            mandatory_done=mandatory_done,
+            position=position,
+            field_size=field_size,
+            incident_now=incident_now,
+            rainfall_now=rainfall_now,
+            track_temp=track_temp,
+            primary_model=primary_model,
+            forced_first_action=a_idx,
+        )
+        rows.append(
+            {
+                "ActionIdx": a_idx,
+                "Aktion": ACTION_SHORT[a_idx],
+                "Zielposition": int(rm["projected_final_pos"]),
+                "FinalCumTime": float(rm["final_cum_time"]),
+                "Boxenverlust_s": float(rm["pit_loss_total_s"]),
+                "Stopps_gesamt": len(rm["pit_stops"]),
+                "DDQN_Q": round(float(q_values[a_idx]), 2),
+            }
+        )
+    if not rows:
+        return pd.DataFrame()
+    df_cf = pd.DataFrame(rows)
+    best_t = float(df_cf["FinalCumTime"].min())
+    stay_row = df_cf[df_cf["ActionIdx"] == 0]
+    stay_t = float(stay_row["FinalCumTime"].iloc[0]) if not stay_row.empty else best_t
+    stay_pit = float(stay_row["Boxenverlust_s"].iloc[0]) if not stay_row.empty else 0.0
+
+    df_cf["DeltaVsBeste_s"] = (df_cf["FinalCumTime"] - best_t).round(1)
+    # Net gain vs Stay Out = (stay_t - action_t); Pace/Traffic gain = Net gain + extra pit loss paid
+    df_cf["NettoVsStayOut_s"] = (stay_t - df_cf["FinalCumTime"]).round(1)
+    df_cf["ExtraBoxenverlust_s"] = (df_cf["Boxenverlust_s"] - stay_pit).round(1)
+    df_cf["ReifenPaceGewinn_s"] = (df_cf["NettoVsStayOut_s"] + df_cf["ExtraBoxenverlust_s"]).round(1)
+    return df_cf.sort_values(["Zielposition", "FinalCumTime"]).reset_index(drop=True)
+
+
+def compute_tipping_points(
+    bundle: dict[str, Any],
+    *,
+    gp: str,
+    team: str,
+    lap: int,
+    compound: str,
+    tyre_life: int,
+    stint: int,
+    mandatory_done: bool,
+    position: int,
+    field_size: int,
+    gap_ahead: float,
+    gap_behind: float,
+    behind_pitted: bool,
+    incident: str,
+    rainfall: int,
+    track_temp: float,
+    chosen_action: int,
+    primary_model: str = "DDQN",
+) -> list[str]:
+    """
+    Counterfactual State Sensitivity (Kipp-Punkte):
+    Finds minimal realistic changes in TyreLife, Track Status (SC/VSC), Undercut, or Weather
+    that flip the policy's Pit vs. Stay-Out recommendation.
+    """
+    sim: EmpiricalSimulatorParams = bundle["sim"]
+    suite: StrategyPolicySuite = bundle["suite"]
+    policy_fn = {
+        "DDQN": suite.dqn_action,
+        "PPO": suite.ppo_action,
+        "Consensus": suite.ensemble_action,
+        "BC": suite.bc_action,
+    }.get(primary_model, suite.dqn_action)
+
+    def _eval_variant(**overrides) -> int:
+        params = dict(
+            gp=gp,
+            team=team,
+            lap=lap,
+            compound=compound,
+            tyre_life=tyre_life,
+            stint=stint,
+            mandatory_done=mandatory_done,
+            position=position,
+            field_size=field_size,
+            gap_ahead=gap_ahead,
+            gap_behind=gap_behind,
+            behind_pitted=behind_pitted,
+            incident=incident,
+            rainfall=rainfall,
+            track_temp=track_temp,
+        )
+        params.update(overrides)
+        c_m = sim.circuits.get(params["gp"], sim.default_circuit)
+        h_map = {
+            "HARD": int(c_m.get("PirelliHardC", 2)),
+            "MEDIUM": int(c_m.get("PirelliMediumC", 3)),
+            "SOFT": int(c_m.get("PirelliSoftC", 4)),
+            "INTERMEDIATE": 6,
+            "WET": 7,
+        }
+        auto_p, auto_d = sim.tire_pace_delta(
+            h_map.get(params["compound"], 3),
+            float(params["tyre_life"]),
+            float(params["track_temp"]),
+            int(params["rainfall"]),
+        )
+        _, n_obs, mk, _ = build_live_state_and_mask(
+            sim, **params, clean_pace_delta=float(auto_p), stint_deg_trend=float(auto_d)
+        )
+        return int(policy_fn(n_obs, mk))
+
+    cur_is_pit = chosen_action > 0
+    flips: list[str] = []
+
+    # 1. TyreLife sweep (+1..+24 laps if Stay Out, or -1..-24 laps if Pit)
+    if not cur_is_pit:
+        for delta_tl in range(1, 25):
+            tl_try = tyre_life + delta_tl
+            if tl_try > 55:
+                break
+            a_try = _eval_variant(tyre_life=tl_try)
+            if a_try > 0:
+                flips.append(
+                    f"**Tire age ≥ {tl_try} laps** (+{delta_tl} laps) → flips to **{ACTION_SHORT[a_try]}**"
+                )
+                break
+    else:
+        for delta_tl in range(1, min(tyre_life, 25)):
+            tl_try = tyre_life - delta_tl
+            if tl_try < 1:
+                break
+            a_try = _eval_variant(tyre_life=tl_try)
+            if a_try == 0:
+                flips.append(
+                    f"**Tire age ≤ {tl_try} laps** (-{delta_tl} laps) → flips to **Stay out**"
+                )
+                break
+
+    # 2. Track Status trigger (SC / VSC vs. Green)
+    if incident == "Green":
+        for inc_try in ("VSC", "Safety Car"):
+            a_try = _eval_variant(incident=inc_try)
+            if (a_try > 0) != cur_is_pit:
+                flips.append(f"**{inc_try} deployed** → flips to **{ACTION_SHORT[a_try]}**")
+                break
+    elif incident in ("VSC", "Safety Car"):
+        a_try = _eval_variant(incident="Green")
+        if (a_try > 0) != cur_is_pit:
+            flips.append(f"**Green flag (no {incident})** → flips to **{ACTION_SHORT[a_try]}**")
+
+    # 3. Undercut trigger
+    if not behind_pitted:
+        a_try = _eval_variant(behind_pitted=True, gap_behind=min(gap_behind, 1.8))
+        if (a_try > 0) != cur_is_pit:
+            flips.append(f"**Car behind pits (undercut ≤ 1.8 s)** → flips to **{ACTION_SHORT[a_try]}**")
+
+    # 4. Weather flip trigger
+    alt_rain = 0 if int(rainfall) == 1 else 1
+    a_try = _eval_variant(rainfall=alt_rain)
+    if (a_try > 0) != cur_is_pit:
+        w_lbl = "Rain starts" if alt_rain == 1 else "Track dries out"
+        flips.append(f"**{w_lbl}** → flips to **{ACTION_SHORT[a_try]}**")
+
+    if not flips:
+        flips.append("Decision is **stable** in the current race context (no single trigger flips the call).")
+    return flips
 
 
 def run_historical_replay(
@@ -671,7 +913,7 @@ def run_historical_replay(
         ("Masked Dueling DDQN", suite.dqn_action, False),
         ("Maskable PPO", suite.ppo_action, False),
         ("IDSS Consensus", suite.ensemble_action, False),
-        ("1-Stopp-Heuristik", heur_fn, False),
+        ("1-Stop Heuristic", heur_fn, False),
     ]
 
     pos_trajectories: dict[str, list[int]] = {}
@@ -761,19 +1003,19 @@ def run_historical_replay(
         pts = 0.0 if info["disqualified"] else F1_POINTS.get(fp, 0.0)
         summary_rows.append(
             {
-                "Strategie": label,
-                "Start": int(info["start_pos"]),
-                "Ziel": fp,
-                "Gewinn": int(info["positions_gained"]),
-                "Punkte": pts,
-                "Zeit vs. Real (s)": round(cum_t - (real_finish_t or cum_t), 1),
-                "Stopps": int(info["stops_done"]),
-                "Boxenrunden": ", ".join(f"R{l}→{c[:1]}" for l, c in info["pit_history"]) or "–",
+                "Strategy": label,
+                "Grid": int(info["start_pos"]),
+                "Finish": fp,
+                "Gain": int(info["positions_gained"]),
+                "Points": pts,
+                "Time vs. Real (s)": round(cum_t - (real_finish_t or cum_t), 1),
+                "Stops": int(info["stops_done"]),
+                "Pit Laps": ", ".join(f"L{l}→{c[:1]}" for l, c in info["pit_history"]) or "–",
             }
         )
 
     laps_axis = list(range(1, len(next(iter(pos_trajectories.values()))) + 1))
-    pos_df = pd.DataFrame({"Runde": laps_axis, **pos_trajectories})
+    pos_df = pd.DataFrame({"Lap": laps_axis, **pos_trajectories})
 
     # Identify SC/VSC and Rain lap ranges for chart annotations
     inc_seq = episode["inc_seq"]

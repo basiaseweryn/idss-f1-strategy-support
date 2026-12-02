@@ -1,0 +1,7 @@
+Model,Seed,N_DriverRaces,MeanFinalPosition,MeanPositionsGained,MeanPoints,MeanRaceTimeDeltaVsReal_s,MeanStops,SC_VSC_PitShare_pct,RuleD_Compliance_pct
+Masked Dueling Double-DQN,42,205,8.863,1.41,8.01,-137.16,1.46,9.3,100.0
+Masked Dueling Double-DQN,101,205,8.995,1.278,8.039,-147.02,1.95,11.0,100.0
+Masked Dueling Double-DQN,202,205,9.205,1.068,7.771,-133.41,1.54,6.3,100.0
+Maskable PPO,42,205,7.98,2.293,9.341,-157.59,2.03,36.5,100.0
+Maskable PPO,101,205,8.093,2.18,9.098,-161.12,1.65,18.3,100.0
+Maskable PPO,202,205,8.005,2.268,9.259,-159.3,2.12,35.2,100.0
