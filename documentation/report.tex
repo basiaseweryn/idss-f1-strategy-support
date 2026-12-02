@@ -303,13 +303,27 @@ circuit (Spanish Grand Prix) appears in both validation and test. After filterin
 
 \section{Flowchart of the data-driven IDSS model/s gathering}
 
-basia: add flowchart of the CBR technique (case representation, normalization, similarity metrics etc.)
+The flowchart of the case-based reasoning model is presented in Figure~\ref{fig:cbr_flowchart}.
+The data loading function (\texttt{load\_and\_prepare\_data()}) fetches the historical data and prepares it for the similarity calculation (computes stint timelines, computes \texttt{RaceProgess} for each, adds \texttt{CompletedRace} flag, and more). 
+The user inputs the current race state in the dashboard, and the system validates the input of the user. The validation process is described in detail in Subsection~\ref{subsec:cbr_validation}.
+The user may also navigate to the advanced settings panel, where they can adjust the feature weights used in similarity calculation to their own and change the sorting option. 
+Then the system calculates the similarity of this input case to all the historical cases (\texttt{retrieve\_similar\_cases()} function).
+The similarity score is by default calculated using the default weights presented in Table~\ref{tab:cbr_default_weights}, however the user can change them in the advanced settings panel. 
+The k-most similar cases are then retrieved and displayed to the user, ordered by similarity score, best strategy outcome or worst strategy outcome, depending on the user choice in the advanced settings panel.
+\begin{figure}
+      \centering
+      \includegraphics[width=0.75\linewidth]{plots/cbr_flowchart.png}
+      \caption{Flowchart of the case-based reasoning model.}
+      \label{fig:cbr_flowchart}
+\end{figure}
 
 
 
 \section{Data post-processing and validation}
 
 \subsection{CBR form input validation}
+\label{subsec:cbr_validation}
+
 Before similarity retrieval, the Streamlit form checks lap and tyre age as
 non-negative whole-number inputs, and checks race position, requested case
 count, categorical selections, finite gap values, and feature-weight bounds.

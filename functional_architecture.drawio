@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="2">
+<mxfile host="app.diagrams.net" pages="3">
   <diagram name="influence_diagram" id="urMIEAqpc9Jfo5mmGsJ_">
     <mxGraphModel dx="833" dy="560" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
       <root>
@@ -297,6 +297,75 @@
         </mxCell>
         <mxCell id="HGIi4a9MjqPjc6kNuhFq-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;fontColor=light-dark(#000000,#000000);labelBorderColor=light-dark(#FFFFFF,#FFFFFF);textShadow=1;strokeColor=light-dark(#000000,#000000);fontSize=14;" value="User input (race state)" vertex="1">
           <mxGeometry height="50" width="116" x="37" y="912" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="MWWxHjYk7cfsHVYGTw_5" name="cbr_flowchart">
+    <mxGraphModel dx="1473" dy="990" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="csv_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Historical race states CSV&lt;/b&gt;&lt;br&gt;(2021–2026)" vertex="1">
+          <mxGeometry height="65" width="220" x="80" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="prep_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;load_and_prepare_data()&lt;/b&gt;&lt;br&gt;TotalLaps, RaceProgress, bounds,&lt;br&gt;stint_timelines, CompletedRace" vertex="1">
+          <mxGeometry height="80" width="250" x="65" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="cache_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Cached case base&lt;/b&gt;&lt;br&gt;(@st.cache_data)" vertex="1">
+          <mxGeometry height="75" width="230" x="75" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="input_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;User race state input&lt;/b&gt;&lt;div&gt;Circuit, tires, weather, k and more&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="230" x="440" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="adv_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Advanced Settings&lt;/b&gt;&lt;br&gt;custom weights, sort order,&lt;br&gt;reset to defaults callback" vertex="1">
+          <mxGeometry height="75" width="230" x="440" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="val_node" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Input validation&lt;/b&gt;" vertex="1">
+          <mxGeometry height="105" width="240" x="435" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="err_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Show errors&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="210" x="760" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="ret_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;retrieve_similar_cases()&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;filter CompletedRace +&lt;/span&gt;&lt;div&gt;compute weighted similarity scores + show top-k similar cases&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="430" y="469" as="geometry" />
+        </mxCell>
+        <mxCell id="sort_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Sort Retrieved Cases&lt;/b&gt;&lt;br&gt;by similarity / best gain / worst loss" vertex="1">
+          <mxGeometry height="65" width="250" x="430" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="ui_node" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=1.5;fontSize=16;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" value="&lt;b&gt;Dashboard Output&lt;/b&gt;&lt;br&gt;Case cards using render_strategy_bar()" vertex="1">
+          <mxGeometry height="65" width="250" x="430" y="714" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="csv_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="prep_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="prep_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="cache_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="input_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="adv_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="adv_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="val_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="val_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);labelBackgroundColor=light-dark(#FFFFFF,#FFFFFF);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="err_node" value="Errors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="val_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);labelBackgroundColor=light-dark(#FFFFFF,#FFFFFF);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="ret_node" value="Valid (or with warnings)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="cache_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="ret_node">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="ret_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="sort_node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="sort_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;fontSize=16;fillColor=none;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);spacingLeft=5;spacingTop=5;spacingBottom=2;spacingRight=3;" target="ui_node">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
