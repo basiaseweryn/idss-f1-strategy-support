@@ -309,6 +309,7 @@ The user inputs the current race state in the dashboard, and the system validate
 The user may also navigate to the advanced settings panel, where they can adjust the feature weights used in similarity calculation to their own and change the sorting option. 
 Then the system calculates the similarity of this input case to all the historical cases (\texttt{retrieve\_similar\_cases()} function).
 The similarity score is by default calculated using the default weights presented in Table~\ref{tab:cbr_default_weights}, however the user can change them in the advanced settings panel. 
+Additionaly for the "Track status" feature, the weight is tripled if the track status is not green. This decision was made due to the fact that majority of cases in the historical dataset are green flag cases, and the track status is a very important factor in pit stop strategy decision making. Therefore to avoid the situation where a green track status case is retrieved as similar to a non-green track status case, the weight for that feature is tripled in such cases.
 The k-most similar cases are then retrieved and displayed to the user, ordered by similarity score, best strategy outcome or worst strategy outcome, depending on the user choice in the advanced settings panel.
 \begin{figure}
       \centering
