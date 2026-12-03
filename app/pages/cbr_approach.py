@@ -48,20 +48,21 @@ with st.form("cbr_query_form", border=True):
     with col1:
         current_lap = st.slider("Current lap", 1, gp_max_laps, min(20, gp_max_laps))
         compound = st.selectbox("Current tire", ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"], index=1)
-        tyre_life = st.number_input("Tire age (laps)", min_value=0, max_value=gp_max_laps + 10, value=12, step=1)
+        rainfall = st.radio("Weather", ["Dry", "Rain"], horizontal=True)
 
     with col2:
         position = st.number_input("Position", 1, 22, 3)
-        gap_ahead = st.number_input("Gap ahead (sec)", 0.0, 180.0, 1.4, 0.1)
-        gap_behind = st.number_input("Gap behind (sec)", 0.0, 180.0, 1.8, 0.1)
-        st.caption("Gap behind is currently for context only; it is not included in CBR scoring.")
-
-    with col3:
-        incident = st.selectbox(
-            "Track status", ["Green", "Yellow flag", "VSC", "Safety car", "Red flag"]
-        )
-        rainfall = st.radio("Weather", ["Dry", "Rain"], horizontal=True)
+        tyre_life = st.number_input("Tire age (laps)", min_value=0, max_value=gp_max_laps + 10, value=12, step=1)
+        #gap_behind = st.number_input("Gap behind (sec)", 0.0, 180.0, 1.8, 0.1)
+        #st.caption("Gap behind is currently for context only; it is not included in CBR scoring.")
         track_temp = st.slider("Track temp (°C)", 10.0, 60.0, 34.0, 0.5)
+    with col3:
+        gap_ahead = st.number_input("Gap ahead (sec)", 0.0, 180.0, 1.4, 0.1)
+        incident = st.selectbox(
+                            "Track status", ["Green", "Yellow flag", "VSC", "Safety car", "Red flag"]
+                        )
+        
+        
 
     k_cases = st.slider("Number of similar cases to retrieve (k)", 1, 20, 5)
 
@@ -119,7 +120,7 @@ if "cbr_results" not in st.session_state or submitted or applied or reset_defaul
         "TyreLife": tyre_life,
         "Position": position,
         "GapToCarAhead": gap_ahead,
-        "GapToCarBehind": gap_behind,  # Validated, but not scored by the existing CBR implementation.
+        #"GapToCarBehind": gap_behind,  # Validated, but not scored by the existing CBR implementation.
         "IncidentStatus": incident,
         "Rainfall": 1 if rainfall == "Rain" else 0,
         "TrackTemp": track_temp,

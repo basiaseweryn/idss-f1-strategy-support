@@ -72,7 +72,7 @@ def validate_cbr_inputs(
     tyre_age = as_number("TyreLife")
     position = as_number("Position")
     gap_ahead = as_number("GapToCarAhead")
-    gap_behind = as_number("GapToCarBehind")
+    #gap_behind = as_number("GapToCarBehind")
     track_temp = as_number("TrackTemp")
     k = as_number("k")
 
@@ -85,11 +85,12 @@ def validate_cbr_inputs(
             warnings.append("Tyres this old are unusual for this race lap; check the value.")
     if position is not None and (not position.is_integer() or not 1 <= position <= max_drivers):
         errors.append(f"Position must be a whole number between 1 and {max_drivers}.")
-    for name, value in (("Gap ahead", gap_ahead), ("Gap behind", gap_behind)):
-        if value is not None and value < 0:
-            errors.append(f"{name} cannot be negative.")
-        elif value is not None and value > 120:
-            warnings.append(f"{name} exceeds 120 seconds; verify the timing format and lapped cars.")
+    #for name, value in (("Gap ahead", gap_ahead), ("Gap behind", gap_behind)):
+    if gap_ahead is not None:
+        if gap_ahead < 0:
+            errors.append(f"Gap ahead cannot be negative.")
+        elif gap_ahead > 120:
+            warnings.append(f"Gap ahead exceeds 120 seconds; verify the timing format and lapped cars.")
     if track_temp is not None and not -5 <= track_temp <= 85:
         errors.append("Track temperature is outside the supported -5 to 85 °C range.")
     elif track_temp is not None and not 10 <= track_temp <= 60:

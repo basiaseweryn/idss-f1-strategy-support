@@ -155,7 +155,7 @@ The functional architecture of the IDSS prototype is presented in Figure~\ref{fi
 \subsection{CBR approach}
 
 The case-based reasoning (CBR) approach is the data-driven part of this project. Based on user input in the dashboard (the input describes a case, an F1 race state, or which a user needs assistance)
-this approach calculates the similarity of this input case to historical cases and outputs k-most similar ones in the dashboard. The user input contains circuit, current position, track status (green, yellow flag, safety car etc.), current lap, gap ahead and behind (in seconds), weather conditions (dry or rain), current tire, track temperature and tire age (in laps). After inputting this information
+this approach calculates the similarity of this input case to historical cases and outputs k-most similar ones in the dashboard. The user input contains circuit, current position, track status (green, yellow flag, safety car etc.), current lap, gap ahead (in seconds), weather conditions (dry or rain), current tire, track temperature and tire age (in laps). After inputting this information
 the user specifies the k parameter (how many cases they want to retrieve). After submitting the input case the system calculates its similarity to all the cases present in the historical database (the ones where the driver finished the race) and displayes the k-most similar cases. 
 
 The user can also go to "Advanced settings" panel, where they can adjust the feature weights used in similarity calculation to their own. This way the user can adjust, which features are the most or least important in their case, to manipulate the results.
@@ -206,9 +206,9 @@ Gap to car ahead & 0.5 & Limited direct association; strategic traffic context \
 
 The user may override these weights using the Streamlit advanced settings. In the
 existing CBR code, the incident-status weight is tripled for a non-green track
-status, meaning the effective weighting varies by query. The gap to the car
-behind is collected by the interface but is \emph{not} used by the current CBR
-scorer; consequently it has no default scoring weight in Table~\ref{tab:cbr_default_weights}.
+status, meaning the effective weighting varies by query. 
+% The gap to the car behind is collected by the interface but is \emph{not} used by the current CBR
+%scorer; consequently it has no default scoring weight in Table~\ref{tab:cbr_default_weights}.
 We intentionally leave that scoring implementation unchanged in this contribution.
 The model should ultimately be assessed with held-out retrieval-quality tests,
 rather than treating the importance study as a substitute for CBR evaluation.
@@ -339,8 +339,8 @@ current tyre conflicts with rain conditions, or during a red flag. A tyre set
 can have been used in qualifying, so tyre age may legitimately exceed the
 current race lap. P1 has no car ahead: its gap-ahead weight is suppressed for
 that query and a warning is displayed when a positive gap was supplied.
-The submitted gap-behind field is validated but remains informational only,
-because the existing CBR scoring function does not consume it.
+%The submitted gap-behind field is validated but remains informational only,
+%because the existing CBR scoring function does not consume it.
 
 Pure-Python validation tests in \texttt{tests/test\_cbr\_validation.py}
 check the error and warning paths separately from the dashboard. The CBR
