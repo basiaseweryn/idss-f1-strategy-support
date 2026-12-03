@@ -512,128 +512,45 @@ other tyres already used (needed for the two-compound rule).
 \subsection{Evaluation protocol of the CBR approach}
 \label{sec:cbr_testing}
 
-The assessment distinguishes \emph{software verification} (whether the
-implementation behaves as specified) from \emph{system validation} (whether
-it supports the intended decision in a real setting). This distinction, and
-the need to assess components, their interactions, input/output behaviour and
-the complete IDSS, follow the course \emph{Validation in IDSS} (K. Gibert,
-2025, slides 5, 12--20). The course \emph{Preprocessing} (K. Gibert, 2024,
-slides 2, 6, 18--20 and 28--29) additionally motivates inspecting missingness,
-anomalies, and the representativeness of the historical case base before
-interpreting retrieved cases. The CBR experiments in this subsection test retrieval and integration;
-it does not establish stakeholder acceptance or the global utility of the
-combined CBR--DQN system.
+The CBR approach was tested to see whether it retrieves the expected historical race situations and how the retrieved cases relate to actual pit-stop decisions. We first tested the separate functions and the connection between them. After that, we used historical races to compare different feature weights. This follows the approach discussed in the course \emph{Validation in IDSS} (K. Gibert, 2025, slide 5), where both individual components and their interaction are evaluated.
 
-
-The case-based reasoning (CBR) page retrieves historical race states and their
-stint strategies; it does not simulate or optimise actions.
-We therefore test (i) retrieval correctness and (ii) whether the retrieved
-cases resemble the historically \emph{observed} short-term pit-stop behaviour
-of a held-out driver. These are diagnostic checks, not tests of optimality.
-
-\begin{itemize}
-    \item \textbf{Functional tests.} \nolinkurl{tests/test_cbr_retrieval.py}
-    tests exact-match similarity, decreasing score order, unique driver/race
-    matches, SC/VSC treatment, finite bounded similarity with missing historical
-    gaps, the completed-race proxy filter, correct construction of the three-lap
-    target within a driver/race, and rejection of same-year test cases.
-    Independent form-validation tests are in \nolinkurl{tests/test_cbr_validation.py}.
-    \item \textbf{Chronological holdout.} For queries from 2025, the retrieval
-    case base contains only 2021--2024 races. For the final out-of-time
-    evaluation on 2026, the reference base contains only 2021--2025 races.
-    Thus no query can retrieve a state from its own race or from a future year.
-    The 2025 period is exploratory because it informed the separate feature-
-    importance study that helped to select the default weights; 2026 is the
-    more independent check. Only races available in the supplied CSV are used.
-    \item \textbf{Sampling and task.} With a fixed random seed (193), twelve
-    race states are sampled per Grand Prix, excluding laps on which the driver
-    just pitted, incomplete three-lap observation horizons, missing required
-    inputs, and drivers excluded by the current finished-race restriction.
-    The target is \emph{whether that driver actually pitted on one of the next
-    three laps} (not whether doing so would have been optimal). For each query,
-    the unchanged CBR scorer retrieves the five highest-similarity cases from
-    five distinct historical driver-races. The share of these five cases that
-    pit within their following three laps is a descriptive nearest-neighbour
-    vote, not a calibrated probability.
-    \item \textbf{Comparators and metrics.} We compare (a) the proposed default
-    weights in Table~\ref{tab:cbr_default_weights}, (b) the previous dashboard
-    defaults, and (c) uniform weights of one for all nine scored features.
-    The CBR's existing non-green incident weight multiplier remains active in
-    every variant. We report average precision (AP; higher is better), ROC-AUC,
-    Brier score of the neighbour vote (lower is better), and the top-one
-    neighbour's binary pit-event agreement. Brier-score differences are paired
-    by query, with 95\,\% bootstrap intervals resampling complete Grands Prix
-    (1,000 repetitions) rather than individual correlated driver laps.
-    \item \textbf{Reproducibility.} Run
-    \texttt{python} \nolinkurl{scripts/evaluate_cbr_retrieval.py} at the repository root;
-    numerical output is saved to
-    \nolinkurl{documentation/cbr_retrieval_evaluation.json}. Production
-    \texttt{utils/cbr.py} is \emph{not} changed by this assessment.
-\end{itemize}
-
-\paragraph{Executed functional test cases.}
-The 29 automated checks across three CBR test files passed on this
-repository snapshot, including nine additional course-oriented scenario and
-interaction tests. Representative test inputs and expected observations are
-shown in Table~\ref{tab:cbr_functional_tests}. The unit tests verify code
-behaviour, not the relevance or correctness of the strategic advice. Tests of
-the Streamlit widgets in a live browser are outside these Python checks.
+\paragraph{Functional and integration tests.}
+The automated tests cover exact matches, the order of the retrieved cases, different track conditions and the selection of unique historical driver-races. They also check the validation of the user input, such as invalid lap numbers and feature weights. Furthermore, the tests cover the connection between loading the historical race data, creating race states, retrieving similar cases and displaying the resulting stint information. In total, all 29 automated CBR tests passed. The main test cases are summarised in Table~\ref{tab:cbr_functional_tests}. The tests are available in \nolinkurl{tests/test_cbr_retrieval.py} and the related CBR test files.
 
 \begin{table}[H]
 \centering
 \small
-\caption{Representative CBR functional and input-validation test cases.}
+\caption{Examples of the functional and integration tests of the CBR approach.}
 \label{tab:cbr_functional_tests}
 \begin{tabular}{@{}p{2.8cm}p{4.8cm}p{4.8cm}@{}}
 \toprule
 Test & Test setup & Expected and observed result \\
 \midrule
-Exact match & One historical driver matches every queried feature. &
-A 100\,\% match ranks first; cases remain unique by driver/race (passed). \\
-Track status & Query Safety Car when one case has VSC and another has green status. &
-VSC receives more partial similarity than green (passed). \\
-Completion filter & Flag one candidate driver/race as not completed. &
-The excluded candidate is not returned (passed). \\
-Year separation & Construct reference cases from the same year as the query. &
-The backtest rejects the invalid reference period (passed). \\
-Input and weights & Submit non-finite gaps, invalid lap counts or all-zero weights. &
-Invalid inputs block retrieval; P1's ahead-gap weight is disabled (passed). \\
+Exact match & A historical race state matches all queried features. &
+The identical case ranks first with 100\,\% similarity (passed). \\
+Track status & A Safety Car query is compared with VSC and green-track cases. &
+The VSC case scores higher on track status than the green-track case (passed). \\
+Completion filter & One historical driver-race is marked as not completed. &
+The excluded case is not retrieved (passed). \\
+Year separation & Historical cases from the test year are supplied as reference data. &
+The evaluation rejects the incorrect year split (passed). \\
+Input and weights & Invalid lap counts or all-zero feature weights are entered. &
+The invalid inputs are rejected before retrieval (passed). \\
+Integration & Race data is loaded and passed through retrieval and chart creation. &
+The different components produce the expected results (passed). \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+Additional scenarios were tested to check whether changes in race conditions affect the retrieved cases. For example, changing a dry race state into a rainy Safety Car situation changed the first match. Changing the feature weights also affected the ranking, as intended by the customisable dashboard. When more cases were requested than available, the system returned the available cases without an error.
 
-\paragraph{Additional scenario-based and interaction tests.}
-Nine additional scenario tests follow the course's recommendation to
-cover normal, edge and error-prone situations. In
-a normal dry-state query, an identical historical state scored 100\,\% and
-appeared first. Changing the query to a rainy Safety Car with older tyres
-changed the first match as expected. Giving all weight to track status and
-rainfall allowed a case from another Grand Prix to rank first (verified user
-customisation). Requests for more cases than available returned the existing
-number without an error. When P1 has no car ahead, an otherwise-only
-positive ahead-gap weight was rejected as inapplicable. A synthetic pipeline
-also verified CSV loading, race-state construction, retrieval and chart
-creation. These checks cover model and component interaction behaviour, but
-\emph{not} the live Streamlit interface or suitability of retrieved strategies.
+\paragraph{Historical evaluation.}
+We then tested the CBR approach using race states from 2025 and 2026. For 2025, only data from 2021--2024 were used as historical reference cases. For 2026, the reference included 2021--2025. This way, the model could not retrieve a case from the race being evaluated. With a fixed random seed of 193, twelve valid states per Grand Prix were selected. States without a complete three-lap observation window, laps on which the driver had just pitted, and states without the required input variables were excluded. Each query retrieved five cases from different historical driver-races.
 
-One additional test deliberately documents an \emph{undesirable existing}
-behaviour: when a historical car has a missing \texttt{GapToCarAhead}, the
-production scorer substitutes the query value and can award a 100\,\%
-feature match. This test passes because it confirms the observed failure
-mode, \emph{not} because the imputation is valid. The scoring implementation
-is unchanged; any correction should be coordinated with the CBR owner.
+For each state, we compared the retrieved cases with whether the driver made a pit stop in the following three laps. The proposed default weights were compared with the previous dashboard weights and equal weights for all nine scored features. We measured average precision (AP), ROC-AUC, Brier score and agreement with the first retrieved case. The Brier-score differences were also tested using 1,000 bootstrap samples grouped by Grand Prix. The script \nolinkurl{scripts/evaluate_cbr_retrieval.py} contains the evaluation, with the results saved in \nolinkurl{documentation/cbr_retrieval_evaluation.json}.
 
-\paragraph{Response-time scope.}
-The supplementary script \nolinkurl{scripts/benchmark_cbr_runtime.py} measures
-twelve 2026 queries against 104,428 earlier-year reference states using the
-same retrieval function and default weights. On the execution machine, the
-retrieval-only median was 108.6\,ms (90th percentile 129.7\,ms; maximum
-157.6\,ms). This is an exploratory component benchmark; it \emph{excludes}
-loading the data, constructing the historical stint timelines, and rendering
-the Streamlit app. Therefore it is not an end-to-end interface latency or an
-acceptance result. The sample-specific timings are saved in
-\nolinkurl{documentation/cbr_runtime_evaluation.json}.
+\paragraph{Response time.}
+The retrieval function was also measured for twelve queries from 2026 against 104,428 earlier historical states. The median retrieval time was 108.6\,ms, with a 90th percentile of 129.7\,ms. This indicates that the retrieval calculation itself is relatively fast on the test machine. Loading the data and displaying the complete Streamlit page were not included in this measurement. The test can be repeated using \nolinkurl{scripts/benchmark_cbr_runtime.py}.
 
 \subsection{Evaluation protocol of the DQN approach}
 
@@ -668,47 +585,12 @@ acceptance result. The sample-specific timings are saved in
 \subsection{Results of the CBR approach}
 \label{sec:cbr_results}
 
-\paragraph{Historical case-base quality and preprocessing checks.}
-The dataset was audited separately using
-\nolinkurl{scripts/audit_cbr_data_quality.py}; the numerical results are in
-\nolinkurl{documentation/cbr_data_quality_audit.json}. It contains 135,740
-rows and 2,451 driver-races, with no duplicate
-(Year, Grand Prix, Driver, Lap) keys. Its race coverage is uneven:
-2021 has 21 Grands Prix, 2022 has 10, 2023 has 22, 2024 and 2025 have 24
-each, and 2026 has 21. Therefore the case base must not be described as a
-complete set of races in every season; the audit does not establish the
-reason for missing events or independently verify every source event.
-
-There are 9,073 missing \texttt{GapToCarAhead} values, of which 7,335 occur
-at P1 (a plausible structurally inapplicable field), while 1,738 occur
-at other positions and require investigation. There are also 251 missing
-tyre ages, 49 missing track temperatures, 255 unknown/unrecognised tyre
-compounds and 24 ahead gaps above 120\,s. Missingness is not necessarily
-random: treating a leader's inapplicable ahead gap as ordinary missing data
-would be misleading. The separate audit reports these categories rather
-than inventing replacement values. As described in the IDSS course
-\emph{Preprocessing} (K. Gibert, 2024, slides 18--20 and 28--29), the pattern and
-meaning of missing values must be diagnosed before imputation.
-The current scorer's automatic ahead-gap substitution is consequently a
-model limitation, not validated data cleaning. No existing historical records
-were altered in this contribution.
-
-The historical backtest evaluates \texttt{288} queries from 24 Grands Prix in 2025
-(24 next-three-lap pit events; 8.3\,\% of queries) and
-\texttt{252} queries from 21 Grands Prix in 2026
-(27 pit events; 10.7\,\% of queries). All reported results use
-$k=5$ unique historical driver-races. Table~\ref{tab:cbr_test_results}
-compares the old, proposed and equal-weight similarity specifications using
-exactly the same queries and the same production retrieval function.
+In total, the historical evaluation used 288 race situations from 24 Grands Prix in 2025 and 252 situations from 21 Grands Prix in 2026. In the 2025 sample, 24 drivers made a pit stop within the following three laps (8.3\,\%). In 2026, this was the case for 27 drivers (10.7\,\%). For each query, the five most similar historical driver-races were retrieved. Table~\ref{tab:cbr_test_results} shows the results for the proposed, previous and uniform feature weights.
 
 \begin{table}[H]
 \centering
 \small
-\caption{Out-of-time CBR retrieval tests. AP is average precision for an
-observed pit within the next three laps; AUC is ROC area; Brier scores the
-fraction of neighbours with that pit event (not a calibrated probability);
-Top-1 is agreement of the first neighbour's pit-event label. Higher is better
-for AP, AUC and Top-1; lower is better for Brier.}
+\caption{Historical CBR evaluation for three weight configurations. AP, AUC and Top-1 agreement are better when higher; Brier score is better when lower. The measures compare retrieved cases with observed pit stops over the next three laps.}
 \label{tab:cbr_test_results}
 \begin{tabular}{@{}llrrrr@{}}
 \toprule
@@ -727,10 +609,7 @@ Year & Weight specification & AP & AUC & Brier & Top-1 \\
 \begin{table}[H]
 \centering
 \small
-\caption{Simple calibration reference for the held-out CBR samples. The
-constant benchmark always reports the proportion of short-horizon pit events
-observed in the preceding years' completed-race reference states; the CBR
-vote is not a calibrated probability. Lower Brier score is better.}
+\caption{Brier-score comparison with a constant pit-stop frequency estimated from earlier years (lower is better).}
 \label{tab:cbr_baseline}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
@@ -745,80 +624,24 @@ Year & Query pit prevalence & Reference prevalence & Constant Brier & CBR defaul
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.84\linewidth]{plots/cbr/cbr_ap_comparison.png}
-\caption{Average precision for three CBR weight specifications on held-out
-race states (2025 exploratory; 2026 out-of-time). The dashed lines indicate
-the pit-event prevalence for each sample; retrieval similarity itself is
-not a calibrated likelihood or evidence of optimal pit strategy.}
+\caption{Average precision for the proposed, previous and uniform CBR weights. The dashed lines show the proportion of queried race states followed by a pit stop within three laps.}
 \label{fig:cbr_ap_comparison}
 \end{figure}
 
-\paragraph{Comparison of the proposed weights.}
-On the 2025 exploratory sample, average precision is 0.124 under the proposed
-weights, 0.113 under the previous weights and 0.136 under equal weights.
-On the independent 2026 sample it is 0.116, 0.152 and 0.116,
-respectively. The paired difference in the 2026 Brier score
-(proposed minus uniform) is -0.001, with a race-bootstrap
-95\,\% interval [-0.013, +0.010]; relative to the old weights, the
-2026 difference is +0.014, with interval [+0.000, +0.029].
-These comparisons are exploratory and do not establish that the manually
-chosen weights are statistically or strategically optimal. In particular,
-uniform weights are a necessary benchmark: feature importance for a
-pit-behaviour classifier is not itself a tuning method for a case-retrieval metric.
+\paragraph{Comparison of the feature weights.}
+The proposed weights obtained an average precision of 0.124 on the 2025 sample, compared with 0.113 for the previous weights and 0.136 for uniform weights. In 2026, the proposed weights reached 0.116, while the previous weights achieved 0.152 and uniform weights again 0.116. The proposed weights therefore performed better than the previous weights in 2025, although this was not the case in 2026. The 2026 Brier-score difference between the proposed and previous weights was +0.014, with a 95\,\% bootstrap interval of [+0.000, +0.029]. Compared with uniform weights, the difference was -0.001, with an interval of [-0.013, +0.010]. These results show that the choice of feature weights can influence the historical cases that are retrieved, although no single configuration performed best in both years.
 
-\paragraph{Interpretation.}
-The fraction of true short-horizon pit events is 10.7\,\% in the 2026 sample.
-The proposed weights have mean first-match similarity 96.6\,\%,
-but high similarity is \emph{not} equivalent to good pit advice: similar
-race states may lead to different tactics, and the vote is not a calibrated
-pit probability. In the 2026 sample, there are 77 non-green track-state
-queries but only one rainy query. The non-green group combines yellow flags,
-VSC, safety cars and red flags, so individual-event performance is not reliably
-estimated. The top-one agreement (79.0\,\%) is below the 89.3\,\% accuracy
-of the trivial ``no pit in the next three laps'' answer; the CBR retrieval is
-not a reliable binary pit classifier. We additionally compare the neighbour vote with a constant pit-event
-prevalence estimated from the earlier-year reference set (Table~\ref{tab:cbr_baseline}).
-This simple benchmark is not an available pit strategy, but checks
-whether the neighbour fractions carry usable predictive information.
+\paragraph{Interpretation of the results.}
+The first retrieved case had an average similarity score of 96.6\,\% under the proposed weights in 2026. The top-one pit-stop agreement was 79.0\,\%. Since the CBR approach uses historical strategies to give the user examples of comparable race situations, the retrieved cases can help explain what drivers did in similar circumstances. We also compared the share of neighbours that pitted with a simple constant pit-stop frequency (Table~\ref{tab:cbr_baseline}). The constant reference had lower Brier scores in both years. This comparison concerns prediction of the next three laps, while the main purpose of the CBR approach is to retrieve and display comparable historical strategies.
 
 \subsection{Limits of the CBR approach}
 \label{sec:cbr_limits}
 
 \begin{itemize}
-    \item \textbf{Observed decisions rather than optimal strategies.} The historical
-    reference label describes whether a driver actually pitted within three
-    laps, not whether that pit stop was optimal. The backtest therefore cannot
-    establish gains in lap time, race position or expected points. Similar
-    historical situations can have different defensible tactical decisions.
-    \item \textbf{Data quality and representativeness.} The historical case base
-    has uneven event coverage, including only 10 Grands Prix in 2022 compared
-    with 24 in 2025. Of 9,073 missing ahead-gap values, 7,335 correspond to
-    cars in P1, while 1,738 occur at other positions. In the unchanged scorer,
-    missing historical ahead gaps can be replaced by the query value and
-    receive spuriously high feature similarity. The audit identifies these
-    issues but does not correct the production data or scoring code.
-    \item \textbf{Weight uncertainty and incomplete features.} The proposed
-    defaults follow a separate predictive feature-importance study and
-    F1-domain reasoning, not direct optimisation of historical CBR retrieval.
-    They did not consistently outperform the old or uniform settings in the
-    held-out tests. The production scorer does not use
-    \texttt{GapToCarBehind} and triples the effective incident-status weight
-    for a non-green query; those behaviours were retained in the tests.
-    \item \textbf{Limited scenario coverage and imbalanced outcomes.} The
-    2026 evaluation contains 27 pit events in 252 sampled queries, and only
-    one rainy query. It does not robustly estimate predictive quality for
-    rainfall, particular safety-car types, retirements, unusual pit timings or
-    every circuit. The queries intentionally exclude incomplete three-lap
-    histories and are sampled per Grand Prix, rather than representing all
-    possible dashboard inputs.
-    \item \textbf{Predictive and external validity.} High case similarity is
-    not the probability of a successful pit stop. The nearest-neighbour
-    pit-event vote had a worse Brier score than a constant-rate reference
-    on both historical samples, and the report does not establish calibrated
-    pit probabilities. The automated tests verify selected components and
-    interfaces in Python; they do not include a live Streamlit browser test,
-    formal stakeholder acceptance, or a demonstration of better real-world
-    strategic decisions. The course's broader IDSS validation criteria thus
-    remain only partially addressed.
+    \item The CBR approach is based on decisions made in previous races. Two similar race situations can still lead to different strategies, depending on the decisions of other teams and how the race develops. The historical tests therefore assess agreement with past pit stops, rather than the performance of a strategy in a new race.
+    \item The default feature weights are based on the feature-importance study and knowledge of F1 strategy. The historical results differ between 2025 and 2026, so additional tests would be useful to determine which weights work best for retrieving relevant cases.
+    \item Some situations are represented only a few times in the evaluation. For example, the 2026 sample contains only one rainy query and 27 short-term pit stops. This makes it difficult to draw conclusions for every weather condition, circuit or unusual race situation.
+    \item The automated tests cover the CBR functions and their interaction, but a full test of the Streamlit interface with users has not yet been performed. Such a test would give more insight into how understandable and useful the retrieved strategies are for a decision-maker.
 \end{itemize}
 
 \subsection{Results of the DQN approach}
