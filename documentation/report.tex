@@ -269,7 +269,7 @@ The final dataset was saved into a CSV file to be used for further analysis and 
 \subsection{Preparation of the data for the simulator}
 
 The simulator starts from the cleaned dataset built by the RL team (\texttt{rl/data/f1\_\allowbreak race\_\allowbreak states\_\allowbreak rl\_\allowbreak 2021\_\allowbreak 2026.csv}:
-147\,792 rows $\times$ 89 columns, one row per driver and lap). The source file is read-only; our preparation script
+147\,792 rows $\times$ 90 columns, one row per driver and lap). The source file is read-only; our preparation script
 (\texttt{dqn\_sim/simdata.py}) adds the following steps and checks.
 
 \begin{itemize}
@@ -282,7 +282,9 @@ The simulator starts from the cleaned dataset built by the RL team (\texttt{rl/d
           is missing for most cars; for the cars still on the lead lap when the winner finishes it is imputed
           (previous cumulative time plus the field-median lap time), otherwise the controlled driver would
           systematically finish ahead of them. Race-wide track status (most severe status in case of a tie), rain
-          (majority of the cars) and temperatures are taken per lap.
+          (majority of the cars) and temperatures are taken per lap. Under a red flag every car is in the pits or on its
+          out-lap, so the median of ``normal'' laps is empty; the lap then lasts as long as the stoppage for all cars and
+          the median over all cars is used (without it the simulated driver skipped the stoppage and finished first).
     \item \textbf{Circuit constants without leakage.} Pit-lane time loss under green, VSC and safety car, overtaking
           difficulty and typical lap time are recomputed from the \emph{training} races only; a circuit that never
           appears in training receives the median of the training circuits.
@@ -293,12 +295,14 @@ The simulator starts from the cleaned dataset built by the RL team (\texttt{rl/d
           $+12$\,s. The target is the lap time minus the median lap time of the cars running normally on that lap.
 \end{itemize}
 
-We keep the within-season race split defined by the RL team (in each season the last five races of the file go to validation
-and test; the file is ordered alphabetically by Grand Prix name, not by calendar). As a consequence 7 of the 8 circuits of the
-validation and test sets never appear in training, so the evaluation also measures generalisation to unseen circuits, and one
-circuit (Spanish Grand Prix) appears in both validation and test. After filtering, the data contain 132 races
-(102 training, 12 validation, 18 test), i.e. 1\,726, 202 and 315 driver-races, and 127\,171 normal laps
-(97\,416, 11\,254 and 18\,501).
+We use the 70/15/15 split of whole races defined by the RL team on 3 December
+(\texttt{rl/\allowbreak data/\allowbreak master\_\allowbreak race\_\allowbreak splits\_\allowbreak 70\_\allowbreak 15\_\allowbreak 15.csv}, drawn at random within each season with a fixed seed). A race
+belongs entirely to one set, so no lap of a validation or test race is seen in training; but, unlike the previous
+split, \emph{the circuits of the validation and test races also appear in training} (in other seasons), so the evaluation
+measures generalisation to new races on known circuits, not to unseen circuits. After filtering, the data contain 132 races
+(94 training, 19 validation, 19 test; one race of the split has no row in the file), i.e. 1\,590, 331 and 322
+driver-races, and 127\,171 normal laps (90\,844, 18\,473 and 17\,854). The results of this section are therefore not
+comparable with those obtained on the previous alphabetical split.
 
 
 \section{Flowchart of the data-driven IDSS model/s gathering}
@@ -506,6 +510,21 @@ is inserted, at the position and gaps typed by the user, into a real race of the
 besides the inputs of the CBR page the page asks for the starting position, the number of stops already made and the
 other tyres already used (needed for the two-compound rule).
 
+\paragraph{Model confidence.} Each recommendation comes with a confidence percentage. It is the softmax of the $Q$-values of
+the valid actions, summed over the two decisions (``stay out'' and ``pit now''), with a temperature fitted on validation states
+so that this probability matches how often a DQN trained with another seed takes the same decision. The page also shows how many
+of the independently trained DQNs (four for the network simulator, two for the forest simulator) vote for the same decision and the
+margin between the $Q$-value of the best pit action and that of staying out. This measures the \emph{stability} of the model, not
+the probability of gaining places: a model can be confidently wrong in a region where the simulator is wrong.
+
+\paragraph{Explanation of the decision.} Two lines explain why the model chooses an action and not the other.
+The first compares the projected final positions obtained by rolling the policy out in the simulator after each of the two actions
+(counterfactual rollouts). The second gives the two main reasons: the observation is split into groups of inputs (tyres, gaps,
+rejoin traffic, track status, rule~$D$, race stage, position, weather); each group in turn is replaced by its mean over validation
+states and the groups whose replacement most reduces the gap between the $Q$-values of the two actions are reported with the
+numbers of the current state. This is an occlusion attribution: it describes what the network uses, it does not prove a causal
+effect, and it inherits every error of the simulator.
+
 
 \section{Description of the testing use cases}
 
@@ -556,8 +575,8 @@ The retrieval function was also measured for twelve queries from 2026 against 10
 
 \begin{itemize}
     \item \textbf{Splits.} Training races train the pace models and the agents; the validation races select the best
-          checkpoint and the best run of each family; the 18 test races are used \emph{once}, at the end, with the single
-          selected run of each simulator.
+          checkpoint and the best run of each family; the 19 test races are used \emph{once}, at the end, with the single
+          selected run of each simulator (the analysis by position below uses the same two runs on the same test races).
     \item \textbf{Reference policies} replayed in the same simulator: the real strategy of the driver (all its real stops and
           compounds), a fixed one-stop strategy at 44\,\% of the race, and the same one-stop strategy that pits
           earlier under the first safety car or VSC if the tyres have at least 12 laps.
@@ -569,6 +588,9 @@ The retrieval function was also measured for twelve queries from 2026 against 10
           errors of the simulator it was trained in.
     \item \textbf{Simulator fidelity.} Replaying a driver's real strategy in the simulator should give his real finishing
           position; we report the bias, the mean absolute error and the correlation.
+    \item \textbf{Analysis by position.} The change in final position against the replayed real strategy is also computed by group of
+          drivers (position obtained with the real strategy replayed, and starting position: P1--P3, P4--P6, P7--P10, P11 and below), with the share of drivers who gain or lose a place,
+          to see for which drivers the agent is useful. Grouping by the replayed position conditions on an outcome of the simulator, so we also report the grouping by starting position.
     \item \textbf{Oracle bound.} For each validation driver-race, all one-stop strategies (every lap, every compound) and a grid of
           two-stop strategies are simulated; the best one tells how much a fixed strategy can gain in the simulator at most.
     \item \textbf{Sensitivity.} The effect of the tyre age is multiplied by three in a variant of the simulator, to check that the
@@ -576,7 +598,8 @@ The retrieval function was also measured for twelve queries from 2026 against 10
     \item \textbf{Review passes.} Before the final runs we reviewed separately the environment and reward, the data pipeline and
           pace models, the conformity with this specification, and the evaluation (four review passes). They led us to correct, among others: the missing
           last lap in 23 races (which biased the simulated driver ahead of the cars still on the lead lap), a blocking rule that
-          wrongly prevented passing a car entering the pits under safety car, an inconsistent starting position, the
+          wrongly prevented passing a car entering the pits under safety car, a field median that stayed on the previous lap under a red flag
+          (the simulated driver skipped the stoppage and finished first), an inconsistent starting position, the
           rule-$D$ penalty being unreachable, and the uniform random actions in the SB3 warm-up.
 \end{itemize}
 
@@ -646,25 +669,25 @@ The first retrieved case had an average similarity score of 96.6\,\% under the p
 
 \subsection{Results of the DQN approach}
 
-\paragraph{Pace models.} Table~\ref{tab:pace_mae} gives the error of the pace delta on laps not seen in training. Both
+\paragraph{Pace models.} Table~\ref{tab:pace_mae} gives the error of the pace delta on laps of races not seen in training. Both
 learned models are clearly better than predicting the field median, but they are \emph{not clearly better} than a linear regression on two variables
-(team pace and tyre age): the network is 0.015\,s better on validation, the linear model 0.007\,s better on test; most of the gain comes from the team pace. The learned wear is small, about 0.012 to 0.019\,s per lap
-of tyre age on average (Figure~\ref{fig:degradation}), and the compounds are ordered as expected (soft faster than medium faster than hard on new tyres). The curve of the random forest is not monotonic: it decreases during the first laps and then jumps by about 0.5\,s for the soft tyre, so it behaves like a step rather than a smooth wear, and the curves are drawn beyond the tyre ages seen in training.
+(team pace and tyre age): on validation the linear model is 0.004\,s better than the network and 0.014\,s better than the forest; on test the network is 0.007\,s better than the linear model and the forest 0.015\,s worse. Most of the gain comes from the team pace. The wear learned by the network is small, about 0.016 to 0.019\,s per lap
+of tyre age on average (Figure~\ref{fig:degradation}), and the compounds are ordered as expected (soft faster than medium faster than hard on new tyres). The forest learns a smaller average slope (0.008 to 0.010\,s per lap) but its curve is not monotonic: it stays flat during the first 10 laps, jumps by about 0.4\,s around laps 12 to 20, then goes down again between laps 25 and 35 before rising once more, so it behaves like steps rather than a smooth wear; on new tyres its soft and medium compounds are not ordered correctly (soft $-0.099$\,s, medium $-0.108$\,s at age 5). The curves are drawn beyond the tyre ages seen in training.
 
 \begin{table}[H]
 \centering
-\caption{Mean absolute error of the pace delta (seconds per lap) on validation and test laps (the test circuits differ from the training circuits).}
+\caption{Mean absolute error of the pace delta (seconds per lap) on validation and test laps (races not seen in training; the circuits themselves are seen in other seasons).}
 \label{tab:pace_mae}
 \begin{tabular}{@{}lcc@{}}
 \toprule
 \textbf{Predictor} & \textbf{Validation} & \textbf{Test} \\
 \midrule
-Field median (delta $=0$) & 0.901 & 0.816 \\
-Mean per compound & 0.904 & 0.818 \\
-Linear, team pace only & 0.691 & 0.648 \\
-Linear, team pace + tyre age & 0.670 & 0.624 \\
-Neural network & 0.655 & 0.631 \\
-Random forest & 0.678 & 0.627 \\
+Field median (delta $=0$) & 0.779 & 0.805 \\
+Mean per compound & 0.780 & 0.806 \\
+Linear, team pace only & 0.614 & 0.673 \\
+Linear, team pace + tyre age & 0.597 & 0.652 \\
+Neural network & 0.601 & 0.645 \\
+Random forest & 0.611 & 0.667 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -676,14 +699,19 @@ Random forest & 0.678 & 0.627 \\
     \label{fig:degradation}
 \end{figure}
 
-\paragraph{Fidelity of the simulator.} On the validation races, replaying the real strategies gives a mean position of
-9.12 against 9.09 in reality (mean absolute error 1.76 places, correlation 0.87). On the test races the fidelity is lower
-(bias $-0.84$ place: the replayed real strategies finish 0.84 place better in the simulator than in reality; mean absolute error 2.92,
-correlation 0.72; values of the network simulator, the forest simulator gives $-0.28$, 2.99 and 0.71). The real teams make 2.17 stops on average
-against about 1.1 for the agents, which suggests that the simulator under-estimates the cost of long stints.
+\paragraph{Fidelity of the simulator.} Replaying the real strategies of the validation drivers in the network simulator gives a mean
+position of 9.82 against 9.28 in reality (the replayed drivers finish 0.53 place worse than in reality; mean absolute error 2.75 places,
+correlation 0.71; forest simulator: $+0.60$, 2.74, 0.72). On the test races the fidelity is better (bias $-0.14$ place, mean absolute error 2.45,
+correlation 0.76; forest simulator $-0.08$, 2.59, 0.75). This is lower than on the previous split (mean absolute error 1.76 and
+correlation 0.87 on its validation races), because the random split puts in validation and test several races that the simulator
+reproduces badly: about a quarter of all races have a mean absolute error above 3 places (wet races, long safety-car periods, Monaco, and
+the race stopped by a red flag on lap 1 of the 2024 Japanese Grand Prix, where in reality the gaps are reset at the restart but not in
+the sum of the lap times). The real teams make 2.10 stops on average on validation (2.03 on test) against about 1.1 for the agents, which suggests that the simulator
+under-estimates the cost of long stints.
 
 \paragraph{Learning curves.} Figure~\ref{fig:val_curves} shows the validation position during training. The curves are noisy
-(between two evaluations the validation position typically moves by 0.1 to 0.2 place and up to about 0.5--0.9), which is why four network runs and two forest runs were trained. The validation figures are slightly optimistic: besides the choice of the best checkpoint, the reward, the state and the hyper-parameters were tuned on the validation races over about fifteen runs.
+(between two evaluations the validation position typically moves by 0.1 to 0.3 place, with isolated jumps of about 1 place: seed~0 at 280\,000 steps),
+which is why four network runs and two forest runs were trained. The validation figures are slightly optimistic: besides the choice of the best checkpoint, the reward, the state and the hyper-parameters were tuned on the validation races of the \emph{previous} split over about fifteen runs; they were kept unchanged for the new split, whose validation races are different, so this tuning bias is smaller here but not zero (some of the old validation races are now training races).
 
 \begin{figure}[H]
     \centering
@@ -692,23 +720,23 @@ against about 1.1 for the agents, which suggests that the simulator under-estima
     \label{fig:val_curves}
 \end{figure}
 
-\paragraph{Validation and test results.} Table~\ref{tab:dqn_results} summarises the comparison; Figure~\ref{fig:test_delta} shows the test gains.
+\paragraph{Validation and test results.} Table~\ref{tab:dqn_results} summarises the comparison; Figure~\ref{fig:test_delta} shows the test gains. These figures are not comparable with those of the previous split, where most test circuits were unseen.
 
 \begin{table}[H]
 \centering
 \small
-\caption{Mean final position (lower is better); the columns give the simulator (NN or RF) in which each policy is evaluated. Validation: 202 driver-races, 12 races; test: 315 driver-races, 18 races. Values in brackets: 95\,\% interval by race of the difference with the real strategy replayed.}
+\caption{Mean final position (lower is better); the columns give the simulator (NN or RF) in which each policy is evaluated. Validation: 331 driver-races, 19 races; test: 322 driver-races, 19 races. Values in brackets: 95\,\% interval by race of the difference with the real strategy replayed.}
 \label{tab:dqn_results}
 \begin{tabular}{@{}l cc cc@{}}
 \toprule
  & \multicolumn{2}{c}{\textbf{Validation}} & \multicolumn{2}{c}{\textbf{Test}} \\
 \textbf{Policy} & NN sim. & RF sim. & NN sim. & RF sim. \\
 \midrule
-Real strategy, replayed & 9.12 & 9.38 & 8.54 & 9.10 \\
-One stop at 44\,\% & 8.85 & 9.23 & 7.31 & 7.86 \\
-One stop, reacts to SC/VSC & 8.66 & 9.01 & 7.37 & 7.88 \\
-DQN, NN simulator (best of 4 runs) & 8.70 & 9.12 & 7.15 [$-1.85$, $-0.93$] & 7.77 [$-1.77$, $-0.89$] \\
-DQN, RF simulator (best of 2 runs) & 8.85 & 9.21 & 7.27 [$-1.76$, $-0.76$] & 7.87 [$-1.63$, $-0.82$] \\
+Real strategy, replayed & 9.82 & 9.89 & 8.97 & 9.03 \\
+One stop at 44\,\% & 8.44 & 8.56 & 7.75 & 7.96 \\
+One stop, reacts to SC/VSC & 8.61 & 8.74 & 7.75 & 7.91 \\
+DQN, NN simulator (best of 4 runs) & 8.32 & 8.42 & 7.65 [$-1.92$, $-0.79$] & 7.70 [$-1.87$, $-0.81$] \\
+DQN, RF simulator (best of 2 runs) & 8.57 & 8.44 & 7.64 [$-1.89$, $-0.81$] & 7.76 [$-1.84$, $-0.74$] \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -722,40 +750,75 @@ DQN, RF simulator (best of 2 runs) & 8.85 & 9.21 & 7.27 [$-1.76$, $-0.76$] & 7.8
 
 \paragraph{Reading of the results.}
 \begin{itemize}
-    \item \textbf{Neural network and random forest give similar results, at unequal budget.} On the test set the two agents differ by 0.12 place
-          (7.15 against 7.27), within the noise between seeds (the four network runs span 8.70 to 8.96 on validation); the agent trained
-          with the network is also as good as the forest agent in the forest simulator (7.77 against 7.87), so its gain is not specific to
-          its own simulator (both simulators share the same data and therefore the same biases). The forest agent received half the steps (0.6 million against 1.2 million) and two seeds instead of four, and its best checkpoint is its last one, so it may not have converged: the comparison holds at equal computing time, not at equal number of steps. The practical difference is speed: the pace prediction is about 100 times faster with the
-          network, and a training step is about four times faster (19 minutes for 1.2 million steps against 39 minutes for 600\,000 steps).
-    \item \textbf{The agents do not significantly beat a fixed one-stop strategy.} Against it the difference is $-0.16$ place
-          (interval $-0.42$ to $+0.06$) for the network agent and $-0.04$ for the forest agent on the test set. The agents mainly
+    \item \textbf{Neural network and random forest give similar results, at unequal budget.} On the test set the two agents differ by 0.01 place in the network simulator
+          (7.65 against 7.64) and by 0.06 in the forest simulator (7.70 against 7.76), within the noise between seeds (the four network runs span 8.32 to 8.44 on validation); the agent trained
+          with the network is also as good as the forest agent in the forest simulator, so its gain is not specific to
+          its own simulator (both simulators share the same data and therefore the same biases). The forest agent received half the steps (0.6 million against 1.2 million) and two seeds instead of four, so it may not have converged: the comparison holds at equal computing time, not at equal number of steps. The practical difference is speed: the pace prediction is about 100 times faster with the
+          network (0.017\,ms against 1.9\,ms), and a training step is about four times faster (22 minutes for 1.2 million steps against 49 minutes for 600\,000 steps, six runs in parallel on 8 cores).
+    \item \textbf{The agents do not clearly beat a fixed one-stop strategy.} Against it the difference on the test set is $-0.10$ place
+          (interval $-0.31$ to $+0.12$) for the network agent and $-0.11$ ($-0.38$ to $+0.20$) for the forest agent in the network simulator; in the forest simulator the network agent is
+          $-0.25$ ($-0.50$ to $-0.01$), the only interval that just excludes zero, and the forest agent $-0.20$ ($-0.52$ to $+0.17$). The agents mainly
           find that, in the simulator learned from the data, one well-timed stop is hard to beat: the learned tyre wear
-          is low and a second stop costs about 20\,s or more (with hindsight, the best strategy with at most two stops is no better than the best one-stop strategy). The oracle bound shows that timing matters: on validation, the best one-stop
-          strategy chosen with hindsight reaches 8.20 against 9.12 for the real strategies and 8.70 for the agent, while the average over all one-stop
-          strategies is 10.0, so there remains margin between the agents and a perfect timing.
-    \item \textbf{Effect of the ``what if I pit now'' values.} Adding them to the state moved the validation position of the network agents
-          from about 8.9--9.4 (eight earlier runs with various rewards and settings) to 8.7--9.0 (four runs); against the two earlier runs with the same hyper-parameters the difference is about 0.1 place, which is within the noise between seeds. We therefore cannot claim an effect.
-    \item \textbf{Sensitivity.} In the variant where tyre age counts three times more, agents trained in that variant beat the real
+          is low and a second stop costs about 20\,s or more. The oracle bound shows that timing matters: on validation, the best one-stop
+          strategy chosen with hindsight reaches 8.00 against 9.82 for the real strategies and 8.32 for the agent, while the average over all one-stop
+          strategies is 10.19; with hindsight, the best strategy with at most two stops (8.00) is no better than the best one-stop strategy, and the remaining margin between the agents and a perfect timing is about 0.3 place.
+    \item \textbf{Where the agents gain places.} Table~\ref{tab:podium} splits the test drivers by the position obtained with their real strategy replayed.
+          The gain is concentrated on the drivers who finish far from the front: about 2 places for those who finish 11th or lower, against 0.1 to 0.4 place for those near the podium,
+          for whom only 18 to 31\,\% of the drivers gain a place; the fixed one-stop strategy behaves in the same way. It is detailed in the limits below.
+    \item \textbf{Effect of the ``what if I pit now'' values.} On the previous split, adding them to the state moved the validation position of the network agents
+          from about 8.9--9.4 (eight earlier runs with various rewards and settings) to 8.7--9.0 (four runs); against the two earlier runs with the same hyper-parameters the difference was about 0.1 place, within the noise between seeds. We therefore cannot claim an effect; this comparison was not repeated on the new split.
+    \item \textbf{Sensitivity.} On the previous split, in a variant where tyre age counts three times more, agents trained in that variant beat the real
           strategy by 0.35 to 0.40 place (interval excluding zero) and also beat the one-stop strategy: the learning procedure
-          does exploit a stronger signal, the limit is the weak wear learned from the data. This variant fits the real races poorly (the
-          real strategies replayed in it finish 4.2 places worse than in reality), so it must not be read as a result.
-    \item \textbf{Caution.} The gain against the real strategies (about 1.4 places on the test set) is a gain \emph{inside the simulator}. The
-          simulator is less accurate on the test circuits (mean error 2.9 places), ignores the reaction of rival teams, and models rain poorly, so the figure must not be
+          does exploit a stronger signal, the limit is the weak wear learned from the data. This variant fitted the real races poorly (the
+          real strategies replayed in it finished 4.2 places worse than in reality), so it must not be read as a result; it was not repeated on the new split.
+    \item \textbf{Confidence of the agents.} Over 1\,500 validation states, the four network agents take the same decision (stay out or pit) in 97.8\,\% of the
+          states, but they are almost always in states where nobody pits: in the 2.7\,\% of states where at least one agent pits, on average 1.5 of the four agents vote for the stop and the four agree in only 7\,\% of them. The decision \emph{whether} to stop is stable; the \emph{timing} of the stop is not, which agrees with the 10-lap
+          mean difference to the real next stop below. The confidence percentage shown in the page therefore stays high (mean 99\,\%) except near a possible stop (mean 89\,\%).
+    \item \textbf{Caution.} The gain against the real strategies (about 1.3 places on the test set) is a gain \emph{inside the simulator}. The
+          simulator is imperfect on the test races (mean error 2.5 places), ignores the reaction of rival teams, and models rain poorly, so the figure must not be
           presented as an improvement over real team strategy. The advisor's next-stop timing also differs from the real
-          next stop by 12 laps on average on the test set (median 9), partly because real teams stop more often.
+          next stop by 10.3 laps on average on the test set (median 9, 966 cases), partly because real teams stop more often; it agrees with reality on whether a stop is made in the next three laps in 82\,\% of the cases. After a safety car injected on the next lap, the roadmap changes in 5 of 12 re-planning tests.
 \end{itemize}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Test races: mean change in final position against the real strategy replayed (negative = better), by position obtained with the real strategy replayed ($n$ driver-races; 95\,\% interval by race in brackets; share of drivers who gain at least one place). Network simulator.}
+\label{tab:podium}
+\begin{tabular}{@{}l c cc cc@{}}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{DQN, NN simulator}} & \multicolumn{2}{c}{\textbf{One stop at 44\,\%}} \\
+\textbf{Replayed position} & $n$ & change & gain share & change & gain share \\
+\midrule
+P1--P3 & 58 & $-0.24$ [$-0.61$, $+0.06$] & 24\,\% & $-0.28$ [$-0.60$, $-0.01$] & 26\,\% \\
+P4--P6 & 59 & $-1.12$ [$-1.71$, $-0.55$] & 58\,\% & $-0.95$ [$-1.60$, $-0.32$] & 53\,\% \\
+P7--P10 & 68 & $-0.91$ [$-1.95$, $-0.02$] & 41\,\% & $-0.65$ [$-1.49$, $+0.09$] & 40\,\% \\
+P11+ & 137 & $-2.07$ [$-2.91$, $-1.31$] & 61\,\% & $-2.03$ [$-2.80$, $-1.34$] & 64\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \subsection{Limits of the DQN approach}
 \begin{itemize}
+    \item \textbf{Drivers close to the podium.} The agents change little for the drivers who finish in the first three places with their real strategy:
+          on the test set the mean change is $-0.24$ place (interval $-0.61$ to $+0.06$, 58 driver-races) for the network agent, against $-2.07$ for the drivers who finish 11th or lower, and only 24\,\% of the near-podium drivers gain a
+          place (Table~\ref{tab:podium}); the validation races give the same picture ($-0.22$ place, 20\,\%). They do not lose many places either (5\,\% of these drivers lose one or more),
+          so the agent mostly keeps the position instead of improving it. Grouping by starting position gives the same ordering ($-0.48$ for a start in P1--P3 against $-1.63$ from P11). The fixed one-stop
+          strategy behaves the same way ($-0.28$ for the replayed podium drivers), so this comes from the simulator and the reward rather than from one agent. Probable reasons, which we did not isolate:
+          a ceiling effect (a driver in P2 can gain one place at most, against ten or more for a driver in P12); the rivals replay their real race, so the cars at the front keep their real pace and stops and the only way to gain a place is a better-timed stop,
+          which the learned wear (small, see above) rarely allows; and the cars at the front do not react to our stop in the simulator, whereas an undercut battle between front-runners is exactly where real strategy decisions are made.
+          In practice the page should be read as a way to avoid losing time for the drivers who are not fighting for the podium; for a driver close to the podium, a recommendation close to the real strategy is the expected outcome, not a sign of failure.
+    \item \textbf{Poorly reproduced races.} About a quarter of the 132 races are replayed with a mean absolute error above 3 places (rain, long safety-car periods, Monaco, red flags). The agent trained on them learns from dynamics that do not match reality for these races, and the recommendation for such a race should be trusted less.
     \item The wear learned from the data (about 0.015\,s per lap of tyre age) is small compared with the noise of the
           pace (about 0.6\,s per lap), so the simulator favours one stop; a wear estimated per circuit would be more realistic.
     \item Rivals replay their real race and do not react to an undercut by the controlled driver; a safety car injected for
           re-planning changes only the simulated driver's lap times.
     \item Rain and wet tyres are poorly modelled (very few examples); the two-compound rule is waived as soon as a wet tyre is used, as in the dataset flag.
-    \item Most validation and test circuits are absent from training, so circuit constants fall back to a training median. The five circuit constants are computed on training races only, but the team pit-stop delta and the rolling team pace come from the RL team's file, computed over all races (small effect, capped at about 2\,s).
-    \item The 95\,\% intervals resample races, but the 18 test races cover only five circuits that come back every season; intervals clustered by circuit would be wider. The gain against the real strategies is large enough to remain probably robust; the absence of a significant difference with the one-stop strategy is unchanged.
-    \item The team rolling pace delta of the RL dataset follows the alphabetical order of the Grands Prix inside a season instead of
-          the calendar order; we measured no effect on 2024, but it is not strictly causal.
+    \item The five circuit constants are computed on training races only, but the team pit-stop delta comes from the RL team's file, computed over all races (small effect, capped at about 2\,s). Since the validation and test circuits are also training circuits, the results say nothing about circuits absent from the data.
+    \item The 95\,\% intervals resample races, but races of the same circuit in different seasons are not independent (same layout, same pit-lane loss); intervals clustered by circuit would be wider.
+    \item The team rolling pace delta of the RL dataset (mean over the previous five races) now follows the calendar order: its
+          correlation with our own mean over the five previous races is 0.96 in calendar order against 0.90 in alphabetical order.
+          The team pit-stop delta is still computed over all races of the file.
 \end{itemize}
 
 \section{Future work and improvements}

@@ -28,6 +28,8 @@ def get_assets():
     return dict(races=races,
                 pace={s: loader.load_pace(s) for s in loader.SIM_LABELS},
                 dqn={s: loader.load_dqn(s) for s in loader.SIM_LABELS},
+                seeds={s: loader.load_seeds(s) for s in loader.SIM_LABELS},
+                conf=loader.load_confidence_card(),
                 card=loader.load_card())
 
 
@@ -88,7 +90,8 @@ if "dqn_live" not in st.session_state or submitted:
         reference=None if ref_choice == "Auto" else (int(ref_choice), circuit))
     out = {}
     for sim in sims:
-        out[sim] = live.recommend_live(sc, A["races"], A["pace"][sim], A["dqn"][sim])
+        out[sim] = live.recommend_live(sc, A["races"], A["pace"][sim], A["dqn"][sim], seeds=A["seeds"][sim],
+                                       conf_card=A["conf"].get(sim), primary=A["card"].get(sim, {}).get("primary_seed", 0))
     st.session_state["dqn_live"] = dict(sc=sc, out=out)
 
 res = st.session_state["dqn_live"]
@@ -112,6 +115,16 @@ for sim, o in out.items():
                           delta=f"{sc.position - rec['position_finale_projetee']:+d} places")
             with m2:
                 st.metric("Stops left", len(o["stops"]))
+            conf = o.get("confidence")
+            if conf:
+                pct = min(int(round(conf["probability"] * 100)), 99)
+                st.markdown(f"**Model confidence: {pct} %**")
+                st.progress(pct / 100)
+                st.caption(f"{conf['votes']}/{conf['n_models']} independently trained DQNs take the same decision"
+                           + (f" · Q-value margin {conf['q_margin']:.2f}" if conf["q_margin"] is not None else ""),
+                           help="Probability that another DQN trained with a different seed takes the same decision "
+                                "(softmax of the Q-values, temperature fitted on validation states), and number of seeds "
+                                "that agree. It measures the stability of the model, not the chance of gaining places.")
         with c2:
             spans = []
             if sc.incident != "Green":
@@ -121,3 +134,8 @@ for sim, o in out.items():
             st.plotly_chart(render_strategy_bar(dict(blocks=o["blocks"], matched_lap=o["lap"], total_laps=o["total_laps"],
                                                       incident_spans=spans)),
                             width="stretch", key=f"dqn_bar_{sim}")
+        expl = o.get("explanation")
+        if expl:
+            st.markdown("**Why this decision?**")
+            for line in expl["lines"]:
+                st.markdown(f"- {line}")

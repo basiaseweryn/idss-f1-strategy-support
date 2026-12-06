@@ -7,7 +7,8 @@ Two outputs:
   2. `build_races()`: one structure per race (numpy arrays) used to replay the rival cars
      in the environment: cumulative times, pit stops, track status, weather, circuit.
 
-No network calls. The train/val/test split is Florian's (by race, chronological).
+No network calls. The train/val/test split is the team's 70/15/15 whole-race random split
+(`rl/data/master_race_splits_70_15_15.csv`, labels training/validation/test, renamed here to train/val/test).
 """
 from __future__ import annotations
 
@@ -18,7 +19,8 @@ import pandas as pd
 
 REPO = Path(__file__).resolve().parents[1]
 RL_CSV = REPO / "rl" / "data" / "f1_race_states_rl_2021_2026.csv"
-SPLITS_CSV = REPO / "rl" / "data" / "race_splits.csv"
+SPLITS_CSV = REPO / "rl" / "data" / "master_race_splits_70_15_15.csv"
+SPLIT_LABELS = {"training": "train", "validation": "val", "test": "test"}
 CIRCUIT_CSV = REPO / "rl" / "data" / "f1_circuit_metadata_rl.csv"
 
 INCIDENTS = ["Green", "Yellow Flag", "VSC", "Safety Car", "Red Flag"]
@@ -54,7 +56,9 @@ def pace_features(comp_c, role, tyre_life, rain, track_temp, air_temp, progress,
 def load_clean() -> pd.DataFrame:
     """Loads Florian's CSV, adds the split, checks the invariants the simulation relies on."""
     d = pd.read_csv(RL_CSV, low_memory=False)
-    splits = pd.read_csv(SPLITS_CSV)
+    splits = pd.read_csv(SPLITS_CSV)[["Year", "GrandPrix", "Split"]]
+    splits["Split"] = splits["Split"].map(SPLIT_LABELS)
+    assert splits["Split"].notna().all(), "unknown split label"
     d = d.merge(splits, on=["Year", "GrandPrix"], how="left")
     assert d["Split"].notna().all(), "race without split"
     circuit = pd.read_csv(CIRCUIT_CSV)[["GrandPrix", "MedianCleanLapTime"]]
@@ -93,6 +97,12 @@ def field_median(d: pd.DataFrame) -> pd.Series:
     return ok.groupby(["Year", "GrandPrix", "LapNumber"])["LapTime"].median().rename("FieldMedian")
 
 
+def field_median_all(d: pd.DataFrame) -> pd.Series:
+    """Median LapTime over ALL cars of the lap (pit and out laps included). Used where `field_median` is empty:
+    under a red flag every car is in the pits or on its out-lap, and the lap lasts as long as the stoppage."""
+    return d.groupby(["Year", "GrandPrix", "LapNumber"])["LapTime"].median().rename("FieldMedianAll")
+
+
 def pace_frame(d: pd.DataFrame | None = None) -> pd.DataFrame:
     """'Normal' laps (green/yellow, excluding lap 1, pit laps and lapped cars) + pace target."""
     d = load_clean() if d is None else d
@@ -129,6 +139,7 @@ def pace_xy(x: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
 def build_races(d: pd.DataFrame | None = None) -> list[dict]:
     d = load_clean() if d is None else d
     fm = field_median(d)
+    fm_all = field_median_all(d)
     per_gp, glob = circuit_table(d)
     races: list[dict] = []
     for (year, gp), r in d.groupby(["Year", "GrandPrix"], sort=True):
@@ -179,6 +190,10 @@ def build_races(d: pd.DataFrame | None = None) -> list[dict]:
             else:
                 inc[lap], rain[lap], air[lap], track[lap], hum[lap] = inc[lap - 1], rain[lap - 1], air[lap - 1], track[lap - 1], hum[lap - 1]
             fmed[lap] = fm.get((year, gp, lap), np.nan)
+            if inc[lap] == 4 or np.isnan(fmed[lap]):
+                # red flag (the median of normal laps is empty or meaningless): the lap lasts as long as the
+                # stoppage for every car, so use the median over all cars, pit and out laps included
+                fmed[lap] = fm_all.get((year, gp, lap), fmed[lap])
         # possible gaps in the median: reuse the previous one
         for lap in range(1, T + 1):
             if np.isnan(fmed[lap]) or fmed[lap] == 0:

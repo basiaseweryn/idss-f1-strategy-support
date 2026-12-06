@@ -148,10 +148,10 @@ if __name__ == "__main__":
     lin_team = LinearRegression().fit(Xtr[:, [sd.PACE_COLS.index("TeamRollingPaceDelta")]], ytr)
     ia, it = sd.PACE_COLS.index("TyreLife"), sd.PACE_COLS.index("TeamRollingPaceDelta")
     lin_ta = LinearRegression().fit(Xtr[:, [it, ia]], ytr)
-    rows = {"zero (= mediane du peloton)": (zero_va, zero_te),
-            "lineaire (equipe)": (mae(yva, lin_team.predict(Xva[:, [it]])), mae(yte, lin_team.predict(Xte[:, [it]]))),
-            "lineaire (equipe + age pneu)": (mae(yva, lin_ta.predict(Xva[:, [it, ia]])), mae(yte, lin_ta.predict(Xte[:, [it, ia]]))),
-            "moyenne par gomme": (mae(yva, base(Xva)), mae(yte, base(Xte))),
+    rows = {"zero (= field median)": (zero_va, zero_te),
+            "linear (team)": (mae(yva, lin_team.predict(Xva[:, [it]])), mae(yte, lin_team.predict(Xte[:, [it]]))),
+            "linear (team + tyre age)": (mae(yva, lin_ta.predict(Xva[:, [it, ia]])), mae(yte, lin_ta.predict(Xte[:, [it, ia]]))),
+            "mean per compound": (mae(yva, base(Xva)), mae(yte, base(Xte))),
             "NN": (mae(yva, m_nn.predict(Xva)), mae(yte, m_nn.predict(Xte))),
             "RF": (mae(yva, m_rf.predict(Xva)), mae(yte, m_rf.predict(Xte)))}
     print(f"{'model':32s} MAE val   MAE test  (seconds/lap)")
@@ -166,19 +166,19 @@ if __name__ == "__main__":
            for c in np.unique(Xtr[:, ia_col]) if c <= 5}
     report["age_cap_p99"] = cap
     print("max age (p99) seen in training per compound:", cap)
-    report["curve"], report["ordre_gommes_pneu_neuf_age5"] = {}, {}
+    report["curve"], report["compound_order_new_tyre_age5"] = {}, {}
     roles = {"SOFT": (5, 0), "MEDIUM": (4, 1), "HARD": (3, 2)}           # (typical C number, role)
     for name, m in (("NN", m_nn), ("RF", m_rf)):
         for rname, (c, role) in roles.items():
             y = curve(m, c, role, ages)
             inside = ages <= cap.get(c, 45)
             slope = float(np.polyfit(ages[inside], y[inside], 1)[0])
-            report["curve"][f"{name}_{rname}"] = {"pente_s_par_tour": round(slope, 4), "age5": round(float(y[4]), 3),
-                                                   "age20": round(float(y[19]), 3), "monotone_croissante": bool(np.all(np.diff(y[inside]) > -0.02))}
+            report["curve"][f"{name}_{rname}"] = {"slope_s_per_lap": round(slope, 4), "age5": round(float(y[4]), 3),
+                                                   "age20": round(float(y[19]), 3), "monotonic_increasing": bool(np.all(np.diff(y[inside]) > -0.02))}
             print(f"{name} {rname}: slope {slope:+.4f} s/lap/lap, delta age 5 {y[4]:+.2f} -> age 20 {y[19]:+.2f}")
         a5 = {r: float(curve(m, c, role, np.array([5]))[0]) for r, (c, role) in roles.items()}
         ok = a5["SOFT"] < a5["MEDIUM"] < a5["HARD"]
-        report["ordre_gommes_pneu_neuf_age5"][name] = {**{k: round(v, 3) for k, v in a5.items()}, "ordre_S<M<H": ok}
+        report["compound_order_new_tyre_age5"][name] = {**{k: round(v, 3) for k, v in a5.items()}, "order_S<M<H": ok}
         print(f"{name} order at age 5 (expected SOFT < MEDIUM < HARD): {a5} -> {'OK' if ok else 'VIOLATED'}")
     # speed
     X1 = Xte[:1]
@@ -187,6 +187,6 @@ if __name__ == "__main__":
         for _ in range(300):
             m.predict(X1)
         report[f"ms_par_prediction_{name}"] = round((time.perf_counter() - t) / 300 * 1000, 3)
-    print("ms/prediction:", report["ms_par_prediction_NN"], "(NN)", report["ms_par_prediction_RF"], "(RF)")
+    print("ms/prediction:", report["ms_per_prediction_NN"], "(NN)", report["ms_per_prediction_RF"], "(RF)")
     (MODELS / "pace_report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     print(f"done in {time.time() - t0:.0f}s")

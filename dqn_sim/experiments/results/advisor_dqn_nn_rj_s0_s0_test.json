@@ -1,202 +1,198 @@
 {
  "mode1": {
-  "cas": 945,
-  "cas_avec_arret_reel_et_agent": 671,
-  "erreur_moyenne_tours_sur_prochain_arret": 11.997019374068554,
+  "cas": 966,
+  "cas_avec_arret_reel_et_agent": 620,
+  "erreur_moyenne_tours_sur_prochain_arret": 10.320967741935483,
   "mediane_erreur_tours": 9.0,
-  "accord_sur_arret_dans_les_3_prochains_tours": 0.8571428571428571
+  "accord_sur_arret_dans_les_3_prochains_tours": 0.8240165631469979
  },
  "exemples": [
   {
-   "course": "2023 Spanish Grand Prix",
-   "pilote": "BOT",
-   "tour_courant": 24,
+   "course": "2024 Abu Dhabi Grand Prix",
+   "pilote": "RUS",
+   "tour_courant": 17,
    "prochains_arrets_recommandes": [
-    "tour 29 -> MEDIUM"
+    "tour 29 -> HARD"
    ],
    "arrets_reels": [
-    "tour 5 -> HARD",
-    "tour 39 -> HARD"
+    "tour 26 -> HARD"
    ],
-   "position_finale_simulee": 15,
-   "position_finale_reelle": 19
+   "position_finale_simulee": 4,
+   "position_finale_reelle": 5
   },
   {
-   "course": "2022 São Paulo Grand Prix",
+   "course": "2021 Saudi Arabian Grand Prix",
+   "pilote": "ALO",
+   "tour_courant": 20,
+   "prochains_arrets_recommandes": [
+    "none"
+   ],
+   "arrets_reels": [
+    "tour 10 -> HARD",
+    "tour 13 -> HARD",
+    "tour 15 -> HARD",
+    "tour 44 -> SOFT"
+   ],
+   "position_finale_simulee": 11,
+   "position_finale_reelle": 13
+  },
+  {
+   "course": "2025 British Grand Prix",
    "pilote": "SAI",
-   "tour_courant": 25,
+   "tour_courant": 17,
    "prochains_arrets_recommandes": [
-    "tour 61 -> MEDIUM"
+    "none"
    ],
    "arrets_reels": [
-    "tour 17 -> SOFT",
-    "tour 36 -> MEDIUM",
-    "tour 53 -> SOFT"
+    "tour 11 -> INTERMEDIATE",
+    "tour 41 -> MEDIUM"
    ],
-   "position_finale_simulee": 1,
-   "position_finale_reelle": 3
-  },
-  {
-   "course": "2026 United States Grand Prix",
-   "pilote": "LIN",
-   "tour_courant": 27,
-   "prochains_arrets_recommandes": [
-    "aucun"
-   ],
-   "arrets_reels": [
-    "tour 18 -> MEDIUM",
-    "tour 40 -> SOFT"
-   ],
-   "position_finale_simulee": 12,
+   "position_finale_simulee": 5,
    "position_finale_reelle": 12
   }
  ],
  "replanification": {
   "cas": 12,
-  "feuille_de_route_modifiee_apres_SC": 2,
+  "feuille_de_route_modifiee_apres_SC": 5,
   "details": [
    {
-    "course": "2025 Spanish Grand Prix",
-    "pilote": "SAI",
-    "tour": 19,
-    "sans_evenement": {
-     "tour": 19,
-     "decision": "rester en piste",
-     "prochain_arret_dans_N_tours": 25,
-     "gomme_conseillee": null,
-     "q_values": {
-      "rester": 4.42,
-      "SOFT": 0.34,
-      "MEDIUM": 1.83,
-      "HARD": 1.1
-     },
-     "feuille_de_route": [
-      "tour 44 -> HARD"
-     ],
-     "position_finale_projetee": 17
-    },
-    "avec_SC_au_tour_20": {
-     "tour": 19,
-     "decision": "rester en piste",
-     "prochain_arret_dans_N_tours": 27,
-     "gomme_conseillee": null,
-     "q_values": {
-      "rester": 4.42,
-      "SOFT": 0.34,
-      "MEDIUM": 1.83,
-      "HARD": 1.1
-     },
-     "feuille_de_route": [
-      "tour 46 -> HARD"
-     ],
-     "position_finale_projetee": 17
-    }
-   },
-   {
-    "course": "2023 Spanish Grand Prix",
-    "pilote": "HAM",
-    "tour": 21,
-    "sans_evenement": {
-     "tour": 21,
-     "decision": "rester en piste",
-     "prochain_arret_dans_N_tours": 7,
-     "gomme_conseillee": null,
-     "q_values": {
-      "rester": 4.74,
-      "SOFT": 1.75,
-      "MEDIUM": 3.69,
-      "HARD": 2.68
-     },
-     "feuille_de_route": [
-      "tour 28 -> MEDIUM"
-     ],
-     "position_finale_projetee": 2
-    },
-    "avec_SC_au_tour_22": {
-     "tour": 21,
-     "decision": "rester en piste",
-     "prochain_arret_dans_N_tours": 7,
-     "gomme_conseillee": null,
-     "q_values": {
-      "rester": 4.74,
-      "SOFT": 1.75,
-      "MEDIUM": 3.69,
-      "HARD": 2.68
-     },
-     "feuille_de_route": [
-      "tour 28 -> MEDIUM"
-     ],
-     "position_finale_projetee": 2
-    }
-   },
-   {
-    "course": "2026 São Paulo Grand Prix",
-    "pilote": "VER",
-    "tour": 20,
-    "sans_evenement": {
-     "tour": 20,
-     "decision": "rester en piste",
-     "prochain_arret_dans_N_tours": 35,
-     "gomme_conseillee": null,
-     "q_values": {
-      "rester": 21.9,
-      "SOFT": 18.29,
-      "MEDIUM": 19.18,
-      "HARD": 19.38
-     },
-     "feuille_de_route": [
-      "tour 55 -> SOFT"
-     ],
-     "position_finale_projetee": 1
-    },
-    "avec_SC_au_tour_21": {
-     "tour": 20,
-     "decision": "rester en piste",
-     "prochain_arret_dans_N_tours": 35,
-     "gomme_conseillee": null,
-     "q_values": {
-      "rester": 21.9,
-      "SOFT": 18.29,
-      "MEDIUM": 19.18,
-      "HARD": 19.38
-     },
-     "feuille_de_route": [
-      "tour 55 -> SOFT"
-     ],
-     "position_finale_projetee": 1
-    }
-   },
-   {
-    "course": "2021 Turkish Grand Prix",
-    "pilote": "HAM",
+    "course": "2025 British Grand Prix",
+    "pilote": "LEC",
     "tour": 24,
     "sans_evenement": {
      "tour": 24,
-     "decision": "rester en piste",
+     "decision": "stay out",
      "prochain_arret_dans_N_tours": null,
      "gomme_conseillee": null,
      "q_values": {
-      "rester": 13.07,
-      "SOFT": 10.15,
-      "MEDIUM": 9.32,
-      "HARD": 9.39
+      "stay": 12.78,
+      "SOFT": -1.3,
+      "MEDIUM": 0.09,
+      "HARD": -0.55
      },
      "feuille_de_route": [],
      "position_finale_projetee": 3
     },
     "avec_SC_au_tour_25": {
      "tour": 24,
-     "decision": "rester en piste",
+     "decision": "stay out",
      "prochain_arret_dans_N_tours": null,
      "gomme_conseillee": null,
      "q_values": {
-      "rester": 13.07,
-      "SOFT": 10.15,
-      "MEDIUM": 9.32,
-      "HARD": 9.39
+      "stay": 12.78,
+      "SOFT": -1.3,
+      "MEDIUM": 0.09,
+      "HARD": -0.55
      },
      "feuille_de_route": [],
+     "position_finale_projetee": 4
+    }
+   },
+   {
+    "course": "2021 Spanish Grand Prix",
+    "pilote": "HAM",
+    "tour": 15,
+    "sans_evenement": {
+     "tour": 15,
+     "decision": "stay out",
+     "prochain_arret_dans_N_tours": 15,
+     "gomme_conseillee": null,
+     "q_values": {
+      "stay": 3.36,
+      "SOFT": -4.19,
+      "MEDIUM": -0.51,
+      "HARD": -0.3
+     },
+     "feuille_de_route": [
+      "tour 30 -> HARD"
+     ],
      "position_finale_projetee": 3
+    },
+    "avec_SC_au_tour_16": {
+     "tour": 15,
+     "decision": "stay out",
+     "prochain_arret_dans_N_tours": 13,
+     "gomme_conseillee": null,
+     "q_values": {
+      "stay": 3.36,
+      "SOFT": -4.19,
+      "MEDIUM": -0.51,
+      "HARD": -0.3
+     },
+     "feuille_de_route": [
+      "tour 28 -> HARD"
+     ],
+     "position_finale_projetee": 3
+    }
+   },
+   {
+    "course": "2023 Spanish Grand Prix",
+    "pilote": "SAI",
+    "tour": 28,
+    "sans_evenement": {
+     "tour": 28,
+     "decision": "stay out",
+     "prochain_arret_dans_N_tours": 32,
+     "gomme_conseillee": null,
+     "q_values": {
+      "stay": -0.17,
+      "SOFT": -4.19,
+      "MEDIUM": -3.91,
+      "HARD": -3.59
+     },
+     "feuille_de_route": [
+      "tour 60 -> HARD"
+     ],
+     "position_finale_projetee": 5
+    },
+    "avec_SC_au_tour_29": {
+     "tour": 28,
+     "decision": "stay out",
+     "prochain_arret_dans_N_tours": 32,
+     "gomme_conseillee": null,
+     "q_values": {
+      "stay": -0.17,
+      "SOFT": -4.19,
+      "MEDIUM": -3.91,
+      "HARD": -3.59
+     },
+     "feuille_de_route": [
+      "tour 60 -> HARD"
+     ],
+     "position_finale_projetee": 5
+    }
+   },
+   {
+    "course": "2025 Chinese Grand Prix",
+    "pilote": "ALB",
+    "tour": 26,
+    "sans_evenement": {
+     "tour": 26,
+     "decision": "stay out",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "stay": -3.73,
+      "SOFT": -8.16,
+      "MEDIUM": -7.67,
+      "HARD": -8.43
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 12
+    },
+    "avec_SC_au_tour_27": {
+     "tour": 26,
+     "decision": "stay out",
+     "prochain_arret_dans_N_tours": null,
+     "gomme_conseillee": null,
+     "q_values": {
+      "stay": -3.73,
+      "SOFT": -8.16,
+      "MEDIUM": -7.67,
+      "HARD": -8.43
+     },
+     "feuille_de_route": [],
+     "position_finale_projetee": 12
     }
    }
   ]

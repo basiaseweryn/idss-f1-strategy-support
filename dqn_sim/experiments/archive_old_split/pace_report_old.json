@@ -1,0 +1,94 @@
+{
+ "n": {
+  "train": 97416,
+  "val": 11254,
+  "test": 18501
+ },
+ "mae": {
+  "zero (= mediane du peloton)": {
+   "val": 0.9013853073120117,
+   "test": 0.816142201423645
+  },
+  "lineaire (equipe)": {
+   "val": 0.6909703612327576,
+   "test": 0.6478889584541321
+  },
+  "lineaire (equipe + age pneu)": {
+   "val": 0.6704896688461304,
+   "test": 0.6240906119346619
+  },
+  "moyenne par gomme": {
+   "val": 0.9041710495948792,
+   "test": 0.8184709548950195
+  },
+  "NN": {
+   "val": 0.6546123027801514,
+   "test": 0.630500316619873
+  },
+  "RF": {
+   "val": 0.678049733636185,
+   "test": 0.6265138857450414
+  }
+ },
+ "age_cap_p99": {
+  "1": 41,
+  "2": 42,
+  "3": 50,
+  "4": 45,
+  "5": 38
+ },
+ "curve": {
+  "NN_SOFT": {
+   "pente_s_par_tour": 0.015,
+   "age5": -0.14,
+   "age20": 0.127,
+   "monotone_croissante": true
+  },
+  "NN_MEDIUM": {
+   "pente_s_par_tour": 0.014,
+   "age5": -0.087,
+   "age20": 0.189,
+   "monotone_croissante": true
+  },
+  "NN_HARD": {
+   "pente_s_par_tour": 0.0139,
+   "age5": -0.018,
+   "age20": 0.254,
+   "monotone_croissante": true
+  },
+  "RF_SOFT": {
+   "pente_s_par_tour": 0.0186,
+   "age5": -0.137,
+   "age20": 0.292,
+   "monotone_croissante": false
+  },
+  "RF_MEDIUM": {
+   "pente_s_par_tour": 0.0125,
+   "age5": 0.015,
+   "age20": 0.297,
+   "monotone_croissante": false
+  },
+  "RF_HARD": {
+   "pente_s_par_tour": 0.0119,
+   "age5": 0.077,
+   "age20": 0.277,
+   "monotone_croissante": false
+  }
+ },
+ "ordre_gommes_pneu_neuf_age5": {
+  "NN": {
+   "SOFT": -0.14,
+   "MEDIUM": -0.087,
+   "HARD": -0.018,
+   "ordre_S<M<H": true
+  },
+  "RF": {
+   "SOFT": -0.137,
+   "MEDIUM": 0.015,
+   "HARD": 0.077,
+   "ordre_S<M<H": true
+  }
+ },
+ "ms_par_prediction_NN": 0.016,
+ "ms_par_prediction_RF": 1.708
+}
