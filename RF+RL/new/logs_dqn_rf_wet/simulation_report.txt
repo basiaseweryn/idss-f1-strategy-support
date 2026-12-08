@@ -1,0 +1,6 @@
+=== DQN SIMULATION REPORT (sim_rf_local.pkl) - 2026-12-08 22:50:17 ===
+Start -> Position: P8 | Starting compound: SOFT
+  [Lap 7] PIT STOP -> Fitted HARD (Incident: NONE, Position before pit: P7)
+  [Lap 44] PIT STOP -> Fitted SOFT (Incident: NONE, Position before pit: P10)
+Finish -> Final position: P11 | Total pit stops: 2 | Total reward: 62.50
+[eval 20 episodes P8/SOFT, deterministic policy] reward 38.7 +/- 22.5 | final position 12.65 +/- 1.31 | pit stops 1.90
