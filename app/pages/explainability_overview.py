@@ -1,14 +1,18 @@
 import sys
 from pathlib import Path
 
+import pandas as pd
 import streamlit as st
+from stable_baselines3 import DQN
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+from dqn_sim import live as dqn_live  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
 from utils.cbr import load_and_prepare_data  # noqa: E402
+from utils.xai import build_victor_obs, explain_dqn_decision  # noqa: E402
 
 
 @st.cache_data
@@ -210,4 +214,103 @@ with st.container(border=True):
             format_func=TIRE_LABELS.get,
             key="xai_used_compounds",
         )
+
+
+@st.cache_resource(show_spinner="Loading RL models (Benjamin NN/RF & Victor RF+RL)...")
+def get_rl_models() -> dict:
+    # Load all pretrained RL models once per session
+    return {
+        "races": dqn_loader.load_races(),
+        "pace_nn": dqn_loader.load_pace("nn"),
+        "pace_rf": dqn_loader.load_pace("rf"),
+        "dqn_nn": dqn_loader.load_dqn("nn"),
+        "dqn_rf": dqn_loader.load_dqn("rf"),
+        "victor": DQN.load(ROOT_DIR / "app" / "models" / "dqn_f1_rf.zip", device="cpu"),
+    }
+
+
+models = get_rl_models()
+is_rain = weather == "Rain"
+ref_tuple = None if cfg["reference_year"] == "Auto" else (int(cfg["reference_year"]), cfg["circuit"])
+
+# Build shared Scenario for Benjamin's NN and RF environments (starts from lap 2)
+sc = dqn_live.Scenario(
+    circuit=cfg["circuit"],
+    lap=max(2, int(lap)),
+    compound=compound,
+    tyre_age=int(tyre_age),
+    position=int(position),
+    gap_ahead=float(gap_ahead),
+    gap_behind=float(gap_behind),
+    incident=incident,
+    rain=is_rain,
+    track_temp=float(track_temp),
+    start_pos=int(cfg["start_pos"]),
+    compounds_used=tuple(used_compounds),
+    stops_done=int(stops_done),
+    follow_reference_events=bool(cfg["follow_reference_events"]),
+    team_pit_delta=float(cfg["team_pit_delta"]),
+    reference=ref_tuple,
+)
+
+# Evaluate Benjamin (NN & RF) and Victor (RF+RL) with Step-1 XAI metrics
+env_nn, _ = dqn_live.build_env(sc, models["races"], models["pace_nn"])
+res_nn = explain_dqn_decision(models["dqn_nn"], env_nn._obs(), rain=is_rain, env=env_nn)
+
+env_rf, _ = dqn_live.build_env(sc, models["races"], models["pace_rf"])
+res_rf = explain_dqn_decision(models["dqn_rf"], env_rf._obs(), rain=is_rain, env=env_rf)
+
+v_obs, v_warn = build_victor_obs(
+    lap=int(lap),
+    tyre_age=int(tyre_age),
+    air_temp=float(cfg["air_temp"]),
+    track_temp=float(track_temp),
+    rain=is_rain,
+    gap_ahead=float(gap_ahead),
+    gap_behind=float(gap_behind),
+    position=int(position),
+    compound=compound,
+    incident=incident,
+    used_compounds=used_compounds,
+)
+res_vic = explain_dqn_decision(models["victor"], v_obs, rain=False, warning=v_warn)
+
+cards = [
+    ("Benjamin · DQN (NN)", res_nn),
+    ("Benjamin · DQN (RF)", res_rf),
+    ("Victor · RF+RL", res_vic),
+]
+
+# Quick agreement summary across all 3 RL models
+n_pit = sum(1 for _, r in cards if r["final_action_idx"] > 0)
+st.caption(f"**RL Model Agreement:** {n_pit}/3 recommend Pit Stop · {3 - n_pit}/3 recommend Stay Out")
+
+# Render 3 side-by-side verdict + Q-value explanation cards
+cols = st.columns(3)
+for col, (title, res) in zip(cols, cards):
+    with col:
+        with st.container(border=True):
+            st.markdown(f"**{title}**")
+            if res["final_action_idx"] > 0:
+                st.error(f"**{res['final_action']}**", icon=":material/tire_repair:")
+            else:
+                st.success(f"**{res['final_action']}**", icon=":material/directions_car:")
+
+            badge_col = "orange" if res["decision_source"] == "Rule Override" else "blue"
+            st.badge(res["decision_source"], color=badge_col)
+            if res["override_reason"]:
+                st.caption(f"Override (raw `{res['raw_action']}`): {res['override_reason']}")
+            if res["warning"]:
+                st.warning(res["warning"])
+
+            m1, m2 = st.columns(2)
+            m1.metric("Confidence", f"{res['confidence_pct']:.1f} %")
+            m2.metric("2nd Best", res["second_action"], f"Margin {res['margin']:+.2f}", delta_color="off")
+
+            q_df = pd.DataFrame(
+                {"Action": list(res["q_values"].keys()), "Q-Value": list(res["q_values"].values())}
+            )
+            st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, height=160)
+            st.caption(f"Pit advantage (max Pit − Stay out): `{res['pit_advantage']:+.3f}`")
+
 
