@@ -29,6 +29,11 @@ dqn_page = st.Page(
     title="DQN approach",
     icon="🧠",
 )
+overview_page = st.Page(
+    "pages/explainability_overview.py",
+    title="Overview & Explainability",
+    icon="🔍",
+)
 
-pg = st.navigation([cbr_page, rl_page, dqn_page])
+pg = st.navigation([cbr_page, rl_page, dqn_page, overview_page])
 pg.run()
