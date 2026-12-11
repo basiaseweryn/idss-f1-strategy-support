@@ -77,9 +77,19 @@ def build_env(sc: Scenario, races: list[dict], pace_model) -> tuple[ev.F1Strateg
     return env, info
 
 
-def recommend_live(sc: Scenario, races: list[dict], pace_model, model) -> dict:
+def recommend_live(sc: Scenario, races: list[dict], pace_model, model, seeds: list | None = None,
+                   conf_card: dict | None = None, primary: int = 0) -> dict:
+    """seeds: all the DQNs of this simulator (vote), primary: index of `model` among them, conf_card: tau and
+    reference state fitted by explain.py. Without them the confidence and the explanation are left out."""
     env, info = build_env(sc, races, pace_model)
     rec = advisor.recommend(env, model)
+    confidence = explanation = None
+    if seeds and conf_card:
+        import numpy as np
+
+        import explain
+        confidence = explain.assess(env, seeds, primary, conf_card["tau"])
+        explanation = explain.explain(env, seeds, primary, np.array(conf_card["reference_obs"], dtype=np.float32))
     T, lap = info["total_laps"], env.t
     # blocks for the strategy bar (same format as the CBR page)
     stops = []
@@ -94,4 +104,5 @@ def recommend_live(sc: Scenario, races: list[dict], pace_model, model) -> dict:
         blocks.append(dict(compound=cur_comp, start_lap=seg_start, end_lap=l, laps=l - seg_start + 1, rained=False, incidents=[]))
         cur_comp, seg_start = c, l + 1
     blocks.append(dict(compound=cur_comp, start_lap=seg_start, end_lap=T, laps=T - seg_start + 1, rained=False, incidents=[]))
-    return dict(rec=rec, blocks=blocks, info=info, stops=stops, total_laps=T, lap=lap)
+    return dict(rec=rec, blocks=blocks, info=info, stops=stops, total_laps=T, lap=lap,
+                confidence=confidence, explanation=explanation)

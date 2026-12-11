@@ -126,7 +126,7 @@ def recommend(env, model) -> dict:
     now = "box now" if next_n == 0 else "stay out"
     return dict(tour=t_now, decision=now, prochain_arret_dans_N_tours=next_n,
                 gomme_conseillee=stops[0][1] if next_n == 0 else None,
-                q_values={n: round(float(q[i]), 2) for i, n in enumerate(["rester", "SOFT", "MEDIUM", "HARD"])},
+                q_values={n: round(float(q[i]), 2) for i, n in enumerate(["stay", "SOFT", "MEDIUM", "HARD"])},
                 feuille_de_route=[f"tour {l} -> {c}" for l, c in stops], position_finale_projetee=final)
 
 

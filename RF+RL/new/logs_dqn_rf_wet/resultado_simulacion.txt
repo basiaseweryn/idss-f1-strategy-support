@@ -1,0 +1,7 @@
+=== REPORTE DE SIMULACION DQN (sim_rf_local.pkl) - 2026-12-08 22:08:11 ===
+Salida -> Posicion: P8 | Compuesto inicial: SOFT
+  [Vuelta 7] PIT STOP -> Monta HARD (Incidente: NONE, Posicion antes de parar: P7)
+  [Vuelta 44] PIT STOP -> Monta SOFT (Incidente: NONE, Posicion antes de parar: P10)
+Meta -> Posicion final: P11 | Total paradas: 2 | Recompensa total: 62.50
+[config] sim=sim_rf_local.pkl steps=100000 seed=0 | entrenamiento 4503s = 22.2 pasos/s
+[eval 20 episodios P8/SOFT, politica determinista] recompensa 38.7 +/- 22.5 | posicion final 12.65 +/- 1.31 | paradas 1.90

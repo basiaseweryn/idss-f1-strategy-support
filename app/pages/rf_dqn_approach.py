@@ -17,14 +17,20 @@ if str(APP_DIR) not in sys.path:
 
 from f1_env import F1PitStopEnv  # noqa: E402
 
-COMPOUNDS = ["SOFT", "MEDIUM", "HARD"]
-INCIDENTS = ["NONE", "SC", "VSC"]
-COMPOUND_COLORS = {"SOFT": "#E10600", "MEDIUM": "#F59E0B", "HARD": "#94A3B8"}
+COMPOUNDS = ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"]
+INCIDENTS = ["NONE", "SC", "VSC", "YELLOW", "RED"]
+COMPOUND_COLORS = {
+    "SOFT": "#E10600",
+    "MEDIUM": "#F59E0B",
+    "HARD": "#94A3B8",
+    "INTERMEDIATE": "#10B981",
+    "WET": "#2563EB",
+}
 
 st.title("RF Simulator + DQN Strategy Advisor")
 st.caption(
-    "Deep Q-Network agent trained on a Random Forest simulator (lap-by-lap transitions) "
-    "to recommend pit stops and tyre compounds."
+    "Deep Q-Network agent (6 actions: dry & wet compounds) trained on a Random Forest simulator "
+    "(lap-by-lap transitions) to recommend pit stops and tyre compounds."
 )
 
 
@@ -77,7 +83,13 @@ with tab_sim:
         with c3:
             inject_sc = st.selectbox(
                 "What-If scenario (Inject incident)",
-                ["Automatic (stochastic)", "Force Safety Car", "Force VSC"],
+                [
+                    "Automatic (stochastic)",
+                    "Force Safety Car",
+                    "Force VSC",
+                    "Force Yellow Flag",
+                    "Force Red Flag",
+                ],
             )
             sc_lap = st.slider("Incident lap (if forced)", 5, 50, 20)
             seed = st.number_input("Random seed", min_value=0, max_value=9999, value=42)
@@ -97,18 +109,22 @@ with tab_sim:
             },
         )
 
+        incident_override = {
+            "Force Safety Car": 1,
+            "Force VSC": 2,
+            "Force Yellow Flag": 3,
+            "Force Red Flag": 4,
+        }
+
         history = []
         pit_events = []
         total_reward = 0.0
         done = False
 
         while not done:
-            # What-If injection of SC or VSC on the selected lap (lasts 3 laps)
-            if inject_sc == "Force Safety Car" and sc_lap <= env.lap < sc_lap + 3:
-                env.incident_idx = 1
-                obs = env._get_obs()
-            elif inject_sc == "Force VSC" and sc_lap <= env.lap < sc_lap + 3:
-                env.incident_idx = 2
+            # What-If injection of track status on the selected lap (lasts 3 laps)
+            if inject_sc in incident_override and sc_lap <= env.lap < sc_lap + 3:
+                env.incident_idx = incident_override[inject_sc]
                 obs = env._get_obs()
 
             current_lap = env.lap
@@ -116,6 +132,7 @@ with tab_sim:
             comp_before = COMPOUNDS[env.compound_idx]
             tyre_before = env.tyre_life
             inc_before = INCIDENTS[env.incident_idx]
+            weather_before = "Rain" if env.rainfall > 0.5 else "Dry"
 
             action, _ = model.predict(obs, deterministic=True)
             action = int(action)
@@ -123,6 +140,7 @@ with tab_sim:
             if action > 0:
                 pit_events.append({
                     "Lap": current_lap,
+                    "Weather": weather_before,
                     "Previous Tyre": comp_before,
                     "New Tyre": COMPOUNDS[action - 1],
                     "Tyre Life": tyre_before,
@@ -140,6 +158,7 @@ with tab_sim:
                 "TyreLife": env.tyre_life,
                 "Compound": COMPOUNDS[env.compound_idx],
                 "Incident": inc_before,
+                "Rainfall": env.rainfall,
                 "Pitted": action > 0,
             })
 
@@ -148,6 +167,7 @@ with tab_sim:
             "final_pos": int(info["position"]),
             "pit_stops": int(info["pit_stops"]),
             "compounds_used": int(info["compounds_used"]),
+            "rule_satisfied": bool(env._is_rule_satisfied()),
             "total_reward": float(total_reward),
             "history": pd.DataFrame(history),
             "pit_events": pd.DataFrame(pit_events),
@@ -162,7 +182,7 @@ with tab_sim:
     k2.metric("Total pit stops", res["pit_stops"])
     k3.metric(
         "FIA Rule (2 compounds)",
-        "Met" if res["compounds_used"] >= 2 else "Not met",
+        "Met" if res["rule_satisfied"] else "Not met",
         delta=f"{res['compounds_used']} used",
         delta_color="off",
     )
@@ -254,18 +274,21 @@ with tab_live:
         ask_live = st.form_submit_button("Get instant recommendation", type="primary")
 
     if ask_live:
+        is_rain = live_rain == "Rain"
+        rule_satisfied_live = bool(live_rule) or is_rain or (live_comp in ("INTERMEDIATE", "WET"))
+
         obs_live = np.array([
             float(live_lap),
             float(live_life),
             float(live_air),
             float(live_track),
-            1.0 if live_rain == "Rain" else 0.0,
+            1.0 if is_rain else 0.0,
             float(live_gap_ahead),
             float(live_gap_behind),
             float(live_pos),
             float(COMPOUNDS.index(live_comp)),
             float(INCIDENTS.index(live_inc)),
-            1.0 if live_rule else 0.0,
+            1.0 if rule_satisfied_live else 0.0,
         ], dtype=np.float32)
 
         action_live, _ = model.predict(obs_live, deterministic=True)
@@ -284,7 +307,8 @@ with tab_logs:
     progress_csv = LOGS_DIR / "progress.csv"
     if progress_csv.exists():
         df_prog = pd.read_csv(progress_csv)
-        st.subheader("DQN Agent Learning Curve (50,000 timesteps)")
+        max_steps = int(df_prog["time/total_timesteps"].max()) if "time/total_timesteps" in df_prog.columns else 100000
+        st.subheader(f"DQN Agent Learning Curve ({max_steps:,} timesteps)")
 
         m1, m2 = st.columns(2)
         with m1:
@@ -326,4 +350,4 @@ with tab_logs:
         with st.expander("View full training logs table (progress.csv)"):
             st.dataframe(df_prog, use_container_width=True)
     else:
-        st.info(f"File `{progress_csv}` not found. Copy your `logs_dqn_rf` folder inside `app/`.")
+        st.info(f"File `{progress_csv}` not found. Copy your `logs_dqn_rf_wet` contents inside `app/logs_dqn_rf/`.")

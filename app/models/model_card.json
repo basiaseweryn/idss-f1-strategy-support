@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-12-06",
  "nn": {
   "run": "dqn_nn_rj_s0_s0",
   "args": {
@@ -16,26 +16,40 @@
    "val_full": true,
    "bunching": false
   },
-  "temps_entrainement_s": 1128,
+  "temps_entrainement_s": 1329,
   "meilleur_point_validation": {
-   "final_pos": 8.698019801980198,
-   "gain": 1.3663366336633664,
-   "points": 5.643564356435643,
-   "stops": 1.0346534653465347,
+   "final_pos": 8.3202416918429,
+   "gain": 1.851963746223565,
+   "points": 7.27190332326284,
+   "stops": 1.1299093655589123,
    "d_violations": 0,
-   "n": 202,
-   "step": 840000,
-   "elapsed_s": 817,
-   "train_ep_reward": 3.42993667
-  }
+   "n": 331,
+   "step": 1160000,
+   "elapsed_s": 1288,
+   "train_ep_reward": 3.58394889
+  },
+  "score": 8.3202416918429,
+  "primary_seed": 0,
+  "all_runs": [
+   "dqn_nn_rj_s0_s0",
+   "dqn_nn_rj_s1_s1",
+   "dqn_nn_rj_s2_s2",
+   "dqn_nn_rj_s3_s3"
+  ],
+  "all_scores": [
+   8.32,
+   8.441,
+   8.378,
+   8.326
+  ]
  },
  "rf": {
-  "run": "dqn_rf_rj_s0_s0",
+  "run": "dqn_rf_rj_s1_s1",
   "args": {
    "sim": "rf",
    "steps": 600000,
-   "seed": 0,
-   "tag": "_rj_s0",
+   "seed": 1,
+   "tag": "_rj_s1",
    "time_w": 0.08,
    "deg_scale": 1.0,
    "lr": 0.00025,
@@ -45,17 +59,27 @@
    "val_full": true,
    "bunching": false
   },
-  "temps_entrainement_s": 2339,
+  "temps_entrainement_s": 2925,
   "meilleur_point_validation": {
-   "final_pos": 9.207920792079207,
-   "gain": 0.8564356435643564,
-   "points": 4.772277227722772,
-   "stops": 1.004950495049505,
+   "final_pos": 8.444108761329305,
+   "gain": 1.7280966767371602,
+   "points": 7.081570996978852,
+   "stops": 1.1570996978851964,
    "d_violations": 0,
-   "n": 202,
-   "step": 600000,
-   "elapsed_s": 2339,
-   "train_ep_reward": 4.80850906
-  }
+   "n": 331,
+   "step": 320000,
+   "elapsed_s": 1924,
+   "train_ep_reward": 1.9304134799999997
+  },
+  "score": 8.444108761329305,
+  "primary_seed": 1,
+  "all_runs": [
+   "dqn_rf_rj_s0_s0",
+   "dqn_rf_rj_s1_s1"
+  ],
+  "all_scores": [
+   8.505,
+   8.444
+  ]
  }
 }

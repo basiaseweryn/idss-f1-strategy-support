@@ -6,6 +6,7 @@ The files read are in app/models/:
   pace_nn.npz, pace_rf.pkl   the TWO pace simulators (neural network / Random Forest)
   pace_report.json           maximum tyre ages seen during training
   dqn_nn.zip, dqn_rf.zip     the DQN trained with each of the two simulators (see promote_models.py)
+  dqn_<sim>_seed<k>.zip      all the seeds (vote for the confidence estimate); confidence_card.json (explain.py)
   model_card.json            which training run was selected, and its scores
 """
 from __future__ import annotations
@@ -47,6 +48,16 @@ def load_dqn(sim: str) -> DQN:
     if not path.exists():
         raise FileNotFoundError(f"{path} missing: run promote_models.py after training")
     return DQN.load(path, device="cpu")
+
+
+def load_seeds(sim: str) -> list[DQN]:
+    """All the DQN seeds of a simulator (they vote in the confidence estimate); [] if none were promoted."""
+    return [DQN.load(p, device="cpu") for p in sorted(MODELS.glob(f"dqn_{sim}_seed*.zip"))]
+
+
+def load_confidence_card() -> dict:
+    p = MODELS / "confidence_card.json"
+    return json.loads(p.read_text()) if p.exists() else {}
 
 
 def load_card() -> dict:
