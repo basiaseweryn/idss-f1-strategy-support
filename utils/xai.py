@@ -9,7 +9,6 @@ from typing import Any
 import numpy as np
 import pandas as pd
 import torch
-from stable_baselines3 import DQN
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 RL_DIR = ROOT_DIR / "rl"
@@ -18,6 +17,7 @@ for _p in (ROOT_DIR, ROOT_DIR / "dqn_sim", RL_DIR):
         sys.path.insert(0, str(_p))
 
 from dqn_sim import advisor as dqn_advisor  # noqa: E402
+from dqn_sim import explain as dqn_explain  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
 from models import MaskableActorCriticNet  # noqa: E402
 from simulator import STATE_FEATURES  # noqa: E402
@@ -31,10 +31,7 @@ INC_TO_RL = {"Safety car": "Safety Car", "Yellow flag": "Yellow Flag", "Red flag
 
 
 def load_xai_models() -> dict[str, Any]:
-    # Load pretrained DQN (NN/RF) + seeds and RL (Maskable PPO) + seeds read-only
-    nn_seeds = [DQN.load(p, device="cpu") for p in sorted((ROOT_DIR / "dqn_sim" / "experiments" / "runs").glob("dqn_nn_rj_s*/best_model.zip"))]
-    rf_seeds = [DQN.load(p, device="cpu") for p in sorted((ROOT_DIR / "dqn_sim" / "experiments" / "runs").glob("dqn_rf_rj_s*/best_model.zip"))]
-
+    # Load promoted DQN (NN/RF) models, seeds, confidence cards, and RL (Maskable PPO) read-only
     rl_bundle = load_rl_bundle()
     ppo_seeds = []
     for seed in (42, 101, 202):
@@ -51,8 +48,10 @@ def load_xai_models() -> dict[str, Any]:
         "pace_rf": dqn_loader.load_pace("rf"),
         "dqn_nn": dqn_loader.load_dqn("nn"),
         "dqn_rf": dqn_loader.load_dqn("rf"),
-        "nn_seeds": nn_seeds,
-        "rf_seeds": rf_seeds,
+        "nn_seeds": dqn_loader.load_seeds("nn"),
+        "rf_seeds": dqn_loader.load_seeds("rf"),
+        "dqn_conf": dqn_loader.load_confidence_card(),
+        "dqn_card": dqn_loader.load_card(),
         "rl_bundle": rl_bundle,
         "ppo_seeds": ppo_seeds,
     }
@@ -65,17 +64,23 @@ def _dqn_q_values(model, obs: np.ndarray) -> np.ndarray:
 
 
 def explain_dqn(
-    model,
+    sim_key: str,
+    res: dict[str, Any],
     env,
     info: dict[str, Any],
     input_gaps: tuple[float, float],
-    seed_models: list,
     *,
     rain: bool,
 ) -> dict[str, Any]:
     # Read Q-values and check environment rules (invalid pit or FIA Rule D)
+    model = res[f"dqn_{sim_key}"]
+    seeds = res[f"{sim_key}_seeds"] or [model]
+    primary = int(res["dqn_card"].get(sim_key, {}).get("primary_seed", 0))
+    primary = primary if primary < len(seeds) else 0
+    conf_cfg = res["dqn_conf"].get(sim_key, {})
+
     obs = env._obs()
-    q_vals = _dqn_q_values(model, obs)
+    q_vals = _dqn_q_values(seeds[primary], obs)
     env_rain = float(env.R["rain"][min(env.t, env.T)]) >= 0.5
     raw_idx = int(np.argmax(q_vals))
     final_idx, override_reason = raw_idx, None
@@ -90,14 +95,16 @@ def explain_dqn(
             final_idx = next((i + 1 for i, c in enumerate(dry_names) if c not in env.dry_used), 3)
             override_reason = "FIA Rule D enforced mandatory pit on penultimate lap."
 
-    # Compute intuitive confidence via Softmax over Q-values + multi-seed agreement
-    shifted = q_vals - np.max(q_vals)
-    probs = np.exp(shifted) / np.sum(np.exp(shifted))
-    softmax_pct = 100.0 if override_reason else float(probs[final_idx] * 100.0)
+    # Reuse official tau-calibrated confidence & counterfactual + occlusion explanation from dqn_sim/explain.py
+    tau = float(conf_cfg.get("tau", 1.0))
+    ref_raw = conf_cfg.get("reference_obs")
+    ref = np.asarray(ref_raw, dtype=np.float32) if ref_raw is not None else None
+    conf = dqn_explain.assess(env, seeds, primary, tau)
+    expl = dqn_explain.explain(env, seeds, primary, ref)
 
-    main_is_pit = final_idx > 0
-    seed_agree = sum(1 for m in seed_models if (int(np.argmax(_dqn_q_values(m, obs))) > 0) == main_is_pit)
-    seed_text = f"{seed_agree}/{len(seed_models)} seeds agree" if seed_models else "Single model"
+    conf_pct = 100.0 if override_reason else float(min(round(conf["probability"] * 100.0), 99))
+    margin_txt = f" · Q-margin {conf['q_margin']:.2f}" if conf["q_margin"] is not None else ""
+    seed_text = f"{conf['votes']}/{conf['n_models']} seeds agree{margin_txt}"
 
     # Extract 1-line world-model facts (pit loss & rejoin position) before advisor rollout
     inc = int(env.R["inc"][min(env.t, env.T)])
@@ -114,10 +121,11 @@ def explain_dqn(
         notes.append(f"Gaps adjusted to reference race ({input_gaps[0]:.1f}/{input_gaps[1]:.1f}s -> {eff_a:.1f}/{eff_b:.1f}s).")
 
     # Query DQN advisor roadmap so planned next stop matches the DQN page 1:1
-    rec = dqn_advisor.recommend(env, model)
+    rec = dqn_advisor.recommend(env, seeds[primary])
     next_in = rec.get("prochain_arret_dans_N_tours")
     roadmap = rec.get("feuille_de_route") or []
     final_label = "Pit Intermediate" if (env_rain and final_idx > 0) else ACTIONS[final_idx]
+    next_comp = str(roadmap[0]).split("->")[-1].strip() if roadmap and "->" in str(roadmap[0]) else ""
     if final_idx > 0 or next_in == 0:
         plan_text = f"Box now -> {final_label.replace('Pit ', '')}"
     elif next_in is not None and roadmap:
@@ -131,12 +139,15 @@ def explain_dqn(
     return {
         "action": final_label,
         "is_pit": final_idx > 0,
+        "pit_next_lap": (final_idx == 0 and next_in == 1),
+        "next_compound": next_comp,
         "plan_text": plan_text,
-        "confidence_pct": round(softmax_pct, 1),
+        "confidence_pct": conf_pct,
         "seed_text": seed_text,
         "source": "Rule Override" if override_reason else "Q-Network",
         "override_reason": override_reason,
         "q_values": {k: round(float(v), 3) for k, v in zip(labels, q_vals)},
+        "why_lines": expl.get("lines", []),
         "pit_loss_s": pit_loss_s,
         "rejoin_pos": rejoin_pos,
         "notes": notes,
@@ -192,23 +203,43 @@ def explain_cbr(
         for feat, w in eff_weights.items()
     }
 
-    # Check what the top-k historical drivers actually did within [Matched Lap, +2]
+    # Inspect each historical driver's current tire and actual next pit stop (when + to which compound)
     cases, w_pit, w_stay = [], 0.0, 0.0
     comp_votes: dict[str, float] = {}
+    next_pit_deltas: list[int] = []
+    next_comp_votes: dict[str, float] = {}
     for _, row in top_df.iterrows():
         yr, gp, drv, mlap = int(row["Year"]), str(row["GrandPrix"]), str(row["Driver"]), int(row["LapNumber"])
         sim_pct = float(row["Similarity"])
+        cur_comp = str(row["Compound"])
+        cur_age = int(row.get("TyreLife", 0)) if pd.notna(row.get("TyreLife")) else 0
+        cur_stint = int(row.get("Stint", 1))
         hist = df[(df["Year"] == yr) & (df["GrandPrix"] == gp) & (df["Driver"] == drv)].sort_values("LapNumber")
-        win = hist[(hist["LapNumber"] >= mlap) & (hist["LapNumber"] <= mlap + 2)]
-        later = win[win["Stint"] > int(row.get("Stint", 1))] if "Stint" in win.columns else pd.DataFrame()
-        pitted = not later.empty
-        new_comp = str(later.iloc[0]["Compound"]) if pitted else str(row["Compound"])
-        if pitted:
+        next_stints = hist[(hist["LapNumber"] >= mlap) & (hist["Stint"] > cur_stint)] if "Stint" in hist.columns else pd.DataFrame()
+
+        if not next_stints.empty:
+            pit_lap = int(next_stints.iloc[0]["LapNumber"])
+            new_comp = str(next_stints.iloc[0]["Compound"])
+            delta_l = pit_lap - mlap
+            pitted_soon = delta_l <= 2
+            next_pit_str = f"Lap {pit_lap} -> {new_comp} (+{delta_l}L)"
+            next_pit_deltas.append(delta_l)
+            next_comp_votes[new_comp] = next_comp_votes.get(new_comp, 0.0) + sim_pct
+        else:
+            pitted_soon, new_comp, next_pit_str = False, cur_comp, "No more pit"
+
+        if pitted_soon:
             w_pit += sim_pct
             comp_votes[new_comp] = comp_votes.get(new_comp, 0.0) + sim_pct
         else:
             w_stay += sim_pct
-        cases.append({"Case": f"{yr} {gp} · {drv}", "Lap": mlap, "Sim (%)": round(sim_pct, 1), "Action (+2L)": f"Pit -> {new_comp}" if pitted else "Stay out"})
+        cases.append({
+            "Case": f"{yr} {gp} · {drv}",
+            "Lap": mlap,
+            "Sim (%)": round(sim_pct, 1),
+            "Tire": f"{cur_comp} ({cur_age}L)",
+            "Next Pit": next_pit_str,
+        })
 
     pit_share = w_pit / ((w_pit + w_stay) or 1.0)
     top1_sim = float(top_df.iloc[0]["Similarity"])
@@ -216,11 +247,20 @@ def explain_cbr(
     is_pit = pit_share >= 0.5
     best_comp = max(comp_votes, key=comp_votes.get).title() if comp_votes else "Medium"
 
+    if next_pit_deltas:
+        med_delta = int(round(float(np.median(next_pit_deltas))))
+        top_next_comp = max(next_comp_votes, key=next_comp_votes.get)
+        plan_text = f"Typical next pit: +{med_delta}L -> {top_next_comp} ({len(next_pit_deltas)}/{len(cases)} pitted)"
+    else:
+        plan_text = f"None of top-{len(cases)} pitted again"
+
     return {
         "empty": False,
         "action": f"Pit {best_comp}" if is_pit else "Stay out",
         "is_pit": is_pit,
-        "plan_text": f"{pit_share * 100:.0f}% of top-{len(cases)} pitted (+2L)",
+        "pit_next_lap": (not is_pit and bool(next_pit_deltas) and int(round(float(np.median(next_pit_deltas)))) == 1),
+        "next_compound": max(next_comp_votes, key=next_comp_votes.get) if next_comp_votes else "",
+        "plan_text": plan_text,
         "top1_sim": round(top1_sim, 1),
         "mean_sim": round(mean_sim, 1),
         "boost_active": boost_active,

@@ -115,15 +115,20 @@ def _advance_laps(delta: int) -> None:
     st.session_state["xai_tyre_age"] = min(65, int(st.session_state["xai_tyre_age"]) + (new_lap - cur_lap))
 
 
+def _shift_tyre_age(delta: int) -> None:
+    # Adjust tire age independently in +/-5 lap steps within valid bounds
+    st.session_state["xai_tyre_age"] = max(1, min(65, int(st.session_state["xai_tyre_age"]) + delta))
+
+
 TIRE_LABELS = {"SOFT": "🔴 Soft", "MEDIUM": "🟡 Med", "HARD": "⚪ Hard", "INTERMEDIATE": "🟢 Inter", "WET": "🔵 Wet"}
 STATUS_LABELS = {"Green": "🟢 Green", "Yellow flag": "🟡 Yel", "VSC": "🟠 VSC", "Safety car": "⚠️ SC", "Red flag": "🔴 Red"}
 WEATHER_LABELS = {"Dry": ":material/wb_sunny: Dry", "Rain": ":material/rainy: Rain"}
 
 # Compact 3-row live race cockpit
 with st.container(border=True):
-    r1 = st.columns([2.2, 1.0, 1.0, 1.1, 1.1], vertical_alignment="bottom")
+    r1 = st.columns([2.0, 2.0, 0.9, 1.0, 1.0], vertical_alignment="bottom")
     with r1[0]:
-        lap_in, btn1, btn5 = st.columns([1.4, 0.7, 0.7], vertical_alignment="bottom")
+        lap_in, btn1, btn5 = st.columns([1.2, 0.65, 0.65], vertical_alignment="bottom")
         with lap_in:
             lap = st.number_input(f"Lap (max {max_laps})", 1, max_laps, step=1, key="xai_lap")
         with btn1:
@@ -131,7 +136,13 @@ with st.container(border=True):
         with btn5:
             st.button("+5", on_click=_advance_laps, args=(5,), help="Advance lap & tire age by +5", width="stretch")
     with r1[1]:
-        tyre_age = st.number_input("Tire age", 1, 65, step=1, key="xai_tyre_age")
+        age_in, btn_am5, btn_ap5 = st.columns([1.2, 0.65, 0.65], vertical_alignment="bottom")
+        with age_in:
+            tyre_age = st.number_input("Tire age", 1, 65, step=1, key="xai_tyre_age")
+        with btn_am5:
+            st.button("-5", on_click=_shift_tyre_age, args=(-5,), help="Decrease tire age by 5", key="age_m5", width="stretch")
+        with btn_ap5:
+            st.button("+5", on_click=_shift_tyre_age, args=(5,), help="Increase tire age by 5", key="age_p5", width="stretch")
     with r1[2]:
         position = st.number_input("Position", 1, 22, step=1, key="xai_pos")
     with r1[3]:
@@ -170,10 +181,10 @@ sc = dqn_live.Scenario(
 )
 
 env_nn, info_nn = dqn_live.build_env(sc, res["races"], res["pace_nn"])
-r_nn = explain_dqn(res["dqn_nn"], env_nn, info_nn, (float(gap_ahead), float(gap_behind)), res["nn_seeds"], rain=is_rain)
+r_nn = explain_dqn("nn", res, env_nn, info_nn, (float(gap_ahead), float(gap_behind)), rain=is_rain)
 
 env_rf, info_rf = dqn_live.build_env(sc, res["races"], res["pace_rf"])
-r_rf = explain_dqn(res["dqn_rf"], env_rf, info_rf, (float(gap_ahead), float(gap_behind)), res["rf_seeds"], rain=is_rain)
+r_rf = explain_dqn("rf", res, env_rf, info_rf, (float(gap_ahead), float(gap_behind)), rain=is_rain)
 
 q_cbr = {
     "GrandPrix": cfg["circuit"], "IncidentStatus": incident, "Rainfall": 1 if is_rain else 0,
@@ -188,38 +199,51 @@ r_rl = explain_rl(
     gap_ahead=float(gap_ahead), gap_behind=float(gap_behind), incident=incident, rain=is_rain, track_temp=float(track_temp),
 )
 
-# Row 1: 4 Verdict & Score Summary Cards
+# Row 1: 4 Verdict & Score Summary Cards (Green = Stay out, Orange = Pit next lap, Red = Box now)
+dqn_help = "Official tau-calibrated probability that another independently trained seed takes the same decision (stay vs. pit)."
+cbr_best_txt = (
+    f"Best match: {r_cbr['cases_df'].iloc[0]['Case']} (Lap {r_cbr['cases_df'].iloc[0]['Lap']})"
+    if not r_cbr.get("empty") else "No historical match"
+)
 cards = [
-    ("DQN (NN)", r_nn["action"], r_nn["is_pit"], r_nn["plan_text"], "Confidence", r_nn["confidence_pct"], "Softmax probability of winning Q-value.", r_nn["seed_text"], r_nn["source"]),
-    ("DQN (RF)", r_rf["action"], r_rf["is_pit"], r_rf["plan_text"], "Confidence", r_rf["confidence_pct"], "Softmax probability of winning Q-value.", r_rf["seed_text"], r_rf["source"]),
-    ("CBR (Top-k)", r_cbr["action"], r_cbr["is_pit"], r_cbr.get("plan_text", ""), "Match Similarity", r_cbr.get("mean_sim", 0.0), "Official mean CBR similarity (%) of the retrieved top-k historical cases.", f"Top-1 match: {r_cbr.get('top1_sim', 0.0):.1f}%", "Case-Based"),
-    ("RL (Maskable PPO)", r_rl["action"], r_rl["is_pit"], r_rl["plan_text"], "Confidence", r_rl["confidence_pct"], "Masked PPO policy probability of chosen action.", r_rl["seed_text"], "Masked PPO"),
+    ("DQN (NN)", r_nn["action"], r_nn["is_pit"], r_nn["pit_next_lap"], r_nn["next_compound"], r_nn["plan_text"], "Model Confidence", r_nn["confidence_pct"], dqn_help, r_nn["seed_text"], r_nn["source"]),
+    ("DQN (RF)", r_rf["action"], r_rf["is_pit"], r_rf["pit_next_lap"], r_rf["next_compound"], r_rf["plan_text"], "Model Confidence", r_rf["confidence_pct"], dqn_help, r_rf["seed_text"], r_rf["source"]),
+    ("CBR (Top-k)", r_cbr["action"], r_cbr["is_pit"], r_cbr.get("pit_next_lap", False), r_cbr.get("next_compound", ""), r_cbr.get("plan_text", ""), "Top-1 Similarity", r_cbr.get("top1_sim", 0.0), "Official CBR similarity (%) of the closest historical F1 race state.", cbr_best_txt, "Case-Based"),
+    ("RL (Maskable PPO)", r_rl["action"], r_rl["is_pit"], False, "", r_rl["plan_text"], "Confidence", r_rl["confidence_pct"], "Masked PPO policy probability of chosen action.", r_rl["seed_text"], "Masked PPO"),
 ]
 n_pit = sum(1 for c in cards if c[2])
-st.caption(f"**Strategy Consensus:** {n_pit}/4 recommend Pit Stop now · {4 - n_pit}/4 recommend Stay Out now")
+n_next = sum(1 for c in cards if c[3])
+next_txt = f" · {n_next}/4 Pit next lap" if n_next else ""
+st.caption(f"**Strategy Consensus:** {n_pit}/4 Box now{next_txt} · {4 - n_pit - n_next}/4 Stay out")
 
 cols = st.columns(4)
-for col, (title, action, is_pit, plan, metric_lbl, score, help_txt, sub, badge) in zip(cols, cards):
+for col, (title, action, is_pit, pit_next, next_comp, plan, metric_lbl, score, help_txt, sub, badge) in zip(cols, cards):
     with col:
         with st.container(border=True):
             st.markdown(f"**{title}**")
             if is_pit:
                 st.error(f"**{action}**", icon=":material/tire_repair:")
+            elif pit_next:
+                lbl = f"Pit next lap → {next_comp}" if next_comp else "Pit next lap"
+                st.warning(f"**{lbl}**", icon=":material/schedule:")
             else:
                 st.success(f"**{action}**", icon=":material/directions_car:")
             st.caption(f"**{plan}**")
             st.metric(metric_lbl, f"{score:.1f} %", help=help_txt)
-            st.badge(badge, color="orange" if badge == "Rule Override" else "blue")
+            if badge == "Rule Override":
+                st.badge(badge, color="orange")
             st.caption(sub)
 
-# Row 2: Method 1 — Local Whitebox Details (Q-Values, CBR Feature Contributions, PPO Probabilities)
+# Row 2: Method 1 — Local Whitebox Details (Q-Values + Counterfactual/Occlusion, CBR, PPO)
 top_l, top_r = st.columns(2)
-for col, title, r in ((top_l, "DQN (NN) · Q-Values & World Model", r_nn), (top_r, "DQN (RF) · Q-Values & World Model", r_rf)):
+for col, title, r in ((top_l, "DQN (NN) · Q-Values & Why This Decision?", r_nn), (top_r, "DQN (RF) · Q-Values & Why This Decision?", r_rf)):
     with col:
         with st.container(border=True):
             st.markdown(f"**{title}**")
             q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
             st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, height=160)
+            for line in r["why_lines"]:
+                st.markdown(f"- {line}")
             st.caption(f"Pit loss: **{r['pit_loss_s']} s** · Estimated rejoin: **P{r['rejoin_pos']}**")
             if r["override_reason"]:
                 st.warning(r["override_reason"])
