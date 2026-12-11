@@ -833,15 +833,52 @@ P11+ & 137 & $-2.07$ [$-2.91$, $-1.31$] & 61\,\% & $-2.03$ [$-2.80$, $-1.34$] & 
 \end{enumerate}
 
 \section{Gantt diagram with tasks planning}
-\section{Tasks assignment and responsibilities}
 
-% PROPOSAL (to validate, not yet visible in the PDF):
-% Benjamin Krief: neural-network simulator and comparison with the random forest, preparation of the data for the simulator,
-%   enriched environment and reward (inputs and rule D of the specification), DQN training and evaluation, advisor, Streamlit page.
-% Victor Chen: random-forest simulator and first DQN environment/training (basis of the comparison, see dqn_sim/phase_a_dropin).
+In Figure~\ref{fig:gantt}, the Gantt diagram shows the planning of the tasks. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{plots/gantt.png}
+    \caption{Gantt diagram of tasks planning.}
+    \label{fig:gantt}
+\end{figure}
 
-\section{Time sheet}
+\section{Tasks assignment and time sheet}
+In the beginning of the project the team was divided into two sub-teams, one for the CBR approach and one for the RL approach. 
+The tasks were assigned to each sub-team according to their expertise and interest. 
+The responsibilities of each team member and the approximate time they took to complete them are summarized in Table~\ref{tab:tasks_assignment}.
 
+\begin{table}[htbp]
+  \centering
+  \caption{Project task allocation and estimated hours.}
+  \label{tab:tasks_assignment}
+  \begin{tabular}{|p{4.2cm}|p{2.8cm}|r|p{5.2cm}|}
+    \hline
+    \textbf{Task name} & \textbf{Member} & \textbf{Approx. time (h)} & \textbf{Comments} \\
+    \hline
+    Project idea and decision modelling & Barbara & 2 & The project idea was inspired by Barbara's PW2 submission \\
+    \hline
+    dataset and techniques research & Barbara & 2 & The idea for deploying a CBR and RL approach was chosen after discussion with professors after class and additional research. \\
+    \hline
+    data preprocessing for CBR & Barbara and Pepijn & 6 each & \\
+    \hline
+    RL Data Preperation and Structure/Overview & Franz, Benjamin and Victor & 4.5 each & \\
+    \hline
+    UI design and implementation & Barbara & 2 & \\
+    \hline
+    CBR implementation & Barbara & 4 & \\
+    \hline
+    CBR tests & Pepijn & ? & \\
+    \hline
+    RL implementation & Benjamin & 5.5 & Includes planning the simulators, neural-network pace simulator, comparison with random forest, training runs, evaluation and the UI for DQN approach \\
+    \hline
+    Splitting data for RL trainin/test/validation & Franz & 2 & \\
+    \hline
+    Architecture and project planing for RL & Franz, Victoer & 2 each & \\
+    \hline
+    Report writing & Barbara & 4 & \\
+    \hline
+  \end{tabular}
+\end{table}
 
 \newpage
 % ----------------------------  LIST OF FIGURES --------------------------------
