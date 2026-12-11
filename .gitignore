@@ -21,3 +21,7 @@ documentation/report_compilation_result/
 __pycache__/
 *.py[cod]
 rl/__pycache__/
+
+
+# Local XAI backup (kept private, not pushed)
+xai_backup/
