@@ -19,6 +19,16 @@ from dqn_sim import explain as dqn_explain  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
 
 ACTIONS = ["Stay out", "Pit Soft", "Pit Medium", "Pit Hard"]
+GROUP_LABELS = {
+    "tyres": "Tires & wear",
+    "rejoin": "Rejoin traffic",
+    "gaps": "Gaps ahead / behind",
+    "track_status": "Track status / pit loss",
+    "stops_rule": "2-compound rule & stops",
+    "race_stage": "Race stage",
+    "weather": "Weather",
+    "position": "Track position",
+}
 
 
 def load_dqn_models() -> dict[str, Any]:
@@ -91,13 +101,21 @@ def explain_dqn(
     rj_norm, _, _, _ = env._rejoin(inc)
     rejoin_pos = 1 + int(round(rj_norm * max(env.F - 1, 1)))
 
-    # Flag silent reference-race adjustments so inputs stay transparent
+    # Flag reference-race gap adjustment separately so the UI can show it once across NN & RF
+    ref_race = str(info.get("reference", "reference race"))
     notes: list[str] = []
     if rain and not env_rain:
         notes.append("Reference race is dry (model receives rain=0 internally).")
     eff_a, eff_b = float(info.get("effective_gap_ahead", input_gaps[0])), float(info.get("effective_gap_behind", input_gaps[1]))
-    if abs(eff_a - input_gaps[0]) > 1.0 or abs(eff_b - input_gaps[1]) > 1.0:
-        notes.append(f"Gaps adjusted to reference race ({input_gaps[0]:.1f}/{input_gaps[1]:.1f}s -> {eff_a:.1f}/{eff_b:.1f}s).")
+    gap_parts = []
+    if abs(eff_a - input_gaps[0]) > 1.0:
+        gap_parts.append(f"gap ahead {input_gaps[0]:.1f} s → {eff_a:.1f} s")
+    if abs(eff_b - input_gaps[1]) > 1.0:
+        gap_parts.append(f"gap behind {input_gaps[1]:.1f} s → {eff_b:.1f} s")
+    gap_adjustment = (
+        f"Reference field ({ref_race}): rival spacing fixed — {', '.join(gap_parts)}."
+        if gap_parts else None
+    )
 
     # Query DQN advisor roadmap so planned next stop matches the DQN page 1:1
     rec = dqn_advisor.recommend(env, seeds[primary])
@@ -115,6 +133,29 @@ def explain_dqn(
         notes.append("Boxes next lap (live query starts without previous lap-time degradation).")
 
     labels = ["Stay out", "Pit Inter (S)", "Pit Inter (M)", "Pit Inter (H)"] if env_rain else ACTIONS
+
+    # Compute 8-group occlusion effects for the same chosen vs. alternative pair as explain()
+    valid = dqn_explain.valid_actions(env)
+    chosen_a = dqn_explain.best_action(q_vals, valid)
+    driver_effects: dict[str, float] = {}
+    driver_pair: tuple[str, str] | None = None
+    if len(valid) > 1 and ref is not None:
+        alt_a = max((x for x in valid if x > 0), key=lambda x: q_vals[x]) if chosen_a == 0 else 0
+        raw_eff = dqn_explain._group_effects(seeds[primary], obs, ref, chosen_a, alt_a)
+        driver_effects = {
+            GROUP_LABELS.get(k, k): round(float(v), 3)
+            for k, v in sorted(raw_eff.items(), key=lambda kv: -kv[1])
+        }
+        driver_pair = (labels[chosen_a], labels[alt_a])
+
+    # Rank all 4 actions by Q-value so #1 (best) appears first in table and chart
+    ranked_q = sorted(zip(labels, q_vals), key=lambda kv: -kv[1])
+    best_q = ranked_q[0][1]
+    q_table = [
+        {"Rank": f"#{i + 1}", "Action": lbl, "Q-Value": round(float(val), 3), "Gap to #1": round(float(val - best_q), 3)}
+        for i, (lbl, val) in enumerate(ranked_q)
+    ]
+
     return {
         "action": final_label,
         "is_pit": final_idx > 0,
@@ -125,8 +166,13 @@ def explain_dqn(
         "seed_text": seed_text,
         "source": "Rule Override" if override_reason else "Q-Network",
         "override_reason": override_reason,
-        "q_values": {k: round(float(v), 3) for k, v in zip(labels, q_vals)},
+        "q_values": {lbl: round(float(val), 3) for lbl, val in ranked_q},
+        "q_table": q_table,
+        "driver_effects": driver_effects,
+        "driver_pair": driver_pair,
         "why_lines": expl.get("lines", []),
+        "ref_race": ref_race,
+        "gap_adjustment": gap_adjustment,
         "pit_loss_s": pit_loss_s,
         "rejoin_pos": rejoin_pos,
         "notes": notes,

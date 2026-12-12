@@ -228,14 +228,35 @@ for col, (title, action, is_pit, pit_next, next_comp, plan, metric_lbl, score, h
                 st.badge(badge, color="orange")
             st.caption(sub)
 
-# Row 2: Method 1 — Local Whitebox Details (Q-Values + Counterfactual/Occlusion, CBR, PPO)
+# Row 2: DQN Explainability (Shared Reference-Field Notice + Info Button, then NN & RF Cards)
+info_l, info_r = st.columns([4.5, 1.2], vertical_alignment="center")
+with info_l:
+    if r_nn["gap_adjustment"]:
+        st.caption(f":orange[{r_nn['gap_adjustment']}]")
+    else:
+        st.caption(f"DQN simulator reference field: **{r_nn['ref_race']}** (entered gaps match rival spacing).")
+with info_r:
+    with st.popover("Simulator info", icon=":material/info:", type="tertiary", width="stretch"):
+        st.markdown(
+            f"**Reference field (`{r_nn['ref_race']}`)**\n"
+            "The DQN simulator replays the 19 rival cars from a real historical race at this circuit and inserts your car at the chosen lap and position.\n\n"
+            "**Why gaps can be adjusted**\n"
+            "Rival cars keep their real historical spacing, so the total gap between the car ahead and the car behind is fixed. "
+            "Your car is placed using your requested *Gap ahead*, which fixes the remaining *Gap behind* (if too tight, you are placed in the middle).\n\n"
+            "**Pit loss & Estimated rejoin**\n"
+            "*Pit loss* is the circuit's historical median time lost for a stop under the current track status (0 s under Red Flag). "
+            "*Estimated rejoin* adds this time loss to your race time and checks where you exit in the reference field."
+        )
+
+q_col_cfg = {
+    "Q-Value": st.column_config.NumberColumn(format="%.3f"),
+    "Gap to #1": st.column_config.NumberColumn(format="%.3f"),
+}
 top_l, top_r = st.columns(2)
-for col, title, r in ((top_l, "DQN (NN) · Q-Values & Why This Decision?", r_nn), (top_r, "DQN (RF) · Q-Values & Why This Decision?", r_rf)):
+for col, title, r in ((top_l, "DQN (NN) · Decision Drivers & Q-Values", r_nn), (top_r, "DQN (RF) · Decision Drivers & Q-Values", r_rf)):
     with col:
         with st.container(border=True):
             st.markdown(f"**{title}**")
-            q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
-            st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, height=160)
             for line in r["why_lines"]:
                 st.markdown(f"- {line}")
             st.caption(f"Pit loss: **{r['pit_loss_s']} s** · Estimated rejoin: **P{r['rejoin_pos']}**")
@@ -243,6 +264,19 @@ for col, title, r in ((top_l, "DQN (NN) · Q-Values & Why This Decision?", r_nn)
                 st.warning(r["override_reason"])
             for note in r["notes"]:
                 st.caption(f":orange[{note}]")
+
+            if r["driver_effects"] and r["driver_pair"]:
+                chosen_lbl, alt_lbl = r["driver_pair"]
+                st.caption(f"**Decision drivers ({chosen_lbl} vs. {alt_lbl})** — positive supports choice, negative favors alternative")
+                d_df = pd.DataFrame({"Factor": list(r["driver_effects"]), "Impact on Q-gap": list(r["driver_effects"].values())})
+                st.bar_chart(d_df, x="Factor", y="Impact on Q-gap", horizontal=True, sort=False, height=220)
+            else:
+                st.caption("Only Stay out is legal on this lap — no alternative comparison available.")
+
+            st.caption("**Action ranking & Q-values** — higher (less negative) Q-value = better option")
+            st.dataframe(pd.DataFrame(r["q_table"]), hide_index=True, width="stretch", column_config=q_col_cfg)
+            q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
+            st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, sort=False, height=150)
 
 # Row 3: CBR full-width card (feature contributions on left, top-k historical cases on right)
 with st.container(border=True):
