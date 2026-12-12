@@ -13,7 +13,8 @@ from dqn_sim import live as dqn_live  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
 from utils.cbr import load_and_prepare_data  # noqa: E402
 from utils.cbr_settings import DEFAULT_WEIGHTS  # noqa: E402
-from utils.xai import explain_cbr, explain_dqn, load_xai_models  # noqa: E402
+from utils.xai_cbr import explain_cbr  # noqa: E402
+from utils.xai_dqn import explain_dqn, load_dqn_models  # noqa: E402
 
 
 @st.cache_data
@@ -38,7 +39,7 @@ def get_cbr_and_circuits():
 
 @st.cache_resource(show_spinner="Loading strategy models...")
 def get_models():
-    return load_xai_models()
+    return load_dqn_models()
 
 
 CBR_DF, CBR_BOUNDS, CIRCUITS, YEARS_BY_GP, MAX_LAPS_BY_GP = get_cbr_and_circuits()
