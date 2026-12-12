@@ -201,25 +201,24 @@ cbr_best_txt = (
     if not r_cbr.get("empty") else "No historical match"
 )
 cards = [
-    ("DQN (NN)", r_nn["action"], r_nn["is_pit"], r_nn["pit_next_lap"], r_nn["next_compound"], r_nn["plan_text"], "Model Confidence", r_nn["confidence_pct"], dqn_help, r_nn["seed_text"], r_nn["source"]),
-    ("DQN (RF)", r_rf["action"], r_rf["is_pit"], r_rf["pit_next_lap"], r_rf["next_compound"], r_rf["plan_text"], "Model Confidence", r_rf["confidence_pct"], dqn_help, r_rf["seed_text"], r_rf["source"]),
-    ("CBR (Top-k)", r_cbr["action"], r_cbr["is_pit"], r_cbr.get("pit_next_lap", False), r_cbr.get("next_compound", ""), r_cbr.get("plan_text", ""), "Top-1 Similarity", r_cbr.get("top1_sim", 0.0), "Official CBR similarity (%) of the closest historical F1 race state.", cbr_best_txt, "Case-Based"),
+    ("DQN (NN)", r_nn["action"], r_nn["is_pit"], r_nn["pit_next_lap"], f"Pit next lap → {r_nn['next_compound']}" if r_nn["next_compound"] else "Pit next lap", r_nn["plan_text"], "Model Confidence", r_nn["confidence_pct"], dqn_help, r_nn["seed_text"], r_nn["source"]),
+    ("DQN (RF)", r_rf["action"], r_rf["is_pit"], r_rf["pit_next_lap"], f"Pit next lap → {r_rf['next_compound']}" if r_rf["next_compound"] else "Pit next lap", r_rf["plan_text"], "Model Confidence", r_rf["confidence_pct"], dqn_help, r_rf["seed_text"], r_rf["source"]),
+    ("CBR (Top-k)", r_cbr["action"], r_cbr["is_pit"], r_cbr.get("pit_next_lap", False), f"Pit soon (1–2 laps) → {r_cbr['next_compound']}" if r_cbr.get("next_compound") else "Pit soon (1–2 laps)", r_cbr.get("plan_text", ""), "Top-1 Similarity", r_cbr.get("top1_sim", 0.0), "Official CBR similarity (%) of the closest historical F1 race state.", cbr_best_txt, "Case-Based"),
 ]
 n_pit = sum(1 for c in cards if c[2])
 n_next = sum(1 for c in cards if c[3])
-next_txt = f" · {n_next}/3 Pit next lap" if n_next else ""
+next_txt = f" · {n_next}/3 Pit soon" if n_next else ""
 st.caption(f"**Strategy Consensus:** {n_pit}/3 Box now{next_txt} · {3 - n_pit - n_next}/3 Stay out")
 
 cols = st.columns(3)
-for col, (title, action, is_pit, pit_next, next_comp, plan, metric_lbl, score, help_txt, sub, badge) in zip(cols, cards):
+for col, (title, action, is_pit, pit_next, soon_lbl, plan, metric_lbl, score, help_txt, sub, badge) in zip(cols, cards):
     with col:
         with st.container(border=True):
             st.markdown(f"**{title}**")
             if is_pit:
                 st.error(f"**{action}**", icon=":material/tire_repair:")
             elif pit_next:
-                lbl = f"Pit next lap → {next_comp}" if next_comp else "Pit next lap"
-                st.warning(f"**{lbl}**", icon=":material/schedule:")
+                st.warning(f"**{soon_lbl}**", icon=":material/schedule:")
             else:
                 st.success(f"**{action}**", icon=":material/directions_car:")
             st.caption(f"**{plan}**")
@@ -278,17 +277,17 @@ for col, title, r in ((top_l, "DQN (NN) · Decision Drivers & Q-Values", r_nn), 
             q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
             st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, sort=False, height=150)
 
-# Row 3: CBR full-width card (feature contributions on left, top-k historical cases on right)
+# Row 3: CBR full-width card (weighted feature contributions on left, top-k historical cases on right)
 with st.container(border=True):
-    st.markdown("**CBR · Active Weights, Feature Contributions & Top-k Cases**")
+    st.markdown("**CBR · Why Case #1 Matched & Top-k Historical Cases**")
     if not r_cbr.get("empty"):
-        w_txt = " · ".join(f"`{k}` {v:g}" for k, v in r_cbr["active_weights"].items())
-        st.caption(f"Active weights: {w_txt}")
-        if r_cbr["boost_active"]:
-            st.caption(":orange[3x Track Status weight boost active for non-green flag.]")
         cbr_l, cbr_r = st.columns([1.0, 1.3])
         with cbr_l:
+            st.caption(f"**Case #1 match breakdown ({r_cbr['top1_sim']:.1f} % similarity)** — sum of bars = match score; `w` = active weight")
+            if r_cbr["boost_active"]:
+                st.caption(":orange[3x Track status weight boost active for non-green flag.]")
             c_df = pd.DataFrame({"Feature": list(r_cbr["contributions"]), "Contribution (+pp)": list(r_cbr["contributions"].values())})
-            st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, height=200)
+            st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, sort=False, height=230)
         with cbr_r:
+            st.caption(f"**Top-{len(r_cbr['cases_df'])} most similar historical F1 race states**")
             st.dataframe(r_cbr["cases_df"], hide_index=True, width="stretch")
