@@ -13,7 +13,7 @@ from dqn_sim import live as dqn_live  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
 from utils.cbr import load_and_prepare_data  # noqa: E402
 from utils.cbr_settings import DEFAULT_WEIGHTS  # noqa: E402
-from utils.xai import explain_cbr, explain_dqn, explain_rl, load_xai_models  # noqa: E402
+from utils.xai import explain_cbr, explain_dqn, load_xai_models  # noqa: E402
 
 
 @st.cache_data
@@ -166,7 +166,7 @@ with st.container(border=True):
     with r3[2]:
         used_compounds = st.multiselect("Other tires already used (FIA Rule D)", list(TIRE_LABELS), format_func=TIRE_LABELS.get, key="xai_used_compounds")
 
-# Evaluate all 4 active strategy systems with Method 1 (Local Model Inspection)
+# Evaluate all 3 active strategy systems (DQN NN, DQN RF, CBR)
 res = get_models()
 is_rain = weather == "Rain"
 ref_tuple = None if cfg["reference_year"] == "Auto" else (int(cfg["reference_year"]), cfg["circuit"])
@@ -193,13 +193,7 @@ q_cbr = {
 }
 r_cbr = explain_cbr(CBR_DF, q_cbr, DEFAULT_WEIGHTS, CBR_BOUNDS, k=int(cfg["k_cases"]))
 
-r_rl = explain_rl(
-    res, gp=cfg["circuit"], lap=int(lap), compound=compound, tyre_age=int(tyre_age),
-    stops_done=int(stops_done), used_compounds=used_compounds, position=int(position),
-    gap_ahead=float(gap_ahead), gap_behind=float(gap_behind), incident=incident, rain=is_rain, track_temp=float(track_temp),
-)
-
-# Row 1: 4 Verdict & Score Summary Cards (Green = Stay out, Orange = Pit next lap, Red = Box now)
+# Row 1: 3 Verdict & Score Summary Cards (Green = Stay out, Orange = Pit next lap, Red = Box now)
 dqn_help = "Official tau-calibrated probability that another independently trained seed takes the same decision (stay vs. pit)."
 cbr_best_txt = (
     f"Best match: {r_cbr['cases_df'].iloc[0]['Case']} (Lap {r_cbr['cases_df'].iloc[0]['Lap']})"
@@ -209,14 +203,13 @@ cards = [
     ("DQN (NN)", r_nn["action"], r_nn["is_pit"], r_nn["pit_next_lap"], r_nn["next_compound"], r_nn["plan_text"], "Model Confidence", r_nn["confidence_pct"], dqn_help, r_nn["seed_text"], r_nn["source"]),
     ("DQN (RF)", r_rf["action"], r_rf["is_pit"], r_rf["pit_next_lap"], r_rf["next_compound"], r_rf["plan_text"], "Model Confidence", r_rf["confidence_pct"], dqn_help, r_rf["seed_text"], r_rf["source"]),
     ("CBR (Top-k)", r_cbr["action"], r_cbr["is_pit"], r_cbr.get("pit_next_lap", False), r_cbr.get("next_compound", ""), r_cbr.get("plan_text", ""), "Top-1 Similarity", r_cbr.get("top1_sim", 0.0), "Official CBR similarity (%) of the closest historical F1 race state.", cbr_best_txt, "Case-Based"),
-    ("RL (Maskable PPO)", r_rl["action"], r_rl["is_pit"], False, "", r_rl["plan_text"], "Confidence", r_rl["confidence_pct"], "Masked PPO policy probability of chosen action.", r_rl["seed_text"], "Masked PPO"),
 ]
 n_pit = sum(1 for c in cards if c[2])
 n_next = sum(1 for c in cards if c[3])
-next_txt = f" · {n_next}/4 Pit next lap" if n_next else ""
-st.caption(f"**Strategy Consensus:** {n_pit}/4 Box now{next_txt} · {4 - n_pit - n_next}/4 Stay out")
+next_txt = f" · {n_next}/3 Pit next lap" if n_next else ""
+st.caption(f"**Strategy Consensus:** {n_pit}/3 Box now{next_txt} · {3 - n_pit - n_next}/3 Stay out")
 
-cols = st.columns(4)
+cols = st.columns(3)
 for col, (title, action, is_pit, pit_next, next_comp, plan, metric_lbl, score, help_txt, sub, badge) in zip(cols, cards):
     with col:
         with st.container(border=True):
@@ -250,24 +243,17 @@ for col, title, r in ((top_l, "DQN (NN) · Q-Values & Why This Decision?", r_nn)
             for note in r["notes"]:
                 st.caption(f":orange[{note}]")
 
-bot_l, bot_r = st.columns(2)
-with bot_l:
-    with st.container(border=True):
-        st.markdown("**CBR · Active Weights, Feature Contributions & Top-k Cases**")
-        if not r_cbr.get("empty"):
-            w_txt = " · ".join(f"`{k}` {v:g}" for k, v in r_cbr["active_weights"].items())
-            st.caption(f"Active weights: {w_txt}")
+# Row 3: CBR full-width card (feature contributions on left, top-k historical cases on right)
+with st.container(border=True):
+    st.markdown("**CBR · Active Weights, Feature Contributions & Top-k Cases**")
+    if not r_cbr.get("empty"):
+        w_txt = " · ".join(f"`{k}` {v:g}" for k, v in r_cbr["active_weights"].items())
+        st.caption(f"Active weights: {w_txt}")
+        if r_cbr["boost_active"]:
+            st.caption(":orange[3x Track Status weight boost active for non-green flag.]")
+        cbr_l, cbr_r = st.columns([1.0, 1.3])
+        with cbr_l:
             c_df = pd.DataFrame({"Feature": list(r_cbr["contributions"]), "Contribution (+pp)": list(r_cbr["contributions"].values())})
-            st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, height=175)
-            if r_cbr["boost_active"]:
-                st.caption(":orange[3x Track Status weight boost active for non-green flag.]")
+            st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, height=200)
+        with cbr_r:
             st.dataframe(r_cbr["cases_df"], hide_index=True, width="stretch")
-
-with bot_r:
-    with st.container(border=True):
-        st.markdown("**RL (Maskable PPO) · Action Probabilities & Rule Mask**")
-        p_df = pd.DataFrame({"Action": list(r_rl["probs"]), "Probability (%)": list(r_rl["probs"].values())})
-        st.bar_chart(p_df, x="Action", y="Probability (%)", horizontal=True, height=175)
-        st.caption(f"Rule mask: {r_rl['mask_reason']}")
-        if r_rl["masked_actions"]:
-            st.caption("Blocked by FIA/weather rules: " + ", ".join(f"`{a}`" for a in r_rl["masked_actions"]))

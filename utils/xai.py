@@ -1,4 +1,4 @@
-"""Minimal Whitebox XAI helpers (Method 1: Local Model Inspection) for DQN (NN/RF), CBR, and RL."""
+"""Minimal Whitebox XAI helpers (Method 1: Local Model Inspection) for DQN (NN/RF) and CBR."""
 
 from __future__ import annotations
 
@@ -11,37 +11,21 @@ import pandas as pd
 import torch
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
-RL_DIR = ROOT_DIR / "rl"
-for _p in (ROOT_DIR, ROOT_DIR / "dqn_sim", RL_DIR):
+for _p in (ROOT_DIR, ROOT_DIR / "dqn_sim"):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
 from dqn_sim import advisor as dqn_advisor  # noqa: E402
 from dqn_sim import explain as dqn_explain  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
-from models import MaskableActorCriticNet  # noqa: E402
-from simulator import STATE_FEATURES  # noqa: E402
-from ui_helpers import ACTION_SHORT, build_live_state_and_mask, load_rl_bundle  # noqa: E402
 from utils.cbr import COMPOUND_ORDER, _find_col, _normalize_incident, retrieve_similar_cases  # noqa: E402
 from utils.cbr_settings import effective_weights  # noqa: E402
 
 ACTIONS = ["Stay out", "Pit Soft", "Pit Medium", "Pit Hard"]
-DRY_COMPOUNDS = {"SOFT", "MEDIUM", "HARD"}
-INC_TO_RL = {"Safety car": "Safety Car", "Yellow flag": "Yellow Flag", "Red flag": "Red Flag"}
 
 
 def load_xai_models() -> dict[str, Any]:
-    # Load promoted DQN (NN/RF) models, seeds, confidence cards, and RL (Maskable PPO) read-only
-    rl_bundle = load_rl_bundle()
-    ppo_seeds = []
-    for seed in (42, 101, 202):
-        path = RL_DIR / "models" / f"maskable_ppo_s{seed}.pt"
-        if path.exists():
-            net = MaskableActorCriticNet(state_dim=len(STATE_FEATURES), n_actions=6, hidden_dim=128)
-            net.load_state_dict(torch.load(path, map_location="cpu", weights_only=True))
-            net.eval()
-            ppo_seeds.append(net)
-
+    # Load promoted DQN (NN/RF) models, seeds, and confidence cards read-only
     return {
         "races": dqn_loader.load_races(),
         "pace_nn": dqn_loader.load_pace("nn"),
@@ -52,8 +36,6 @@ def load_xai_models() -> dict[str, Any]:
         "rf_seeds": dqn_loader.load_seeds("rf"),
         "dqn_conf": dqn_loader.load_confidence_card(),
         "dqn_card": dqn_loader.load_card(),
-        "rl_bundle": rl_bundle,
-        "ppo_seeds": ppo_seeds,
     }
 
 
@@ -267,67 +249,4 @@ def explain_cbr(
         "active_weights": active_weights,
         "contributions": contributions,
         "cases_df": pd.DataFrame(cases),
-    }
-
-
-def explain_rl(
-    res: dict[str, Any],
-    *,
-    gp: str,
-    lap: int,
-    compound: str,
-    tyre_age: int,
-    stops_done: int,
-    used_compounds: list[str] | tuple[str, ...],
-    position: int,
-    gap_ahead: float,
-    gap_behind: float,
-    incident: str,
-    rain: bool,
-    track_temp: float,
-) -> dict[str, Any]:
-    # Build 18-feature RL state with empirical tire degradation from rl/simulator.py
-    sim = res["rl_bundle"]["sim"]
-    c_meta = sim.circuits.get(gp, sim.default_circuit)
-    hard_map = {
-        "HARD": int(c_meta.get("PirelliHardC", 2)), "MEDIUM": int(c_meta.get("PirelliMediumC", 3)),
-        "SOFT": int(c_meta.get("PirelliSoftC", 4)), "INTERMEDIATE": 6, "WET": 7,
-    }
-    pace_delta, stint_deg = sim.tire_pace_delta(hard_map.get(compound, 3), float(tyre_age), float(track_temp), 1 if rain else 0)
-    dry_used = {c for c in (compound, *used_compounds) if c in DRY_COMPOUNDS}
-
-    raw, norm, mask, meta = build_live_state_and_mask(
-        sim, gp=gp, team="Ferrari", lap=lap, compound=compound, tyre_life=tyre_age,
-        stint=stops_done + 1, mandatory_done=len(dry_used) >= 2, position=position, field_size=20,
-        gap_ahead=gap_ahead, gap_behind=gap_behind, behind_pitted=False,
-        incident=INC_TO_RL.get(incident, incident), rainfall=1 if rain else 0, track_temp=track_temp,
-        clean_pace_delta=float(pace_delta), stint_deg_trend=float(stint_deg),
-    )
-
-    # Read masked PPO action probabilities and check 3-seed agreement (s42, s101, s202)
-    xt = torch.as_tensor(norm, dtype=torch.float32).unsqueeze(0)
-    mt = torch.as_tensor(mask, dtype=torch.bool).unsqueeze(0)
-    ppo_net = res["rl_bundle"]["suite"].ppo_net
-    with torch.no_grad():
-        logits, _ = ppo_net(xt, mt)
-        probs = torch.softmax(logits, dim=-1).squeeze(0).cpu().numpy()
-    best_idx = int(np.argmax(probs))
-
-    seed_agree = 0
-    for net in res["ppo_seeds"]:
-        with torch.no_grad():
-            lg, _ = net(xt, mt)
-            seed_agree += int((int(torch.argmax(lg, dim=-1).item()) > 0) == (best_idx > 0))
-    n_seeds = max(1, len(res["ppo_seeds"]))
-
-    masked_list = [ACTION_SHORT[a] for a in range(6) if not mask[a]]
-    return {
-        "action": ACTION_SHORT[best_idx],
-        "is_pit": best_idx > 0,
-        "plan_text": f"Pit loss: {float(raw[STATE_FEATURES.index('ExpectedPitTimeLoss')]):.1f} s · Rejoin P{int(raw[STATE_FEATURES.index('EstimatedRejoinPosition')])}",
-        "confidence_pct": round(float(probs[best_idx] * 100.0), 1),
-        "seed_text": f"{seed_agree}/{n_seeds} seeds agree",
-        "probs": {ACTION_SHORT[a]: round(float(probs[a] * 100.0), 1) for a in range(6) if mask[a]},
-        "masked_actions": masked_list,
-        "mask_reason": meta["mask_reason"],
     }
