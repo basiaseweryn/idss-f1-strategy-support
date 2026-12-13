@@ -304,9 +304,11 @@ with tab_dqn:
                 format_func={"position": "Race Position", "time": "Time Delta (s)"}.get,
                 default="position", key="xai_rollout_view",
             ) or "position"
-        fig, caveat = build_what_if_chart(
+        fig, header, caveat = build_what_if_chart(
             env_nn if sim_pick == "nn" else env_rf, res, sim_pick, r_nn["ref_race"], metric=view_pick,
         )
+        if header:
+            st.caption(header)
         if fig is not None:
             st.plotly_chart(fig, width="stretch")
         st.caption(caveat)
