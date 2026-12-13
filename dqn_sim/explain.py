@@ -132,6 +132,10 @@ def _driver_text(group: str, env, chosen_stay: bool) -> str:
         return f"the track position after a stop stays acceptable (about P{place}{near})"
     if group == "tyres":
         stint = max(env.last_pace - env.best_pace_stint, 0.0)
+        if stint < 0.05:  # would read "0.0" (e.g. live mode, which has no stint history)
+            if chosen_stay:
+                return f"the {env.compound.lower()} tyres (age {env.tyre_life} laps) can still do the job"
+            return f"the current {env.compound.lower()} tyres (age {env.tyre_life} laps)"
         if chosen_stay:
             return f"the {env.compound.lower()} tyres (age {env.tyre_life} laps, {stint:.1f} s/lap slower than their best) can still do the job"
         return f"the {env.compound.lower()} tyres (age {env.tyre_life} laps) have lost {stint:.1f} s/lap against their best stint"
