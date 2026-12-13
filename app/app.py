@@ -18,11 +18,11 @@ cbr_page = st.Page(
     icon="🏎️",
     default=True,
 )
-rl_page = st.Page(
-    "pages/reinforcement_learning_approach.py",
-    title="Reinforcement learning approach",
-    icon="🤖",
-)
+# rl_page = st.Page(
+#     "pages/reinforcement_learning_approach.py",
+#     title="Reinforcement learning approach",
+#     icon="🤖",
+# )
 
 dqn_page = st.Page(
     "pages/dqn_approach.py",
@@ -35,5 +35,5 @@ overview_page = st.Page(
     icon="🔍",
 )
 
-pg = st.navigation([cbr_page, rl_page, dqn_page, overview_page])
+pg = st.navigation([cbr_page, dqn_page, overview_page])
 pg.run()
