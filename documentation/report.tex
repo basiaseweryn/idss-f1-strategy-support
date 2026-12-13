@@ -526,6 +526,134 @@ numbers of the current state. This is an occlusion attribution: it describes wha
 effect, and it inherits every error of the simulator.
 
 
+
+% ------------------------------------------------
+% White Box Explainability - Interpretation and Explainability
+\section{Interpretation and Explainability}
+\label{sec:xai}
+
+The previous sections described two different ways of supporting pit-stop decisions in our IDSS: historical case retrieval in the CBR approach and forward simulation in the DQN approach. Although the DQN page already shows a seed-calibrated confidence score and two short explanation lines, a user comparing both approaches on the same live lap still needs to see \emph{why} each model recommends a given action, how close the second-best option is, and why the models sometimes disagree. For this reason, we added a shared white-box page (\texttt{Overview \& Explainability}) that inspects all three active models (\textbf{DQN (NN)}, \textbf{DQN (RF)}, and \textbf{CBR (Top-$k$)}) side by side on the same race state.
+
+\subsection{Goal and modular white-box design}
+
+We kept the explainability layer strictly separate and read-only. It queries the exact same trained checkpoints, confidence cards, and historical database as the individual model pages, without retraining models or changing teammates' scoring code. The only shared code fix was a one-line rain check in \nolinkurl{dqn_sim/explain.py}, so wet-track rollouts report \emph{intermediate tyre} instead of dry compound names on both DQN pages. To keep the implementation short and easy to follow, it is split into four files: the Streamlit page (\nolinkurl{app/pages/explainability_overview.py}) and three small helper modules (\nolinkurl{utils/xai_dqn.py}, \nolinkurl{utils/xai_cbr.py}, and \nolinkurl{utils/xai_rollout.py}).
+
+At the top of the page, one shared cockpit takes the live race inputs and updates three summary cards with a uniform three-stage signal: \emph{Stay out} (green), \emph{Pit next lap / Pit soon} (orange), and \emph{Box now} (red). Below the cards, the detailed explanations are separated into two tabs, one for the DQN simulators and one for CBR. Table~\ref{tab:xai_overview} gives an overview of what is shown for each model.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{White-box explainability signals and visualisations across the three active IDSS models.}
+\label{tab:xai_overview}
+\begin{tabular}{@{}l >{\RaggedRight\arraybackslash}p{2.7cm} >{\RaggedRight\arraybackslash}p{5.5cm} >{\RaggedRight\arraybackslash}p{3.4cm}@{}}
+\toprule
+\textbf{Model} & \textbf{Card metric} & \textbf{Local white-box inspection} & \textbf{Trajectory view} \\
+\midrule
+DQN (NN) & $\tau$-calibrated model confidence (\%) & Rule-override flag, reference-field gap notice, 8-group occlusion chart, ranked $Q$-table and bar chart & Counterfactual rollout: \emph{Race Position} and \emph{Time Delta (s)} \\
+DQN (RF) & $\tau$-calibrated model confidence (\%) & Same white-box inspection as DQN (NN) on the Random Forest pace simulator & Same counterfactual rollout (selectable NN / RF) \\
+CBR (Top-$k$) & Official Top-1 similarity (\%) & Exact additive feature breakdown with active weights, 3-stage historical vote, Top-$k$ table with finish $\Delta$ & Real post-match position step curves (up to Top-5 cases) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Choice of model-native methods over post-hoc approximations}
+
+Before settling on these methods, we also tested standard post-hoc tools such as KernelSHAP and small global surrogate decision trees. We decided not to keep them for three reasons:
+
+\begin{enumerate}
+    \item \textbf{Coupled Formula 1 features.} Perturbation methods like standard SHAP assume that input variables can be changed independently. In Formula 1, lap number, tyre age, number of stops, and rule-$D$ flags depend closely on each other, just like Safety Car status and pit-lane time loss. Shuffling them independently creates impossible race states that the network never saw during training.
+    \item \textbf{Rare pit-stop events.} In both the simulator and the real race data, pit stops happen on only about 1.5\,\% of all laps. A shallow surrogate tree gets high accuracy by predicting \emph{Stay out} almost everywhere, while failing to capture the actual pit triggers.
+    \item \textbf{Faithfulness and response time.} Because the CBR score is already a linear weighted sum, an exact analytical split has zero approximation error. For DQN, grouping related inputs for occlusion, reading the raw $Q$-values directly, and running deterministic rollouts stays faithful to the model and runs in a few dozen milliseconds per click.
+\end{enumerate}
+
+\subsection{White-box explainability for the DQN models}
+
+The DQN tab uses four views to show both how the policy scores the current state and what happens afterwards in the simulator.
+
+\paragraph{Rule overrides and simulator input transparency.}
+Not every final decision comes directly from the $Q$-network. The environment blocks illegal stops (for example on a one-lap-old tyre) and forces a mandatory stop on lap $T-1$ when FIA Rule~$D$ is still open in a dry race. Our wrapper repeats this exact check with the same \texttt{HARD} $\to$ \texttt{MEDIUM} $\to$ \texttt{SOFT} fallback order as \nolinkurl{dqn_sim/env_v2.py}. When a rule overrides the network, the card displays an orange \emph{Rule Override} badge and the detail box labels the explanation text below as the raw $Q$-network preference before the override. In addition, the live simulator inserts our car into a fixed historical reference race whose rival gaps do not shift. Whenever the resulting effective \emph{Gap ahead} or \emph{Gap behind} differs from the user's input by more than 1\,s, one shared notice appears above both DQN cards together with an info popover explaining the reference field, pit-lane loss, and rejoin estimate.
+
+\paragraph{Eight-group occlusion profile.}
+While the DQN page only prints the top two reasons in text, \nolinkurl{utils/xai_dqn.py} plots all eight semantic feature groups from \nolinkurl{dqn_sim/explain.py} (\emph{Tires \& wear}, \emph{Rejoin traffic}, \emph{Gaps ahead / behind}, \emph{Track status / pit loss}, \emph{2-compound rule \& stops}, \emph{Race stage}, \emph{Weather}, and \emph{Track position}). Let $s$ be the current 44-value state, $\bar{s}$ the validation mean state from \nolinkurl{confidence_card.json}, $a^*$ the chosen valid action, and $a_{\text{alt}}$ the best valid alternative (best pit action if $a^*=0$, otherwise stay out). Replacing only group $g$ with $\bar{s}_g$ gives the modified state $s_{-g}$ and the occlusion effect
+\[
+    \Delta Q_g \;=\; \big(Q(s, a^*) - Q(s, a_{\text{alt}})\big) \;-\; \big(Q(s_{-g}, a^*) - Q(s_{-g}, a_{\text{alt}})\big).
+\]
+Positive bars ($\Delta Q_g > 0$) support the chosen action relative to an average validation state, while negative bars ($\Delta Q_g < 0$) push toward the alternative. Because the validation mean $\bar{s}$ includes air and track temperature, humidity, and about 3--5\,\% wet laps, \emph{Weather} can show a small non-zero bar even in dry queries. This simply reflects how dry conditions at the chosen track temperature differ from the validation mean.
+
+\paragraph{Ranked $Q$-values and wet-track handling.}
+Below the driver chart, the $Q$-network actions are listed from rank \texttt{\#1} to \texttt{\#4} (or two actions in rain) with their exact $Q$-value and \texttt{Gap to \#1}, alongside a bar chart sorted in the same order. For example, in the Spanish GP lap-25 query of Figure~\ref{fig:xai_dqn_example}, DQN~(RF) scores \emph{Stay out} at $+0.173$ against $-1.743$ for \emph{Pit Hard} (a gap of $1.916$). Ranking the options makes narrow margins easy to read whether the $Q$-values are positive or negative. In rain, the simulator maps all three pit actions to \texttt{INTERMEDIATE} tyres. To avoid misleading duplicate pit entries, \nolinkurl{utils/xai_dqn.py} collapses them into a single \emph{Pit Intermediate} option with value $\max_{a \in \{1,2,3\}} Q(s, a)$, which matches the pit value used internally for action selection and confidence margin.
+
+\paragraph{Counterfactual what-if trajectory.}
+To show what happens over the remaining laps if the driver pits now instead of staying out, \nolinkurl{utils/xai_rollout.py} clones the environment (\texttt{env.clone()}), forces $a^*$ and $a_{\text{alt}}$ on the current lap $t$, and lets the greedy primary-seed policy play both runs to lap $T$. Users can switch between \emph{Race Position} (step curves with P1 at the top) and \emph{Time Delta (s)}, defined on each lap $k$ as
+\[
+    \Delta t_k \;=\; t_{\text{alt}, k} - t_{\text{chosen}, k},
+\]
+so $\Delta t_k > 0$ means the chosen plan is ahead on the clock. Adding the time-delta view was especially useful: late in a race, midfield gaps in the reference field often open up to 20--55\,s, so two very different strategies can stay on the same position for most laps while differing by over 20\,s at the finish. Figure~\ref{fig:xai_dqn_example} shows both the occlusion chart and the time-delta rollout for a mid-race query.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.96\linewidth]{plots/xai/dqn_xai_example.png}
+    \caption{DQN (RF) white-box output for the Spanish Grand Prix (lap~25, Medium tyre age~18, P5, dry). (a)~Eight-group occlusion comparing \emph{Stay out} against \emph{Pit Hard}: race stage and tyres support staying out, while lighter-than-average rejoin traffic pulls towards pitting. (b)~Counterfactual time delta $\Delta t_k = t_{\text{alt}, k} - t_{\text{chosen}, k}$: both plans finish P6 in the 2026 reference field, but staying out until lap~32 finishes 22.3\,s ahead because pitting on lap~25 leads the policy to take a second stop on lap~63.}
+    \label{fig:xai_dqn_example}
+\end{figure}
+
+\subsection{White-box explainability for the CBR approach}
+
+Because CBR is based on concrete past races, its white-box tab answers two questions: \emph{why did Case~\#1 match so closely?} and \emph{did the retrieved historical strategies actually work?}
+
+\paragraph{Exact additive similarity breakdown.}
+In \nolinkurl{utils/xai_cbr.py}, we apply the active feature weights (\texttt{effective\_weights} in \nolinkurl{utils/cbr_settings.py}), which include the automatic $3\times$ boost on \emph{Track status} for non-green flags and set \emph{Gap ahead} to zero on P1. For the closest match $x^{(1)}$, the exact contribution of each active feature $j$ in percentage points is
+\[
+    c_j \;=\; 100 \cdot \frac{w_j^{\text{eff}} \, \text{sim}_j(q, x^{(1)})}{\sum_m w_m^{\text{eff}}}, \qquad \sum_j c_j \;=\; \text{Top-1 Similarity}\,(\%).
+\]
+Each horizontal bar shows a readable feature name together with its active weight (for example \texttt{Tire age (w=3.5)} or \texttt{Track status (w=7.5)} under Safety Car), sorted by contribution. This avoids raw column names and removes the need for a separate weight list.
+
+\paragraph{Pit-lap alignment, three-stage vote, and historical outcomes.}
+Checking all 135\,740 laps of the CBR dataset showed that \texttt{PittedThisLap = True} is logged on lap~$L$, while the next \texttt{Stint} begins on lap~$L+1$ (verified across all 4\,507 stint changes; only 48 pit-lane entries had no following stint). Computing the pit lap as $\text{stint\_start} - 1$ avoids a one-lap shift in \emph{Next Pit}. Using $\Delta L = \text{pit\_lap} - \text{matched\_lap}$, the Top-$k$ cases cast similarity-weighted votes into three buckets: \emph{Box now} ($\Delta L = 0$), \emph{Pit soon} ($\Delta L \in \{1, 2\}$), and \emph{Stay out} ($\Delta L \ge 3$ or no further stop). A \emph{Box now} share $\ge 50\,\%$ shows \emph{Box now} (red); otherwise a combined \emph{Box now} + \emph{Pit soon} share $\ge 50\,\%$ shows \emph{Pit soon (1--2 laps)} (orange); otherwise the card shows \emph{Stay out} (green).
+
+To show whether those past stops worked, the Top-$k$ table adds a \texttt{Finish} column (final position and places gained or lost since the matched lap), and a second chart plots real post-match position step curves for up to the top five cases against \emph{Laps after matched lap} ($+0\text{L}$), with diamonds marking real stops. Since \nolinkurl{utils/cbr.py} excludes retired cars (\texttt{CompletedRace} allows at most two laps down), shorter curves reflect a later matched lap or a lapped finisher rather than a DNF. Figure~\ref{fig:xai_cbr_example} shows a P1 example at the Spanish Grand Prix, where pitting right away kept P1 while waiting 4--7 laps cost 1--3 places.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.96\linewidth]{plots/xai/cbr_xai_example.png}
+    \caption{CBR white-box output for the Spanish Grand Prix (lap~17, Soft tyre age~20, P1, dry, $k=5$). (a)~Exact feature contributions for Case~\#1 (2024 VER) sum to 99.9\,\%; \emph{Gap ahead} is automatically omitted on P1. (b)~Real post-match position curves of the top five matches: 2024 VER boxed immediately on lap~17 (+0L) and kept P1 (0), while the four drivers who stopped 4--7 laps later all lost 1--3 places.}
+    \label{fig:xai_cbr_example}
+\end{figure}
+
+\subsection{Verification checks and limitations}
+
+We tested the white-box modules on live queries covering dry races, rain, Safety Car, VSC, Red Flag, P1, one-lap-old tyres, and penultimate-lap FIA Rule~$D$ stops. Table~\ref{tab:xai_checks} summarises the results of these checks.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Verification checks performed on the XAI modules across normal and edge-case scenarios.}
+\label{tab:xai_checks}
+\begin{tabular}{@{}l >{\RaggedRight\arraybackslash}p{4.8cm} >{\RaggedRight\arraybackslash}p{5.5cm}@{}}
+\toprule
+\textbf{Check} & \textbf{Tested condition} & \textbf{Observed result} \\
+\midrule
+CBR additivity & Six queries (Green, SC, VSC, Red Flag, Rain, P1) & $|\sum_j c_j - \text{Top-1 Sim}| \le 0.1$\,pp in all 6 cases (rounding only) \\
+CBR dynamic weights & P1 query and Safety Car query & \emph{Gap ahead} omitted on P1; \emph{Track status} boosted to $w=7.5$ under SC \\
+Pit-lap alignment & Full CBR CSV (135\,740 laps, 4\,507 stint changes) & \texttt{PittedThisLap = True} matches $\text{stint\_start} - 1$ across all transitions \\
+FIA Rule~$D$ parity & Spanish GP lap~65, 0 stops (Medium and Hard) & Override picks \texttt{HARD} first, matching \nolinkurl{env_v2.py}; rollout guard blocks invalid stay-out \\
+Rain consistency & Australian GP lap~25, Rain (DQN NN) & Card, explanation text, occlusion header, and collapsed $Q$-table all show \emph{Pit Intermediate} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The explainability layer also has four main limits:
+
+\begin{itemize}
+    \item \textbf{Single-seed rollout variance.} The counterfactual chart simulates only the primary seed. Running all four NN seeds on the same Spanish GP lap-30 state showed strong agreement on staying out now, but wide spread in later stop laps (from lap~40 to lap~63, with final time differences between $+3.7$\,s and $-16.1$\,s). One curve therefore shows a single policy path rather than an uncertainty band.
+    \item \textbf{Possible rollout versus $Q$-value disagreement.} Because the DQN learns a discounted expected return across many training races, a deterministic rollout in one specific reference race can occasionally give a better finishing position for the alternative than for the greedy $Q$-action (for example under a mid-race Safety Car). The UI points this out directly below the rollout chart.
+    \item \textbf{Inherited simulator limits.} The what-if curve shares the limits of the simulator: the 19 rival cars replay their historical race without reacting to our undercut, and future Safety Car or VSC periods stay off unless turned on in the race settings.
+    \item \textbf{Final-lap clamping in live DQN queries.} Internally, \nolinkurl{env_v2.reset_live()} clamps the queried lap to $[2, T-1]$. Entering the final lap $T$ in the shared cockpit therefore evaluates lap $T-1$ in the DQN simulator while CBR evaluates lap $T$; in practice, pit-stop queries are only useful up to lap $T-1$.
+\end{itemize}
+
+% End XAI
+% -----------------------------------------------
+
 \section{Description of the testing use cases}
 
 \subsection{Evaluation protocol of the CBR approach}
