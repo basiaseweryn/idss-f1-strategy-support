@@ -282,7 +282,8 @@ with tab_dqn:
                 else:
                     st.caption("Only Stay out is legal on this lap — no alternative comparison available.")
 
-                st.caption("**Action ranking & Q-values** — higher (less negative) Q-value = better option")
+                q_note = " — in rain all pit actions fit Intermediate (best Q shown)" if r["env_rain"] else ""
+                st.caption(f"**Action ranking & Q-values** — higher Q-value = better option{q_note}")
                 st.dataframe(pd.DataFrame(r["q_table"]), hide_index=True, width="stretch", column_config=q_col_cfg)
                 q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
                 st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, sort=False, height=150)

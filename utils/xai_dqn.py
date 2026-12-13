@@ -134,8 +134,6 @@ def explain_dqn(
     if final_idx == 0 and next_in == 1:
         notes.append("Boxes next lap (live query starts without previous lap-time degradation).")
 
-    labels = ["Stay out", "Pit Inter (S)", "Pit Inter (M)", "Pit Inter (H)"] if env_rain else ACTIONS
-
     # Compute 8-group occlusion effects for the same chosen vs. alternative pair as explain()
     valid = dqn_explain.valid_actions(env)
     chosen_a = dqn_explain.best_action(q_vals, valid)
@@ -148,10 +146,12 @@ def explain_dqn(
             GROUP_LABELS.get(k, k): round(float(v), 3)
             for k, v in sorted(raw_eff.items(), key=lambda kv: -kv[1])
         }
-        driver_pair = (labels[chosen_a], labels[alt_a])
+        action_names = ["Stay out", "Pit Intermediate", "Pit Intermediate", "Pit Intermediate"] if env_rain else ACTIONS
+        driver_pair = (action_names[chosen_a], action_names[alt_a])
 
-    # Rank all 4 actions by Q-value so #1 (best) appears first in table and chart
-    ranked_q = sorted(zip(labels, q_vals), key=lambda kv: -kv[1])
+    # In rain all 3 pit heads map to Intermediate, so collapse them to one clean Pit Intermediate row
+    q_pairs = [("Stay out", float(q_vals[0])), ("Pit Intermediate", float(np.max(q_vals[1:])))] if env_rain else list(zip(ACTIONS, q_vals))
+    ranked_q = sorted(q_pairs, key=lambda kv: -kv[1])
     best_q = ranked_q[0][1]
     q_table = [
         {"Rank": f"#{i + 1}", "Action": lbl, "Q-Value": round(float(val), 3), "Gap to #1": round(float(val - best_q), 3)}
@@ -173,6 +173,7 @@ def explain_dqn(
         "driver_effects": driver_effects,
         "driver_pair": driver_pair,
         "why_lines": expl.get("lines", []),
+        "env_rain": env_rain,
         "ref_race": ref_race,
         "gap_adjustment": gap_adjustment,
         "pit_loss_s": pit_loss_s,
