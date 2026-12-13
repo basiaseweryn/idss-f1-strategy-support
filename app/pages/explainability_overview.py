@@ -13,8 +13,9 @@ from dqn_sim import live as dqn_live  # noqa: E402
 from dqn_sim import loader as dqn_loader  # noqa: E402
 from utils.cbr import load_and_prepare_data  # noqa: E402
 from utils.cbr_settings import DEFAULT_WEIGHTS  # noqa: E402
-from utils.xai_cbr import explain_cbr  # noqa: E402
+from utils.xai_cbr import build_cbr_trajectory_chart, explain_cbr  # noqa: E402
 from utils.xai_dqn import explain_dqn, load_dqn_models  # noqa: E402
+from utils.xai_rollout import build_what_if_chart  # noqa: E402
 
 
 @st.cache_data
@@ -264,11 +265,12 @@ with tab_dqn:
         with col:
             with st.container(border=True):
                 st.markdown(f"**{title}**")
+                if r["override_reason"]:
+                    st.warning(r["override_reason"])
+                    st.caption("Raw Q-network preference before rule override:")
                 for line in r["why_lines"]:
                     st.markdown(f"- {line}")
                 st.caption(f"Pit loss: **{r['pit_loss_s']} s** · Estimated rejoin: **P{r['rejoin_pos']}**")
-                if r["override_reason"]:
-                    st.warning(r["override_reason"])
                 for note in r["notes"]:
                     st.caption(f":orange[{note}]")
 
@@ -285,17 +287,52 @@ with tab_dqn:
                 q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
                 st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, sort=False, height=150)
 
-with tab_cbr:
+    # Always-visible counterfactual race trajectory (Chosen vs. Alternative)
     with st.container(border=True):
-        st.markdown("**CBR · Why Case #1 Matched & Top-k Historical Cases**")
-        if not r_cbr.get("empty"):
-            cbr_l, cbr_r = st.columns([1.0, 1.3])
-            with cbr_l:
-                st.caption(f"**Case #1 match breakdown ({r_cbr['top1_sim']:.1f} % similarity)** — sum of bars = match score; `w` = active weight")
+        st.markdown("**What-if Race Trajectory · Chosen vs. Alternative**")
+        ctrl_l, ctrl_r = st.columns(2)
+        with ctrl_l:
+            sim_pick = st.segmented_control(
+                "Simulator model", ["nn", "rf"],
+                format_func={"nn": "DQN (NN)", "rf": "DQN (RF)"}.get,
+                default="nn", key="xai_rollout_sim",
+            ) or "nn"
+        with ctrl_r:
+            view_pick = st.segmented_control(
+                "View", ["position", "time"],
+                format_func={"position": "Race Position", "time": "Time Delta (s)"}.get,
+                default="position", key="xai_rollout_view",
+            ) or "position"
+        fig, caveat = build_what_if_chart(
+            env_nn if sim_pick == "nn" else env_rf, res, sim_pick, r_nn["ref_race"], metric=view_pick,
+        )
+        if fig is not None:
+            st.plotly_chart(fig, width="stretch")
+        st.caption(caveat)
+
+with tab_cbr:
+    if not r_cbr.get("empty"):
+        cbr_l, cbr_r = st.columns([1.0, 1.35])
+        with cbr_l:
+            with st.container(border=True):
+                st.markdown("**Case #1 Match Breakdown**")
+                st.caption(f"Total similarity: **{r_cbr['top1_sim']:.1f} %** (= sum of bars; `w` = active weight)")
                 if r_cbr["boost_active"]:
                     st.caption(":orange[3x Track status weight boost active for non-green flag.]")
                 c_df = pd.DataFrame({"Feature": list(r_cbr["contributions"]), "Contribution (+pp)": list(r_cbr["contributions"].values())})
-                st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, sort=False, height=230)
-            with cbr_r:
-                st.caption(f"**Top-{len(r_cbr['cases_df'])} most similar historical F1 race states**")
-                st.dataframe(r_cbr["cases_df"], hide_index=True, width="stretch")
+                st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, sort=False, height=270)
+        with cbr_r:
+            with st.container(border=True):
+                n_all = len(r_cbr["cases_df"])
+                n_shown = len(r_cbr["trajectories"])
+                st.markdown(f"**Historical Race Trajectories (Top-{n_shown})**")
+                cap_extra = f"Showing top-{n_shown} of {n_all} cases · " if n_all > n_shown else ""
+                st.caption(f"{cap_extra}Real historical positions after matched lap (diamonds = actual pit stops).")
+                cbr_fig = build_cbr_trajectory_chart(r_cbr["trajectories"])
+                if cbr_fig is not None:
+                    st.plotly_chart(cbr_fig, width="stretch")
+
+        # Full-width historical cases table underneath for crisp readability across all 6 columns
+        with st.container(border=True):
+            st.markdown(f"**Top-{len(r_cbr['cases_df'])} Most Similar Historical F1 Race States**")
+            st.dataframe(r_cbr["cases_df"], hide_index=True, width="stretch")

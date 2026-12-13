@@ -81,8 +81,10 @@ def explain_dqn(
         dry_names = ("SOFT", "MEDIUM", "HARD")
         wanted = dry_names[raw_idx - 1] if (raw_idx > 0 and not env_rain) else None
         if raw_idx == 0 or wanted in env.dry_used or wanted is None:
-            final_idx = next((i + 1 for i, c in enumerate(dry_names) if c not in env.dry_used), 3)
-            override_reason = "FIA Rule D enforced mandatory pit on penultimate lap."
+            # Match env_v2.py Rule D compound priority (HARD -> MEDIUM -> SOFT)
+            forced_name = next((c for c in ("HARD", "MEDIUM", "SOFT") if c not in env.dry_used), "HARD")
+            final_idx = dry_names.index(forced_name) + 1
+            override_reason = f"FIA Rule D enforced mandatory pit onto {forced_name} on penultimate lap."
 
     # Reuse official tau-calibrated confidence & counterfactual + occlusion explanation
     tau = float(conf_cfg.get("tau", 1.0))

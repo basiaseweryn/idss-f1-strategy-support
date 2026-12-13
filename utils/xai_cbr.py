@@ -6,9 +6,12 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
+import plotly.graph_objects as go
 
 from utils.cbr import COMPOUND_ORDER, _find_col, _normalize_incident, retrieve_similar_cases
 from utils.cbr_settings import effective_weights
+
+PALETTE = ("#1976D2", "#2E7D32", "#D84315", "#7B1FA2", "#00838F")
 
 FEATURE_LABELS = {
     "GrandPrix": "Circuit",
@@ -71,8 +74,9 @@ def explain_cbr(
         for name, w, s in sorted(raw_sims, key=lambda x: -(x[1] * x[2]))
     }
 
-    # Inspect each historical driver's actual pit lap (new stint starts on pit_lap + 1)
-    cases, w_now, w_soon, w_stay = [], 0.0, 0.0, 0.0
+    # Inspect each historical driver's actual pit lap (new stint starts on pit_lap + 1) and race finish
+    cases, trajectories = [], []
+    w_now, w_soon, w_stay = 0.0, 0.0, 0.0
     n_now = n_soon = 0
     now_comp_votes: dict[str, float] = {}
     soon_comp_votes: dict[str, float] = {}
@@ -109,12 +113,43 @@ def explain_cbr(
             w_stay += sim_pct
             next_pit_str = "No more pit"
 
+        # Compute actual finish position and places gained/lost since the matched lap
+        valid_pos = pd.to_numeric(hist["Position"], errors="coerce").dropna() if "Position" in hist.columns else pd.Series(dtype=float)
+        m_pos = pd.to_numeric(row.get("Position"), errors="coerce")
+        if not valid_pos.empty:
+            fin_pos = int(valid_pos.iloc[-1])
+            if pd.notna(m_pos):
+                d_pos = int(m_pos) - fin_pos
+                fin_str = f"P{fin_pos} ({d_pos:+d})" if d_pos != 0 else f"P{fin_pos} (0)"
+            else:
+                fin_str = f"P{fin_pos}"
+        else:
+            fin_str = "N/A"
+
+        # Record post-match historical position trajectory for up to top-5 cases
+        if len(trajectories) < 5 and "Position" in hist.columns:
+            after = hist[hist["LapNumber"] >= mlap].copy()
+            after["PosNum"] = pd.to_numeric(after["Position"], errors="coerce")
+            after = after.dropna(subset=["PosNum"])
+            if not after.empty:
+                rel_laps = [int(l - mlap) for l in after["LapNumber"]]
+                pos_vals = [int(p) for p in after["PosNum"]]
+                pos_by_rel = dict(zip(rel_laps, pos_vals))
+                pit_pts = []
+                if not next_stints.empty:
+                    for _, grp in next_stints.groupby("Stint"):
+                        rel_p = max(0, int(grp["LapNumber"].iloc[0]) - 1 - mlap)
+                        if rel_p in pos_by_rel:
+                            pit_pts.append((rel_p, str(grp["Compound"].iloc[0]), pos_by_rel[rel_p]))
+                trajectories.append((f"#{len(trajectories) + 1} {yr} {drv} ({fin_str})", f"{yr} {gp} · {drv}", rel_laps, pos_vals, pit_pts))
+
         cases.append({
             "Case": f"{yr} {gp} · {drv}",
             "Lap": mlap,
             "Sim (%)": round(sim_pct, 1),
             "Tire": f"{cur_comp} ({cur_age}L)",
             "Next Pit": next_pit_str,
+            "Finish": fin_str,
         })
 
     # Clean 3-stage vote across all top-k cases: Box now (+0L) / Pit soon (+1..2L) / Stay out
@@ -147,4 +182,33 @@ def explain_cbr(
         "boost_active": boost_active,
         "contributions": contributions,
         "cases_df": pd.DataFrame(cases),
+        "trajectories": trajectories,
     }
+
+
+def build_cbr_trajectory_chart(trajectories: list[tuple]) -> go.Figure | None:
+    # Plot real historical post-match race positions for up to top-5 cases (P1 at top)
+    if not trajectories:
+        return None
+    fig = go.Figure()
+    for idx, (label, full_name, rel_laps, pos_vals, pit_pts) in enumerate(trajectories):
+        color = PALETTE[idx % len(PALETTE)]
+        fig.add_trace(go.Scatter(
+            x=rel_laps, y=pos_vals, mode="lines", name=label,
+            line=dict(color=color, width=2.2, shape="hv"),
+            hovertemplate=f"{full_name}<br>+%{{x}}L: P%{{y}}<extra></extra>",
+        ))
+        if pit_pts:
+            fig.add_trace(go.Scatter(
+                x=[p[0] for p in pit_pts], y=[p[2] for p in pit_pts], mode="markers", showlegend=False,
+                marker=dict(color=color, size=8, symbol="diamond", line=dict(color="white", width=1)),
+                text=[f"{full_name}: Pit +{p[0]}L → {p[1]} (P{p[2]})" for p in pit_pts],
+                hovertemplate="%{text}<extra></extra>",
+            ))
+    fig.update_layout(
+        height=270, margin=dict(l=10, r=10, t=30, b=10),
+        xaxis_title="Laps after matched lap (+L)", yaxis_title="Race Position",
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
+    )
+    fig.update_yaxes(autorange="reversed", dtick=2)
+    return fig
