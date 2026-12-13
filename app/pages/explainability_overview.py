@@ -84,11 +84,12 @@ def open_race_settings() -> None:
         st.rerun()
 
 
-# Slim top bar: active race settings + settings gear button
+# Slim top header: page title, active race settings, and settings button
 max_laps = MAX_LAPS_BY_GP[cfg["circuit"]]
 ref_txt = "Auto ref" if cfg["reference_year"] == "Auto" else f"Ref {cfg['reference_year']}"
 head_l, head_r = st.columns([12, 1], vertical_alignment="center")
 with head_l:
+    st.subheader("Strategy Overview & Explainability", anchor=False)
     st.caption(
         f"**{cfg['circuit']}** ({max_laps} laps) · Grid P{cfg['start_pos']} · "
         f"Top-{cfg['k_cases']} CBR · Pit delta {cfg['team_pit_delta']:+.1f} s · {ref_txt}"
@@ -105,7 +106,7 @@ LIVE_DEFAULTS = {
 }
 for k, v in LIVE_DEFAULTS.items():
     st.session_state.setdefault(k, v)
-st.session_state["xai_lap"] = min(int(st.session_state["xai_lap"]), max_laps)
+st.session_state["xai_lap"] = max(2, min(int(st.session_state["xai_lap"]), max_laps))
 
 
 def _advance_laps(delta: int) -> None:
@@ -127,13 +128,11 @@ WEATHER_LABELS = {"Dry": ":material/wb_sunny: Dry", "Rain": ":material/rainy: Ra
 
 # Compact 3-row live race cockpit
 with st.container(border=True):
-    r1 = st.columns([2.0, 2.0, 0.9, 1.0, 1.0], vertical_alignment="bottom")
+    r1 = st.columns([1.8, 2.0, 0.9, 1.0, 1.0], vertical_alignment="bottom")
     with r1[0]:
-        lap_in, btn1, btn5 = st.columns([1.2, 0.65, 0.65], vertical_alignment="bottom")
+        lap_in, btn5 = st.columns([1.4, 0.7], vertical_alignment="bottom")
         with lap_in:
-            lap = st.number_input(f"Lap (max {max_laps})", 1, max_laps, step=1, key="xai_lap")
-        with btn1:
-            st.button("+1", on_click=_advance_laps, args=(1,), help="Advance lap & tire age by +1", width="stretch")
+            lap = st.number_input(f"Lap (max {max_laps})", 2, max_laps, step=1, key="xai_lap")
         with btn5:
             st.button("+5", on_click=_advance_laps, args=(5,), help="Advance lap & tire age by +5", width="stretch")
     with r1[1]:
@@ -165,7 +164,13 @@ with st.container(border=True):
     with r3[1]:
         stops_done = st.number_input("Stops done", 0, 5, step=1, key="xai_stops_done")
     with r3[2]:
-        used_compounds = st.multiselect("Other tires already used (FIA Rule D)", list(TIRE_LABELS), format_func=TIRE_LABELS.get, key="xai_used_compounds")
+        # Other tires can only exist once at least one stop has been completed
+        used_compounds = st.multiselect(
+            "Other tires already used (FIA Rule D)", list(TIRE_LABELS),
+            format_func=TIRE_LABELS.get, key="xai_used_compounds", disabled=(stops_done == 0),
+        )
+    if tyre_age > lap:
+        st.caption("Tire age exceeds current lap (used qualifying set assumed).")
 
 # Evaluate all 3 active strategy systems (DQN NN, DQN RF, CBR)
 res = get_models()
@@ -173,10 +178,10 @@ is_rain = weather == "Rain"
 ref_tuple = None if cfg["reference_year"] == "Auto" else (int(cfg["reference_year"]), cfg["circuit"])
 
 sc = dqn_live.Scenario(
-    circuit=cfg["circuit"], lap=max(2, int(lap)), compound=compound, tyre_age=int(tyre_age),
+    circuit=cfg["circuit"], lap=int(lap), compound=compound, tyre_age=int(tyre_age),
     position=int(position), gap_ahead=float(gap_ahead), gap_behind=float(gap_behind),
     incident=incident, rain=is_rain, track_temp=float(track_temp), start_pos=int(cfg["start_pos"]),
-    compounds_used=tuple(used_compounds), stops_done=int(stops_done),
+    compounds_used=tuple(used_compounds) if stops_done > 0 else (), stops_done=int(stops_done),
     follow_reference_events=bool(cfg["follow_reference_events"]),
     team_pit_delta=float(cfg["team_pit_delta"]), reference=ref_tuple,
 )
@@ -227,67 +232,70 @@ for col, (title, action, is_pit, pit_next, soon_lbl, plan, metric_lbl, score, he
                 st.badge(badge, color="orange")
             st.caption(sub)
 
-# Row 2: DQN Explainability (Shared Reference-Field Notice + Info Button, then NN & RF Cards)
-info_l, info_r = st.columns([4.5, 1.2], vertical_alignment="center")
-with info_l:
-    if r_nn["gap_adjustment"]:
-        st.caption(f":orange[{r_nn['gap_adjustment']}]")
-    else:
-        st.caption(f"DQN simulator reference field: **{r_nn['ref_race']}** (entered gaps match rival spacing).")
-with info_r:
-    with st.popover("Simulator info", icon=":material/info:", type="tertiary", width="stretch"):
-        st.markdown(
-            f"**Reference field (`{r_nn['ref_race']}`)**\n"
-            "The DQN simulator replays the 19 rival cars from a real historical race at this circuit and inserts your car at the chosen lap and position.\n\n"
-            "**Why gaps can be adjusted**\n"
-            "Rival cars keep their real historical spacing, so the total gap between the car ahead and the car behind is fixed. "
-            "Your car is placed using your requested *Gap ahead*, which fixes the remaining *Gap behind* (if too tight, you are placed in the middle).\n\n"
-            "**Pit loss & Estimated rejoin**\n"
-            "*Pit loss* is the circuit's historical median time lost for a stop under the current track status (0 s under Red Flag). "
-            "*Estimated rejoin* adds this time loss to your race time and checks where you exit in the reference field."
-        )
+# Row 2: Detail Explainability Tabs (DQN Simulation vs. CBR Historical Cases)
+tab_dqn, tab_cbr = st.tabs(["DQN Explainability (NN & RF)", "CBR Explainability (Historical Cases)"])
 
-q_col_cfg = {
-    "Q-Value": st.column_config.NumberColumn(format="%.3f"),
-    "Gap to #1": st.column_config.NumberColumn(format="%.3f"),
-}
-top_l, top_r = st.columns(2)
-for col, title, r in ((top_l, "DQN (NN) · Decision Drivers & Q-Values", r_nn), (top_r, "DQN (RF) · Decision Drivers & Q-Values", r_rf)):
-    with col:
-        with st.container(border=True):
-            st.markdown(f"**{title}**")
-            for line in r["why_lines"]:
-                st.markdown(f"- {line}")
-            st.caption(f"Pit loss: **{r['pit_loss_s']} s** · Estimated rejoin: **P{r['rejoin_pos']}**")
-            if r["override_reason"]:
-                st.warning(r["override_reason"])
-            for note in r["notes"]:
-                st.caption(f":orange[{note}]")
+with tab_dqn:
+    info_l, info_r = st.columns([4.5, 1.2], vertical_alignment="center")
+    with info_l:
+        if r_nn["gap_adjustment"]:
+            st.caption(f":orange[{r_nn['gap_adjustment']}]")
+        else:
+            st.caption(f"DQN simulator reference field: **{r_nn['ref_race']}** (entered gaps match rival spacing).")
+    with info_r:
+        with st.popover("Simulator info", icon=":material/info:", type="tertiary", width="stretch"):
+            st.markdown(
+                f"**Reference field (`{r_nn['ref_race']}`)**\n"
+                "The DQN simulator replays the 19 rival cars from a real historical race at this circuit and inserts your car at the chosen lap and position.\n\n"
+                "**Why gaps can be adjusted**\n"
+                "Rival cars keep their real historical spacing, so the total gap between the car ahead and the car behind is fixed. "
+                "Your car is placed using your requested *Gap ahead*, which fixes the remaining *Gap behind* (if too tight, you are placed in the middle).\n\n"
+                "**Pit loss & Estimated rejoin**\n"
+                "*Pit loss* is the circuit's historical median time lost for a stop under the current track status (0 s under Red Flag). "
+                "*Estimated rejoin* adds this time loss to your race time and checks where you exit in the reference field."
+            )
 
-            if r["driver_effects"] and r["driver_pair"]:
-                chosen_lbl, alt_lbl = r["driver_pair"]
-                st.caption(f"**Decision drivers ({chosen_lbl} vs. {alt_lbl})** — positive supports choice, negative favors alternative")
-                d_df = pd.DataFrame({"Factor": list(r["driver_effects"]), "Impact on Q-gap": list(r["driver_effects"].values())})
-                st.bar_chart(d_df, x="Factor", y="Impact on Q-gap", horizontal=True, sort=False, height=220)
-            else:
-                st.caption("Only Stay out is legal on this lap — no alternative comparison available.")
+    q_col_cfg = {
+        "Q-Value": st.column_config.NumberColumn(format="%.3f"),
+        "Gap to #1": st.column_config.NumberColumn(format="%.3f"),
+    }
+    top_l, top_r = st.columns(2)
+    for col, title, r in ((top_l, "DQN (NN) · Decision Drivers & Q-Values", r_nn), (top_r, "DQN (RF) · Decision Drivers & Q-Values", r_rf)):
+        with col:
+            with st.container(border=True):
+                st.markdown(f"**{title}**")
+                for line in r["why_lines"]:
+                    st.markdown(f"- {line}")
+                st.caption(f"Pit loss: **{r['pit_loss_s']} s** · Estimated rejoin: **P{r['rejoin_pos']}**")
+                if r["override_reason"]:
+                    st.warning(r["override_reason"])
+                for note in r["notes"]:
+                    st.caption(f":orange[{note}]")
 
-            st.caption("**Action ranking & Q-values** — higher (less negative) Q-value = better option")
-            st.dataframe(pd.DataFrame(r["q_table"]), hide_index=True, width="stretch", column_config=q_col_cfg)
-            q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
-            st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, sort=False, height=150)
+                if r["driver_effects"] and r["driver_pair"]:
+                    chosen_lbl, alt_lbl = r["driver_pair"]
+                    st.caption(f"**Decision drivers ({chosen_lbl} vs. {alt_lbl})** — positive supports choice, negative favors alternative")
+                    d_df = pd.DataFrame({"Factor": list(r["driver_effects"]), "Impact on Q-gap": list(r["driver_effects"].values())})
+                    st.bar_chart(d_df, x="Factor", y="Impact on Q-gap", horizontal=True, sort=False, height=220)
+                else:
+                    st.caption("Only Stay out is legal on this lap — no alternative comparison available.")
 
-# Row 3: CBR full-width card (weighted feature contributions on left, top-k historical cases on right)
-with st.container(border=True):
-    st.markdown("**CBR · Why Case #1 Matched & Top-k Historical Cases**")
-    if not r_cbr.get("empty"):
-        cbr_l, cbr_r = st.columns([1.0, 1.3])
-        with cbr_l:
-            st.caption(f"**Case #1 match breakdown ({r_cbr['top1_sim']:.1f} % similarity)** — sum of bars = match score; `w` = active weight")
-            if r_cbr["boost_active"]:
-                st.caption(":orange[3x Track status weight boost active for non-green flag.]")
-            c_df = pd.DataFrame({"Feature": list(r_cbr["contributions"]), "Contribution (+pp)": list(r_cbr["contributions"].values())})
-            st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, sort=False, height=230)
-        with cbr_r:
-            st.caption(f"**Top-{len(r_cbr['cases_df'])} most similar historical F1 race states**")
-            st.dataframe(r_cbr["cases_df"], hide_index=True, width="stretch")
+                st.caption("**Action ranking & Q-values** — higher (less negative) Q-value = better option")
+                st.dataframe(pd.DataFrame(r["q_table"]), hide_index=True, width="stretch", column_config=q_col_cfg)
+                q_df = pd.DataFrame({"Action": list(r["q_values"]), "Q-Value": list(r["q_values"].values())})
+                st.bar_chart(q_df, x="Action", y="Q-Value", horizontal=True, sort=False, height=150)
+
+with tab_cbr:
+    with st.container(border=True):
+        st.markdown("**CBR · Why Case #1 Matched & Top-k Historical Cases**")
+        if not r_cbr.get("empty"):
+            cbr_l, cbr_r = st.columns([1.0, 1.3])
+            with cbr_l:
+                st.caption(f"**Case #1 match breakdown ({r_cbr['top1_sim']:.1f} % similarity)** — sum of bars = match score; `w` = active weight")
+                if r_cbr["boost_active"]:
+                    st.caption(":orange[3x Track status weight boost active for non-green flag.]")
+                c_df = pd.DataFrame({"Feature": list(r_cbr["contributions"]), "Contribution (+pp)": list(r_cbr["contributions"].values())})
+                st.bar_chart(c_df, x="Feature", y="Contribution (+pp)", horizontal=True, sort=False, height=230)
+            with cbr_r:
+                st.caption(f"**Top-{len(r_cbr['cases_df'])} most similar historical F1 race states**")
+                st.dataframe(r_cbr["cases_df"], hide_index=True, width="stretch")
