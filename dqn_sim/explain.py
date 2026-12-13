@@ -174,7 +174,8 @@ def explain(env, models: list, primary: int, ref: np.ndarray | None) -> dict:
         alt = 0
     pos_c, stops_c, time_c = _rollout(env, model, chosen)
     pos_a, stops_a, time_a = _rollout(env, model, alt)
-    name = lambda x: "stay out" if x == 0 else f"pit now for the {ev.COMPOUND_NAMES[x - 1].lower()} tyre"
+    rain = float(env.R["rain"][min(env.t, env.T)]) >= 0.5
+    name = lambda x: "stay out" if x == 0 else f"pit now for the {'intermediate' if rain else ev.COMPOUND_NAMES[x - 1].lower()} tyre"
     nxt = lambda stops, first: (f", next stop lap {stops[0][0]}" if stops and first == 0 else "")
     if pos_c == pos_a:
         dt = time_a - time_c
