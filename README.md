@@ -26,7 +26,5 @@ python -m pip install -r requirements.txt
 python -m streamlit run app/app.py  
 ```
 
-CURRENT CBR DATASET: idss-f1-strategy-support/data/f1_race_states_combined_2021_2026.csv
-
 ---
 
