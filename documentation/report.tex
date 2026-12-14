@@ -20,14 +20,16 @@
 \title{
 \Huge IDSS PW3 \\
 \vspace{0.5em}
-\Large Formula 1 pit stop strategy decision support system}
+\Large Formula 1 pit stop strategy decision support system \\
+\vspace{0.5em}
+\large Group 3}
 
 \author{
     Barbara Seweryn, Florian Franz Hackenberg, Pepijn Tennebroek,\\
     Victor Chen, Benjamin Krief\\
 }
 
-\date{December 2026}
+\date{14 December 2026}
 
 \begin{document}
 \maketitle
@@ -655,6 +657,38 @@ The explainability layer has four main limits:
 
 \section{Description of the testing use cases}
 
+\subsection{Use cases of the IDSS}
+\label{sec:use_cases}
+
+Three use cases show how the IDSS supports the pit-stop decision of a race engineer. They start from the same race state and only the track status changes, so the effect of a Safety Car and of a red flag on the recommendation can be compared directly. The common state is: United States Grand Prix, lap 40 of 56, position P5 (grid position 5), SOFT tyres 18 laps old, one pit stop already made, dry weather, 34\,\textdegree C track temperature, 1.4\,s gap ahead and 1.8\,s gap behind. The state is entered in the dashboard, and the DQN agents (neural network and random forest simulators) and the CBR component each give their recommendation.
+
+\paragraph{Use case 1: green flag.}
+The engineer asks whether the driver should stop now. Both DQN agents keep the car out on this lap: the neural network agent plans the next stop on lap 42 for HARD tyres (confidence 77\,\%), the random forest agent on lap 41, also for HARD tyres (confidence 98\,\%). The CBR component also answers \emph{stay out}: only 1 of the 5 most similar historical cases pitted later.
+
+\paragraph{Use case 2: Safety Car.}
+A stop costs less time behind a Safety Car. Both DQN agents now recommend to stop on this lap (confidence 99\,\%), the neural network agent for SOFT tyres and the random forest agent for HARD tyres. The projected finishing position is the same as when staying out (P9 and P7 respectively), so the expected gain is small. The CBR component answers \emph{stay out} (2 of the 5 most similar cases pitted later). The disagreement is shown to the engineer, who takes the final decision.
+
+\paragraph{Use case 3: red flag.}
+During a red flag the tyres can be changed with no time lost. Both DQN agents recommend to change tyres during the stoppage (MEDIUM for the neural network agent, HARD for the random forest agent). With the random forest simulator, the projected finish is P5 when changing tyres, against P7 when not changing them. In the CBR component, none of the 5 most similar cases pitted again after that point.
+
+Table~\ref{tab:use_cases} summarises the three use cases.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Recommendations for the same race state under three track statuses.}
+\label{tab:use_cases}
+\begin{tabular}{@{}p{2.3cm}p{4.1cm}p{4.1cm}p{2.6cm}@{}}
+\toprule
+Track status & DQN, neural network & DQN, random forest & CBR \\
+\midrule
+Green flag & Stay out, stop on lap 42 (HARD), 77\,\% & Stay out, stop on lap 41 (HARD), 98\,\% & Stay out \\
+Safety Car & Pit now (SOFT), 99\,\% & Pit now (HARD), 99\,\% & Stay out \\
+Red flag & Change to MEDIUM & Change to HARD & Stay out \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \subsection{Evaluation protocol of the CBR approach}
 \label{sec:cbr_testing}
 
@@ -948,6 +982,13 @@ P11+ & 137 & $-2.07$ [$-2.91$, $-1.31$] & 61\,\% & $-2.03$ [$-2.80$, $-1.34$] & 
           The team pit-stop delta is still computed over all races of the file.
 \end{itemize}
 
+\subsection{Global conclusion}
+\label{sec:global_conclusion}
+
+The prototype brings together in one dashboard a data-driven view of the pit-stop decision (case-based reasoning) and a model-driven one (reinforcement learning on a race simulator), completed by an explainability page that puts both recommendations side by side. For the same race state, a race engineer or an F1 fan obtains a recommendation (stay out or stop, and with which compound), the similar historical cases and the factors behind it, and keeps the final decision. The three use cases show that the recommendation reacts to the track status: both DQN agents keep the car out on that lap under a green flag, and change tyres under a Safety Car or a red flag.
+
+The evaluation also sets clear limits. The CBR approach retrieves comparable historical situations, but it is not a good predictor of the next pit stop: its Brier score is higher than that of a constant pit-stop frequency. The DQN agents gain about 1.3 places on the real strategies inside the simulator, but they do not clearly beat a fixed one-stop strategy, and the simulator has an error of about 2.5 places on the test races. The system should therefore be used as a decision support tool that helps the user compare and understand options, not as an automatic strategist. The main steps to increase the trust in its recommendations are a better estimate of the tyre wear, rivals that react to our pit stops, and tests of the interface with users.
+
 \section{Future work and improvements}
 
 \begin{enumerate}
@@ -1011,6 +1052,8 @@ The responsibilities of each team member and the approximate time they took to c
     White Box / Explainable AI & Franz & 6 & Reading into code from DQN \& CBR, fixing bugs and adding XAI) \\
     \hline
     Report writing & Franz & 3 & \\
+    \hline
+    Report writing & Benjamin & 2 & \\
     \hline
   \end{tabular}
 \end{table}
