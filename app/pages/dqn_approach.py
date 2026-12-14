@@ -68,8 +68,20 @@ with st.form("dqn_query_form", border=True):
         used = st.multiselect("Other tires already used in this race", ["SOFT", "MEDIUM", "HARD", "INTERMEDIATE", "WET"],
                               default=["SOFT"],
                               help="Needed for the two-compound rule, which only applies in a dry race.")
-    sims = st.multiselect("Simulators / models to show", list(loader.SIM_LABELS), default=list(loader.SIM_LABELS),
-                          format_func=lambda s: loader.SIM_LABELS[s])
+    
+    
+    #sims = st.multiselect("Simulators / models to show", list(loader.SIM_LABELS), default=list(loader.SIM_LABELS),
+    #                      format_func=lambda s: loader.SIM_LABELS[s])
+    sim_options = ["auto", "both"] + list(loader.SIM_LABELS.keys())
+    sim_labels = {
+        "auto": "Auto (Recommended — highest confidence)",
+        "both": "Compare both (Neural network & Random forest)",
+        **loader.SIM_LABELS,
+    }
+    sim_mode = st.selectbox("Simulator / model selection", sim_options, index=0, format_func=lambda s: sim_labels[s])
+    
+    
+    
     submitted = st.form_submit_button("Get DQN recommendation", type="primary")
 
     with st.expander("Advanced Settings", expanded=False):
@@ -81,6 +93,44 @@ with st.form("dqn_query_form", border=True):
         years = sorted({r["year"] for r in A["races"] if r["gp"] == circuit})
         ref_choice = st.selectbox("Reference race (rivals replay it)", ["Auto"] + [str(y) for y in years])
 
+# if "dqn_live" not in st.session_state or submitted:
+#     sc = live.Scenario(
+#         circuit=circuit, lap=int(current_lap), compound=compound, tyre_age=int(tyre_life), position=int(position),
+#         gap_ahead=float(gap_ahead), gap_behind=float(gap_behind), incident=incident, rain=(rainfall == "Rain"),
+#         track_temp=float(track_temp), start_pos=int(start_pos), compounds_used=tuple(used), stops_done=int(stops_done),
+#         follow_reference_events=future_events.startswith("Follow"), team_pit_delta=float(team_delta),
+#         reference=None if ref_choice == "Auto" else (int(ref_choice), circuit))
+#     out = {}
+#     for sim in sims:
+#         out[sim] = live.recommend_live(sc, A["races"], A["pace"][sim], A["dqn"][sim], seeds=A["seeds"][sim],
+#                                        conf_card=A["conf"].get(sim), primary=A["card"].get(sim, {}).get("primary_seed", 0))
+#     st.session_state["dqn_live"] = dict(sc=sc, out=out)
+# 
+# res = st.session_state["dqn_live"]
+# sc, out = res["sc"], res["out"]
+def pick_best_simulator(all_out):
+    keys = list(all_out.keys())
+    if len(keys) <= 1:
+        return keys[0], None
+
+    def score(k):
+        conf = all_out[k].get("confidence") or {}
+        prob = conf.get("probability") or 0.0
+        margin = conf.get("q_margin") if conf.get("q_margin") is not None else -1.0
+        return (prob, margin)
+
+    best_key = max(keys, key=score)
+    actions = {
+        (all_out[k]["rec"]["prochain_arret_dans_N_tours"], all_out[k]["rec"]["gomme_conseillee"])
+        for k in keys
+    }
+    if len(actions) == 1:
+        note = f"Auto-selection: both simulators agree on the strategy (showing {loader.SIM_LABELS[best_key]} with highest confidence/Q-margin)."
+    else:
+        note = f"Auto-selection: chose {loader.SIM_LABELS[best_key]} based on higher model confidence and Q-value margin."
+    return best_key, note
+
+
 if "dqn_live" not in st.session_state or submitted:
     sc = live.Scenario(
         circuit=circuit, lap=int(current_lap), compound=compound, tyre_age=int(tyre_life), position=int(position),
@@ -88,14 +138,29 @@ if "dqn_live" not in st.session_state or submitted:
         track_temp=float(track_temp), start_pos=int(start_pos), compounds_used=tuple(used), stops_done=int(stops_done),
         follow_reference_events=future_events.startswith("Follow"), team_pit_delta=float(team_delta),
         reference=None if ref_choice == "Auto" else (int(ref_choice), circuit))
-    out = {}
-    for sim in sims:
-        out[sim] = live.recommend_live(sc, A["races"], A["pace"][sim], A["dqn"][sim], seeds=A["seeds"][sim],
-                                       conf_card=A["conf"].get(sim), primary=A["card"].get(sim, {}).get("primary_seed", 0))
-    st.session_state["dqn_live"] = dict(sc=sc, out=out)
+
+    sims_to_run = list(loader.SIM_LABELS.keys()) if sim_mode in ("auto", "both") else [sim_mode]
+    all_out = {}
+    for sim in sims_to_run:
+        all_out[sim] = live.recommend_live(sc, A["races"], A["pace"][sim], A["dqn"][sim], seeds=A["seeds"][sim],
+                                           conf_card=A["conf"].get(sim), primary=A["card"].get(sim, {}).get("primary_seed", 0))
+
+    auto_note = None
+    if sim_mode == "auto":
+        best_sim, auto_note = pick_best_simulator(all_out)
+        out = {best_sim: all_out[best_sim]}
+    else:
+        out = all_out
+
+    st.session_state["dqn_live"] = dict(sc=sc, out=out, auto_note=auto_note)
 
 res = st.session_state["dqn_live"]
 sc, out = res["sc"], res["out"]
+if res.get("auto_note"):
+    st.caption(res["auto_note"])
+
+
+
 for sim, o in out.items():
     rec, info = o["rec"], o["info"]
     with st.container(border=True):
